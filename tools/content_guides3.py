@@ -201,4 +201,31 @@ dict(slug="how-to-choose-a-pressure-washing-company-toronto",
         ("Do pressure washing companies need insurance in Ontario?", "They should. Liability insurance protects you if a window is damaged or someone is hurt, and WSIB clearance shows workers are covered. Commercial properties and condos usually require both before work starts."),
         ("Is the cheapest pressure washing company the best choice?", "Rarely. A very low price can mean no insurance, rushed work or the wrong pressure for your surface, which can damage brick, mortar, wood or siding. Compare scope and method as well as price."),
         ("How much does it cost to hire a pressure washing company in Toronto?", "It depends on the surface, area, staining, access and method. Living Water publishes starting prices on its pricing page and gives free fixed written quotes after an assessment.")]),
+
+dict(slug="spring-pressure-washing-checklist-toronto",
+  title="Spring Pressure Washing Checklist for Toronto Properties",
+  meta="Spring pressure washing checklist for Toronto and GTA properties: what to clean first after winter salt and thaw, which surfaces need care, when to book and what to check before you start.",
+  hero="estate-home-driveway-washing", related=["residential-power-washing", "driveway-interlock-cleaning", "house-washing", "deck-fence-cleaning"],
+  answer="After a Toronto winter, clean in this order: remove loose debris, wash salt and grime from driveways, walkways and interlock, then house siding and brick, then decks and fences, and finish with gutters and the roof edge. Wait until overnight temperatures stay above freezing, and book early because spring is the busiest season.",
+  body="""
+<h2>Wait for the right weather</h2>
+<p>Water left on a surface can freeze and damage it, so start once overnight temperatures stay above freezing. In the GTA that is usually April. Interlock joints and wood also need time to dry before sanding or sealing, so plan washing earlier in the week than any sealing work.</p>
+<h2>1. Clear debris and check for winter damage</h2>
+<p>Sweep leaves, sand and grit first, and look for heaved pavers, cracked concrete, loose mortar and damaged railings. Washing before repairs can push water into weak joints, so note problems first.</p>
+<h2>2. Wash driveways, walkways and interlock</h2>
+<p>Road salt and winter grime settle into driveways and walkways. Washing removes the film and lets you see whether joints need fresh polymeric sand and whether sealing is due. See <a href="/driveway-interlock-cleaning/">driveway and interlock cleaning</a>, <a href="/guides/interlock-cleaning-and-resanding/">interlock cleaning and re-sanding</a> and <a href="/guides/interlock-paver-sealing-guide/">interlock and paver sealing</a>.</p>
+<h2>3. Wash siding, brick and stone</h2>
+<p>Use a method suited to the material. Vinyl and stucco usually need a low-pressure soft wash, while brick and stone need care around mortar. Learn the difference in <a href="/guides/soft-washing-vs-pressure-washing/">soft washing vs pressure washing</a>, or see our <a href="/house-washing/">house washing</a> service.</p>
+<h2>4. Refresh decks and fences</h2>
+<p>Wood is easy to damage with too much pressure. Clean gently, let it dry fully and only then stain or seal. Our <a href="/deck-fence-cleaning/">deck and fence cleaning</a> service is built around this order.</p>
+<h2>5. Look at the roof edge and gutters</h2>
+<p>Moss and debris along the roof edge hold moisture. Roof moss should be treated, not blasted. Read <a href="/guides/roof-moss-removal-ontario/">roof moss removal in Ontario</a> before you decide.</p>
+<h2>6. Book early and ask the right questions</h2>
+<p>Spring fills up quickly. Ask for insurance and WSIB proof and a written quote, as set out in <a href="/guides/how-to-choose-a-pressure-washing-company-toronto/">how to choose a pressure washing company in Toronto</a>. Living Water offers free assessments across Toronto and the GTA.</p>
+""",
+  faqs=[("When should I start pressure washing in Toronto in spring?", "Once overnight temperatures stay above freezing, usually in April in the GTA. Surfaces should be able to dry without water freezing on them."),
+        ("What should I pressure wash first in spring?", "Start with loose debris, then driveways, walkways and interlock to remove salt and grime, followed by siding and brick, decks and fences, and finally the roof edge."),
+        ("Does road salt damage interlock and concrete?", "Salt and freeze-thaw cycles can wear unsealed concrete and open interlock joints over time. Washing in spring removes salt residue and shows whether joints or sealing need attention."),
+        ("Should I seal after pressure washing?", "Only once the surface is clean and fully dry, and any joint sand has been replaced. Sealing helps slow staining and joint loss on interlock and pavers."),
+        ("Can I book spring pressure washing now?", "Yes. Call (416) 663-8000 or request a free quote online, and we will schedule your assessment ahead of the spring rush.")]),
 ]
