@@ -71,3 +71,10 @@ Confirm: HST extra, "from" pricing, re-clean guarantee, 2–5 day booking, 2–4
 - Original hero kept for revert: set `HERO_STYLE = "classic"` in tools/gen.py and regenerate. Also saved in docs/hero-backup/ and git branch `hero-classic-backup`.
 - Hero preload now points to the slider's before image (LCP). Re-check PageSpeed mobile on the homepage.
 - Third-party listings: Cylex claim submitted (waiting on moderator, email goes to navidlivingwater@gmail.com); Yellow Pages account exists but login email unknown; BBB/HomeStars/ZoomInfo not started. Backlink and NAP findings listed in the earlier reply.
+
+## 2026-11-28 — SEO/GEO/GUI round
+- New guide: how to choose a pressure washing company in Toronto (insurance/WSIB, method, written quote, red flags; 5 FAQs). Commercial page gained a "Choosing a commercial pressure washing company" section + 4th FAQ; autolinks added for "choose/hiring a pressure washing company".
+- Titles: cost guide now "What Affects Pressure Washing Cost in Toronto?" (separates from the pricing page, avoids cannibalization); roof title "Roof Moss Removal & Cleaning Toronto & GTA".
+- GBP review count updated to 39 in schema; mobile tap targets enlarged (nav, crumbs, tel/mail links).
+- Hero LCP: after-image set to fetchpriority low and hero srcset capped at 1280w. PageSpeed mobile home: 95 (LCP 2.7s) -> 97 (LCP 2.5s), a11y/BP/SEO 100, CLS 0. Earlier baseline 98 / 2.3s before the slider hero.
+- Site: 117 indexable pages; IndexNow pinged.
