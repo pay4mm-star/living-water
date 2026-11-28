@@ -78,3 +78,4 @@ Confirm: HST extra, "from" pricing, re-clean guarantee, 2–5 day booking, 2–4
 - GBP review count updated to 39 in schema; mobile tap targets enlarged (nav, crumbs, tel/mail links).
 - Hero LCP: after-image set to fetchpriority low and hero srcset capped at 1280w. PageSpeed mobile home: 95 (LCP 2.7s) -> 97 (LCP 2.5s), a11y/BP/SEO 100, CLS 0. Earlier baseline 98 / 2.3s before the slider hero.
 - Site: 117 indexable pages; IndexNow pinged.
+- 2026-11-28 (later): Homepage gained a section covering "pressure washing company", cost, "near you" and how-to-choose intent (links to pricing page, cost guide, 10 city pages, choose guide, commercial/condo pages). GSC 28-day: 1.25K impressions, 9 clicks; top queries "pressure washing toronto" 111, "power washing toronto" 56, "commercial pressure washing" 47. New guide: spring pressure washing checklist (seasonal). Site now 118 pages, IndexNow pinged.
