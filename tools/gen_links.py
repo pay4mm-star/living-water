@@ -51,6 +51,8 @@ LINK_MAP = {
     "property managers": "/industries/",
     "condominium boards": "/industries/",
     "fixed written quote": "/guides/pressure-washing-cost-factors/",
+    "choose a pressure washing company": "/guides/how-to-choose-a-pressure-washing-company-toronto/",
+    "hiring a pressure washing company": "/guides/how-to-choose-a-pressure-washing-company-toronto/",
     "WSIB": "/guides/hiring-a-pressure-washing-contractor/",
     "Toronto": "/pressure-washing-toronto/",
     "Mississauga": "/pressure-washing-mississauga/",

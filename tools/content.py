@@ -14,7 +14,7 @@ GEO = (43.847417, -79.4671317)
 HOURS_TXT = "Mon–Fri 7:00 am – 6:00 pm · Emergency line 24/7"
 GBP_MAPS = "https://maps.google.com/?cid=3293989718493407238"
 GBP_REVIEW = "https://g.page/r/CQaollgymrYtEBM/review"
-GBP_RATING, GBP_COUNT = "4.9", 38
+GBP_RATING, GBP_COUNT = "4.9", 39
 SAME_AS = [GBP_MAPS, "https://www.instagram.com/livingwaterpws/", "https://www.linkedin.com/company/109673491", "https://www.facebook.com/profile.php?id=61591422574209"]
 GA_ID = "G-38Z601679N"
 
@@ -111,6 +111,8 @@ svc("commercial-power-washing",
 <li><strong>Enhanced safety</strong> — removing grime, algae and grease helps prevent slips and falls.</li>
 <li><strong>Longer surface life</strong> — regular cleaning slows deterioration and avoids costly repairs and replacement.</li>
 </ul>
+<h2>Choosing a commercial pressure washing company in Toronto</h2>
+<p>When you hire a commercial pressure washing company, ask for a certificate of insurance and WSIB clearance, confirm after-hours scheduling, and get the scope in writing. Our <a href="/guides/how-to-choose-a-pressure-washing-company-toronto/">checklist for choosing a pressure washing company</a> lists the questions to ask, and we send the COI and WSIB clearance with every commercial quote.</p>
 <h2>Commercial properties we clean</h2>
 <div class="grid g2">
 <div><h3>Construction sites & equipment</h3><p>Mud, dirt and debris removed from sites, hoarding and heavy machinery.</p></div>
@@ -124,7 +126,8 @@ svc("commercial-power-washing",
     photos=["commercial-building-exterior-washing", "parking-lot-pressure-washing-crew", "brick-storefront-boom-lift-washing", "condo-column-pressure-washing", "storefront-sidewalk-hot-water-cleaning-1", "office-building-facade-washing", "hospital-facade-washing-at-sunnybrook-health-sciences-centre-toronto-1", "hot-water-washing-of-a-plaza", "commercial-column-restoration"],
     faqs=[("Can you work after hours?", "Yes. We regularly schedule commercial work overnight and on weekends so tenants, shoppers and staff are not disrupted."),
           ("Do you provide a Certificate of Insurance?", "Yes. We carry $5 million commercial general liability and full WSIB coverage, and send a COI and WSIB clearance with every quote."),
-          ("Can you set up a maintenance schedule?", "Yes. Many property managers book seasonal or monthly cleaning for entrances, garages and walkways.")],
+          ("Can you set up a maintenance schedule?", "Yes. Many property managers book seasonal or monthly cleaning for entrances, garages and walkways."),
+          ("How do I choose a commercial pressure washing company in Toronto?", "Look for current liability insurance and WSIB clearance, a certificate of insurance naming your property, after-hours scheduling, a written scope and similar completed commercial jobs. See our checklist for choosing a pressure washing company.")],
     service_type="Commercial pressure washing")
 
 svc("industrial-power-washing",
@@ -511,7 +514,7 @@ svc("house-washing", group="sub", parent="residential-power-washing", nav="House
     service_type="House washing")
 
 svc("roof-cleaning", group="sub", parent="residential-power-washing", nav="Roof Cleaning & Moss Removal", short="Roofs",
-    title="Roof Moss Removal & Roof Cleaning Toronto & GTA | Living Water",
+    title="Roof Moss Removal & Cleaning Toronto & GTA | Living Water",
     desc="Roof cleaning and moss removal in Toronto & the GTA: soft washing for asphalt shingles, cedar shakes, ceramic tile and metal roofs. No high pressure.",
     h1="Roof Cleaning & Moss Removal",
     sub="Moss, algae streaks and lichen removed from asphalt, cedar, ceramic and metal roofs — with low-pressure soft washing, never a high-pressure wand.",
