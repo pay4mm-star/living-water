@@ -14106,6 +14106,7 @@ Short answer: Pressure washing uses high-pressure water, usually at normal tempe
 - 
 - 
 - 
+- 
 ## The short version
 People often use the two terms interchangeably, and many contractors do too. The technical difference is heat: power washing adds hot water to the pressure, while pressure washing normally uses cold or ambient water.
 ## When hot water helps
@@ -14116,6 +14117,16 @@ People often use the two terms interchangeably, and many contractors do too. The
 - Siding, stucco and roofs, which are better cleaned by soft washing
 - Older brick, soft stone and mortar that high pressure can damage
 - Wood decks and fences, which need lower pressure
+## Which method suits which surface?
+Cleaning method by surface
+SurfaceUsual best methodWhy
+Concrete driveways and loading docksHot-water power washingHeat lifts oil, grease and gum that cold water leaves behind.
+Interlock and paversControlled pressure, then re-sandingToo much pressure empties the joints and can damage the surface.
+Brick and mortarLower pressure, surface-specific cleanerOld brick and soft mortar can be damaged by high pressure.
+Vinyl siding, stucco and roofsSoft washingLow pressure and a cleaner treat organic growth without forcing water behind the surface.
+Wood decks and fencesLow pressureWood fibres tear easily, so the surface needs gentle cleaning.
+Natural stoneTest first, then low pressureLimestone and marble can etch, so the method must suit the stone.
+These are general rules, not guarantees. The right method depends on the material, its condition and the stain, which is why we assess each job first.
 ## What matters more than the name
 The right pressure, water temperature, nozzle and cleaner for the surface matter far more than the label. A contractor should be able to tell you which method they will use on your surface and why. See our residential power washing, commercial power washing and industrial power washing services, and our pressure washing prices.
 ## Need help with your property?

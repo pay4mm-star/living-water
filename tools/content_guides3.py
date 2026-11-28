@@ -95,6 +95,15 @@ GUIDES_3 = [
 <ul class="ticks"><li>Oil, grease and gum on concrete, garage floors and loading docks</li><li>Commercial and industrial equipment and kitchens exteriors</li><li>Winter jobs, where hot water works better in cold weather</li></ul>
 <h2>When to use less pressure or no heat</h2>
 <ul class="ticks"><li>Siding, stucco and roofs, which are better cleaned by <a href="/guides/soft-washing-vs-pressure-washing/">soft washing</a></li><li>Older brick, soft stone and mortar that high pressure can damage</li><li>Wood decks and fences, which need lower pressure</li></ul>
+<h2>Which method suits which surface?</h2>
+<table><caption class="sr-only">Cleaning method by surface</caption><thead><tr><th scope="col">Surface</th><th scope="col">Usual best method</th><th scope="col">Why</th></tr></thead><tbody>
+<tr><td>Concrete driveways and loading docks</td><td>Hot-water power washing</td><td>Heat lifts oil, grease and gum that cold water leaves behind.</td></tr>
+<tr><td>Interlock and pavers</td><td>Controlled pressure, then re-sanding</td><td>Too much pressure empties the joints and can damage the surface.</td></tr>
+<tr><td>Brick and mortar</td><td>Lower pressure, surface-specific cleaner</td><td>Old brick and soft mortar can be damaged by high pressure.</td></tr>
+<tr><td>Vinyl siding, stucco and roofs</td><td>Soft washing</td><td>Low pressure and a cleaner treat organic growth without forcing water behind the surface.</td></tr>
+<tr><td>Wood decks and fences</td><td>Low pressure</td><td>Wood fibres tear easily, so the surface needs gentle cleaning.</td></tr>
+<tr><td>Natural stone</td><td>Test first, then low pressure</td><td>Limestone and marble can etch, so the method must suit the stone.</td></tr></tbody></table>
+<p>These are general rules, not guarantees. The right method depends on the material, its condition and the stain, which is why we assess each job first.</p>
 <h2>What matters more than the name</h2>
 <p>The right pressure, water temperature, nozzle and cleaner for the surface matter far more than the label. A contractor should be able to tell you which method they will use on your surface and why. See our <a href="/residential-power-washing/">residential power washing</a>, <a href="/commercial-power-washing/">commercial power washing</a> and <a href="/industrial-power-washing/">industrial power washing</a> services, and our <a href="/pressure-washing-prices-toronto/">pressure washing prices</a>.</p>""",
   faqs=[("Is power washing better than pressure washing?","Not always. Hot water is better for grease and oil, but many surfaces need lower pressure or no heat."),("Does Living Water offer both?","Yes. We use hot-water pressure washing, soft washing and other methods matched to each surface."),("Which is better for a driveway?","Concrete and interlock driveways can usually take pressure washing; hot water helps with oil stains."),("Can hot water damage surfaces?","It can on delicate or painted surfaces, which is why we test and choose the method first.")]),
