@@ -177,21 +177,21 @@ dict(slug="how-to-choose-a-pressure-washing-company-toronto",
   hero="living-water-van-residential-pressure-washing", related=["residential-power-washing", "commercial-power-washing", "industrial-power-washing"],
   answer="Choose a pressure washing company that can show current liability insurance and WSIB clearance, explains which method it will use on your specific surface and why, gives a written quote that states the scope, and can show similar completed jobs. The lowest price is a poor guide: wrong pressure or chemicals can damage brick, mortar, wood and siding, and an uninsured contractor can leave you liable for injuries or damage.",
   body="""
-<h2>1. Ask for proof of insurance and WSIB clearance</h2>
+<h2>Ask for proof of insurance and WSIB clearance</h2>
 <p>Ask for a certificate of insurance (COI) naming your property, and a current WSIB clearance certificate. Pressure washing involves ladders, lifts, high-pressure water and chemicals, so a damaged window, an injured worker or a slip on a wet entrance can become your problem if the contractor is not covered. Commercial buildings and condominiums usually require the COI before any contractor is allowed on site. Living Water carries $5M commercial general liability, is WSIB covered, and sends the COI and clearance with every commercial quote.</p>
-<h2>2. Check that they match the method to your surface</h2>
+<h2>Check that they match the method to your surface</h2>
 <p>Brick, natural stone, interlock, wood, stucco, vinyl siding and roofs each need a different pressure, nozzle and cleaner. A contractor who uses the same high-pressure approach on everything will eventually damage something. Good questions: what pressure will you use here, will you soft wash or pressure wash, and what happens to the plants and windows? Our guides explain the difference between <a href="/guides/power-washing-vs-pressure-washing/">power washing and pressure washing</a> and why <a href="/guides/cleaning-heritage-brick-and-stone-toronto/">old masonry needs gentler methods</a>.</p>
-<h2>3. Get a written quote with the scope spelled out</h2>
+<h2>Get a written quote with the scope spelled out</h2>
 <ul class="ticks"><li>The areas and surfaces included, and anything excluded.</li><li>The method and cleaners to be used.</li><li>Whether sealing, re-sanding or a second pass is included.</li><li>Whether HST is included or extra.</li><li>Access needs, such as water, power, lifts or after-hours work.</li></ul>
 <p>Vague phone quotes that change on site are a common source of disputes. See what usually moves the price in <a href="/guides/pressure-washing-cost-factors/">what affects pressure washing cost</a>, and our published starting rates on the <a href="/pressure-washing-prices-toronto/">pressure washing prices page</a>.</p>
-<h2>4. Look for similar completed work</h2>
+<h2>Look for similar completed work</h2>
 <p>Ask for before-and-after photos of jobs like yours, and for a reference you can call. Check that the photos are from the company's own jobs and that online reviews look genuine and recent. You can see our own <a href="/projects/">case studies</a> and <a href="/reviews/">customer reviews</a>.</p>
-<h2>5. For commercial and condo work, check the practical details</h2>
+<h2>For commercial and condo work, check the practical details</h2>
 <ul class="ticks"><li>Can they work after hours or on weekends so tenants and customers are not disrupted?</li><li>Will they coordinate with your property manager or building superintendent?</li><li>How do they protect doors, vehicles, landscaping and drains, and how is wash water handled?</li><li>Can they set up a seasonal or monthly program for entrances, garages and walkways?</li></ul>
 <p>Our <a href="/commercial-power-washing/">commercial pressure washing</a> and <a href="/condo-property-manager-pressure-washing-toronto/">condo and property manager</a> pages show how we handle these.</p>
-<h2>6. Know the red flags</h2>
+<h2>Know the red flags</h2>
 <ul class="ticks"><li>No insurance certificate, or an unwillingness to share one.</li><li>A price that is far below every other quote, or a quote without a visit for a large or delicate job.</li><li>High pressure recommended for every surface, including soft brick, wood or roofs.</li><li>Pressure for a deposit on the spot, or no written agreement.</li><li>No address, no references and no photos of their own work.</li></ul>
-<h2>7. Ask what happens if you are not happy</h2>
+<h2>Ask what happens if you are not happy</h2>
 <p>Ask about the re-clean policy before you book. Living Water offers free assessments and fixed written quotes, and if you are not thrilled with the result we come back and re-clean it.</p>
 <h2>Why Toronto property owners choose Living Water</h2>
 <p>We have cleaned and restored homes, commercial buildings, industrial sites and heritage properties across the GTA since 1998, with more than 7,500 projects completed. We are $5M insured, WSIB covered and rated 4.9 stars on Google. <a href="/contact/">Request a free quote</a> or call (416) 663-8000.</p>

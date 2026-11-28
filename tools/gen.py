@@ -353,8 +353,8 @@ def hero_block():
     icons = "".join(f'<li>{i}<span>{t}</span></li>' for i, t in HERO_ICONS)
     ben = "".join(f'<li><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.500"/><path d="M8 12.500l3 3 5-6"/></svg>{t}</li>' for t in HERO_BENEFITS)
     return f'''<section class="hero2" aria-labelledby="h1">
-<div class="hero2-ba ba" id="hero-ba">{img(b, sz, eager=True, alt="Stone wall covered in white efflorescence before cleaning")}
-<div class="after">{img(a, sz, eager=True, alt="The same stone wall after professional efflorescence removal")}</div>
+<div class="hero2-ba ba" id="hero-ba">{img(b, sz, eager=True, alt="Stone wall covered in white efflorescence before cleaning", maxw=1280)}
+<div class="after">{img(a, sz, eager=True, alt="The same stone wall after professional efflorescence removal", maxw=1280).replace('fetchpriority="high"', 'fetchpriority="low" decoding="async"')}</div>
 <span class="lbl b">Before</span><span class="lbl a">After</span><div class="bar"></div>
 <input type="range" min="0" max="100" value="62" aria-label="Drag to compare before and after: stone wall efflorescence removal">
 </div>
