@@ -55,6 +55,10 @@ GENERAL_FAQ = [
     ("Do you do commercial and industrial work?", "Yes — refineries, plants, silos and tanks, heritage restoration, graffiti removal, sandblasting and elevator pit cleaning. Many of our clients are property managers, general contractors and municipalities. Our crews are certified boom and scissor lift operators."),
     ("What areas do you serve?", "Toronto and the entire Greater Toronto Area, including Mississauga, Brampton, Vaughan, Markham, Richmond Hill, Oakville, Burlington, Pickering, Ajax, Whitby and Oshawa, plus Hamilton, Niagara, Guelph, Cambridge, Barrie and Simcoe County."),
     ("Is the quote free?", "Yes. Assessments are free and no-obligation, and you receive a fixed written quote before any work starts."),
+    ("How much does pressure washing cost in Toronto?", "It depends on the surface, area, access and how heavy the staining is. We publish starting prices where they are fixed: interlock wash, sand and seal from $3.50 per square foot and elevator pit cleaning from $1,500 per single pit, before HST. Everything else gets a free fixed written quote."),
+    ("What is the difference between pressure washing and power washing?", "Pressure washing uses high-pressure water, while power washing adds heated water. Hot water cuts grease, oil and organic growth faster, so it suits driveways, commercial floors and heavy staining. Delicate surfaces like old brick and wood need lower pressure instead."),
+    ("Is there a pressure washing company near me?", "Living Water works every day across Toronto and the GTA, including North York, Etobicoke, Scarborough, Vaughan, Richmond Hill, Markham, Mississauga, Brampton and Oakville. Our office is at 130 Cook's Mill Crescent in Vaughan, and our crews travel to you."),
+    ("How often should I pressure wash my property?", "Most Ontario homes benefit from washing driveways, walkways and siding about once a year, usually in spring after winter salt. Shaded or high-traffic areas may need it more often. Our guide on how often to pressure wash in Ontario explains the timing."),
 ]
 
 # ---------------------------------------------------------------- services
