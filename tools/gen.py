@@ -425,6 +425,17 @@ def home():
 {facts_block()}</div>
 </div></section>
 
+<section><div class="wrap" style="max-width:900px">
+<h2>Toronto's pressure washing company for homes, condos and commercial properties</h2>
+<p>Living Water is a Toronto pressure washing and power washing company with 28 years of experience. We clean brick, stone, interlock, driveways, decks, roofs, parking garages, building facades and elevator pits across the GTA, with hot-water and cold-water equipment, $5M liability insurance and WSIB coverage.</p>
+<h3>What does pressure washing cost in Toronto?</h3>
+<p>Price depends on surface, size, access and how heavy the staining is. Our <a href="/pressure-washing-prices-toronto/">Toronto pressure washing price guide</a> shows typical ranges, our <a href="/guides/pressure-washing-cost-factors/">cost factors guide</a> explains what moves a quote up or down, and you can get a free written quote for your property in one visit or by sending photos.</p>
+<h3>Looking for a pressure washing company near you?</h3>
+<p>We work every day in <a href="/pressure-washing-toronto/">Toronto</a>, <a href="/pressure-washing-north-york/">North York</a>, <a href="/pressure-washing-etobicoke/">Etobicoke</a>, <a href="/pressure-washing-scarborough/">Scarborough</a>, <a href="/pressure-washing-vaughan/">Vaughan</a>, <a href="/pressure-washing-richmond-hill/">Richmond Hill</a>, <a href="/pressure-washing-markham/">Markham</a>, <a href="/pressure-washing-mississauga/">Mississauga</a>, <a href="/pressure-washing-brampton/">Brampton</a> and <a href="/pressure-washing-oakville/">Oakville</a>. Our crew travels to you, so a nearby pressure washer is a call away at <a href="tel:+1-416-663-8000">(416) 663-8000</a>.</p>
+<h3>How to choose a pressure washing company</h3>
+<p>Ask for proof of insurance and WSIB clearance, a written scope and price, and photos of similar completed work. Our short guide, <a href="/guides/how-to-choose-a-pressure-washing-company-toronto/">how to choose a pressure washing company in Toronto</a>, lists the questions to ask and the red flags to avoid. Commercial and condo clients can start with our <a href="/commercial-power-washing/">commercial pressure washing</a> and <a href="/condo-property-manager-pressure-washing-toronto/">condo and property manager</a> services.</p>
+</div></section>
+
 <section class="soft"><div class="wrap"><div class="section-head"><span class="pill light">Expert Guides</span><h2>Straight answers from 28 years on the tools</h2></div>
 <div class="grid g3">{"".join(f'<article class="card"><div class="body"><span class="tag">Guide</span><h3><a href="/guides/{g["slug"]}/">{esc(g["title"])}</a></h3><p>{esc(g["answer"][:170].rsplit(" ",1)[0])}…</p><span class="more">Read guide →</span></div></article>' for g in GUIDES[:3])}</div>
 <p class="center" style="margin-top:30px"><a class="btn line" href="/guides/">All guides</a></p></div></section>
