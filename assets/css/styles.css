@@ -467,3 +467,5 @@ h2[id],h3[id]{scroll-margin-top:90px}
 @media(max-width:900px){.topbar a,.crumbs a,.logo,dd a[href^="tel:"],dd a[href^="mailto:"]{position:relative}
 .topbar a::after,.crumbs a::after,dd a[href^="tel:"]::after,dd a[href^="mailto:"]::after{content:"";position:absolute;inset:-14px -8px}
 .logo::after{content:"";position:absolute;inset:-10px -4px}}
+
+.copy .credit{flex-basis:100%;text-align:center;opacity:.8;font-size:.8rem}.copy .credit a{text-decoration:underline}
