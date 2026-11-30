@@ -88,3 +88,4 @@ Confirm: HST extra, "from" pricing, re-clean guarantee, 2–5 day booking, 2–4
 - New service page /heavy-equipment-washing/ (child of Industrial; cranes, tracks, undercarriages, engine bays; only claims already on the site). Roof page now includes "roof demossing". Indexing requested in GSC; IndexNow pinged (119 URLs).
 - Footer credit and backlink to purewebgrowth.ca added on every page.
 - Re-check ~Dec 10: heavy equipment page indexing, graffiti/garage queries, Commercial vs Industrial for "commercial pressure washing".
+- 2026-11-30 (GUI/CWV): PageSpeed mobile on /roof-cleaning/ showed CLS 0.11 (over Google's 0.1 limit) caused by the hero buttons and text reflowing when web fonts loaded. Fixed with size-adjusted fallback fonts and stacked hero CTAs on mobile. Re-test: Performance 100 / Accessibility 100 / Best Practices 100 / SEO 100, CLS 0.001, LCP 1.8s. Local late-font simulation: CLS <= 0.015 on service, city, guide and home pages.
