@@ -526,7 +526,7 @@ svc("roof-cleaning", group="sub", parent="residential-power-washing", nav="Roof 
     card_text="Soft-wash moss and algae removal for shingle, cedar, ceramic and metal roofs.",
     answer="Living Water removes moss, algae and lichen from asphalt shingle, cedar shake, ceramic tile and metal roofs across Toronto and the GTA using low-pressure soft washing with cleaners that kill growth at the root. High-pressure washing is not used on roofs because it strips shingle granules and splits cedar.",
     body="""
-<p>Black streaks on shingles are algae; green cushions are moss. Both hold moisture against the roof, lift shingle edges and speed up wear — especially on north-facing and tree-shaded slopes common across the GTA.</p>
+<p>Roof moss removal, also called roof demossing, treats moss, algae and lichen at the root instead of scraping or blasting it off. Black streaks on shingles are algae; green cushions are moss. Both hold moisture against the roof, lift shingle edges and speed up wear — especially on north-facing and tree-shaded slopes common across the GTA.</p>
 <h2>Roofs we clean</h2>
 <ul class="ticks cols"><li>Asphalt shingle roofs</li><li>Cedar shake and shingle roofs</li><li>Ceramic and clay tile</li><li>Metal roofs</li><li>Flat roofs and rooftop terraces</li><li>Gutters and downspouts</li></ul>
 <h2>Why we never pressure wash shingles</h2>
@@ -629,4 +629,30 @@ svc("parking-garage-cleaning", group="sub", parent="commercial-power-washing", n
     related=["elevator-pit-cleaning", "commercial-power-washing", "elevator-pit-water-removal", "graffiti-removal"],
     service_type="Parking garage cleaning")
 
-SERVICE_ORDER_SUB = ["driveway-interlock-cleaning", "house-washing", "roof-cleaning", "deck-fence-cleaning", "paver-stone-sealing", "parking-garage-cleaning"]
+svc("heavy-equipment-washing", group="sub", parent="industrial-power-washing", nav="Heavy Equipment Washing", short="Equipment",
+    title="Heavy Equipment Pressure Washing Toronto | Living Water",
+    desc="Hot-water pressure washing and degreasing for cranes, excavators and heavy machinery in Toronto and the GTA: tracks, undercarriages and engine bays cleaned. Free quote.",
+    h1="Heavy Equipment Pressure Washing & Degreasing",
+    sub="Cranes, excavators and machinery cleaned of oil, mud and build-up with hot water and industrial degreasers.",
+    hero="crane-heavy-equipment-washing", card="crane-track-degreasing",
+    card_text="Hot-water washing and degreasing for cranes, tracks, undercarriages and engine bays.",
+    answer="Living Water pressure washes and degreases heavy equipment across Toronto and the GTA, using hot water and industrial degreasers to remove oil, mud and build-up from tracks, undercarriages and engine bays on cranes and other machinery.",
+    body="""
+<p>Oil, hydraulic fluid, caked mud and road grime hide leaks, wear and cracks, and they make machines unsafe to climb and slow to service. Hot-water washing with the right degreaser lifts that build-up so operators and mechanics can see what they are working on.</p>
+<h2>What we clean</h2>
+<ul class="ticks cols"><li>Cranes and crawler cranes</li><li>Tracks and undercarriages</li><li>Engine bays and hydraulic components</li><li>Excavators, loaders and other machinery</li><li>Booms, counterweights and frames</li><li>Equipment before inspection, repair or resale</li></ul>
+<h2>How it works</h2>
+<ol class="ticks"><li><strong>Assessment:</strong> we confirm the machine, access, water and drainage on site.</li><li><strong>Degrease:</strong> industrial degreasers soften oil and build-up.</li><li><strong>Hot-water wash:</strong> pressure and heat remove the residue from tracks, frames and engine bays.</li><li><strong>Inspection:</strong> before-and-after photos for your records.</li></ol>
+<h2>Why hot water matters</h2>
+<p>Cold water pushes grease around, while heat breaks it down. That is the same reason we use hot water on garage slabs and loading docks. See our guide to <a href="/guides/power-washing-vs-pressure-washing/">power washing vs pressure washing</a>.</p>
+<p>Heavy equipment washing is part of our wider <a href="/industrial-power-washing/">industrial pressure washing</a> service, which also covers plants, silos, tanks and hydro jetting.</p>
+""",
+    photos=["crane-heavy-equipment-washing", "crane-track-degreasing", "crawler-crane-washing"],
+    faqs=[("Can you degrease cranes and heavy machinery?", "Yes. Hot water and industrial degreasers remove oil, mud and build-up from tracks, undercarriages and engine bays on cranes and other heavy equipment."),
+          ("Where is the equipment washed?", "Tell us where the machine is and we will assess access, water and drainage first. We quote every job in writing before work starts."),
+          ("How is heavy equipment washing priced?", "By the size and condition of the equipment, access and time on site. Every job gets a fixed written quote."),
+          ("Do you serve the whole GTA?", "Yes. We work across Toronto and the Greater Toronto Area. Call (416) 663-8000 or request a free quote online.")],
+    related=["industrial-power-washing", "commercial-power-washing"],
+    service_type="Heavy equipment pressure washing")
+
+SERVICE_ORDER_SUB = ["driveway-interlock-cleaning", "house-washing", "roof-cleaning", "deck-fence-cleaning", "paver-stone-sealing", "parking-garage-cleaning", "heavy-equipment-washing"]
