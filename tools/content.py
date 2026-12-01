@@ -218,7 +218,7 @@ svc("brick-cleaning-paint-removal",
 
 svc("historical-remediation",
     group="core", nav="Historical Remediation", short="Heritage",
-    title="Heritage Building Restoration Toronto | Living Water",
+    title="Heritage & Historical Restoration Toronto & Vaughan",
     desc="Heritage masonry cleaning, lead paint removal, soda blasting and steam cleaning for historic buildings, statues and landmarks in Toronto since 1998.",
     h1="Historical Remediation & Heritage Facade Restoration",
     sub="Respectful cleaning and restoration for historic buildings, statues and landmarks across Toronto and Ontario.",
@@ -377,6 +377,9 @@ svc("efflorescence-removal",
 </ul>
 <h2>Will efflorescence come back?</h2>
 <p>It can return if moisture keeps moving through the material. New masonry often blooms for a season while it cures. We explain the cause on your property and the right approach — including when sealing helps.</p>
+<h2>Commercial masonry cleaning and efflorescence removal</h2>
+<p>On commercial buildings, condos and new developments, efflorescence shows up on brick facades, precast panels, retaining walls, entrance steps and parking structures. We clean commercial masonry in phases around tenants and traffic, test the cleaner on each material first, and document the work with before-and-after photos for property managers and builders. Builders can also see our <a href="/masonry-cleaning-for-home-builders/">masonry cleaning for home builders</a>, and condo managers our <a href="/condo-property-manager-pressure-washing-toronto/">condo and property manager page</a>.</p>
+<p>For light deposits you can handle yourself, read our guide on <a href="/guides/how-to-remove-efflorescence/">how to remove efflorescence</a>.</p>
 """,
     photos=["efflorescence-removal-front-steps-before|efflorescence-removal-front-steps-after", "efflorescence-removal-on-black-granite-stairs-before-1|efflorescence-removal-on-black-granite-stairs-after-1", "charcoal-paver-driveway-with-white-efflorescence-blotches-before-clean|charcoal-paver-driveway-after-efflorescence-cleaning", "efflorescence-removal-on-precast-steps-before-1|efflorescence-removal-on-precast-steps-after-1", "efflorescence-removal-on-a-stone-wall-before-1|efflorescence-removal-on-a-stone-wall-after-1", "white-efflorescence-on-a-new-dark-brick-corner-before-cleaning", "precast-stone-coping-cleaning"],
     faqs=[("What causes efflorescence?", "Water dissolves salts inside brick, mortar, concrete or stone, carries them to the surface and evaporates, leaving a white crystalline deposit."),
@@ -612,7 +615,7 @@ svc("paver-stone-sealing", group="sub", parent="stone-restoration", nav="Paver &
     service_type="Paver and stone sealing")
 
 svc("parking-garage-cleaning", group="sub", parent="commercial-power-washing", nav="Parking Garage Cleaning", short="Garages",
-    title="Parking Garage Cleaning Toronto & GTA | Condos & Commercial",
+    title="Parking Garage Pressure Washing Toronto | Condos & GTA",
     desc="Underground parking garage washing for condos and commercial buildings in the GTA: winter salt, oil and grime removed, drains flushed, after hours.",
     h1="Parking Garage Cleaning for Condos & Commercial Buildings",
     sub="Winter salt, sand, oil and grime washed out of underground and above-ground garages — scheduled with your residents and tenants in mind.",

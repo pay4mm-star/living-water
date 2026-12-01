@@ -57,7 +57,9 @@ def city_page(c):
               "areaServed": {"@type": "City", "name": name, "containedInPlace": {"@type": "AdministrativeArea", "name": c["region"] + ", Ontario"}},
               "hasOfferCatalog": {"@type": "OfferCatalog", "name": f"Services in {name}",
                                   "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": SERVICES[x]["nav"], "url": f"{SITE}/{x}/"}} for x in c["services"]]}}
-    title = f"Pressure Washing {name} | Sandblasting & Restoration"
+    title = f"Pressure & Power Washing {name} | Living Water" if name != "Toronto" else f"Pressure Washing {name} | Sandblasting & Restoration"
+    if len(title) > 60:
+        title = f"Pressure & Power Washing {name}"
     if len(title) > 60:
         title = f"Pressure Washing {name} | Living Water"
     if len(title) > 60:
