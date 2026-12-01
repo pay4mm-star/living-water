@@ -14,6 +14,20 @@
     var r = ba.querySelector('input'), a = ba.querySelector('.after'), bar = ba.querySelector('.bar');
     function set() { a.style.clipPath = 'inset(0 0 0 ' + r.value + '%)'; bar.style.left = r.value + '%'; ba.style.setProperty('--p', r.value + '%'); }
     r.addEventListener('input', set); set();
+    // banner slider teaser: sweep left then back to the start position (3 s total), once after load
+    if (ba.closest('.hero2') && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+      var start = +r.value, low = 8, dur = 3000, stop = false, t0;
+      ['pointerdown', 'touchstart', 'keydown'].forEach(function (e) { r.addEventListener(e, function () { stop = true; }, { passive: true }); });
+      var ease = function (x) { return x < .5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2; };
+      var step = function (now) {
+        if (stop) return; if (!t0) t0 = now;
+        var k = Math.min((now - t0) / dur, 1), half = k < .5 ? ease(k * 2) : ease((1 - k) * 2);
+        r.value = (start + (low - start) * half).toFixed(1); set();
+        if (k < 1) requestAnimationFrame(step); else { r.value = start; set(); }
+      };
+      var go = function () { setTimeout(function () { requestAnimationFrame(step); }, 400); };
+      if (document.readyState === 'complete') go(); else window.addEventListener('load', go);
+    }
   });
   // lightbox
   var lb = document.querySelector('.lightbox');
