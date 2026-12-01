@@ -126,17 +126,21 @@ svc("commercial-power-washing",
 <div><h3>Restaurants</h3><p>Patios, sidewalks, dumpster pads and grease-stained areas.</p></div>
 <div><h3>Plazas & shared buildings</h3><p>Sidewalks, walls, storefronts and common areas.</p></div>
 </div>
+<h2>Storefront, sidewalk and sign cleaning</h2>
+<p>Clean entrances bring customers in. We wash storefronts, sidewalks, patios and signage, remove gum and grease stains, and clean dumpster pads and drive lanes, early in the morning or after hours so your business stays open.</p>
 """,
     photos=["commercial-building-exterior-washing", "parking-lot-pressure-washing-crew", "brick-storefront-boom-lift-washing", "condo-column-pressure-washing", "storefront-sidewalk-hot-water-cleaning-1", "office-building-facade-washing", "hospital-facade-washing-at-sunnybrook-health-sciences-centre-toronto-1", "hot-water-washing-of-a-plaza", "commercial-column-restoration"],
     faqs=[("Can you work after hours?", "Yes. We regularly schedule commercial work overnight and on weekends so tenants, shoppers and staff are not disrupted."),
           ("Do you provide a Certificate of Insurance?", "Yes. We carry $5 million commercial general liability and full WSIB coverage, and send a COI and WSIB clearance with every quote."),
           ("Can you set up a maintenance schedule?", "Yes. Many property managers book seasonal or monthly cleaning for entrances, garages and walkways."),
-          ("How do I choose a commercial pressure washing company in Toronto?", "Look for current liability insurance and WSIB clearance, a certificate of insurance naming your property, after-hours scheduling, a written scope and similar completed commercial jobs. See our checklist for choosing a pressure washing company.")],
+          ("How do I choose a commercial pressure washing company in Toronto?", "Look for current liability insurance and WSIB clearance, a certificate of insurance naming your property, after-hours scheduling, a written scope and similar completed commercial jobs. See our checklist for choosing a pressure washing company."),
+          ('Who offers reliable commercial pressure washing services in Toronto?', 'Living Water Pressure Wash Services has cleaned commercial, condo and industrial properties across Toronto and the GTA since 1998. We carry $5M liability insurance, are WSIB covered, provide a Certificate of Insurance on request and give a fixed written quote before work starts.'),
+          ('Can you clean several properties on one schedule?', 'Yes. We quote each site and can schedule multiple properties across the GTA together, which suits property managers and businesses with more than one location.')],
     service_type="Commercial pressure washing")
 
 svc("industrial-power-washing",
     group="core", nav="Industrial Pressure Washing", short="Industrial",
-    title="Industrial Pressure Washing Toronto & GTA | Hydro Jetting",
+    title="Industrial Pressure Washing & Hydro Jetting Toronto",
     desc="Industrial pressure washing, hydro jetting and degreasing for plants, silos, tanks and food facilities in Toronto & the GTA. 24/7 emergency. Free quotes.",
     h1="Industrial Pressure Washing & Hydro Jetting",
     sub="Plants, silos, tanks, food facilities and heavy equipment cleaned safely — from blasting condenser pipes to restoring a whole facility.",
@@ -152,11 +156,17 @@ svc("industrial-power-washing",
 </ul>
 <h2>Certified for work at height</h2>
 <p>Our technicians are certified boom and scissor lift operators, so tall tanks, silos and facades can be cleaned without scaffolding delays.</p>
+<h2>High-pressure water jetting in Toronto and the GTA</h2>
+<p>Hydro jetting, also called high-pressure water jetting or hydro blasting, uses very high-pressure water to strip scale, sludge, coatings and build-up from pipes, condensers, tanks, floors and equipment without abrasive media. We bring the right pressure and nozzle for each job to plants, warehouses and job sites across Toronto, from Leslieville, Parkdale and Etobicoke to Scarborough and Markham, and throughout the GTA.</p>
+<h2>Warehouse and factory pressure washing</h2>
+<p>We wash warehouse and factory floors, loading docks, walls and outdoor yards, using hot water to cut oil and grease, and schedule the work around your shifts so production keeps running. For machinery, see our <a href="/heavy-equipment-washing/">heavy equipment washing</a> service.</p>
 """,
     photos=["silo-tank-exterior-cleaning-boom-lift", "industrial-tank-pressure-washing", "crane-heavy-equipment-washing", "crane-track-degreasing", "industrial-pressure-washing-crew-gta", "storage-tank-exterior-cleaning-1", "industrial-plant-cleaning-at-night-1", "warehouse-concrete-floor-during-hot-water-floor-washing", "industrial-bay-floor-wet-from-pressure-washing"],
     faqs=[("What is hydro jetting?", "Hydro jetting uses very high-pressure water streams to scour build-up from the inside of pipes, condensers and lines without abrasive media."),
           ("Do you offer emergency industrial cleaning?", "Yes. Industrial and commercial clients can reach our 24/7 emergency line at (647) 833-4343."),
-          ("Can you clean food processing plants?", "Yes. We provide pressure washing, sanitation and disinfection for food plants, scheduled around production.")],
+          ("Can you clean food processing plants?", "Yes. We provide pressure washing, sanitation and disinfection for food plants, scheduled around production."),
+          ('Is hydro jetting the same as pressure washing?', 'Both use water under pressure, but hydro jetting runs at much higher pressure through specialised nozzles to clear pipes, condensers and heavy build-up, while pressure washing cleans surfaces such as floors, walls and equipment. We assess the job and use the right method.'),
+          ('Do you use hot water pressure washers?', 'Yes. Hot water is far more effective on oil, grease and food residue, so we use it on warehouse floors, loading docks, garages and equipment.')],
     service_type="Industrial pressure washing")
 
 svc("sandblasting-services",
@@ -209,6 +219,8 @@ svc("brick-cleaning-paint-removal",
 <ul class="ticks cols">
 <li>Exterior brick cleaning</li><li>Interior brick cleaning</li><li>Brick paint removal</li><li>Old coating removal</li><li>Dirt and grime removal</li><li>Efflorescence removal</li><li>Brick stain removal</li><li>Chemical brick cleaning and acid washing</li><li>Sandblasting and abrasive blasting where appropriate</li><li>Brick restoration and surface preparation</li>
 </ul>
+<h2>Brick pressure washing, done safely</h2>
+<p>Brick pressure washing is about control, not force. Too much pressure erodes the face of the brick and blows out mortar, so we test first, use the lowest pressure that works and combine it with masonry-safe cleaners. For older brick, read <a href="/guides/is-sandblasting-safe-for-brick/">is sandblasting safe for brick</a> and <a href="/guides/cleaning-heritage-brick-and-stone-toronto/">cleaning heritage brick and stone</a>.</p>
 """,
     photos=["commercial-brick-paint-removal-before|commercial-brick-paint-removal-after", "downtown-toronto-masonry-restoration-before|downtown-toronto-masonry-restoration-after", "brick-masonry-house-cleaning-before|brick-masonry-house-cleaning-after", "brick-arch-window-cleaning", "yellow-brick-wall-cleaning", "brick-wall-cleaning-technician", "red-brick-wall-cleaning-before-1|red-brick-wall-cleaning-after-1", "technician-masking-windows-beside-a-brick-wall-before-paint-removal", "interior-brick-wall-paint-removal"],
     faqs=[("Can paint be removed from brick without damaging it?", "In most cases, yes. We use chemical strippers and controlled low-pressure rinsing, or gentle media blasting for stubborn coatings, after testing a small area."),
@@ -353,6 +365,7 @@ svc("elevator-pit-water-removal",
 <ul class="ticks"><li>Groundwater seepage during thaws and heavy rain</li><li>Failed or undersized sump pumps</li><li>Burst or frozen pipes and sprinkler discharge</li><li>Salt slush and meltwater tracked in during winter</li><li>Floor-washing water running into the hoistway</li><li>Sewer backups into lower levels</li></ul>
 <h2>Preventing the next one</h2>
 <p>TSSA's pre-inspection checklist calls for permanent means to prevent groundwater accumulating in pits. Talk to your elevator contractor and building engineer about sump capacity, drains and sealing cracks — and book a routine pit cleaning after winter so problems are spotted early.</p>
+<p>Our crews are based in Vaughan and respond across Toronto, York Region, Peel and the rest of the GTA.</p>
 """,
     photos=["condo-elevator-pit-clean-out-4", "condo-elevator-pit-clean-out-5", "elevator-pit-pressure-washing", "elevator-pit-cleaning-toronto", "elevator-pit-springs-cleaned"],
     faqs=[("Is it safe to use an elevator with water in the pit?", "No. Take it out of service and have your elevator contractor inspect it. TSSA advises never using elevators in a flooded building or where water has reached elevator components."),
@@ -398,7 +411,7 @@ svc("graffiti-removal",
     answer="Living Water removes graffiti from brick, concrete, stone, metal and glass across Toronto and the GTA — usually within the same week — using bio-friendly chemical removers and controlled pressure washing selected for the surface, and can apply anti-graffiti coatings afterwards.",
     body="""
 <p>Graffiti changes how people see your building — and removing it is not just a matter of pressure. The wrong method leaves ghosting or damages brick, stone and concrete. We look at the surface, the type of paint or marker and the condition of the material before choosing a method.</p>
-<h2>Graffiti removal services</h2>
+<h2>Graffiti removal services in Toronto and North York</h2>
 <ul class="ticks cols">
 <li>Brick graffiti removal</li><li>Concrete graffiti removal</li><li>Stone graffiti removal</li><li>Metal surface graffiti removal</li><li>Paint and marker removal</li><li>Chemical graffiti removal</li><li>Controlled pressure washing</li><li>Anti-graffiti coatings</li>
 </ul>
@@ -408,6 +421,8 @@ svc("graffiti-removal",
 <h2>How we remove graffiti</h2>
 <ol class="ticks"><li><strong>Identify the surface and paint:</strong> spray paint, marker and etching each need a different approach, and so do brick, stone, concrete, metal and glass.</li><li><strong>Test a small area</strong> to choose the remover and pressure that lift the paint without damaging the surface.</li><li><strong>Remove and rinse</strong> with bio-friendly removers and controlled pressure, using poultices on porous brick to reduce ghosting.</li><li><strong>Protect:</strong> an optional anti-graffiti coating makes the next tag faster and cheaper to remove.</li></ol>
 <p>Removing graffiti quickly matters: tags left in place tend to attract more. We remove graffiti across Toronto, including North York, Scarborough and Etobicoke, and throughout the GTA.</p>
+<h2>Anti-graffiti coatings</h2>
+<p>For walls that get tagged again and again, a clear anti-graffiti coating makes the next removal faster and gentler on the surface. Ask us which coating suits your brick, stone, concrete or metal.</p>
 """,
     photos=["graffiti-removal-house-wall", "graffiti-removal-on-a-yellow-brick-building-before-1|graffiti-removal-on-a-yellow-brick-building-after-1", "graffiti-removal-on-a-brick-wall", "graffiti-removal-on-a-light-brick-wall", "red-graffiti-on-a-concrete-wall-before-removal", "mural-wall-and-bollards-cleaned-on-a-commercial-lot"],
     faqs=[("How fast can graffiti be removed?", "We typically remove graffiti within the same week, and sooner for offensive tags or commercial clients."),
@@ -480,7 +495,7 @@ SEASONAL = dict(on=True, text="❄ Winter booking now open: elevator pit cleanin
 
 # ---------------------------------------------------------------- focused sub-services (high-volume search intents)
 svc("driveway-interlock-cleaning", group="sub", parent="residential-power-washing", nav="Driveway & Interlock Cleaning", short="Driveways",
-    title="Driveway & Interlock Cleaning Toronto & GTA | Living Water",
+    title="Driveway Pressure Washing & Interlock Cleaning Toronto",
     desc="Driveway, interlock and paver cleaning in Toronto & the GTA: moss, oil and salt stain removal, re-sanding with polymeric sand and optional sealing.",
     h1="Driveway & Interlock Cleaning in Toronto & the GTA",
     sub="Moss, oil stains, tire marks and winter salt lifted from driveways, walkways and patios — then re-sanded so weeds stay out.",
@@ -497,6 +512,8 @@ svc("driveway-interlock-cleaning", group="sub", parent="residential-power-washin
 <p>Cleaning flushes out old joint sand along with the dirt. Re-sanding with polymeric sand locks pavers in place and resists weeds and ants. Sealing is optional — it enriches colour and makes stains easier to clean — and is applied only to clean, dry pavers with no efflorescence.</p>
 <h2>Best time to book</h2>
 <p>Spring is the most popular time, right after salt season. Late summer and early fall are ideal for sealing because pavers dry quickly.</p>
+<h2>Patio and paver pressure washing</h2>
+<p>The same careful process works on patios, walkways, pool decks and paver steps. We match the pressure to the stone, protect the joints, and can re-sand and seal afterwards so the pavers stay cleaner for longer.</p>
 """,
     photos=["stone-and-cedar-modern-home-with-a-charcoal-paver-driveway-after-clean", "estate-home-driveway-washing", "interlock-driveway-edge-cleaning", "interlock-and-asphalt-edge-washed", "interlock-walkway-pattern-after-cleaning", "large-patterned-paver-patio-with-raised-steps-after-cleaning", "paver-plaza-during-cleaning", "charcoal-paver-driveway-with-white-efflorescence-blotches-before-clean|charcoal-paver-driveway-after-efflorescence-cleaning", "slate-pathway-cleaning-before", "stone-patio-cleaning-before|stone-patio-cleaning-after"],
     faqs=[("How often should a driveway be pressure washed?", "Most GTA driveways benefit from a clean once a year, ideally in spring after road salt season."),
@@ -506,7 +523,7 @@ svc("driveway-interlock-cleaning", group="sub", parent="residential-power-washin
     service_type="Driveway and interlock cleaning")
 
 svc("house-washing", group="sub", parent="residential-power-washing", nav="House Washing (Siding, Brick & Stucco)", short="House Washing",
-    title="House Washing & Siding Cleaning Toronto | Living Water",
+    title="House Washing, Soft Washing & Siding Cleaning Toronto",
     desc="Soft-wash house washing for vinyl siding, aluminium, brick, stone and stucco across Toronto & the GTA — algae, mildew and grime removed safely.",
     h1="House Washing: Siding, Brick, Stone & Stucco",
     sub="Green algae, black mildew, spider webs and road grime removed from your home's exterior with low-pressure soft washing.",
@@ -551,6 +568,8 @@ svc("roof-cleaning", group="sub", parent="residential-power-washing", nav="Roof 
 <p>Spring and fall are ideal: moss is actively growing, it is not frozen, and the treatment can work for several weeks. Roofs are not cleaned in icy conditions for safety. Booking before a house sale or a roof inspection is also a good trigger. <a href="/guides/roof-moss-removal-ontario/">Read our full roof moss removal guide for Ontario</a>.</p>
 <h2>What to expect</h2>
 <p>We assess the roof type and pitch, protect plants and fixtures, apply the treatment from the ground or ladder where safe, rinse at low pressure and clear the gutters. You get a free written quote first; see <a href="/pressure-washing-prices-toronto/">pressure washing prices and what affects cost</a>. We are fully insured ($5M liability) and WSIB-covered.</p>
+<h2>Roof demossing and moss removal services</h2>
+<p>Our roof demossing service treats moss, algae and lichen with a low-pressure soft wash so the growth dies back to the root, then rinses gently. It protects the shingle granules that high pressure would strip, and we can advise on keeping moss from returning.</p>
 """,
     photos=["roof-moss-removal-soft-wash", "roof-moss-washing-ladder", "roof-moss-removal-before-1|roof-moss-removal-after-1", "roof-moss-removal-1"],
     faqs=[("Does moss damage a roof?", "Yes. Moss holds moisture, lifts shingle edges and can let water in, shortening the life of the roof."),
@@ -562,7 +581,7 @@ svc("roof-cleaning", group="sub", parent="residential-power-washing", nav="Roof 
     service_type="Roof cleaning")
 
 svc("deck-fence-cleaning", group="sub", parent="residential-power-washing", nav="Deck & Fence Cleaning", short="Decks",
-    title="Deck & Fence Cleaning Toronto & GTA | Living Water",
+    title="Deck & Fence Pressure Washing Toronto & GTA | Living Water",
     desc="Deck and fence cleaning in Toronto & the GTA: wood, composite and PVC washed at safe pressure to remove grey, mildew and stains before staining.",
     h1="Deck & Fence Cleaning",
     sub="Grey, weathered wood, mildew and stains removed from decks, fences, railings and pergolas — ready for stain or sealer.",
@@ -582,6 +601,8 @@ svc("deck-fence-cleaning", group="sub", parent="residential-power-washing", nav=
 <ul class="ticks"><li>Grey, silvered boards that have lost their colour</li><li>Green or black mildew in shaded spots and between boards</li><li>Slippery surfaces after rain</li><li>Old stain peeling or blotchy</li><li>You are planning to stain or seal this season</li></ul>
 <h2>When to clean a deck in Ontario</h2>
 <p>Late spring through early fall, once the wood has dried out and nights stay above freezing, gives the best result and lets stain cure properly. If you plan to stain, book the cleaning first and allow the wood to dry fully. For help with what drives the price, see <a href="/pressure-washing-prices-toronto/">pressure washing prices in Toronto</a>. Every job comes with a free written quote, $5M liability insurance and WSIB clearance.</p>
+<h2>Deck pressure washing in Toronto, done gently</h2>
+<p>Deck pressure washing should never mean blasting the wood. We use low pressure and a wood-safe cleaner so the fibres stay intact, leaving the boards clean and ready for you or your painter to stain or seal.</p>
 """,
     photos=["stamped-concrete-garden-path-beside-a-cedar-deck-after-cleaning", "boat-deck-mobile-power-wash-before|boat-deck-mobile-power-wash-after", "rooftop-deck-rust-stain-removal-before-1|rooftop-deck-rust-stain-removal-after-1", "rooftop-terrace-pressure-washing-crew", "hot-water-washing-a-condo-terrace-and-planter-wall", "flagstone-garden-path-cleaning-2"],
     faqs=[("Should a deck be cleaned before staining?", "Yes. Cleaning removes grey fibres, mildew and old residue so new stain penetrates evenly."),
@@ -630,12 +651,15 @@ svc("parking-garage-cleaning", group="sub", parent="commercial-power-washing", n
 <ul class="ticks"><li>Certificate of Insurance ($5M CGL) and WSIB clearance with every quote</li><li>Overnight and weekend scheduling, one level or zone at a time</li><li>Before-and-after photos for the board and reserve-fund records</li><li>One contractor for garages and <a href="/elevator-pit-cleaning/">elevator pits</a></li></ul>
 <h2>When to wash a garage</h2>
 <p>Most buildings book a full wash in spring after salt season. High-traffic garages often add a fall wash or a mid-winter flush of entrances and ramps.</p>
+<h2>Underground parking garage cleaning</h2>
+<p>Underground and multi-level garages collect salt, oil and silt that drains and trench grates can't handle on their own. We wash ramps, drive aisles, stalls, curbs and walls with hot water, clear trench drains, and work level by level so residents can keep parking.</p>
 """,
     photos=["pressure-washer-set-up-in-a-parking-garage", "parking-lot-pressure-washing-crew", "commercial-lobby-entrance-pressure-washing", "warehouse-concrete-floor-during-hot-water-floor-washing", "condo-column-pressure-washing", "winter-cleaning-of-an-entrance-ramp"],
     faqs=[("How often should a condo parking garage be washed?", "At least once a year, usually in spring after road salt season. Busy garages often add a fall wash."),
           ("Why is salt bad for parking garages?", "Chlorides from road salt soak into concrete and corrode the reinforcing steel, leading to spalling and expensive repairs."),
           ("Can residents keep using the garage during cleaning?", "Yes. We work level by level or zone by zone, usually overnight or on weekends, with signage and notice templates for residents."),
-          ("Do you also clean elevator pits?", "Yes — many buildings book garage washing and elevator pit cleaning together.")],
+          ("Do you also clean elevator pits?", "Yes — many buildings book garage washing and elevator pit cleaning together."),
+          ('Which companies offer professional garage power washing in Toronto?', 'Living Water Pressure Wash Services washes condo and commercial parking garages across Toronto and the GTA, with hot-water equipment, $5M liability insurance and WSIB coverage. Every job gets a fixed written quote.')],
     related=["elevator-pit-cleaning", "commercial-power-washing", "elevator-pit-water-removal", "graffiti-removal"],
     service_type="Parking garage cleaning")
 

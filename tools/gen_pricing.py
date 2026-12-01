@@ -39,6 +39,10 @@ def pricing_page():
 <h2>What affects the price</h2>
 <ul class="ticks"><li>Surface type and condition</li><li>Total area and how many levels or elevations</li><li>Access, height and equipment such as boom lifts</li><li>Staining, paint, graffiti or efflorescence</li><li>Add-ons such as sealing or sanding</li><li>Timing, after-hours work and travel distance</li></ul>
 <p>Our guide to <a href="/guides/pressure-washing-cost-factors/">pressure washing cost factors</a> explains these in more detail.</p>
+<h2>Is pressure washing priced per square foot?</h2>
+<p>Flat surfaces such as interlock, driveways and parking areas are usually priced by the square foot, while house washing, roofs, decks and commercial work are priced per job because height, access and detail matter more than area. Our interlock wash, sand and seal is a published per-square-foot price; for a driveway pressure washing cost or any other job, we measure the area and give you one fixed number.</p>
+<h2>How to get a power washing quote</h2>
+<p>Send photos and the address through our <a href="/contact/#quote">quote form</a>, WhatsApp or (416) 663-8000. We reply with a fixed written quote, and larger commercial or condo jobs get a site visit first.</p>
 <h2>What you get with every quote</h2>
 <ul class="ticks"><li>Free assessment and a fixed written price</li><li>$5M liability insurance certificate and WSIB clearance</li><li>28 years of experience across the GTA</li></ul>
 <p>Serving <a href="/pressure-washing-toronto/">Toronto</a> and the wider GTA: see all <a href="/service-areas/">service areas</a>.</p></article>'''
