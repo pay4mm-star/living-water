@@ -12,8 +12,8 @@
   // before/after sliders
   document.querySelectorAll('.ba').forEach(function (ba) {
     var r = ba.querySelector('input'), a = ba.querySelector('.after'), bar = ba.querySelector('.bar');
-    function set() { a.style.clipPath = 'inset(0 0 0 ' + r.value + '%)'; bar.style.left = r.value + '%'; ba.style.setProperty('--p', r.value + '%'); }
-    r.addEventListener('input', set); set();
+    function set() { a.style.clipPath = 'inset(0 0 0 ' + r.value + '%)'; var w = ba.clientWidth, x = w * r.value / 100; bar.style.left = '0'; bar.style.transform = 'translateX(' + x + 'px)'; var lb = ba.querySelector('.lbl.b'), la = ba.querySelector('.lbl.a'); if (ba.classList.contains('hero2-ba') && lb && la) { if (window.innerWidth <= 860) { lb.style.transform = la.style.transform = ''; return; } lb.style.transform = 'translateX(' + Math.max(8, Math.min(x - 150, w - 300)) + 'px)'; la.style.transform = 'translateX(' + Math.max(8, Math.min(x + 36, w - 150)) + 'px)'; } }
+    r.addEventListener('input', set); set(); window.addEventListener('resize', set);
     // banner slider teaser: sweep left then back to the start position (3 s total), once after load
     if (ba.closest('.hero2') && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) {
       var start = +r.value, low = 8, dur = 3000, stop = false, t0;
@@ -87,7 +87,7 @@
     root.querySelectorAll('.ba').forEach(function (ba) {
       if (ba.dataset.bound) return; ba.dataset.bound = 1;
       var r = ba.querySelector('input'), a = ba.querySelector('.after'), bar = ba.querySelector('.bar');
-      function set() { a.style.clipPath = 'inset(0 0 0 ' + r.value + '%)'; bar.style.left = r.value + '%'; ba.style.setProperty('--p', r.value + '%'); }
+      function set() { a.style.clipPath = 'inset(0 0 0 ' + r.value + '%)'; var w = ba.clientWidth, x = w * r.value / 100; bar.style.left = '0'; bar.style.transform = 'translateX(' + x + 'px)'; var lb = ba.querySelector('.lbl.b'), la = ba.querySelector('.lbl.a'); if (ba.classList.contains('hero2-ba') && lb && la) { if (window.innerWidth <= 860) { lb.style.transform = la.style.transform = ''; return; } lb.style.transform = 'translateX(' + Math.max(8, Math.min(x - 150, w - 300)) + 'px)'; la.style.transform = 'translateX(' + Math.max(8, Math.min(x + 36, w - 150)) + 'px)'; } }
       r.addEventListener('input', set); set();
     });
   }

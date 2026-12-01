@@ -424,8 +424,8 @@ h2[id],h3[id]{scroll-margin-top:90px}
 .hero2-ba .bar{width:4px;z-index:2}
 .hero2-ba .bar::after{width:46px;height:46px;font-size:1.2rem;box-shadow:0 4px 16px rgba(0,0,0,.35)}
 .hero2-ba .lbl{z-index:2;top:auto;bottom:130px;font-size:1.1rem;padding:9px 24px;border-radius:999px;letter-spacing:0;text-transform:none;background:rgba(40,40,44,.78);border:2px solid rgba(255,255,255,.35)}
-.hero2-ba .lbl.b{left:clamp(8px,calc(var(--p,62%) - 150px),calc(100% - 300px))}
-.hero2-ba .lbl.a{right:auto;left:clamp(8px,calc(var(--p,62%) + 36px),calc(100% - 150px));background:var(--teal);border-color:#7fe0e8}
+.hero2-ba .lbl.b{left:0;transform:translateX(8px)}
+.hero2-ba .lbl.a{right:auto;left:0;background:var(--teal);border-color:#7fe0e8}
 .hero2-ba input{z-index:3}
 .hero2-copy{position:relative;z-index:2;width:100%;max-width:1180px;margin:0 auto;padding:56px 20px 110px;pointer-events:none}
 .hero2-copy>*{max-width:660px}
@@ -472,3 +472,4 @@ h2[id],h3[id]{scroll-margin-top:90px}
 
 .copy .credit{flex-basis:100%;text-align:center;opacity:.8;font-size:.8rem}.copy .credit a{text-decoration:underline}
 @media(max-width:520px){.page-hero .cta-row{flex-direction:column;align-items:flex-start}}
+@media(max-width:860px){.hero2-ba .lbl.b,.hero2-ba .lbl.a{transform:none}}
