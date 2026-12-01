@@ -237,4 +237,166 @@ dict(slug="spring-pressure-washing-checklist-toronto",
         ("Does road salt damage interlock and concrete?", "Salt and freeze-thaw cycles can wear unsealed concrete and open interlock joints over time. Washing in spring removes salt residue and shows whether joints or sealing need attention."),
         ("Should I seal after pressure washing?", "Only once the surface is clean and fully dry, and any joint sand has been replaced. Sealing helps slow staining and joint loss on interlock and pavers."),
         ("Can I book spring pressure washing now?", "Yes. Call (416) 663-8000 or request a free quote online, and we will schedule your assessment ahead of the spring rush.")]),
+dict(slug="hydro-jetting-vs-pressure-washing",
+  title="Hydro Jetting vs Pressure Washing: Industrial Cleaning Explained",
+  meta="Hydro jetting (high-pressure water jetting) vs pressure washing: what each cleans, when industrial sites need jetting, and how it differs from residential drain jetting in Toronto.",
+  hero="industrial-plant-cleaning-at-night-1", related=["industrial-power-washing", "heavy-equipment-washing"],
+  answer="Pressure washing cleans surfaces such as floors, walls, tanks and equipment exteriors. Hydro jetting, also called high-pressure water jetting or hydro blasting, uses much higher pressure through specialised nozzles to clear scale, sludge and hardened build-up from pipes, condensers, tanks and process equipment. Industrial sites often need both; homeowners with a blocked drain need a plumber, not an exterior cleaning contractor.",
+  body="""
+<h2>What pressure washing does</h2>
+<p>Pressure washing uses pressurised water, often heated, to remove dirt, oil, grease, salt and organic growth from surfaces. On industrial sites that means plant floors, loading docks, walls, tank exteriors, machinery and yards. Hot water does most of the work on oil and grease; the pressure moves the residue away.</p>
+<h2>What hydro jetting does</h2>
+<p>Hydro jetting works at much higher pressure with smaller, purpose-built nozzles. It is used where a surface wash cannot reach or cannot cut: the inside of condenser tubes and process lines, tank interiors, hardened scale and old coatings. Because it uses only water, it removes build-up without abrasive media that would then need to be cleaned up.</p>
+<h2>Which one does your site need?</h2>
+<table><caption class="sr-only">Pressure washing or hydro jetting</caption><thead><tr><th scope="col">Job</th><th scope="col">Usual method</th></tr></thead><tbody>
+<tr><td>Plant floors, loading docks, yards</td><td>Hot-water pressure washing</td></tr>
+<tr><td>Machinery, cranes and tracks</td><td>Hot-water pressure washing with degreaser</td></tr>
+<tr><td>Tank and silo exteriors</td><td>Pressure washing, often from a boom lift</td></tr>
+<tr><td>Condenser tubes, process lines, tank interiors</td><td>Hydro jetting</td></tr>
+<tr><td>Hardened scale or old coatings</td><td>Hydro jetting, or blasting where suitable</td></tr></tbody></table>
+<h2>Hydro jetting a home drain is a different job</h2>
+<p>Many searches for "hydro jetting Toronto" come from homeowners with a slow or blocked drain or sewer line. That is plumbing work done by a licensed drain contractor with camera inspection. Living Water's jetting is industrial: plants, tanks, condensers and equipment.</p>
+<h2>Safety and planning</h2>
+<p>High-pressure jetting is hazardous and must be planned around lock-out, access and containment of wastewater. We assess each site first and schedule the work around your production. See our <a href="/industrial-power-washing/">industrial pressure washing and hydro jetting</a> service, or the <a href="/heavy-equipment-washing/">heavy equipment washing</a> page for machinery.</p>
+""",
+  faqs=[("Is hydro jetting the same as pressure washing?", "No. Both use water, but hydro jetting runs at much higher pressure through specialised nozzles to clear pipes, condensers and hardened build-up, while pressure washing cleans surfaces."),
+        ("Is high-pressure water jetting safe for equipment?", "When the pressure and nozzle are matched to the material and the job is planned properly, yes. That is why each site is assessed before work starts."),
+        ("Do you hydro jet residential drains?", "No. Blocked home drains and sewer lines are plumbing work for a licensed drain contractor. Our jetting is for industrial plants, tanks and equipment."),
+        ("Do you work around production schedules?", "Yes. Industrial cleaning is scheduled around shifts, including nights and weekends, so production keeps running.")]),
+
+dict(slug="commercial-pressure-washing-guide-property-managers",
+  title="Commercial Pressure Washing Guide for Property Managers",
+  meta="What property managers should plan for commercial pressure washing in Toronto: storefronts, sidewalks, signs, parking areas and dumpster pads, how often, after-hours work and what to ask a contractor.",
+  hero="storefront-sidewalk-hot-water-cleaning-1", related=["commercial-power-washing", "parking-garage-cleaning", "graffiti-removal"],
+  answer="Most Toronto commercial properties need a spring wash after salt season, regular cleaning of entrances, sidewalks and dumpster pads through the year, and fast graffiti removal. Plan the work after hours or early in the morning, ask for a Certificate of Insurance and WSIB clearance, and get a fixed written scope and price.",
+  body="""
+<h2>What to clean, and how often</h2>
+<table><caption class="sr-only">Commercial cleaning schedule</caption><thead><tr><th scope="col">Area</th><th scope="col">Typical timing</th></tr></thead><tbody>
+<tr><td>Sidewalks, entrances and storefronts</td><td>Spring after salt season, then as traffic needs</td></tr>
+<tr><td>Dumpster pads and drive lanes</td><td>Regularly, especially for restaurants</td></tr>
+<tr><td>Parking lots and garages</td><td>At least once a year, usually spring</td></tr>
+<tr><td>Building facades and signs</td><td>Every one to few years, by condition</td></tr>
+<tr><td>Graffiti</td><td>As soon as it appears</td></tr></tbody></table>
+<p>High-traffic plazas, restaurants and transit-facing frontages usually need more frequent cleaning than offices or industrial units.</p>
+<h2>Storefronts, sidewalks and signs</h2>
+<p>Hot water lifts gum, grease and salt residue from concrete and pavers, while lower pressure protects glass, signage and painted finishes. A clean entrance is the first thing a customer sees.</p>
+<h2>Graffiti and Toronto's bylaw</h2>
+<p>Toronto requires property owners to keep their property free of graffiti, and a bylaw notice can come with a short deadline. Fast removal also discourages repeat tagging. See our <a href="/graffiti-removal/">graffiti removal</a> service.</p>
+<h2>Working around tenants and customers</h2>
+<p>Most commercial washing is done early in the morning, at night or on weekends, in sections, with signage and cones so the property stays open and safe.</p>
+<h2>What to ask before you hire</h2>
+<ul class="ticks"><li>A Certificate of Insurance and WSIB clearance</li><li>A written scope that lists every area and surface</li><li>How wastewater and runoff will be handled</li><li>Whether the crew uses hot water for oil and gum</li><li>Before-and-after photos for your records</li></ul>
+<p>Our guide to <a href="/guides/how-to-choose-a-pressure-washing-company-toronto/">choosing a pressure washing company in Toronto</a> covers the red flags. For buildings with garages and elevators, see <a href="/parking-garage-cleaning/">parking garage cleaning</a> and <a href="/elevator-pit-cleaning/">elevator pit cleaning</a>.</p>
+""",
+  faqs=[("How often should a commercial property be pressure washed?", "Most need a full spring wash after salt season, with entrances, sidewalks and dumpster pads cleaned more often depending on traffic."),
+        ("Can commercial pressure washing be done after hours?", "Yes. Most commercial work is scheduled early morning, overnight or on weekends so the business stays open."),
+        ("Can you clean several properties on one schedule?", "Yes. Living Water quotes each site and can schedule multiple properties across the GTA together."),
+        ("What insurance should a commercial pressure washing contractor have?", "Ask for a Certificate of Insurance and WSIB clearance before work starts. Living Water carries $5M liability insurance and is WSIB covered.")]),
+
+dict(slug="heavy-equipment-degreasing-guide",
+  title="Heavy Equipment Degreasing: Why and How to Wash Machinery",
+  meta="Why cranes, excavators and heavy machinery need regular degreasing, how hot-water pressure washing removes oil and mud from tracks and engine bays, and when to schedule it.",
+  hero="crane-track-degreasing", related=["heavy-equipment-washing", "industrial-power-washing"],
+  answer="Heavy equipment should be degreased before inspections, repairs, resale and seasonal storage, and whenever oil, hydraulic fluid and mud hide leaks or make the machine unsafe to climb. Hot-water pressure washing with an industrial degreaser removes the build-up from tracks, undercarriages, booms and engine bays.",
+  body="""
+<h2>Why degreasing matters</h2>
+<ul class="ticks"><li><strong>Inspections:</strong> clean machines show cracks, worn parts and leaks that grime hides.</li><li><strong>Repairs:</strong> mechanics work faster and safer on clean components.</li><li><strong>Safety:</strong> oily steps, decks and handrails are slip hazards.</li><li><strong>Resale and rental returns:</strong> a clean machine shows its real condition.</li></ul>
+<h2>How heavy equipment washing works</h2>
+<ol class="ticks"><li>Check the machine, access, water and where wastewater will go.</li><li>Apply a degreaser to soften oil and caked build-up.</li><li>Wash with hot water, working from the top down: booms and frames, then engine bays, then tracks and undercarriages.</li><li>Rinse and photograph the result.</li></ol>
+<h2>Why hot water</h2>
+<p>Cold water moves grease around; heat breaks it down. That is why we use hot water for machinery, as we do for garage slabs and loading docks. See <a href="/guides/power-washing-vs-pressure-washing/">power washing vs pressure washing</a>.</p>
+<h2>When to schedule it</h2>
+<p>Common times are before annual inspections, before major repairs, at the end of a season before storage, and before sale or return of rental equipment.</p>
+<p>Living Water washes cranes and heavy machinery across the GTA. See our <a href="/heavy-equipment-washing/">heavy equipment washing</a> service.</p>
+""",
+  faqs=[("How often should heavy equipment be degreased?", "Before inspections and major repairs, at the end of a working season, and whenever build-up hides leaks or makes the machine slippery."),
+        ("Can you degrease cranes and tracked machines?", "Yes. Hot water and industrial degreasers clean tracks, undercarriages, booms and engine bays on cranes and other heavy equipment."),
+        ("Is pressure washing safe for engine bays?", "With the right pressure, sensitive components protected and a careful rinse, yes. Each machine is assessed before washing."),
+        ("Do you come to the job site?", "Tell us where the equipment is and we will confirm access, water and drainage, then give a fixed written quote.")]),
+
+dict(slug="deck-cleaning-before-staining-ontario",
+  title="Deck Cleaning Before Staining: How to Prep a Deck in Ontario",
+  meta="How to clean a wood deck before staining in Ontario: why prep matters, low-pressure cleaning, drying time, the best season and mistakes that ruin a stain job.",
+  hero="stamped-concrete-garden-path-beside-a-cedar-deck-after-cleaning", related=["deck-fence-cleaning", "residential-power-washing"],
+  answer="Clean the deck with a wood-safe cleaner and low pressure to remove grey fibres, mildew and old loose stain, let it dry fully, then stain in mild, dry weather. In Ontario that usually means late spring to early fall. Too much pressure tears the wood and makes stain go on unevenly.",
+  body="""
+<h2>Why cleaning comes first</h2>
+<p>Stain only soaks in where the wood is clean and open. Grey, weathered fibres, mildew and old flaking stain block it, so a new coat looks blotchy and fails early. Proper cleaning is the most important step of any deck stain job.</p>
+<h2>How to clean a deck without damaging it</h2>
+<ol class="ticks"><li>Move furniture and protect plants.</li><li>Apply a wood-safe cleaner to lift mildew and greying.</li><li>Rinse with low pressure, working along the boards, never across them.</li><li>Let the wood dry completely before staining.</li></ol>
+<h2>Mistakes to avoid</h2>
+<ul class="ticks"><li>Using high pressure, which raises and splinters the grain</li><li>Staining wet or damp wood</li><li>Staining in direct hot sun or before rain</li><li>Skipping the railings, stairs and board ends</li></ul>
+<h2>Best time in Ontario</h2>
+<p>Late spring through early fall, once nights stay above freezing and the wood has dried out, gives the best result.</p>
+<h2>Composite and PVC decks</h2>
+<p>Composite and PVC decking is not stained, but it still collects mildew and dirt, and needs a gentle wash with the right cleaner.</p>
+<p>Living Water cleans decks and fences so they are ready for you or your painter to stain. See our <a href="/deck-fence-cleaning/">deck and fence cleaning</a> service.</p>
+""",
+  faqs=[("Should I pressure wash my deck before staining?", "Clean it, but with low pressure and a wood-safe cleaner. High pressure damages the wood and causes uneven stain."),
+        ("How long should a deck dry before staining?", "Until it is fully dry, which depends on the weather and the wood. Stain on damp wood does not soak in properly."),
+        ("When is the best time to stain a deck in Ontario?", "Late spring to early fall, in mild, dry weather, once the wood has dried after cleaning."),
+        ("Do you stain decks too?", "Living Water cleans and prepares decks and fences; you or your painter can then stain or seal them.")]),
+
+dict(slug="patio-paver-pressure-washing-guide",
+  title="Patio and Paver Pressure Washing: Do's and Don'ts",
+  meta="How to pressure wash a patio, pavers and interlock without damage: the right pressure, protecting joint sand, removing moss and stains, re-sanding and sealing in Toronto and the GTA.",
+  hero="paver-plaza-after-pressure-washing", related=["driveway-interlock-cleaning", "paver-stone-sealing"],
+  answer="Wash pavers with controlled pressure and a surface cleaner, not a narrow jet, so the joint sand stays put and the stone is not etched. Treat moss and stains first, rinse the debris away, then re-sand the joints and seal once the pavers are dry.",
+  body="""
+<h2>Do</h2>
+<ul class="ticks"><li>Sweep and remove loose debris first</li><li>Pre-treat moss, algae, oil and rust stains</li><li>Use a rotary surface cleaner for even results with no stripes</li><li>Rinse the dirty water and debris off the patio</li><li>Re-sand joints with polymeric sand once dry</li><li>Seal to slow staining and joint loss</li></ul>
+<h2>Don't</h2>
+<ul class="ticks"><li>Blast joints with a narrow tip, which empties the sand</li><li>Use high pressure on soft stone or tumbled pavers</li><li>Seal pavers that are still damp</li><li>Let efflorescence or rust stains sit for seasons</li></ul>
+<h2>Moss, weeds and stains</h2>
+<p>Moss and weeds grow in the joints, not on the stone, so they come back unless the joints are refilled. Oil and rust need a cleaner made for the stain. See <a href="/guides/remove-oil-and-rust-stains-from-concrete/">removing oil and rust stains</a> and <a href="/guides/how-to-remove-efflorescence/">removing efflorescence</a>.</p>
+<h2>Re-sanding and sealing</h2>
+<p>Fresh polymeric sand locks the pavers and keeps weeds out; a sealer slows staining and protects colour. Read the <a href="/guides/interlock-cleaning-and-resanding/">interlock cleaning and re-sanding guide</a> and the <a href="/guides/interlock-paver-sealing-guide/">paver sealing guide</a>.</p>
+<p>Living Water cleans patios, walkways, driveways and pool decks across the GTA. See <a href="/driveway-interlock-cleaning/">driveway and interlock cleaning</a>, or the <a href="/pressure-washing-prices-toronto/">published price</a> for wash, sand and seal.</p>
+""",
+  faqs=[("Can you pressure wash pavers?", "Yes, with controlled pressure and a surface cleaner. Too much pressure or a narrow jet empties the joints and can etch the stone."),
+        ("Do pavers need re-sanding after pressure washing?", "Usually yes. Washing removes some joint sand, and fresh polymeric sand locks the pavers and keeps weeds out."),
+        ("Should I seal my patio after cleaning?", "Sealing slows staining and joint loss and protects colour. Seal only once the pavers are clean and fully dry."),
+        ("How do I stop moss growing between pavers?", "Clean the joints, refill them with polymeric sand and seal. Shade and moisture encourage moss, so it may need occasional maintenance.")]),
+
+dict(slug="gum-removal-sidewalks-storefronts",
+  title="Gum Removal from Sidewalks and Storefronts: How It Works",
+  meta="How chewing gum is removed from sidewalks, plazas and storefront entrances: why hot water works, how long it takes, how to keep entrances clean and what it costs to plan for in Toronto.",
+  hero="sidewalk-pressure-washing-beside-a-downtown-building", related=["commercial-power-washing"],
+  answer="Gum is removed from concrete and pavers with hot water and steady pressure, which softens it so it lifts off without scarring the surface. Cold water alone barely moves it. Busy entrances, plazas and transit-facing sidewalks usually need it done as part of regular commercial washing.",
+  body="""
+<h2>Why gum is so hard to remove</h2>
+<p>Trodden-in gum bonds to the pores of concrete and pavers and hardens in cold weather. Scraping leaves residue, and high cold-water pressure tends to etch the concrete before the gum lets go.</p>
+<h2>How hot water removes it</h2>
+<p>Heat softens the gum so it releases from the surface. Combined with controlled pressure and a surface cleaner, it lifts gum, grease and grime in one pass across the whole sidewalk, leaving an even finish.</p>
+<h2>Where gum builds up</h2>
+<ul class="ticks"><li>Storefront entrances and transit stops</li><li>Plaza walkways and patio seating areas</li><li>School and office entrances</li><li>Restaurant frontages and drive-thru lanes</li></ul>
+<h2>Keeping entrances clean</h2>
+<p>Most properties fold gum removal into a regular sidewalk and entrance cleaning schedule, done early morning or after hours. Bins near entrances help. See the <a href="/guides/commercial-pressure-washing-guide-property-managers/">commercial pressure washing guide for property managers</a>.</p>
+<p>Living Water uses hot-water equipment for storefronts, sidewalks and plazas across Toronto and the GTA. See <a href="/commercial-power-washing/">commercial pressure washing</a>.</p>
+""",
+  faqs=[("How do you remove gum from a sidewalk?", "With hot water and controlled pressure, which softens the gum so it lifts off without scarring the concrete."),
+        ("Does pressure washing remove chewing gum?", "Hot-water pressure washing does. Cold water alone rarely moves hardened gum and can etch the surface."),
+        ("Can gum removal be done after hours?", "Yes. Entrance and sidewalk cleaning is usually scheduled early morning or after closing."),
+        ("Will gum removal damage pavers or concrete?", "Not when the pressure is controlled and hot water does the work. Each surface is tested first.")]),
+
+dict(slug="warehouse-floor-loading-dock-pressure-washing",
+  title="Warehouse Floor and Loading Dock Pressure Washing",
+  meta="How warehouse floors and loading docks are pressure washed: hot water for oil and tire marks, working around operations, drainage, safety and how often to clean in the GTA.",
+  hero="warehouse-concrete-floor-during-hot-water-floor-washing", related=["industrial-power-washing", "commercial-power-washing"],
+  answer="Warehouse floors and loading docks are cleaned with hot-water pressure washing and degreaser to lift oil, tire marks, salt and grime, worked in zones around operations, with wastewater controlled to the right drains. Most sites clean docks at least seasonally and floors on a schedule set by traffic.",
+  body="""
+<h2>Why hot water</h2>
+<p>Forklift tire marks, hydraulic oil and winter salt bond to concrete. Hot water and degreaser break them down; cold water mostly spreads them around.</p>
+<h2>How the work is done</h2>
+<ol class="ticks"><li>Walk the site, mark zones, drains and anything that must stay dry.</li><li>Pre-treat oil and heavy staining.</li><li>Wash with hot water and a surface cleaner for an even result.</li><li>Recover or direct wastewater as the site requires.</li><li>Leave each zone dry and safe before it reopens.</li></ol>
+<h2>Loading docks</h2>
+<p>Docks collect salt, oil, cardboard debris and grime that make surfaces slippery and clog trench drains. Seasonal washing, especially after winter, keeps them safer.</p>
+<h2>Working around operations</h2>
+<p>Floor and dock washing is usually scheduled nights, weekends or between shifts, one zone at a time, so receiving and shipping keep moving.</p>
+<p>Living Water cleans warehouses, factories and loading areas across the GTA. See <a href="/industrial-power-washing/">industrial pressure washing</a>, and <a href="/heavy-equipment-washing/">heavy equipment washing</a> for machinery.</p>
+""",
+  faqs=[("How do you clean an oily warehouse floor?", "With a degreaser and hot-water pressure washing, which breaks down oil and tire marks, worked zone by zone."),
+        ("How often should loading docks be pressure washed?", "At least seasonally, and especially in spring after winter salt, or more often for busy docks."),
+        ("Can you wash floors without stopping operations?", "Yes. Work is scheduled nights, weekends or between shifts, one zone at a time."),
+        ("What happens to the wastewater?", "It is directed or recovered as the site and local rules require; this is planned during the site walk.")]),
 ]

@@ -74,7 +74,7 @@ def city_page(c):
 _GD_PATH = os.path.join(HERE, "guide_dates.json")
 GUIDE_DATES = json.load(open(_GD_PATH)) if os.path.exists(_GD_PATH) else {}
 GUIDE_CATS = [("homeowners", "Homeowners"), ("condo-commercial", "Condo & Commercial"), ("masonry", "Masonry & Restoration"),
-              ("methods", "Methods & Seasons"), ("costs", "Costs & Hiring")]
+              ("industrial", "Industrial & Equipment"), ("methods", "Methods & Seasons"), ("costs", "Costs & Hiring")]
 GUIDE_CAT = {
     "interlock-cleaning-and-resanding": "homeowners", "interlock-paver-sealing-guide": "homeowners", "roof-moss-removal-ontario": "homeowners",
     "pressure-washing-before-selling-your-home": "homeowners", "remove-oil-and-rust-stains-from-concrete": "homeowners",
@@ -85,7 +85,10 @@ GUIDE_CAT = {
     "remove-paint-from-brick": "masonry", "sandblasting-vs-soda-vs-dry-ice-blasting": "masonry", "fire-smoke-damage-first-steps": "masonry",
     "soft-washing-vs-pressure-washing": "methods", "power-washing-vs-pressure-washing": "methods", "winter-pressure-washing-ontario": "methods",
     "how-often-to-pressure-wash-ontario": "methods",
-    "pressure-washing-cost-factors": "costs", "hiring-a-pressure-washing-contractor": "costs", "how-to-choose-a-pressure-washing-company-toronto": "costs",
+    "pressure-washing-cost-factors": "costs",
+    "hydro-jetting-vs-pressure-washing": "industrial", "heavy-equipment-degreasing-guide": "industrial", "warehouse-floor-loading-dock-pressure-washing": "industrial",
+    "commercial-pressure-washing-guide-property-managers": "condo-commercial", "gum-removal-sidewalks-storefronts": "condo-commercial",
+    "deck-cleaning-before-staining-ontario": "homeowners", "patio-paver-pressure-washing-guide": "homeowners", "hiring-a-pressure-washing-contractor": "costs", "how-to-choose-a-pressure-washing-company-toronto": "costs",
 }
 
 def guide_date(slug):
