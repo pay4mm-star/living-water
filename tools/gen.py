@@ -86,7 +86,7 @@ BUSINESS = {
     "sameAs": SAME_AS,
     "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "07:00", "closes": "18:00"}],
     "areaServed": [{"@type": "City", "name": a} for a in AREAS] + [{"@type": "AdministrativeArea", "name": "Greater Toronto Area"}],
-    "knowsAbout": ["Pressure washing", "Soft washing", "Sandblasting", "Dustless blasting", "Soda blasting", "Hydro jetting", "Brick cleaning", "Paint removal", "Efflorescence removal", "Graffiti removal", "Heritage masonry restoration", "Elevator pit cleaning", "Fire damage restoration", "Water damage restoration", "Mould remediation"],
+    "knowsAbout": ["Pressure washing", "Power washing", "Hot water pressure washing", "High-pressure water jetting", "Interlock cleaning and sealing", "Roof moss removal", "Parking garage cleaning", "Heavy equipment degreasing", "Anti-graffiti coatings", "Stone restoration", "Rust removal", "Soft washing", "Sandblasting", "Dustless blasting", "Soda blasting", "Hydro jetting", "Brick cleaning", "Paint removal", "Efflorescence removal", "Graffiti removal", "Heritage masonry restoration", "Elevator pit cleaning", "Fire damage restoration", "Water damage restoration", "Mould remediation"],
     "hasCredential": [{"@type": "EducationalOccupationalCredential", "name": "ISSA GBAC certification"}, {"@type": "EducationalOccupationalCredential", "name": "WSIB coverage (Ontario)"}],
     "slogan": "Trusted surface restoration, done with integrity.",
     "priceRange": "$$",
