@@ -330,7 +330,10 @@ CLIENT_LOGOS = [("city-of-toronto", "City of Toronto"), ("cbre", "CBRE"), ("thys
 
 HERO_STYLE = "slider"   # "classic" = original photo-background banner (see docs/hero-backup/)
 # service pages with a before/after slider banner: slug -> (before, after, label)
-SLIDER_HEROES = {"graffiti-removal": ("graffiti-removal-block-wall-before", "graffiti-removal-block-wall-after", "graffiti removal from a block wall")}
+SLIDER_HEROES = {"graffiti-removal": ("graffiti-removal-block-wall-before", "graffiti-removal-block-wall-after", "graffiti removal from a block wall"),
+    "efflorescence-removal": ("efflorescence-removal-front-steps-before", "efflorescence-removal-front-steps-after", "efflorescence removal on front steps"),
+    "brick-cleaning-paint-removal": ("commercial-brick-paint-removal-before", "commercial-brick-paint-removal-after", "paint removal from a commercial brick building"),
+    "residential-power-washing": ("stone-patio-cleaning-before", "stone-patio-cleaning-after", "residential stone patio pressure washing")}
 HERO_PAIR = ("efflorescence-removal-on-a-stone-wall-before-1", "efflorescence-removal-on-a-stone-wall-after-1")
 _I = lambda p: '<svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + p + '</svg>'
 HERO_ICONS = [
@@ -847,7 +850,7 @@ Allow: /
 
 Sitemap: {SITE}/sitemap.xml
 """)
-    svc_lines = "\n".join(f"- [{SERVICES[s]['nav']}]({SITE}/{s}/): {SERVICES[s]['answer']}" for s in SERVICE_ORDER_CORE + SERVICE_ORDER_SPECIAL)
+    svc_lines = "\n".join(f"- [{SERVICES[s]['nav']}]({SITE}/{s}/): {SERVICES[s]['answer']}" for s in SERVICE_ORDER_CORE + SERVICE_ORDER_SPECIAL + SERVICE_ORDER_SUB + [x for x in SERVICES if x not in SERVICE_ORDER_CORE + SERVICE_ORDER_SPECIAL + SERVICE_ORDER_SUB])
     faq_lines = "\n".join(f"**{q}**\n{a}\n" for q, a in GENERAL_FAQ)
     open(OUT + "/llms.txt", "w").write(f"""# {NAME}
 
@@ -876,6 +879,10 @@ Sitemap: {SITE}/sitemap.xml
 - [About]({SITE}/about-us/)
 - [Gallery of before & after projects]({SITE}/gallery/)
 - [Contact / free quote]({SITE}/contact/)
+- [Pressure washing prices in Toronto (published starting prices)]({SITE}/pressure-washing-prices-toronto/)
+- [Condo and property manager services]({SITE}/condo-property-manager-pressure-washing-toronto/)
+- [Masonry cleaning for home builders]({SITE}/masonry-cleaning-for-home-builders/)
+- [Pressure washing guides]({SITE}/guides/)
 - [Customer reviews]({SITE}/reviews/)
 - [FAQ]({SITE}/faq/)
 - [Industries served]({SITE}/industries/)
