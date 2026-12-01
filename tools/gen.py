@@ -178,7 +178,7 @@ def page(path, title, desc, body, schema=(), og_img=None, preload=None, priority
     canonical = SITE + path
     body = add_h2_ids(body)
     body = autolink(body, path)
-    if not noindex and path != "/" and ('<section class="page-hero"' in body):
+    if not noindex and path != "/" and ('<section class="page-hero"' in body or 'class="hero2 hero2-svc"' in body):
         i = body.index("</section>") + len("</section>")
         body = body[:i] + TRUST + body[i:]
     if og_img is None:
@@ -329,6 +329,8 @@ LOGO_SCALE = {"atlas": 1.3, "rbc": 1.3, "mcdonalds": 1.45, "permacon": 1.3}  # m
 CLIENT_LOGOS = [("city-of-toronto", "City of Toronto"), ("cbre", "CBRE"), ("thyssenkrupp-elevator", "ThyssenKrupp Elevator"), ("rbc", "RBC"), ("mcdonalds", "McDonald's"), ("permacon", "Permacon"), ("atlas", "Atlas"), ("oaks-landscape-products", "Oaks Landscape Products")]
 
 HERO_STYLE = "slider"   # "classic" = original photo-background banner (see docs/hero-backup/)
+# service pages with a before/after slider banner: slug -> (before, after, label)
+SLIDER_HEROES = {"graffiti-removal": ("graffiti-removal-block-wall-before", "graffiti-removal-block-wall-after", "graffiti removal from a block wall")}
 HERO_PAIR = ("efflorescence-removal-on-a-stone-wall-before-1", "efflorescence-removal-on-a-stone-wall-after-1")
 _I = lambda p: '<svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + p + '</svg>'
 HERO_ICONS = [
@@ -489,10 +491,25 @@ def service_page(s):
     # prefer same group first
     related = (related[:len(fam)] + sorted(related[len(fam):], key=lambda x: SERVICES[x]["group"] != d["group"]))[:6]
     rel_html = "".join(f'<a href="/{x}/">{SERVICES[x]["nav"]} →</a>' for x in related)
-    body = f'''
-<section class="page-hero{" hero-v2" if s in HERO_V2 else ""}{" hero-vid" if s in HERO_VIDEO else ""}"><picture>{hero_img(d["hero"], "100vw", eager=True, alt="")}</picture>{hero_video(s)}
+    cta = f'''<div class="cta-row" style="justify-content:flex-start"><a class="btn" href="{"#pm-quote" if s.startswith("elevator-pit") else "/contact/#quote"}">{"Get an Elevator Pit Quote" if s.startswith("elevator-pit") else "Get a Free Quote"}</a><a class="btn ghost" href="tel:{PHONE_MAIN[0]}">Call {PHONE_MAIN[1]}</a></div>'''
+    if s in SLIDER_HEROES:
+        sb, sa, lbl = SLIDER_HEROES[s]
+        hero = f'''<section class="hero2 hero2-svc" aria-labelledby="h1">
+<div class="hero2-ba ba">{img(sb, "100vw", eager=True, alt=M[sb]["alt"], maxw=1280)}
+<div class="after">{img(sa, "100vw", eager=True, alt=M[sa]["alt"], maxw=1280).replace('fetchpriority="high"', 'fetchpriority="low" decoding="async"')}</div>
+<span class="lbl b">Before</span><span class="lbl a">After</span><div class="bar"></div>
+<input type="range" min="0" max="100" value="72" aria-label="Drag to compare before and after: {esc(lbl)}">
+</div>
+<div class="hero2-copy">{crumbs_html(trail)}<span class="pill">{esc(group)}</span><h1 id="h1">{esc(d["h1"])}</h1><p class="lead">{esc(d["sub"])}</p>
+<ul class="hero2-icons">{"".join(f'<li>{i}<span>{t}</span></li>' for i, t in HERO_ICONS)}</ul>
+{cta}</div></section>
+'''
+    else:
+        hero = f'''<section class="page-hero{" hero-v2" if s in HERO_V2 else ""}{" hero-vid" if s in HERO_VIDEO else ""}"><picture>{hero_img(d["hero"], "100vw", eager=True, alt="")}</picture>{hero_video(s)}
 <div class="wrap">{crumbs_html(trail)}<span class="pill">{esc(group)}</span><h1>{esc(d["h1"])}</h1><p>{esc(d["sub"])}</p>{hero_chips(s) if s in HERO_V2 else ""}
-<div class="cta-row" style="justify-content:flex-start"><a class="btn" href="{"#pm-quote" if s.startswith("elevator-pit") else "/contact/#quote"}">{"Get an Elevator Pit Quote" if s.startswith("elevator-pit") else "Get a Free Quote"}</a><a class="btn ghost" href="tel:{PHONE_MAIN[0]}">Call {PHONE_MAIN[1]}</a></div></div></section>
+{cta}</div></section>
+'''
+    body = hero + f'''
 <section><div class="wrap layout">
 <article class="prose"><p class="answer">{esc(d["answer"])}</p>{reviewed_line()}{facts_table(s)}{toc(d["body"])}{d["body"]}</article>
 <aside class="side">{quote_aside()}<div><h2 class="h3">Related services</h2><nav class="related" aria-label="Related services">{rel_html}</nav></div>{guide_aside(s)}</aside>
@@ -522,7 +539,7 @@ def service_page(s):
         service_ld["hoursAvailable"] = {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "00:00", "closes": "23:59"}
     page(f"/{s}/", d["title"], d["desc"], body,
          schema=[service_ld, crumbs_ld(trail), faq_ld(d["faqs"])],
-         preload=d["hero"], priority="0.9")
+         preload=(SLIDER_HEROES[s][0] if s in SLIDER_HEROES else d["hero"]), priority="0.9")
 
 # ------------------------------------------------------------ SERVICES HUB
 def services_hub():

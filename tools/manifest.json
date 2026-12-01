@@ -4729,5 +4729,33 @@
    1280,
    1600
   ]
+ },
+ "graffiti-removal-block-wall-before": {
+  "alt": "Split-face block wall covered in spray-paint graffiti before removal",
+  "w": 1686,
+  "h": 784,
+  "sizes": [
+   320,
+   480,
+   640,
+   800,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "graffiti-removal-block-wall-after": {
+  "alt": "The same block wall clean after graffiti removal",
+  "w": 1686,
+  "h": 784,
+  "sizes": [
+   320,
+   480,
+   640,
+   800,
+   960,
+   1280,
+   1600
+  ]
  }
 }
