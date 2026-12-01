@@ -175,3 +175,27 @@ document.querySelectorAll('.map-load').forEach(function (b) {
 })();
 
 document.addEventListener('click', function (e) { if (e.target.closest('[data-wa]') && window.gtag) gtag('event', 'whatsapp_click'); });
+// guides hub: filter chips, search and sort
+(function () {
+  var bar = document.querySelector('.guidebar'); if (!bar) return;
+  var grid = document.querySelector('.guide-grid'), cards = [].slice.call(grid.querySelectorAll('.gcard'));
+  var q = document.getElementById('gq'), sort = document.getElementById('gsort'), count = bar.querySelector('.gcount'), none = document.querySelector('.gnone');
+  var cat = 'all';
+  function run() {
+    var t = (q.value || '').trim().toLowerCase(), n = 0;
+    cards.forEach(function (c) { var ok = (cat === 'all' || c.dataset.cat === cat) && (!t || c.dataset.text.indexOf(t) > -1); c.hidden = !ok; if (ok) n++; });
+    var s = sort.value;
+    cards.slice().sort(function (a, b) { return s === 'az' ? a.dataset.title.localeCompare(b.dataset.title) : (s === 'old' ? a.dataset.date.localeCompare(b.dataset.date) : b.dataset.date.localeCompare(a.dataset.date)); }).forEach(function (c) { grid.appendChild(c); });
+    count.textContent = n === cards.length ? 'Showing all ' + n + ' guides' : 'Showing ' + n + ' of ' + cards.length + ' guides';
+    none.hidden = n > 0;
+  }
+  bar.querySelectorAll('[data-gf]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      cat = b.dataset.gf; bar.querySelectorAll('[data-gf]').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+      history.replaceState(null, '', cat === 'all' ? location.pathname : '#' + cat); run();
+      var top = grid.getBoundingClientRect().top + scrollY - bar.offsetHeight - 90; if (scrollY > top) scrollTo({ top: top, behavior: 'smooth' });
+    });
+  });
+  q.addEventListener('input', run); sort.addEventListener('change', run);
+  var h = location.hash.slice(1), hb = h && bar.querySelector('[data-gf="' + h + '"]'); if (hb) hb.click();
+})();

@@ -473,3 +473,23 @@ h2[id],h3[id]{scroll-margin-top:90px}
 .copy .credit{flex-basis:100%;text-align:center;opacity:.8;font-size:.8rem}.copy .credit a{text-decoration:underline}
 @media(max-width:520px){.page-hero .cta-row{flex-direction:column;align-items:flex-start}}
 @media(max-width:860px){.hero2-ba .lbl.b,.hero2-ba .lbl.a{transform:none}}
+/* guides hub: floating filter bar */
+.guides-sec{padding-top:36px}
+.guidebar{position:sticky;top:76px;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 24px rgba(10,30,40,.08);padding:14px 16px 8px;margin:0 0 26px}
+.gchips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.gchips button{font:600 .88rem var(--body);padding:9px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--navy);cursor:pointer;min-height:40px}
+.gchips button b{font-weight:700;color:var(--muted);margin-left:4px}
+.gchips button:hover{border-color:var(--teal);color:var(--teal-d)}
+.gchips button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+.gchips button[aria-pressed=true] b{color:#dff6f8}
+.gtools{display:flex;gap:10px}
+.gtools input{flex:1 1 auto;width:auto;min-width:0;font:400 1rem var(--body);padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.gtools select{flex:0 0 auto;width:auto;font:600 .92rem var(--body);padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--navy)}
+.gtools input:focus,.gtools select:focus{outline:2px solid var(--teal);outline-offset:1px}
+.guidebar .gcount{text-align:left;margin:8px 2px 0}
+.gmeta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-size:.82rem;color:var(--muted);margin-bottom:6px}
+.gmeta .tag{margin:0}
+.gnone{text-align:center;color:var(--muted);padding:30px 0}
+@media(max-width:700px){.guidebar{top:64px;border-radius:12px;padding:10px 10px 6px}.gchips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}.gchips::-webkit-scrollbar{display:none}.gchips button{flex:none}.gtools select{max-width:42%}}
+.gcard[hidden]{display:none!important}
+.gwhen{white-space:nowrap}

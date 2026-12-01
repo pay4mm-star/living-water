@@ -70,6 +70,40 @@ def city_page(c):
     page(path, title, desc, body, schema=[svc_ld, crumbs_ld(trail), faq_ld(faqs)], preload=c["hero"], priority="0.8", crumbs=True)
 
 
+
+_GD_PATH = os.path.join(HERE, "guide_dates.json")
+GUIDE_DATES = json.load(open(_GD_PATH)) if os.path.exists(_GD_PATH) else {}
+GUIDE_CATS = [("homeowners", "Homeowners"), ("condo-commercial", "Condo & Commercial"), ("masonry", "Masonry & Restoration"),
+              ("methods", "Methods & Seasons"), ("costs", "Costs & Hiring")]
+GUIDE_CAT = {
+    "interlock-cleaning-and-resanding": "homeowners", "interlock-paver-sealing-guide": "homeowners", "roof-moss-removal-ontario": "homeowners",
+    "pressure-washing-before-selling-your-home": "homeowners", "remove-oil-and-rust-stains-from-concrete": "homeowners",
+    "spring-pressure-washing-checklist-toronto": "homeowners", "pool-shell-sandblasting-and-prep": "homeowners",
+    "condo-parking-garage-cleaning-guide": "condo-commercial", "elevator-pit-cleaning-guide": "condo-commercial",
+    "winter-elevator-pit-checklist": "condo-commercial", "graffiti-removal-guide": "condo-commercial",
+    "cleaning-heritage-brick-and-stone-toronto": "masonry", "how-to-remove-efflorescence": "masonry", "is-sandblasting-safe-for-brick": "masonry",
+    "remove-paint-from-brick": "masonry", "sandblasting-vs-soda-vs-dry-ice-blasting": "masonry", "fire-smoke-damage-first-steps": "masonry",
+    "soft-washing-vs-pressure-washing": "methods", "power-washing-vs-pressure-washing": "methods", "winter-pressure-washing-ontario": "methods",
+    "how-often-to-pressure-wash-ontario": "methods",
+    "pressure-washing-cost-factors": "costs", "hiring-a-pressure-washing-contractor": "costs", "how-to-choose-a-pressure-washing-company-toronto": "costs",
+}
+
+def guide_date(slug):
+    d = GUIDE_DATES.get(slug)
+    if not d:
+        d = TODAY; GUIDE_DATES[slug] = d
+        json.dump(GUIDE_DATES, open(_GD_PATH, "w"), indent=1, sort_keys=True)
+    return d
+
+def nice_date(d):
+    y, m, dd = map(int, d.split("-"))
+    return datetime.date(y, m, dd).strftime("%b %-d, %Y")
+
+def read_mins(g):
+    import re as _r
+    words = len(_r.sub(r"<[^>]+>", " ", g["body"] + " " + g["answer"] + " " + " ".join(q + " " + a for q, a in g["faqs"])).split())
+    return max(2, round(words / 200))
+
 def guide_page(g):
     path = f"/guides/{g['slug']}/"
     short = g["title"].split(":")[0].split("?")[0] + ("?" if "?" in g["title"].split(":")[0] else "")
@@ -80,7 +114,7 @@ def guide_page(g):
     body = f"""
 <section class="page-hero"><picture>{hero_img(g["hero"], "100vw", eager=True, alt="")}</picture>
 <div class="wrap">{crumbs_html(trail)}<span class="pill">Expert Guide</span><h1>{esc(g["title"])}</h1>
-<p>By the Living Water team · 28 years cleaning and restoring GTA properties · Updated {updated}</p></div></section>
+<p>By the Living Water team · 28 years cleaning and restoring GTA properties · Published <time datetime="{guide_date(g["slug"])}">{nice_date(guide_date(g["slug"]))}</time> · Updated {updated} · {read_mins(g)} min read</p></div></section>
 <section><div class="wrap layout">
 <article class="prose"><p class="answer"><strong>Short answer:</strong> {esc(g["answer"])}</p>{toc(g["body"])}{g["body"]}
 <h2>Need help with your property?</h2><p>Living Water has cleaned and restored 7,500+ properties across Toronto and the GTA since 1998. Call <a href="tel:{PHONE_MAIN[0]}">{PHONE_MAIN[1]}</a> or <a href="/contact/#quote">request a free quote</a>.</p></article>
@@ -90,7 +124,7 @@ def guide_page(g):
 {cta_block()}"""
     art = {"@context": "https://schema.org", "@type": "Article", "@id": SITE + path + "#article", "headline": g["title"][:110],
            "description": g["meta"], "image": SITE + "/assets/img/" + og_for(g["hero"]),
-           "datePublished": "2026-11-17", "dateModified": TODAY,
+           "datePublished": guide_date(g["slug"]), "dateModified": TODAY,
            "author": {"@type": "Organization", "@id": ORG_ID, "name": NAME, "url": SITE + "/about-us/"},
            "publisher": {"@id": ORG_ID}, "mainEntityOfPage": SITE + path, "inLanguage": "en-CA",
            "about": [SERVICES[x]["service_type"] for x in g["related"]]}
@@ -102,17 +136,34 @@ def guide_page(g):
 def guides_hub():
     path = "/guides/"
     trail = [("Home", "/"), ("Guides", path)]
+    gs = sorted(GUIDES, key=lambda g: (guide_date(g["slug"]), g["title"]), reverse=True)
+    labels = dict(GUIDE_CATS)
+    counts = {k: sum(1 for g in gs if GUIDE_CAT.get(g["slug"], "methods") == k) for k, _ in GUIDE_CATS}
     cards = ""
-    for g in GUIDES:
-        cards += (f'<article class="card">{img(g["hero"], "(max-width: 640px) 100vw, 33vw")}<div class="body"><span class="tag">Guide</span>'
+    for i, g in enumerate(gs):
+        c = GUIDE_CAT.get(g["slug"], "methods"); d = guide_date(g["slug"])
+        cards += (f'<article class="card gcard" data-cat="{c}" data-date="{d}" data-title="{esc(g["title"].lower())}" data-text="{esc((g["title"] + " " + g["meta"]).lower())}">'
+                  f'{img(g["hero"], "(max-width: 640px) 100vw, 33vw")}<div class="body"><div class="gmeta"><span class="tag">{esc(labels[c])}</span>'
+                  f'<span class="gwhen"><time datetime="{d}">{nice_date(d)}</time> · {read_mins(g)} min read</span></div>'
                   f'<h3><a href="/guides/{g["slug"]}/">{esc(g["title"])}</a></h3><p>{esc(g["meta"])}</p><span class="more">Read guide →</span></div></article>')
+    chips = (f'<button type="button" data-gf="all" aria-pressed="true">All guides <b>{len(gs)}</b></button>' +
+             "".join(f'<button type="button" data-gf="{k}" aria-pressed="false">{esc(l)} <b>{counts[k]}</b></button>' for k, l in GUIDE_CATS))
     body = f"""
 <section class="page-hero"><picture>{hero_img("brick-wall-cleaning-technician", "100vw", eager=True, alt="")}</picture>
-<div class="wrap">{crumbs_html(trail)}<span class="pill">Expert Guides</span><h1>Pressure Washing &amp; Restoration Guides</h1><p>Straight answers from a GTA contractor with 28 years of experience — methods, schedules, and what to ask before you hire.</p></div></section>
-<section><div class="wrap"><h2 class="sr-only">All guides</h2><div class="grid g3">{cards}</div></div></section>
+<div class="wrap">{crumbs_html(trail)}<span class="pill">Expert Guides</span><h1>Pressure Washing &amp; Restoration Guides</h1><p>Straight answers from a GTA contractor with 28 years of experience: methods, schedules, costs and what to ask before you hire. {len(gs)} guides, newest first.</p></div></section>
+<section class="guides-sec"><div class="wrap">
+<div class="guidebar" role="search">
+<div class="gchips" role="toolbar" aria-label="Filter guides by topic">{chips}</div>
+<div class="gtools"><label class="sr-only" for="gq">Search guides</label><input id="gq" type="search" placeholder="Search guides, e.g. efflorescence" autocomplete="off">
+<label class="sr-only" for="gsort">Sort guides</label><select id="gsort"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="az">A to Z</option></select></div>
+<p class="gcount" aria-live="polite">Showing all {len(gs)} guides</p>
+</div>
+<h2 class="sr-only">All guides</h2><div class="grid g3 guide-grid">{cards}</div>
+<p class="gnone" hidden>No guides match that search. Try another word, or <a href="/contact/#quote">ask us directly</a>.</p>
+</div></section>
 {cta_block()}"""
     lst = {"@context": "https://schema.org", "@type": "ItemList",
-           "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/guides/{g['slug']}/", "name": g["title"]} for i, g in enumerate(GUIDES)]}
+           "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/guides/{g['slug']}/", "name": g["title"]} for i, g in enumerate(gs)]}
     page(path, "Pressure Washing & Restoration Guides | Living Water",
          "Expert guides on soft washing, efflorescence, sandblasting brick, cleaning schedules, elevator pits and hiring a contractor in the GTA.",
          body, schema=[lst, crumbs_ld(trail)], preload="brick-wall-cleaning-technician", priority="0.7", page_type="CollectionPage", crumbs=True)
