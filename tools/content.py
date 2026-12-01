@@ -400,11 +400,18 @@ svc("graffiti-removal",
 <li>Brick graffiti removal</li><li>Concrete graffiti removal</li><li>Stone graffiti removal</li><li>Metal surface graffiti removal</li><li>Paint and marker removal</li><li>Chemical graffiti removal</li><li>Controlled pressure washing</li><li>Anti-graffiti coatings</li>
 </ul>
 <p>We serve commercial, residential, institutional and industrial properties, including municipalities and property managers who need fast turnaround.</p>
+<h2>Toronto's graffiti bylaw: what property owners need to know</h2>
+<p>Under Chapter 485 of the Toronto Municipal Code, the owner or occupant must keep their property free of graffiti. If a bylaw officer finds graffiti, they can issue a written Notice of Violation giving a deadline to remove it, which can be as short as 72 hours. If you have received a notice, send us a photo and the deadline and we will schedule removal around it. Art murals painted with the owner's permission are treated differently, and the City has a separate exemption process for them.</p>
+<h2>How we remove graffiti</h2>
+<ol class="ticks"><li><strong>Identify the surface and paint:</strong> spray paint, marker and etching each need a different approach, and so do brick, stone, concrete, metal and glass.</li><li><strong>Test a small area</strong> to choose the remover and pressure that lift the paint without damaging the surface.</li><li><strong>Remove and rinse</strong> with bio-friendly removers and controlled pressure, using poultices on porous brick to reduce ghosting.</li><li><strong>Protect:</strong> an optional anti-graffiti coating makes the next tag faster and cheaper to remove.</li></ol>
+<p>Removing graffiti quickly matters: tags left in place tend to attract more. We remove graffiti across Toronto, including North York, Scarborough and Etobicoke, and throughout the GTA.</p>
 """,
     photos=["graffiti-removal-house-wall", "graffiti-removal-on-a-yellow-brick-building-before-1|graffiti-removal-on-a-yellow-brick-building-after-1", "graffiti-removal-on-a-brick-wall", "graffiti-removal-on-a-light-brick-wall", "red-graffiti-on-a-concrete-wall-before-removal", "mural-wall-and-bollards-cleaned-on-a-commercial-lot"],
     faqs=[("How fast can graffiti be removed?", "We typically remove graffiti within the same week, and sooner for offensive tags or commercial clients."),
           ("Will the wall show a shadow afterwards?", "Fresh graffiti removed with the right chemistry usually leaves no trace. Older tags on porous brick can leave light ghosting, which we minimise with poultices or gentle blasting."),
-          ("What is an anti-graffiti coating?", "A clear protective coating that makes future graffiti easier to remove without damaging the surface underneath.")],
+          ("What is an anti-graffiti coating?", "A clear protective coating that makes future graffiti easier to remove without damaging the surface underneath."),
+          ("Who is responsible for removing graffiti in Toronto?", "The property owner or occupant. Toronto's graffiti bylaw (Municipal Code Chapter 485) requires property to be kept free of graffiti, and a bylaw officer can issue a notice with a removal deadline of no less than 72 hours."),
+          ("I received a graffiti Notice of Violation. What should I do?", "Note the deadline on the notice and send us photos. We schedule removal before the deadline whenever possible. If the marking is an art mural you approved, the City has a separate exemption process.")],
     service_type="Graffiti removal")
 
 svc("stone-restoration",
