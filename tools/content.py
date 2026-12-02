@@ -71,13 +71,13 @@ def svc(slug, **kw):
 
 svc("residential-power-washing",
     group="core", nav="Residential Power Washing", short="Residential",
-    title="Residential Power Washing Toronto & GTA | Living Water",
-    desc="Driveway, interlock, siding, deck, roof and brick cleaning for GTA homes — soft wash or pressure wash matched to each surface. Free quotes: (416) 663-8000.",
-    h1="Residential Power Washing in Toronto & the GTA",
+    title="Residential Pressure Washing Toronto & GTA | Living Water",
+    desc="Residential pressure washing and power washing for Toronto & GTA homes: driveways, interlock, siding, brick, decks and roofs. Free fixed written quotes.",
+    h1="Residential Pressure Washing & Power Washing in Toronto",
     sub="Your home's exterior, gently restored. Driveways, interlock, siding, decks and walkways washed back to the colour you bought.",
     hero="estate-home-driveway-washing", card="stone-patio-cleaning-after",
     card_text="Driveways, interlock, siding, decks and walkways washed back to the colour you bought.",
-    answer="Living Water cleans the outside of homes across Toronto and the GTA — driveways, interlock, patios, brick, stone, stucco, siding, roofs, decks and fences — using low-pressure soft washing with biodegradable cleaners where high pressure would damage siding, mortar or window seals.",
+    answer="Living Water provides residential pressure washing and power washing for homes across Toronto and the GTA — driveways, interlock, patios, brick, stone, stucco, siding, roofs, decks and fences. Each surface gets the right method: hot-water pressure washing for concrete and interlock, and low-pressure soft washing with biodegradable cleaners where high pressure would damage siding, mortar or window seals. It suits homeowners preparing for spring, a sale or sealing. Quotes are free and fixed in writing: call (416) 663-8000 or send photos through the form.",
     body="""
 <p>Ontario weather is hard on a house. Road salt, spring pollen, summer algae and autumn leaves leave driveways stained, interlock green and brick dull. Residential power washing removes that build-up safely, restoring curb appeal and protecting the materials you paid for.</p>
 <p>High pressure is not always the answer. It can strip sand from interlock joints, etch soft stone, blow out mortar and force water behind siding. Our technicians choose between soft washing, hot-water pressure washing and gentle media cleaning for each surface — the judgement that comes from washing 7,500+ properties since 1998.</p>
@@ -88,13 +88,37 @@ svc("residential-power-washing",
 <h2>Soft washing vs. pressure washing</h2>
 <p><strong>Soft washing</strong> uses low pressure and biodegradable cleaners to dissolve algae, mildew and grime on siding, stucco and roofs. <strong>Pressure washing</strong> — often with hot water — lifts oil, tire marks and deep dirt from concrete and interlock. Most homes need both, and we tell you which surface gets which.</p>
 <h2>Sealing after cleaning</h2>
-<p>Once interlock, natural stone or pool coping is clean and dry, sealing can help it resist stains and fading. We will tell you honestly whether your surface benefits from a sealer.</p>
+<p>Once interlock, natural stone or pool coping is clean and dry, sealing can help it resist stains and fading. We will tell you honestly whether your surface benefits from a sealer. See <a href="/paver-stone-sealing/">paver and stone sealing</a> and our <a href="/interlock-wash-sand-seal-3-50-per-sq-ft/">interlock wash, sand and seal offer</a>.</p>
+<h2>Power washing your home, surface by surface</h2>
+<ul class="ticks">
+<li><strong>Driveways, interlock and patios</strong> — hot-water pressure washing lifts oil, tire marks, salt and moss; joints are re-sanded afterwards where needed. More on <a href="/driveway-interlock-cleaning/">driveway and interlock cleaning</a>.</li>
+<li><strong>Siding, stucco and brick walls</strong> — soft washing at low pressure so water is not forced behind siding or into mortar. More on <a href="/house-washing/">house washing and soft washing</a>.</li>
+<li><strong>Roofs</strong> — soft washed to kill moss and algae without stripping shingle granules. More on <a href="/roof-cleaning/">roof moss removal</a>.</li>
+<li><strong>Decks and fences</strong> — low pressure that cleans the wood without furring or gouging it. More on <a href="/deck-fence-cleaning/">deck and fence pressure washing</a>.</li>
+<li><strong>White salts on brick and stone</strong> — treated as <a href="/efflorescence-removal/">efflorescence</a>, not just washed, so it does not come straight back.</li>
+</ul>
+<h2>When to pressure wash your house</h2>
+<p>Spring is the busiest time, once winter road salt and grit can be cleared from driveways, walkways and steps — our <a href="/guides/spring-pressure-washing-checklist-toronto/">spring pressure washing checklist</a> covers what to clean first. Other good times are before listing a home (see <a href="/guides/pressure-washing-before-selling-your-home/">pressure washing before selling your home</a>), before sealing interlock or staining a deck, and whenever moss, algae or oil stains appear. For a rough schedule, read <a href="/guides/how-often-to-pressure-wash-ontario/">how often to pressure wash in Ontario</a>.</p>
+<h2>How a residential pressure washing visit works</h2>
+<ol class="ticks">
+<li><strong>Quote</strong> — tell us the surfaces and your postal code, or send photos. Straightforward homes get a phone quote; you receive a fixed written price before any work starts.</li>
+<li><strong>Protect</strong> — plants, windows, doors and nearby surfaces are protected and patio furniture is moved.</li>
+<li><strong>Clean</strong> — each surface is washed with the method and pressure that suits it.</li>
+<li><strong>Check</strong> — before and after photos on every job. Not happy? We come back and re-clean it for free.</li>
+</ol>
+<h2>What affects the price of residential pressure washing?</h2>
+<p>The main factors are the size of the area, the type of surface, how heavy the staining or growth is, access (height, slopes, tight side yards) and whether re-sanding or sealing is added. Interlock wash, sand and seal has a published starting price of $3.50 per square foot before HST; everything else gets a free fixed written quote. See <a href="/pressure-washing-prices-toronto/">pressure washing prices in Toronto</a> and <a href="/guides/pressure-washing-cost-factors/">what affects pressure washing cost</a>.</p>
+<h2>Homes we clean across the GTA</h2>
+<p>Our crews are based in Vaughan and wash homes in <a href="/pressure-washing-toronto/">Toronto</a>, <a href="/pressure-washing-north-york/">North York</a>, <a href="/pressure-washing-etobicoke/">Etobicoke</a>, <a href="/pressure-washing-scarborough/">Scarborough</a>, <a href="/pressure-washing-vaughan/">Vaughan</a>, <a href="/pressure-washing-richmond-hill/">Richmond Hill</a>, <a href="/pressure-washing-markham/">Markham</a>, <a href="/pressure-washing-mississauga/">Mississauga</a>, <a href="/pressure-washing-oakville/">Oakville</a> and the rest of the <a href="/service-areas/">GTA</a>.</p>
 """,
     photos=["stone-patio-cleaning-before|stone-patio-cleaning-after", "estate-home-driveway-washing", "roof-moss-removal-before-1|roof-moss-removal-after-1", "century-home-pressure-washing", "garden-stone-pathway-cleaned", "modern-stone-home-exterior-clean", "front-entrance-brick-and-flagstone-porch-cleaning-before-1|front-entrance-brick-and-flagstone-porch-cleaning-after-1", "interlock-walkway-pattern-after-cleaning", "technician-soft-washing-dark-siding"],
     faqs=[("How often should I pressure wash my driveway?", "Most GTA homeowners wash driveways and interlock every one to two years, ideally in spring to remove winter salt and again if moss or oil stains appear."),
           ("Can you clean my roof without damaging shingles?", "Yes. Roofs are soft washed at low pressure with cleaners that kill moss and algae, so granules and shingles are not damaged. We clean cedar, ceramic and metal roofs."),
           ("Do I need to be home during the cleaning?", "Not usually. We need access to an outdoor water tap and the areas being cleaned. We send before and after photos when the job is complete."),
-          ("Do you move patio furniture?", "Yes. Our crews move and replace patio furniture and protect plants, windows and nearby surfaces as part of the job.")],
+          ("Do you move patio furniture?", "Yes. Our crews move and replace patio furniture and protect plants, windows and nearby surfaces as part of the job."),
+          ("How much does residential pressure washing cost in Toronto?", "It depends on the area, the surface, how heavy the staining is and access. Interlock wash, sand and seal starts at $3.50 per square foot before HST; other residential work gets a free fixed written quote, usually by phone or from photos."),
+          ("Is pressure washing safe for my house siding and brick?", "Yes, when the method matches the surface. Siding, stucco and older brick are soft washed at low pressure so water is not forced behind the cladding or into mortar; high pressure and hot water are kept for concrete and interlock."),
+          ("Should I pressure wash my house before selling it?", "Often, yes. Clean driveways, walkways, steps and siding improve first impressions in listing photos and showings. Book the cleaning before listing photos are taken so surfaces are clean and dry.")],
     service_type="Residential pressure washing")
 
 svc("commercial-power-washing",
@@ -255,13 +279,13 @@ svc("historical-remediation",
 
 svc("disaster-restoration",
     group="core", nav="Disaster Restoration", short="Disaster",
-    title="Fire, Water & Wind Damage Restoration Toronto | Living Water",
-    desc="24/7 fire, smoke, water, wind and mould damage restoration across Toronto and the GTA: emergency securing, extraction, drying and rebuild. (647) 833-4343.",
-    h1="Fire, Water & Wind Damage Restoration",
+    title="Fire, Water & Wind Damage Restoration Toronto | 24/7",
+    desc="Fire and water damage restoration, wind and storm damage repair and mould remediation in Toronto & the GTA. 24/7 emergency line: (647) 833-4343.",
+    h1="Fire, Water, Wind & Storm Damage Restoration in Toronto",
     sub="24/7 emergency response to secure, clean and restore your home or business after fire, flood, storm or mould.",
     hero="wind-damage-deck-tree", card="wind-damage-deck-tree",
     card_text="24/7 fire, smoke, water, wind and mould damage response and restoration.",
-    answer="Living Water provides 24/7 disaster restoration across Toronto and the GTA — fire and smoke damage cleaning, water extraction and drying, wind and storm damage securing and repair, and mould remediation — restoring homes and businesses to their pre-loss condition. Emergency line: (647) 833-4343.",
+    answer="Living Water provides 24/7 fire and water damage restoration across Toronto and the GTA — fire and smoke damage cleaning, water extraction and drying, wind and storm damage securing and repair, and mould remediation — restoring homes and businesses to their pre-loss condition. The work runs from emergency securing to rebuild, for homeowners, businesses and property managers, with photo documentation you can give your insurer. Emergency line: (647) 833-4343, 24/7; non-emergency quotes are free and fixed in writing.",
     body="""
 <p>When disaster strikes, every hour counts. Our team moves quickly to assess the damage, secure the property and start recovery — from a small kitchen fire to major storm damage.</p>
 <h2>Fire damage restoration</h2>
@@ -273,15 +297,33 @@ svc("disaster-restoration",
 </ol>
 <h2>Water damage restoration</h2>
 <p>Floods, leaks, burst pipes and failed appliances escalate quickly into mould and structural damage. We find and stop the source, extract standing water with industrial pumps and vacuums, dry walls, floors and ceilings with commercial dehumidifiers, then repair drywall, flooring and structural elements.</p>
-<h2>Wind & storm damage restoration</h2>
+<h2>Wind and storm damage restoration</h2>
 <p>We inspect for torn roofing, broken windows, stripped siding and hidden structural damage; tarp roofs and board openings to stop water getting in; complete permanent repairs; and recommend upgrades that make the property more resilient to the next storm.</p>
 <h2>Mould removal & remediation</h2>
 <p>Our technicians locate visible and hidden mould and the moisture behind it, contain the area with negative air pressure and barriers, remove affected materials, treat surfaces with EPA-approved antimicrobials, and restore the space.</p>
+<h2>What to do in the first hours after a fire, flood or storm</h2>
+<ol class="ticks">
+<li><strong>Get everyone safe</strong> and do not re-enter a building the fire service or a professional has not cleared.</li>
+<li><strong>Call our 24/7 line</strong>, (647) 833-4343, so securing, boarding, tarping or water extraction can start.</li>
+<li><strong>Stop the source</strong> of water only if it is safe to do so, such as a supply valve.</li>
+<li><strong>Take photos</strong> of the damage and contact your insurance company as soon as possible.</li>
+</ol>
+<p>Our guide <a href="/guides/fire-smoke-damage-first-steps/">after a fire: first steps for property owners</a> covers this in more detail.</p>
+<h2>Fire and water damage restoration for homes, businesses and buildings</h2>
+<p>We restore houses, commercial units and multi-residential buildings. For property managers that often includes flooded lower levels and pits — see <a href="/elevator-pit-water-removal/">emergency elevator pit water removal</a> — and exterior clean-up after a fire, where soot and smoke staining on masonry is handled with the same methods we use for <a href="/brick-cleaning-paint-removal/">brick cleaning</a> and <a href="/sandblasting-services/">media blasting</a>.</p>
+<h2>What affects the cost of restoration?</h2>
+<p>Every loss is different, so restoration is priced after an inspection. The main factors are the type of damage (fire, smoke, clean or contaminated water, wind or mould), the area and materials affected, how long water has been present, how much has to be removed and rebuilt, and whether emergency after-hours response is needed. You receive a written scope that can go to your insurer.</p>
+<h2>Disaster restoration across the GTA</h2>
+<p>Our crews are based in Vaughan and respond across <a href="/pressure-washing-toronto/">Toronto</a>, <a href="/pressure-washing-north-york/">North York</a>, <a href="/pressure-washing-vaughan/">Vaughan</a>, <a href="/pressure-washing-richmond-hill/">Richmond Hill</a>, <a href="/pressure-washing-markham/">Markham</a>, <a href="/pressure-washing-mississauga/">Mississauga</a>, <a href="/pressure-washing-brampton/">Brampton</a> and the rest of the <a href="/service-areas/">GTA</a>.</p>
 """,
     photos=["wind-damage-deck-tree", "condo-elevator-pit-clean-out-5", "condo-elevator-pit-clean-out-before-1|condo-elevator-pit-clean-out-after-1", "industrial-bay-floor-wet-from-pressure-washing", "living-water-truck-and-trailer-at-a-warehouse"],
     faqs=[("Do you respond to emergencies at night or on weekends?", "Yes. Our emergency line, (647) 833-4343, is answered 24/7 for fire, water, wind and commercial emergencies."),
           ("Do you work with insurance claims?", "We document damage with photos and written scopes that you can provide to your insurer. Contact your insurance company as soon as possible after a loss."),
-          ("How fast must water damage be dried?", "As soon as possible. Mould can begin growing within 24–48 hours, which is why extraction and drying start immediately.")],
+          ("How fast must water damage be dried?", "As soon as possible. Mould can begin growing within 24–48 hours, which is why extraction and drying start immediately."),
+          ("What is the difference between water damage mitigation and restoration?", "Mitigation stops the damage getting worse: finding the source, extracting water and drying the structure. Restoration is the repair that follows, such as drywall, flooring and structural elements. Living Water does both."),
+          ("Do you repair wind and storm damage, such as a tree on a deck or roof?", "Yes. We secure the property first by tarping roofs and boarding openings, then inspect for hidden structural damage and complete permanent repairs."),
+          ("How are smoke and soot removed after a fire?", "Soot and smoke particles are removed from affected surfaces and zones as part of fire damage restoration, before rebuilding starts. Exterior soot staining on brick or stone is cleaned with masonry-safe methods.")],
+    related=["elevator-pit-water-removal", "brick-cleaning-paint-removal", "sandblasting-services"],
     service_type="Disaster restoration")
 
 svc("elevator-pit-cleaning",
