@@ -24,7 +24,7 @@ Source: firms on ACMO's ACMO 2000 certified registry serving Toronto/GTA (acmo.o
 | 18 | Coldwell Banker REM Leaders | info@remleaders.com | remleaders.com | Sent Dec 1, 2:28 pm |
 | 19 | ICC Property Management | info@iccpropertymanagement.com | iccpropertymanagement.com | Sent Dec 1, 2:28 pm |
 
-All 19 sent and confirmed in the Sent folder (Dec 1). Opt-out replies so far: none (Inbox checked before batches 2, 3 and 4).
+All 19 sent and confirmed in the Sent folder (Dec 1). Opt-out replies so far: none (Inbox checked before batches 2, 3 and 4, and on Dec 2: no replies, opt-outs or bounces).
 
 ## No public email found (contact forms only, or site blocked)
 FirstService Residential (incl. former Crossbridge), Wilson Blanchard, Percel, Atrens, Royale Grande, Zoran Properties. Summerhill hides its addresses from scrapers, so it was skipped. These can be reached through their website contact forms.
