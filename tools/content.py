@@ -591,7 +591,7 @@ svc("driveway-interlock-cleaning", group="sub", parent="residential-power-washin
     card_text="Moss, oil and salt stains removed, joints re-sanded with polymeric sand.",
     answer="Living Water cleans concrete driveways, interlock, pavers and stone walkways across Toronto and the GTA using rotary surface cleaners and hot water for an even, stripe-free finish, pre-treats oil and rust stains, flushes out weedy joints, re-sands with polymeric sand and can seal the surface once dry.",
     body="""
-<p>Driveways take the worst of Ontario weather: road salt and slush all winter, oil drips, tire marks, rust from furniture and planters, and moss and weeds wherever joint sand has washed out. A professional clean restores the colour and helps the surface last longer.</p>
+<p>Driveways take the worst of Ontario weather: road salt and slush all winter, oil drips, tire marks, rust from furniture and planters, and moss and weeds wherever joint sand has washed out. A professional clean restores the colour and helps the surface last longer. For winter residue, see our guide on <a href="/guides/remove-road-salt-stains-concrete-interlock/">removing road salt stains from concrete and interlock</a>.</p>
 <h2>What's included</h2>
 <ul class="ticks cols"><li>Concrete, asphalt-edge and exposed-aggregate driveways</li><li>Interlock and paver driveways, walkways and patios</li><li>Natural stone and flagstone paths</li><li>Oil, rust and tire mark pre-treatment</li><li>Moss, algae and weed removal from joints</li><li>Winter salt and calcium residue removal</li><li>Re-sanding with polymeric sand</li><li>Optional sealing once fully dry</li><li>Removal of old, failing sealer</li><li>Efflorescence treatment on new pavers</li></ul>
 <h2>Why a surface cleaner matters</h2>

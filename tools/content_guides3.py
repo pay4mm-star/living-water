@@ -399,4 +399,68 @@ dict(slug="warehouse-floor-loading-dock-pressure-washing",
         ("How often should loading docks be pressure washed?", "At least seasonally, and especially in spring after winter salt, or more often for busy docks."),
         ("Can you wash floors without stopping operations?", "Yes. Work is scheduled nights, weekends or between shifts, one zone at a time."),
         ("What happens to the wastewater?", "It is directed or recovered as the site and local rules require; this is planned during the site walk.")]),
+
+dict(slug="remove-road-salt-stains-concrete-interlock",
+  title="How to Remove Road Salt Stains from Concrete and Interlock",
+  meta="How to remove white road salt stains from concrete driveways, interlock and garage floors in Toronto: salt vs efflorescence, safe cleaning, timing, prevention.",
+  hero="interlock-driveway-edge-cleaning", related=["driveway-interlock-cleaning", "parking-garage-cleaning", "paver-stone-sealing"],
+  answer="Road salt stains are dried de-icer residue sitting on the surface. Most come off by rinsing with warm or hot water, scrubbing or using a surface cleaner, then rinsing again so the dissolved salt is carried away instead of drying back in place. Wait for a mild, dry spell, keep pressure controlled on interlock joints, and consider sealing once the surface is clean and dry.",
+  body="""
+<p>Every GTA winter leaves the same white haze on driveways, walkways, front steps and garage floors. It looks permanent, but most of it is residue from rock salt and other de-icers that has dried on the surface. This guide explains what those stains are, how to tell them apart from efflorescence, how they are cleaned without damaging concrete or interlock, and when it makes sense to call a contractor.</p>
+
+<h2>What road salt stains are</h2>
+<p>De-icers melt snow by dissolving into it. When that salty meltwater evaporates, the salt is left behind as a white, chalky or crusty film. It collects where meltwater pools and dries: the bottom of a sloped driveway, along the garage door, at the edges of steps and walkways, and in parking stalls where cars drip slush. Tire tracks and footprints often show up as white trails.</p>
+<p>The residue is more than cosmetic. Salt-laden water soaks into porous concrete and the joints between pavers, and repeated freeze-thaw cycles put that surface under stress. In parking garages, chlorides from road salt that soak into the slab can reach the reinforcing steel and contribute to corrosion and spalling, which is why condo garages are usually washed every spring (see <a href="/parking-garage-cleaning/">parking garage cleaning</a>).</p>
+
+<h2>Salt residue or efflorescence?</h2>
+<p>Both leave white marks, and they need different treatment, so it helps to know which one you have.</p>
+<table>
+<thead><tr><th></th><th>Road salt residue</th><th>Efflorescence</th></tr></thead>
+<tbody>
+<tr><td>Where it comes from</td><td>De-icers applied to or tracked onto the surface</td><td>Minerals carried out of the concrete, stone or brick by moisture inside it</td></tr>
+<tr><td>Where it appears</td><td>Where meltwater pools and dries, tire tracks, entrances</td><td>Across paver faces, precast steps and masonry, often blotchy</td></tr>
+<tr><td>When it appears</td><td>During and right after winter</td><td>Any season, often on newer pavers and after wet weather</td></tr>
+<tr><td>Typical fix</td><td>Dissolve and rinse away with water, scrub or surface cleaner</td><td>Often needs a cleaner made for efflorescence, tested first</td></tr>
+</tbody>
+</table>
+<p>If the white marks come back after rain with no salt nearby, or sit evenly across new pavers, read our guide on <a href="/guides/how-to-remove-efflorescence/">how to remove efflorescence</a> instead.</p>
+
+<h2>How to clean road salt off concrete and interlock</h2>
+<p>Salt dissolves in water, so the goal is to dissolve it and move it off the surface completely. The common mistake is to wet it, spread it around and let it dry again in a thinner, wider haze.</p>
+<ol class="steps-list">
+<li><strong>Wait for the right day.</strong> Choose a stretch above freezing with time for the surface to dry, so rinse water does not refreeze into ice on a walkway or ramp.</li>
+<li><strong>Sweep first.</strong> Remove loose sand, grit and salt crystals so you are not grinding them into the surface.</li>
+<li><strong>Pre-wet and let it dwell.</strong> Soak the stained area so the residue starts to dissolve.</li>
+<li><strong>Scrub or use a surface cleaner.</strong> A stiff brush works for small areas. For driveways and garages, a rotary surface cleaner gives an even result without stripes. Warm or hot water dissolves salt and lifts the oily film that often comes with it faster than cold water.</li>
+<li><strong>Rinse toward a drain or the lawn edge.</strong> Push the dirty water off the surface in one direction until it runs clear. Salty water left to dry will leave another stain.</li>
+<li><strong>Check once dry.</strong> Light haze that reappears usually needs a second rinse. Marks that will not shift with water may be efflorescence or a different stain, such as rust or oil.</li>
+</ol>
+
+<h2>Interlock and pavers need extra care</h2>
+<p>On interlock, salt sits in the joints as well as on the stone. A narrow, high-pressure jet will clean the salt but also empty the joint sand, which lets pavers shift and weeds take hold. Controlled pressure and a surface cleaner protect the joints. After a thorough wash, joints usually need topping up with polymeric sand. Our <a href="/guides/interlock-cleaning-and-resanding/">interlock cleaning and re-sanding guide</a> explains that step.</p>
+<p>Avoid strong acids on concrete or pavers unless the product is made for that surface and tested on a small hidden area first. Acids can etch the surface and change its colour, and they are not needed for ordinary salt residue.</p>
+
+<h2>Garage floors and condo parking garages</h2>
+<p>Home garages and underground condo garages collect the heaviest salt deposits, because every car brings slush inside and it dries where it lands. Drains and trench drains also fill with salt-laden sand. In a large garage, cleaning is planned level by level so residents can keep parking, with drains flushed and water controlled. Living Water uses hot-water equipment for this work and schedules after hours where needed. Property managers can see how we plan these jobs on our <a href="/condo-property-manager-pressure-washing-toronto/">condo and property manager page</a>.</p>
+
+<h2>When to clean: winter rinse or spring wash?</h2>
+<p>For most homes, the main clean is in spring, once the salt season is over, so the surface is not re-salted the next week. A rinse on a mild winter day can still help at entrances and steps where residue builds up fast and gets tracked indoors. Indoor and sheltered areas such as parking garages and elevator pits can be cleaned in winter; see <a href="/guides/winter-pressure-washing-ontario/">can you pressure wash in winter</a> and the <a href="/guides/spring-pressure-washing-checklist-toronto/">spring pressure washing checklist</a>.</p>
+
+<h2>Preventing salt stains next winter</h2>
+<ul class="ticks">
+<li>Shovel early so less de-icer is needed, and use it sparingly.</li>
+<li>Sweep up leftover salt and sand once the ice is gone instead of letting it sit.</li>
+<li>Seal clean, dry interlock and pavers so salt and stains sit on the sealer rather than soaking in; see <a href="/paver-stone-sealing/">paver and stone sealing</a>.</li>
+<li>Keep joints full of polymeric sand so meltwater runs off instead of soaking down between the stones.</li>
+<li>Rinse entrances on mild days during a heavy salt winter.</li>
+</ul>
+
+<h2>When to call a professional</h2>
+<p>DIY rinsing handles light residue on a small walkway. A contractor makes sense for large driveways and interlock that also need re-sanding or sealing, for stains mixed with oil or rust, for multi-level parking garages, and for commercial entrances that must stay open. Living Water has cleaned GTA properties since 1998, carries $5 million liability insurance and WSIB coverage, and gives free fixed written quotes. See <a href="/driveway-interlock-cleaning/">driveway and interlock cleaning</a>, or the <a href="/pressure-washing-prices-toronto/">pressure washing prices page</a> for how jobs are priced.</p>
+""",
+  faqs=[("How do you get white salt stains off a concrete driveway?", "Sweep, soak the stains so the salt dissolves, scrub or use a surface cleaner with warm or hot water, then rinse the dirty water fully off the driveway so it does not dry back in place."),
+        ("Is the white residue on my pavers salt or efflorescence?", "Salt residue appears during and after winter where meltwater dried, such as tire tracks and entrances. Efflorescence comes from minerals inside the pavers, can appear in any season and often covers the paver faces in blotches."),
+        ("Does road salt damage concrete and interlock?", "Salty meltwater soaks into porous concrete and paver joints, and freeze-thaw cycles stress the surface over time. In parking garages, chlorides can reach the reinforcing steel and contribute to corrosion and spalling."),
+        ("When is the best time to clean salt off a driveway?", "Spring, after the salt season ends, is best for a full clean. A rinse on a mild winter day helps at busy entrances, as long as the water will not refreeze."),
+        ("Can I use vinegar or acid to remove salt stains?", "Ordinary salt residue dissolves in water, so acid is rarely needed. Acids can etch concrete and pavers, so only use a product made for the surface and test a hidden spot first.")]),
 ]

@@ -77,7 +77,7 @@ GUIDE_CATS = [("homeowners", "Homeowners"), ("condo-commercial", "Condo & Commer
               ("industrial", "Industrial & Equipment"), ("methods", "Methods & Seasons"), ("costs", "Costs & Hiring")]
 GUIDE_CAT = {
     "interlock-cleaning-and-resanding": "homeowners", "interlock-paver-sealing-guide": "homeowners", "roof-moss-removal-ontario": "homeowners",
-    "pressure-washing-before-selling-your-home": "homeowners", "remove-oil-and-rust-stains-from-concrete": "homeowners",
+    "pressure-washing-before-selling-your-home": "homeowners", "remove-oil-and-rust-stains-from-concrete": "homeowners", "remove-road-salt-stains-concrete-interlock": "homeowners",
     "spring-pressure-washing-checklist-toronto": "homeowners", "pool-shell-sandblasting-and-prep": "homeowners",
     "condo-parking-garage-cleaning-guide": "condo-commercial", "elevator-pit-cleaning-guide": "condo-commercial",
     "winter-elevator-pit-checklist": "condo-commercial", "graffiti-removal-guide": "condo-commercial",
