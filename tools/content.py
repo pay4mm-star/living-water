@@ -195,13 +195,13 @@ svc("industrial-power-washing",
 
 svc("sandblasting-services",
     group="core", nav="Sandblasting & Media Blasting", short="Sandblasting",
-    title="Sandblasting & Media Blasting Toronto | Living Water",
-    desc="Mobile dustless sandblasting, micro, soda and dry ice blasting for rust, paint, epoxy and pool prep across Toronto and the GTA. Free quotes.",
-    h1="Sandblasting & Dustless Media Blasting in Toronto",
+    title="Sandblasting Toronto & GTA | Dustless & Media Blasting",
+    desc="Mobile sandblasting in Toronto & the GTA: dustless, soda, micro and dry ice blasting for brick, concrete, steel and pools. Free fixed written quotes.",
+    h1="Sandblasting & Dustless Media Blasting in Toronto & the GTA",
     sub="The efficient way to strip rust, scale, stains and old coatings and prepare surfaces for painting.",
     hero="dustless-sandblasting-concrete", card="media-blasting-stone-technician",
     card_text="High-CFM to micro blasting for rust, paint and coating removal and surface preparation.",
-    answer="Living Water offers mobile dustless sandblasting, wet and dry abrasive blasting, micro blasting, soda blasting and dry ice blasting across Toronto and the GTA to remove rust, scale, paint and epoxy from steel, aluminium, brick, concrete and pools.",
+    answer="Living Water offers mobile sandblasting across Toronto and the GTA — dustless (wet) and dry abrasive blasting, micro blasting, soda blasting and dry ice blasting — to remove rust, scale, paint and epoxy from steel, aluminium, brick, concrete and pool shells. The method and media are chosen for each surface, and delicate or heritage brick is tested first. It serves general contractors, pool companies, restoration firms and property owners. Quotes are free and fixed in writing: call (416) 663-8000.",
     body="""
 <p>Sandblasting — also called abrasive blasting — drives a high-pressure stream of media against a surface to remove rust, scale, stains and old paint. It is the fastest way to prepare metal, masonry and concrete for painting, coating or other treatments.</p>
 <p>We work for general contractors, pool painting companies, fire restoration firms, renovation and maintenance companies, and residential, commercial and industrial property owners. Our team can explain why a particular blasting method will — or will not — suit your project.</p>
@@ -220,11 +220,35 @@ svc("sandblasting-services",
 <div><h3>Pool repainting prep</h3><p>Concrete pool shells blasted clean and ready to repaint.</p></div>
 <div><h3>Epoxy coating removal</h3><p>Old epoxy floors and coatings stripped back to sound concrete.</p></div>
 </div>
+<h2>Brick sandblasting, done carefully</h2>
+<p>Brick sandblasting removes paint, soot and heavy staining, but the wrong media or pressure can cut into the face of the brick and the mortar. We assess the brick first, test a small area and, on soft or heritage brick, usually switch to micro blasting or soda blasting at lower pressure. Read <a href="/guides/is-sandblasting-safe-for-brick/">is sandblasting safe for brick?</a> and <a href="/guides/remove-paint-from-brick/">how paint is removed from brick</a>, or see <a href="/brick-cleaning-paint-removal/">brick cleaning and paint removal</a> and <a href="/historical-remediation/">heritage restoration</a>.</p>
+<h2>Sandblasting vs soda vs dry ice blasting</h2>
+<ul class="ticks">
+<li><strong>Sandblasting (abrasive blasting)</strong> — for hard surfaces and heavy rust, scale or coatings on steel and concrete.</li>
+<li><strong>Soda and micro blasting</strong> — gentler media for brick, stone and surfaces that must keep their face.</li>
+<li><strong>Dry ice blasting</strong> — no abrasive and no secondary media waste, for coatings and residue on equipment and sensitive areas.</li>
+</ul>
+<p>See also <a href="/guides/pool-shell-sandblasting-and-prep/">pool shell sandblasting and prep</a>. Our guide <a href="/guides/sandblasting-vs-soda-vs-dry-ice-blasting/">sandblasting vs soda vs dry ice blasting</a> compares them in detail. Where blasting is not needed, <a href="/industrial-power-washing/">hot-water pressure washing</a> may be enough.</p>
+<h2>How a sandblasting job works</h2>
+<ol class="ticks">
+<li><strong>Assess</strong> — photos or a site visit to see the surface, coating and access.</li>
+<li><strong>Test</strong> — a small test area on brick, stone or anything delicate.</li>
+<li><strong>Quote</strong> — method, media, scope and price as a fixed written quote, with our Certificate of Insurance and WSIB clearance.</li>
+<li><strong>Protect and blast</strong> — surrounding surfaces are protected and dust is controlled with wet (dustless) blasting where needed.</li>
+<li><strong>Clean up</strong> — spent media and debris are removed and the surface is left ready for the next trade.</li>
+</ol>
+<h2>What affects the price of sandblasting?</h2>
+<p>Every blasting job is quoted after seeing it. The main factors are the area, the surface (steel, brick, concrete or pool shell), what is being removed and how thick it is, the media required, access and height, containment and protection needs, and clean-up of spent media. See our <a href="/pressure-washing-prices-toronto/">pricing page</a> for how quotes work.</p>
+<h2>Sandblasting across Toronto and the GTA</h2>
+<p>Our mobile units are based in Vaughan and travel to <a href="/pressure-washing-toronto/">Toronto</a>, <a href="/pressure-washing-scarborough/">Scarborough</a>, <a href="/pressure-washing-vaughan/">Vaughan</a>, <a href="/pressure-washing-mississauga/">Mississauga</a>, <a href="/pressure-washing-oakville/">Oakville</a>, <a href="/pressure-washing-milton/">Milton</a>, <a href="/pressure-washing-burlington/">Burlington</a>, <a href="/pressure-washing-hamilton/">Hamilton</a> and the rest of the <a href="/service-areas/">GTA</a>.</p>
 """,
     photos=["dustless-sandblasting-concrete", "media-blasting-stone-technician", "heritage-building-contained-blasting", "concrete-retaining-wall-blasting-before-1|concrete-retaining-wall-blasting-after-1", "sandblasting-on-a-modern-home-3", "limestone-mansion-facade-restoration-7", "technician-abrasive-blasting-the-inside-of-a-pool-shell", "paint-stripping-on-a-painted-brick-home-before-1|paint-stripping-on-a-painted-brick-home-after-1"],
     faqs=[("Is sandblasting safe for brick?", "It can be, with the right media and pressure. Soft or heritage brick often needs micro blasting or soda blasting instead of sand. We assess first and test a small area."),
           ("What is dustless sandblasting?", "Dustless blasting mixes water with the abrasive media so dust is captured at the surface, making it cleaner and safer for occupied or urban sites."),
-          ("Do you blast swimming pools?", "Yes. We blast concrete pool shells to remove failing paint so they can be repainted.")],
+          ("Do you blast swimming pools?", "Yes. We blast concrete pool shells to remove failing paint so they can be repainted."),
+          ("Do you offer sandblasting in Hamilton, Mississauga, Oakville and Milton?", "Yes. Our sandblasting units are mobile and work across Toronto and the GTA, including Hamilton, Mississauga, Oakville, Milton, Burlington, Vaughan and Scarborough."),
+          ("How much does sandblasting cost?", "It depends on the area, the surface, what is being removed, the media, access and containment. Every job gets a free fixed written quote after we see photos or the site."),
+          ("Which is better, dry ice blasting or sandblasting?", "It depends on the job. Sandblasting suits hard surfaces and heavy rust or coatings; dry ice blasting leaves no abrasive waste and suits equipment and sensitive areas. We recommend the method after assessing the surface.")],
     service_type="Sandblasting")
 
 svc("brick-cleaning-paint-removal",
@@ -500,12 +524,12 @@ svc("stone-restoration",
 svc("metal-restoration",
     group="special", nav="Metal Restoration", short="Metal",
     title="Metal Restoration & Rust Removal Toronto | Living Water",
-    desc="Rust and oxidation removal, coating stripping and surface preparation for steel, stainless, aluminium and copper across Toronto and the GTA.",
-    h1="Metal Restoration, Rust Removal & Surface Preparation",
+    desc="Metal restoration and rust removal in Toronto & the GTA: rust, oxidation and old coatings removed from steel, stainless, aluminium and copper. Free quotes.",
+    h1="Metal Restoration & Rust Removal in Toronto",
     sub="Stainless steel, copper and aluminium cleaned, de-rusted and prepared so they look new again.",
     hero="industrial-tank-pressure-washing", card="crane-track-degreasing",
     card_text="Stainless steel, copper and aluminium cleaned, de-rusted and prepared for coating.",
-    answer="Living Water restores metal surfaces across Toronto and the GTA — removing rust, oxidation, old paint and coatings from steel, stainless steel, aluminium and copper — using cleaning, sandblasting or media blasting chosen for the metal and the finish required.",
+    answer="Living Water provides metal restoration and rust removal across Toronto and the GTA — removing rust, oxidation, old paint and coatings from steel, stainless steel, aluminium and copper — using cleaning, sandblasting or media blasting chosen for the metal and the finish required. It suits industrial plants, contractors, building owners and heritage projects that need metal cleaned or prepared for coating. Quotes are free and fixed in writing: call (416) 663-8000.",
     body="""
 <p>Stainless steel, copper and aluminium are durable, but all need maintenance to keep looking new. Rust, oxidation, old paint and grime affect both appearance and condition.</p>
 <p>For some projects, blasting or another specialised method is better than standard pressure washing. With sandblasting and media blasting in-house, we select the approach based on the surface and the result you want.</p>
@@ -513,10 +537,32 @@ svc("metal-restoration",
 <ul class="ticks cols">
 <li>Rust removal</li><li>Oxidation removal</li><li>Metal surface cleaning</li><li>Old coating removal</li><li>Paint removal</li><li>Surface preparation for coating</li><li>Copper and aluminium restoration</li><li>Sandblasting where appropriate</li>
 </ul>
+<h2>Rust removal methods we use</h2>
+<ul class="ticks">
+<li><strong>Cleaning and hot-water pressure washing</strong> — for grime, light oxidation and grease on tanks, equipment and structures. See <a href="/industrial-power-washing/">industrial pressure washing</a> and <a href="/heavy-equipment-washing/">heavy equipment washing</a>.</li>
+<li><strong>Abrasive and dustless blasting</strong> — for heavy rust, scale and failing paint on steel, leaving a clean surface ready for coating. See <a href="/sandblasting-services/">sandblasting and media blasting</a>.</li>
+<li><strong>Gentler media and dry ice</strong> — for aluminium, copper and surfaces that must not be profiled or thinned. Our guide <a href="/guides/sandblasting-vs-soda-vs-dry-ice-blasting/">sandblasting vs soda vs dry ice blasting</a> explains the difference.</li>
+</ul>
+<h2>Metal we restore</h2>
+<p>Steel and stainless steel, aluminium and copper — including tanks, machinery, structural steel and architectural metal, and heritage copper and aluminium elements on historic buildings (see <a href="/historical-remediation/">heritage restoration</a>). Rust stains that have run onto concrete, decks or pavers are cleaned too; see <a href="/guides/remove-oil-and-rust-stains-from-concrete/">removing rust stains from concrete</a>.</p>
+<h2>How a metal restoration job works</h2>
+<ol class="ticks">
+<li><strong>Assess</strong> — the metal, the rust or coating, and the finish you need.</li>
+<li><strong>Test</strong> — a small area where the finish matters.</li>
+<li><strong>Quote</strong> — method, scope and a fixed written price, with our Certificate of Insurance and WSIB clearance.</li>
+<li><strong>Restore</strong> — clean, de-rust or strip, protecting surrounding surfaces.</li>
+<li><strong>Hand over</strong> — the surface is left clean and ready for coating, with before-and-after photos.</li>
+</ol>
+<h2>What affects the price of metal restoration?</h2>
+<p>The type of metal, the area, how heavy the rust or coating is, the method needed, access and height, protection of nearby surfaces and waste clean-up. Every job gets a free fixed written quote.</p>
+<p>We work across <a href="/pressure-washing-toronto/">Toronto</a>, <a href="/pressure-washing-vaughan/">Vaughan</a>, <a href="/pressure-washing-mississauga/">Mississauga</a>, <a href="/pressure-washing-hamilton/">Hamilton</a> and the rest of the <a href="/service-areas/">GTA</a>.</p>
 """,
     photos=["industrial-tank-pressure-washing", "crane-track-degreasing", "crane-heavy-equipment-washing", "industrial-plant-cleaning-at-night-4", "technician-abrasive-blasting-the-inside-of-a-pool-shell", "rooftop-deck-rust-stain-removal-before-1|rooftop-deck-rust-stain-removal-after-1", "storage-tank-exterior-cleaning-2"],
     faqs=[("Can you remove rust without damaging the metal?", "Yes. We select the blasting media and pressure to suit the metal so the substrate is cleaned without unnecessary profile or thinning."),
-          ("Do you restore architectural copper and aluminium?", "Yes — including heritage copper and aluminium elements on historic buildings.")],
+          ("Do you restore architectural copper and aluminium?", "Yes — including heritage copper and aluminium elements on historic buildings."),
+          ("What is the best way to remove rust from steel?", "For light rust and grime, cleaning and hot-water pressure washing may be enough. Heavy rust, scale and failing paint are best removed by abrasive or dustless blasting, which leaves the steel clean and ready for coating."),
+          ("How much does metal restoration cost?", "It depends on the metal, the area, how heavy the rust or coating is, the method and access. We give a free fixed written quote after seeing photos or the site.")],
+    related=["sandblasting-services", "industrial-power-washing", "heavy-equipment-washing"],
     service_type="Metal restoration")
 
 SERVICE_ORDER_CORE = ["residential-power-washing", "commercial-power-washing", "industrial-power-washing", "sandblasting-services", "brick-cleaning-paint-removal", "historical-remediation", "disaster-restoration"]

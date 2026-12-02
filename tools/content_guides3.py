@@ -155,7 +155,7 @@ dict(slug="cleaning-heritage-brick-and-stone-toronto",
 dict(slug="remove-oil-and-rust-stains-from-concrete",
   title="How to Remove Oil and Rust Stains from Concrete and Pavers",
   meta="How to remove oil, grease and rust stains from driveways, garage floors and pavers: what works, what to avoid, when pressure washing is not enough, and when to call a pro.",
-  hero="estate-home-driveway-washing", related=["driveway-interlock-cleaning", "residential-power-washing", "industrial-power-washing"],
+  hero="estate-home-driveway-washing", related=["driveway-interlock-cleaning", "residential-power-washing", "industrial-power-washing", "metal-restoration"],
   answer="Fresh oil is best blotted and absorbed with an absorbent powder, then treated with a degreaser and scrubbed. Rust stains need a rust-specific remover rather than a degreaser. Water pressure alone rarely lifts a stain that has soaked into porous concrete or pavers; hot-water washing and the right cleaner work better, and old stains may only lighten.",
   body="""
 <h2>First, identify the stain</h2>
