@@ -129,7 +129,7 @@ svc("commercial-power-washing",
     sub="Storefronts, plazas, parking garages, schools and warehouses cleaned on a schedule that works around your business.",
     hero="commercial-lobby-entrance-pressure-washing", card="commercial-building-exterior-washing",
     card_text="Plazas, storefronts, parking lots and garages cleaned on a schedule that suits your business.",
-    answer="Living Water provides commercial pressure washing across Toronto and the GTA for retail plazas, office buildings, parking lots and garages, schools, restaurants, warehouses and construction sites — removing gum, grease, graffiti and stains while keeping the property open and safe.",
+    answer="Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, provides commercial pressure washing across Toronto and the GTA for retail plazas, office buildings, parking lots and garages, schools, restaurants, warehouses and construction sites — removing gum, grease, graffiti and stains with hot-water equipment, after hours if needed, while keeping the property open and safe. We carry $5M liability insurance and WSIB coverage and give a free fixed written quote.",
     body="""
 <p>A clean property builds trust before a customer walks in. Living Water serves small businesses and large commercial organizations across Ontario, and many of our clients are property managers, condominium boards and facility managers who need dependable, insured contractors.</p>
 <p>We specialise in removing stains, gum, graffiti and hazardous grease build-up, and in restoring brick and concrete. Work can be scheduled overnight or on weekends to avoid disrupting tenants and customers.</p>
@@ -150,6 +150,10 @@ svc("commercial-power-washing",
 <div><h3>Restaurants</h3><p>Patios, sidewalks, dumpster pads and grease-stained areas.</p></div>
 <div><h3>Plazas & shared buildings</h3><p>Sidewalks, walls, storefronts and common areas.</p></div>
 </div>
+<h2>Hot water vs cold water for commercial surfaces</h2>
+<p>Cold water pushes grease and oil around; heat breaks them down. That is why we use hot-water equipment on parking garages, dumpster pads, loading docks, restaurant patios and gum-stained sidewalks, and lower pressure or soft washing on facades, signage and painted surfaces.</p>
+<h2>Wash water and runoff</h2>
+<p>Municipal sewer bylaws restrict what can enter storm drains. We plan how wash water will be directed or recovered during the site walk, based on the property's drainage and the local rules, and confirm the approach with the property manager before work starts.</p>
 <h2>Storefront, sidewalk and sign cleaning</h2>
 <p>Clean entrances bring customers in. We wash storefronts, sidewalks, patios and signage, remove gum and grease stains, and clean dumpster pads and drive lanes, early in the morning or after hours so your business stays open.</p>
 """,
@@ -159,6 +163,7 @@ svc("commercial-power-washing",
           ("Can you set up a maintenance schedule?", "Yes. Many property managers book seasonal or monthly cleaning for entrances, garages and walkways."),
           ("How do I choose a commercial pressure washing company in Toronto?", "Look for current liability insurance and WSIB clearance, a certificate of insurance naming your property, after-hours scheduling, a written scope and similar completed commercial jobs. See our checklist for choosing a pressure washing company."),
           ('Who offers reliable commercial pressure washing services in Toronto?', 'Living Water Pressure Wash Services has cleaned commercial, condo and industrial properties across Toronto and the GTA since 1998. We carry $5M liability insurance, are WSIB covered, provide a Certificate of Insurance on request and give a fixed written quote before work starts.'),
+          ("How do you manage wash water and runoff?", "We plan it during the site walk: wash water is directed or recovered as the property's drainage and local rules require, and we confirm the approach with the property manager before work starts."),
           ('Can you clean several properties on one schedule?', 'Yes. We quote each site and can schedule multiple properties across the GTA together, which suits property managers and businesses with more than one location.')],
     service_type="Commercial pressure washing")
 
@@ -491,6 +496,13 @@ svc("graffiti-removal",
 <h2>How we remove graffiti</h2>
 <ol class="ticks"><li><strong>Identify the surface and paint:</strong> spray paint, marker and etching each need a different approach, and so do brick, stone, concrete, metal and glass.</li><li><strong>Test a small area</strong> to choose the remover and pressure that lift the paint without damaging the surface.</li><li><strong>Remove and rinse</strong> with bio-friendly removers and controlled pressure, using poultices on porous brick to reduce ghosting.</li><li><strong>Protect:</strong> an optional anti-graffiti coating makes the next tag faster and cheaper to remove.</li></ol>
 <p>Removing graffiti quickly matters: tags left in place tend to attract more. We remove graffiti across Toronto, including North York, Scarborough and Etobicoke, and throughout the GTA.</p>
+<h2>Graffiti removal by surface</h2>
+<div class="grid g2">
+<div><h3>Brick</h3><p>Bio-friendly removers and controlled rinsing; poultices draw paint out of porous brick to reduce ghosting on older tags.</p></div>
+<div><h3>Concrete and stone</h3><p>Removers matched to the stone, tested on a small area first, with pressure kept low enough to protect the surface.</p></div>
+<div><h3>Metal</h3><p>Doors, shutters and railings cleaned without stripping the factory finish where possible.</p></div>
+<div><h3>Painted surfaces</h3><p>Where the tag has bonded with the existing paint, we remove what we can and advise when a repaint is the better option.</p></div>
+</div>
 <h2>Anti-graffiti coatings</h2>
 <p>For walls that get tagged again and again, a clear anti-graffiti coating makes the next removal faster and gentler on the surface. Ask us which coating suits your brick, stone, concrete or metal. The City also recommends better lighting and cameras, limiting access, and planting vines or shrubs against large blank walls to discourage tagging.</p>
 """,
