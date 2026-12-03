@@ -208,7 +208,7 @@ svc("sandblasting-services",
     card_text="High-CFM to micro blasting for rust, paint and coating removal and surface preparation.",
     answer="Living Water offers mobile sandblasting across Toronto and the GTA — dustless (wet) and dry abrasive blasting, micro blasting, soda blasting and dry ice blasting — to remove rust, scale, paint and epoxy from steel, aluminium, brick, concrete and pool shells. The method and media are chosen for each surface, and delicate or heritage brick is tested first. It serves general contractors, pool companies, restoration firms and property owners. Quotes are free and fixed in writing: call (416) 663-8000.",
     body="""
-<p>Sandblasting — also called abrasive blasting — drives a high-pressure stream of media against a surface to remove rust, scale, stains and old paint. It is the fastest way to prepare metal, masonry and concrete for painting, coating or other treatments.</p>
+<p>Sandblasting — also called abrasive blasting — drives a high-pressure stream of media against a surface to remove rust, scale, stains and old paint. It is the fastest way to prepare <a href="/metal-restoration/">metal</a>, masonry and concrete for painting, coating or other treatments.</p>
 <p>We work for general contractors, pool painting companies, fire restoration firms, renovation and maintenance companies, and residential, commercial and industrial property owners. Our team can explain why a particular blasting method will — or will not — suit your project.</p>
 <h2>Why choose dustless blasting</h2>
 <ul class="ticks">
@@ -357,9 +357,9 @@ svc("disaster-restoration",
 
 svc("elevator-pit-cleaning",
     group="special", nav="Elevator Pit Cleaning", short="Elevator Pits",
-    title="Elevator Pit Cleaning Toronto – From $1,500 | Condos & GTA",
-    desc="Elevator pit cleaning in Toronto & the GTA from $1,500 per pit: full cleaning and sanitizing, ready for paint. After hours, COI + WSIB, 24/7 emergency line.",
-    h1="Elevator Pit Cleaning for Condos & Commercial Buildings",
+    title="Elevator Pit Cleaning Service Toronto – From $1,500",
+    desc="Elevator pit cleaning service in Toronto & the GTA from $1,500 per pit: water, sludge, oil and debris removed, sanitized, ready for paint. COI + WSIB.",
+    h1="Elevator Pit Cleaning Service for Condos & Commercial Buildings",
     sub="Winter is pit season. Salt slush, meltwater and debris end up in your elevator pits — we clean, pump and sanitize them after hours, with the paperwork property managers need.",
     hero="elevator-pit-cleaning-toronto", card="condo-elevator-pit-clean-out-after-1",
     card_text="Water, oil, sludge and debris removed — the trusted referral of large GTA elevator companies.",
@@ -388,6 +388,11 @@ svc("elevator-pit-cleaning",
 <p>Prices are before HST. Deeper standing water, oil or hydraulic fluid, sewage or unusual access can change the price, and we tell you before work starts. For flooded pits see <a href="/elevator-pit-water-removal/">emergency elevator pit water removal</a>. <a href="#pm-quote">Request a fixed written quote</a> or call <a href="tel:+1-647-833-4343">(647) 833-4343</a>.</p>
 <h2>What's included</h2>
 <ul class="ticks cols"><li>Pit left ready for paint</li><li>Debris, garbage and dust removal</li><li>Standing water pump-out</li><li>Sludge and salt residue removal</li><li>Oil and hydraulic fluid spill clean-up</li><li>Proper disposal of oily and hazardous waste</li><li>Pressure washing and degreasing</li><li>Sanitizing and deodorizing</li><li>Sewage backup clean-up</li><li>Crack repair</li><li>Elevator pit painting</li></ul>
+<h2>Sludge, salt and oil removal from elevator pits</h2>
+<p>Most pits we are called to are not just dusty — they hold a layer of sludge: road salt, grit and silt carried in by meltwater, mixed with debris, garbage and sometimes oil or hydraulic fluid. It sits around buffers, rails and pit equipment, holds moisture against steel and is slippery for the mechanics who work there. Sludge pit cleaning in an elevator hoistway is a pump-out and clean-up job, not just a rinse:</p>
+<ul class="ticks"><li>Standing water is pumped out and sludge, silt and debris are removed from the pit floor and around equipment</li><li>Oil and hydraulic fluid are contained and cleaned up, and oily or contaminated waste is disposed of properly</li><li>The pit is pressure washed and degreased, then sanitized and deodorized</li><li>Leaks, cracks or sump issues we see are noted in your photo report for the building engineer and elevator contractor</li></ul>
+<h2>Signs an elevator pit needs cleaning</h2>
+<ul class="ticks cols"><li>Standing water, mud or sludge on the pit floor</li><li>Oil sheen or hydraulic fluid</li><li>Garbage or dust build-up</li><li>Foul odours from the hoistway</li><li>White salt residue after winter</li><li>An upcoming inspection, warranty walk-through or pit painting</li></ul>
 <h2>How a pit cleaning works</h2>
 <ol class="ticks"><li><strong>Quote</strong> — send the number of elevators, pit photos if you have them, and the building address. Fixed written price.</li><li><strong>Schedule</strong> — we book a time with you and your elevator contractor, often after hours.</li><li><strong>Lock-out</strong> — the elevator contractor takes the car out of service and secures it.</li><li><strong>Clean</strong> — debris and water removed, oil and sludge cleaned up, pit washed, degreased and sanitized.</li><li><strong>Report</strong> — before-and-after photos and notes on anything we see, such as leaks, cracks or sump issues.</li></ol>
 <h2>Standards and warranty context in Ontario</h2>
@@ -414,6 +419,8 @@ svc("elevator-pit-cleaning",
           ("How long is the elevator out of service?", "Routine pit cleaning is usually completed in a few hours per elevator. Flood, oil or sewage clean-ups take longer depending on volume and disposal."),
           ("Do you provide insurance and WSIB documents?", "Yes. We send our Certificate of Insurance ($5M commercial general liability) and WSIB clearance with every quote."),
           ("Can you clean pits in multiple buildings?", "Yes. We set up one-time, seasonal or recurring programs across property management portfolios in Toronto and the GTA."),
+          ("What is elevator pit sludge and how is it removed?", "It is a mix of road salt, grit, silt and debris carried in by meltwater, sometimes with oil or hydraulic fluid. We pump out standing water, remove the sludge and debris, clean up and properly dispose of oily waste, then pressure wash, degrease and sanitize the pit."),
+          ("What are the signs an elevator pit needs cleaning?", "Standing water, mud or sludge, an oil sheen, garbage or dust build-up, foul odours or white salt residue after winter. Booking a cleaning before an inspection, warranty walk-through or pit painting is also common."),
           ("What causes water in an elevator pit?", "Common causes are groundwater seepage, failed sump pumps, meltwater and salt slush tracked in during winter, sprinkler discharge, burst pipes and floor-washing water entering the hoistway.")],
     related=["parking-garage-cleaning", "elevator-pit-water-removal", "commercial-power-washing"],
     service_type="Elevator pit cleaning")
@@ -540,9 +547,9 @@ svc("stone-restoration",
 
 svc("metal-restoration",
     group="special", nav="Metal Restoration", short="Metal",
-    title="Metal Restoration & Rust Removal Toronto | Living Water",
-    desc="Metal restoration and rust removal in Toronto & the GTA: rust, oxidation and old coatings removed from steel, stainless, aluminium and copper. Free quotes.",
-    h1="Metal Restoration & Rust Removal in Toronto",
+    title="Metal Restoration Toronto | Rust Removal & Metal Cleaning",
+    desc="Metal restoration, metal cleaning and rust removal in Toronto & the GTA: rust, oxidation and old coatings removed from steel, stainless, aluminium and copper.",
+    h1="Metal Restoration, Cleaning & Rust Removal in Toronto",
     sub="Stainless steel, copper and aluminium cleaned, de-rusted and prepared so they look new again.",
     hero="industrial-tank-pressure-washing", card="crane-track-degreasing",
     card_text="Stainless steel, copper and aluminium cleaned, de-rusted and prepared for coating.",
@@ -562,6 +569,13 @@ svc("metal-restoration",
 </ul>
 <h2>Metal we restore</h2>
 <p>Steel and stainless steel, aluminium and copper — including tanks, machinery, structural steel and architectural metal, and heritage copper and aluminium elements on historic buildings (see <a href="/historical-remediation/">heritage restoration</a>). Rust stains that have run onto concrete, decks or pavers are cleaned too; see <a href="/guides/remove-oil-and-rust-stains-from-concrete/">removing rust stains from concrete</a>.</p>
+<h2>When does metal need restoring?</h2>
+<ul class="ticks cols"><li>Rust spots, scale or rust bleeding onto nearby surfaces</li><li>Peeling, flaking or failing paint and coatings</li><li>Dull, oxidized aluminium or discoloured copper</li><li>Grease and grime on tanks, machinery and equipment</li><li>Steel that needs to be prepared for a new coating</li><li>Heritage metal elements during a facade restoration</li></ul>
+<p>Treating rust early usually means a lighter method and less surface preparation. Once rust lifts paint or pits the steel, blasting is normally needed to get back to a clean surface for coating.</p>
+<h2>Metal cleaning vs metal restoration</h2>
+<p><strong>Metal cleaning</strong> removes dirt, grease and light oxidation and leaves the existing finish in place — often with hot-water pressure washing. <strong>Metal restoration</strong> goes further: it removes rust, scale and old paint or coatings so the metal can be recoated or brought back to its original look. We assess which one your job needs before quoting, so you do not pay for more than the surface requires.</p>
+<h2>Who we restore metal for</h2>
+<ul class="ticks"><li><strong>Industrial plants and contractors</strong> — tanks, machinery, structural steel and crane tracks</li><li><strong>Commercial building owners and property managers</strong> — architectural metal and steel elements</li><li><strong>Heritage projects</strong> — copper and aluminium elements on historic buildings, alongside <a href="/historical-remediation/">heritage masonry restoration</a></li></ul>
 <h2>How a metal restoration job works</h2>
 <ol class="ticks">
 <li><strong>Assess</strong> — the metal, the rust or coating, and the finish you need.</li>
@@ -578,7 +592,9 @@ svc("metal-restoration",
     faqs=[("Can you remove rust without damaging the metal?", "Yes. We select the blasting media and pressure to suit the metal so the substrate is cleaned without unnecessary profile or thinning."),
           ("Do you restore architectural copper and aluminium?", "Yes — including heritage copper and aluminium elements on historic buildings."),
           ("What is the best way to remove rust from steel?", "For light rust and grime, cleaning and hot-water pressure washing may be enough. Heavy rust, scale and failing paint are best removed by abrasive or dustless blasting, which leaves the steel clean and ready for coating."),
-          ("How much does metal restoration cost?", "It depends on the metal, the area, how heavy the rust or coating is, the method and access. We give a free fixed written quote after seeing photos or the site.")],
+          ("How much does metal restoration cost?", "It depends on the metal, the area, how heavy the rust or coating is, the method and access. We give a free fixed written quote after seeing photos or the site."),
+          ("What is the difference between metal cleaning and metal restoration?", "Metal cleaning removes dirt, grease and light oxidation and keeps the existing finish. Metal restoration removes rust, scale and old coatings so the metal can be recoated or returned to its original look."),
+          ("Should rust be removed before painting metal?", "Yes. Paint applied over rust and loose coatings tends to fail early, so rust, scale and failing paint should be removed and the surface left clean and ready for primer and paint.")],
     related=["sandblasting-services", "industrial-power-washing", "heavy-equipment-washing"],
     service_type="Metal restoration")
 

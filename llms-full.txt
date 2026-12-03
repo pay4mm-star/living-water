@@ -4057,7 +4057,7 @@ URL: https://livingwater-pws.com/elevator-pit-cleaning/
 - 
 - 
 Specialised Cleaning
-# Elevator Pit Cleaning for Condos & Commercial Buildings
+# Elevator Pit Cleaning Service for Condos & Commercial Buildings
 Winter is pit season. Salt slush, meltwater and debris end up in your elevator pits — we clean, pump and sanitize them after hours, with the paperwork property managers need.
 Get an Elevator Pit QuoteCall (416) 663-8000
 - Since 199828 years in business
@@ -4074,6 +4074,8 @@ Who we serveCondo boards, property managers, elevator contractors
 AvailabilityAfter-hours scheduling; 24/7 emergency line
 CoverageToronto & the GTA, Hamilton, Niagara, Barrie
 QuoteFree assessment, fixed written price
+- 
+- 
 - 
 - 
 - 
@@ -4124,6 +4126,19 @@ Prices are before HST. Deeper standing water, oil or hydraulic fluid, sewage or 
 - Sewage backup clean-up
 - Crack repair
 - Elevator pit painting
+## Sludge, salt and oil removal from elevator pits
+Most pits we are called to are not just dusty — they hold a layer of sludge: road salt, grit and silt carried in by meltwater, mixed with debris, garbage and sometimes oil or hydraulic fluid. It sits around buffers, rails and pit equipment, holds moisture against steel and is slippery for the mechanics who work there. Sludge pit cleaning in an elevator hoistway is a pump-out and clean-up job, not just a rinse:
+- Standing water is pumped out and sludge, silt and debris are removed from the pit floor and around equipment
+- Oil and hydraulic fluid are contained and cleaned up, and oily or contaminated waste is disposed of properly
+- The pit is pressure washed and degreased, then sanitized and deodorized
+- Leaks, cracks or sump issues we see are noted in your photo report for the building engineer and elevator contractor
+## Signs an elevator pit needs cleaning
+- Standing water, mud or sludge on the pit floor
+- Oil sheen or hydraulic fluid
+- Garbage or dust build-up
+- Foul odours from the hoistway
+- White salt residue after winter
+- An upcoming inspection, warranty walk-through or pit painting
 ## How a pit cleaning works
 - Quote — send the number of elevators, pit photos if you have them, and the building address. Fixed written price.
 - Schedule — we book a time with you and your elevator contractor, often after hours.
@@ -4220,6 +4235,10 @@ Do you provide insurance and WSIB documents?
 Yes. We send our Certificate of Insurance ($5M commercial general liability) and WSIB clearance with every quote.
 Can you clean pits in multiple buildings?
 Yes. We set up one-time, seasonal or recurring programs across property management portfolios in Toronto and the GTA.
+What is elevator pit sludge and how is it removed?
+It is a mix of road salt, grit, silt and debris carried in by meltwater, sometimes with oil or hydraulic fluid. We pump out standing water, remove the sludge and debris, clean up and properly dispose of oily waste, then pressure wash, degrease and sanitize the pit.
+What are the signs an elevator pit needs cleaning?
+Standing water, mud or sludge, an oil sheen, garbage or dust build-up, foul odours or white salt residue after winter. Booking a cleaning before an inspection, warranty walk-through or pit painting is also common.
 What causes water in an elevator pit?
 Common causes are groundwater seepage, failed sump pumps, meltwater and salt slush tracked in during winter, sprinkler discharge, burst pipes and floor-washing water entering the hoistway.
 How do I choose an elevator pit cleaning company?
@@ -5430,7 +5449,7 @@ URL: https://livingwater-pws.com/metal-restoration/
 - 
 - 
 Specialised Cleaning
-# Metal Restoration & Rust Removal in Toronto
+# Metal Restoration, Cleaning & Rust Removal in Toronto
 Stainless steel, copper and aluminium cleaned, de-rusted and prepared so they look new again.
 Get a Free QuoteCall (416) 663-8000
 - Since 199828 years in business
@@ -5447,6 +5466,9 @@ Who we serveIndustrial, commercial and heritage owners
 AvailabilitySurface preparation for coating
 CoverageToronto & the GTA, Hamilton, Niagara, Barrie
 QuoteFree assessment, fixed written price
+- 
+- 
+- 
 - 
 - 
 - 
@@ -5469,6 +5491,20 @@ For some projects, blasting or another specialised method is better than standar
 - Gentler media and dry ice — for aluminium, copper and surfaces that must not be profiled or thinned. Our guide sandblasting vs soda vs dry ice blasting explains the difference.
 ## Metal we restore
 Steel and stainless steel, aluminium and copper — including tanks, machinery, structural steel and architectural metal, and heritage copper and aluminium elements on historic buildings (see heritage restoration). Rust stains that have run onto concrete, decks or pavers are cleaned too; see removing rust stains from concrete.
+## When does metal need restoring?
+- Rust spots, scale or rust bleeding onto nearby surfaces
+- Peeling, flaking or failing paint and coatings
+- Dull, oxidized aluminium or discoloured copper
+- Grease and grime on tanks, machinery and equipment
+- Steel that needs to be prepared for a new coating
+- Heritage metal elements during a facade restoration
+Treating rust early usually means a lighter method and less surface preparation. Once rust lifts paint or pits the steel, blasting is normally needed to get back to a clean surface for coating.
+## Metal cleaning vs metal restoration
+Metal cleaning removes dirt, grease and light oxidation and leaves the existing finish in place — often with hot-water pressure washing. Metal restoration goes further: it removes rust, scale and old paint or coatings so the metal can be recoated or brought back to its original look. We assess which one your job needs before quoting, so you do not pay for more than the surface requires.
+## Who we restore metal for
+- Industrial plants and contractors — tanks, machinery, structural steel and crane tracks
+- Commercial building owners and property managers — architectural metal and steel elements
+- Heritage projects — copper and aluminium elements on historic buildings, alongside heritage masonry restoration
 ## How a metal restoration job works
 - Assess — the metal, the rust or coating, and the finish you need.
 - Test — a small area where the finish matters.
@@ -5508,6 +5544,10 @@ What is the best way to remove rust from steel?
 For light rust and grime, cleaning and hot-water pressure washing may be enough. Heavy rust, scale and failing paint are best removed by abrasive or dustless blasting, which leaves the steel clean and ready for coating.
 How much does metal restoration cost?
 It depends on the metal, the area, how heavy the rust or coating is, the method and access. We give a free fixed written quote after seeing photos or the site.
+What is the difference between metal cleaning and metal restoration?
+Metal cleaning removes dirt, grease and light oxidation and keeps the existing finish. Metal restoration removes rust, scale and old coatings so the metal can be recoated or returned to its original look.
+Should rust be removed before painting metal?
+Yes. Paint applied over rust and loose coatings tends to fail early, so rust, scale and failing paint should be removed and the surface left clean and ready for primer and paint.
 How is rust removed from metal?
 Depending on the metal and finish, we use cleaning, abrasive or media blasting to remove rust, scale and old coatings, and can leave the metal ready for primer and paint.
 Can you clean and degrease heavy equipment?
@@ -17568,6 +17608,10 @@ Do you provide insurance and WSIB documents?
 Yes. We send our Certificate of Insurance ($5M commercial general liability) and WSIB clearance with every quote.
 Can you clean pits in multiple buildings?
 Yes. We set up one-time, seasonal or recurring programs across property management portfolios in Toronto and the GTA.
+What is elevator pit sludge and how is it removed?
+It is a mix of road salt, grit, silt and debris carried in by meltwater, sometimes with oil or hydraulic fluid. We pump out standing water, remove the sludge and debris, clean up and properly dispose of oily waste, then pressure wash, degrease and sanitize the pit.
+What are the signs an elevator pit needs cleaning?
+Standing water, mud or sludge, an oil sheen, garbage or dust build-up, foul odours or white salt residue after winter. Booking a cleaning before an inspection, warranty walk-through or pit painting is also common.
 What causes water in an elevator pit?
 Common causes are groundwater seepage, failed sump pumps, meltwater and salt slush tracked in during winter, sprinkler discharge, burst pipes and floor-washing water entering the hoistway.
 How do I choose an elevator pit cleaning company?
@@ -17628,6 +17672,10 @@ What is the best way to remove rust from steel?
 For light rust and grime, cleaning and hot-water pressure washing may be enough. Heavy rust, scale and failing paint are best removed by abrasive or dustless blasting, which leaves the steel clean and ready for coating.
 How much does metal restoration cost?
 It depends on the metal, the area, how heavy the rust or coating is, the method and access. We give a free fixed written quote after seeing photos or the site.
+What is the difference between metal cleaning and metal restoration?
+Metal cleaning removes dirt, grease and light oxidation and keeps the existing finish. Metal restoration removes rust, scale and old coatings so the metal can be recoated or returned to its original look.
+Should rust be removed before painting metal?
+Yes. Paint applied over rust and loose coatings tends to fail early, so rust, scale and failing paint should be removed and the surface left clean and ready for primer and paint.
 How is rust removed from metal?
 Depending on the metal and finish, we use cleaning, abrasive or media blasting to remove rust, scale and old coatings, and can leave the metal ready for primer and paint.
 Can you clean and degrease heavy equipment?
