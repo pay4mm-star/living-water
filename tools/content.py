@@ -601,6 +601,7 @@ svc("metal-restoration",
 SERVICE_ORDER_CORE = ["residential-power-washing", "commercial-power-washing", "industrial-power-washing", "sandblasting-services", "brick-cleaning-paint-removal", "historical-remediation", "disaster-restoration"]
 SERVICE_ORDER_SPECIAL = ["elevator-pit-cleaning", "efflorescence-removal", "graffiti-removal", "stone-restoration", "metal-restoration"]
 
+# OWNER RULE: new before/after pairs always go at the TOP of this list (newest first) so they show first in the gallery.
 GALLERY_PAIRS = [
     ("new-building-brick-exterior-cleaning-before", "new-building-brick-exterior-cleaning-after", "Post-construction brick cleaning", "Mortar haze cleaned from the dark brick of a new mid-rise building."),
     ("new-condo-lobby-brick-cleaning-before", "new-condo-lobby-brick-cleaning-after", "Lobby brick wall cleaning", "Mortar smears and haze removed from a condo lobby wall, with the intercom masked off."),
