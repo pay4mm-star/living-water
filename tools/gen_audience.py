@@ -68,7 +68,7 @@ def audience_pages():
               "Garages, podiums, entrances, facades and elevator pits for condo corporations and property managers across the GTA.",
               "condo-column-pressure-washing",
               "Living Water cleans condo garages, podiums, entrances, facades and elevator pits for condo corporations and property managers across Toronto and the GTA, with a $5M liability certificate, WSIB clearance, fixed written quotes and scheduling around residents.",
-              cond_sections, ["condo-podium-column-cleaning-1", "pressure-washer-set-up-in-a-parking-garage", "condo-elevator-pit-clean-out-after-1", "hot-water-washing-a-condo-terrace-and-planter-wall", "commercial-lobby-entrance-pressure-washing", "condo-elevator-pit-clean-out-1"],
+              cond_sections, ["condo-podium-column-cleaning-1", "pressure-washer-set-up-in-a-parking-garage", "condo-elevator-pit-clean-out-after-1", "hot-water-washing-a-condo-terrace-and-planter-wall", "commercial-lobby-entrance-pressure-washing", "condo-elevator-pit-clean-out-1", "new-condo-lobby-brick-cleaning-before|new-condo-lobby-brick-cleaning-after", "new-building-brick-exterior-cleaning-before|new-building-brick-exterior-cleaning-after"],
               COND_FAQS, "Condo & Property Manager Pressure Washing | Toronto GTA",
               "Pressure washing for condo boards and property managers in Toronto & the GTA: garages, podiums, entrances, facades, elevator pits. COI + WSIB, fixed quotes.",
               [("/parking-garage-cleaning/", "Parking garage cleaning"), ("/elevator-pit-cleaning/", "Elevator pit cleaning"), ("/commercial-power-washing/", "Commercial power washing"), ("/pressure-washing-prices-toronto/", "Pricing")])

@@ -35,7 +35,7 @@ def builders_page():
     figs = "".join(photo(k) for k in ["white-efflorescence-on-a-new-dark-brick-corner-before-cleaning", "technician-washing-the-limestone-base-of-a-new-dark-brick-condo",
                                       "boom-lift-set-up-in-front-of-new-condo-townhomes-for-facade-washing", "grey-brick-condo-building-on-a-corner-lot-after-exterior-cleaning",
                                       "limestone-look-cladding-on-a-new-custom-home-before-cleaning", "new-luxury-home-exterior-cleaning"])
-    ba_pair = photo("efflorescence-removal-on-precast-steps-before-1|efflorescence-removal-on-precast-steps-after-1")
+    ba_pair = photo("new-building-brick-exterior-cleaning-before|new-building-brick-exterior-cleaning-after") + photo("new-condo-lobby-brick-cleaning-before|new-condo-lobby-brick-cleaning-after") + photo("efflorescence-removal-on-precast-steps-before-1|efflorescence-removal-on-precast-steps-after-1")
     more = "".join(photo(k) for k in ["dark-brick-condo-tower-corner-with-a-crew-washing-the-podium", "living-water-vans-on-site-at-a-new-condo-development-in-the-gta", "new-home-exterior-after-cleaning"])
     cities = ", ".join(f'<a href="/pressure-washing-{c["slug"]}/">{esc(c["name"])}</a>' for c in CITIES)
     article = f'''<article class="prose">
@@ -52,7 +52,7 @@ def builders_page():
 <ul class="ticks cols"><li>Mortar smears and splatter</li><li>Construction dust and dirt</li><li>White efflorescence on brick, stone and precast</li><li>Rust and metal run-off stains</li><li>Grout haze and cement residue</li><li>Efflorescence on pavers, steps and copings</li><li>Algae and organic growth on exposed walls</li><li>General soiling before final photos</li></ul>
 <h2>Before and after on new builds</h2>
 <div class="grid g3">{figs}</div>
-<div class="grid g2" style="margin-top:24px">{ba_pair}</div>
+<div class="grid g3" style="margin-top:24px">{ba_pair}</div>
 <h2>Why builders choose Living Water</h2>
 <ul class="ticks"><li><strong>28 years on the job.</strong> We have cleaned 7,500+ properties across the GTA, including new condo and townhome developments.</li><li><strong>Safe on new masonry.</strong> Methods are matched to the brick, stone or precast, and tested first, so mortar and finishes are protected.</li><li><strong>Equipment for height.</strong> Boom lifts, lift baskets and pole systems for tall elevations.</li><li><strong>Site-ready paperwork.</strong> $5M liability insurance and WSIB clearance on request, and we follow your site safety rules.</li><li><strong>Fits your schedule.</strong> Early, late and weekend work around other trades.</li><li><strong>Warranty know-how.</strong> We remove efflorescence as a service provider for several Ontario stone manufacturers.</li><li><strong>Photo reports.</strong> Before-and-after photos for your files and your customers.</li></ul>
 <h2>How a builder project works</h2>

@@ -4757,5 +4757,55 @@
    1280,
    1600
   ]
+ },
+ "new-condo-lobby-brick-cleaning-before": {
+  "alt": "Dark brick lobby wall beside the entry intercom with grey mortar haze and smears before masonry cleaning",
+  "w": 1446,
+  "h": 1807,
+  "sizes": [
+   320,
+   480,
+   640,
+   800,
+   960,
+   1280
+  ]
+ },
+ "new-condo-lobby-brick-cleaning-after": {
+  "alt": "Same lobby brick wall after cleaning, mortar haze removed and the intercom masked off",
+  "w": 1446,
+  "h": 1807,
+  "sizes": [
+   320,
+   480,
+   640,
+   800,
+   960,
+   1280
+  ]
+ },
+ "new-building-brick-exterior-cleaning-before": {
+  "alt": "New mid-rise building brick exterior with hazy mortar residue before post-construction masonry cleaning",
+  "w": 1253,
+  "h": 1566,
+  "sizes": [
+   320,
+   480,
+   640,
+   800,
+   960
+  ]
+ },
+ "new-building-brick-exterior-cleaning-after": {
+  "alt": "Same building brick exterior after post-construction masonry cleaning, even dark colour restored",
+  "w": 1253,
+  "h": 1566,
+  "sizes": [
+   320,
+   480,
+   640,
+   800,
+   960
+  ]
  }
 }

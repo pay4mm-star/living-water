@@ -275,7 +275,7 @@ svc("brick-cleaning-paint-removal",
 <h2>Brick pressure washing, done safely</h2>
 <p>Brick pressure washing is about control, not force. Too much pressure erodes the face of the brick and blows out mortar, so we test first, use the lowest pressure that works and combine it with masonry-safe cleaners. For older brick, read <a href="/guides/is-sandblasting-safe-for-brick/">is sandblasting safe for brick</a> and <a href="/guides/cleaning-heritage-brick-and-stone-toronto/">cleaning heritage brick and stone</a>.</p>
 """,
-    photos=["commercial-brick-paint-removal-before|commercial-brick-paint-removal-after", "downtown-toronto-masonry-restoration-before|downtown-toronto-masonry-restoration-after", "brick-masonry-house-cleaning-before|brick-masonry-house-cleaning-after", "brick-arch-window-cleaning", "yellow-brick-wall-cleaning", "brick-wall-cleaning-technician", "red-brick-wall-cleaning-before-1|red-brick-wall-cleaning-after-1", "technician-masking-windows-beside-a-brick-wall-before-paint-removal", "interior-brick-wall-paint-removal"],
+    photos=["commercial-brick-paint-removal-before|commercial-brick-paint-removal-after", "downtown-toronto-masonry-restoration-before|downtown-toronto-masonry-restoration-after", "new-building-brick-exterior-cleaning-before|new-building-brick-exterior-cleaning-after", "new-condo-lobby-brick-cleaning-before|new-condo-lobby-brick-cleaning-after", "brick-masonry-house-cleaning-before|brick-masonry-house-cleaning-after", "brick-arch-window-cleaning", "yellow-brick-wall-cleaning", "brick-wall-cleaning-technician", "red-brick-wall-cleaning-before-1|red-brick-wall-cleaning-after-1", "technician-masking-windows-beside-a-brick-wall-before-paint-removal", "interior-brick-wall-paint-removal"],
     faqs=[("Can paint be removed from brick without damaging it?", "In most cases, yes. We use chemical strippers and controlled low-pressure rinsing, or gentle media blasting for stubborn coatings, after testing a small area."),
           ("What is a brick acid wash?", "An acid wash dissolves mortar smears and mineral stains from new or old brick. It must be correctly diluted, tested and neutralised to avoid burning the brick."),
           ("Do you clean interior brick?", "Yes — interior brick walls and fireplaces can be cleaned with low-moisture methods and full protection of the room.")],
@@ -602,6 +602,8 @@ SERVICE_ORDER_CORE = ["residential-power-washing", "commercial-power-washing", "
 SERVICE_ORDER_SPECIAL = ["elevator-pit-cleaning", "efflorescence-removal", "graffiti-removal", "stone-restoration", "metal-restoration"]
 
 GALLERY_PAIRS = [
+    ("new-building-brick-exterior-cleaning-before", "new-building-brick-exterior-cleaning-after", "Post-construction brick cleaning", "Mortar haze cleaned from the dark brick of a new mid-rise building."),
+    ("new-condo-lobby-brick-cleaning-before", "new-condo-lobby-brick-cleaning-after", "Lobby brick wall cleaning", "Mortar smears and haze removed from a condo lobby wall, with the intercom masked off."),
     ("heritage-facade-restoration-before", "heritage-facade-restoration-after", "Heritage facade, soda blast", "Gentle media cleaning on a century-old Toronto building entrance."),
     ("efflorescence-removal-front-steps-before", "efflorescence-removal-front-steps-after", "Efflorescence removal", "Mineral deposits removed from precast front steps."),
     ("brick-masonry-house-cleaning-before", "brick-masonry-house-cleaning-after", "Brick masonry cleaning", "Mortar smears and grime cleaned from a new brick home."),
