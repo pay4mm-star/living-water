@@ -609,7 +609,8 @@ svc("driveway-interlock-cleaning", group="sub", parent="residential-power-washin
 <p>The same careful process works on patios, walkways, pool decks and paver steps. We match the pressure to the stone, protect the joints, and can re-sand and seal afterwards so the pavers stay cleaner for longer.</p>
 """,
     photos=["stone-and-cedar-modern-home-with-a-charcoal-paver-driveway-after-clean", "estate-home-driveway-washing", "interlock-driveway-edge-cleaning", "interlock-and-asphalt-edge-washed", "interlock-walkway-pattern-after-cleaning", "large-patterned-paver-patio-with-raised-steps-after-cleaning", "paver-plaza-during-cleaning", "charcoal-paver-driveway-with-white-efflorescence-blotches-before-clean|charcoal-paver-driveway-after-efflorescence-cleaning", "slate-pathway-cleaning-before", "stone-patio-cleaning-before|stone-patio-cleaning-after"],
-    faqs=[("How often should a driveway be pressure washed?", "Most GTA driveways benefit from a clean once a year, ideally in spring after road salt season."),
+    faqs=[("Who does driveway pressure cleaning in Toronto?", "Living Water Pressure Wash Services pressure cleans concrete, interlock and paver driveways across Toronto and the GTA with rotary surface cleaners and hot water, then re-sands and can seal the pavers. We have worked in the GTA since 1998, carry $5M liability insurance and WSIB coverage, and give a free fixed written quote."),
+          ("How often should a driveway be pressure washed?", "Most GTA driveways benefit from a clean once a year, ideally in spring after road salt season."),
           ("Can oil stains be removed from interlock?", "Fresh and moderate oil stains usually come out with degreaser and hot water. Old, deep stains can lighten significantly but may not disappear completely on porous pavers."),
           ("Will pressure washing damage my interlock?", "Not with a surface cleaner at the right pressure. We then replace the joint sand that washing removes."),
           ("Should I seal my interlock driveway?", "Sealing is optional. It protects colour and resists stains, but needs clean, dry pavers and periodic re-application.")],
@@ -768,7 +769,7 @@ svc("heavy-equipment-washing", group="sub", parent="industrial-power-washing", n
     sub="Cranes, excavators and machinery cleaned of oil, mud and build-up with hot water and industrial degreasers.",
     hero="crane-heavy-equipment-washing", card="crane-track-degreasing",
     card_text="Hot-water washing and degreasing for cranes, tracks, undercarriages and engine bays.",
-    answer="Living Water pressure washes and degreases heavy equipment across Toronto and the GTA, using hot water and industrial degreasers to remove oil, mud and build-up from tracks, undercarriages and engine bays on cranes and other machinery.",
+    answer="Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, pressure washes and degreases heavy equipment across Toronto and the GTA, using hot water and industrial degreasers to remove oil, mud and build-up from tracks, undercarriages and engine bays on cranes and other machinery. We carry $5M liability insurance and WSIB coverage, and every job gets a free fixed written quote.",
     body="""
 <p>Oil, hydraulic fluid, caked mud and road grime hide leaks, wear and cracks, and they make machines unsafe to climb and slow to service. Hot-water washing with the right degreaser lifts that build-up so operators and mechanics can see what they are working on.</p>
 <h2>What we clean</h2>
@@ -777,10 +778,16 @@ svc("heavy-equipment-washing", group="sub", parent="industrial-power-washing", n
 <ol class="ticks"><li><strong>Assessment:</strong> we confirm the machine, access, water and drainage on site.</li><li><strong>Degrease:</strong> industrial degreasers soften oil and build-up.</li><li><strong>Hot-water wash:</strong> pressure and heat remove the residue from tracks, frames and engine bays.</li><li><strong>Inspection:</strong> before-and-after photos for your records.</li></ol>
 <h2>Why hot water matters</h2>
 <p>Cold water pushes grease around, while heat breaks it down. That is the same reason we use hot water on garage slabs and loading docks. See our guide to <a href="/guides/power-washing-vs-pressure-washing/">power washing vs pressure washing</a>.</p>
+<h2>When to book heavy equipment washing</h2>
+<ul class="ticks"><li><strong>Before inspections:</strong> clean machines show cracks, worn parts and leaks that grime hides.</li><li><strong>Before repairs:</strong> mechanics work faster and safer on clean components.</li><li><strong>End of season:</strong> wash machines before storage so build-up does not sit all winter.</li><li><strong>Before sale or rental return:</strong> a clean machine shows its real condition.</li></ul>
+<p>For more detail, read our <a href="/guides/heavy-equipment-degreasing-guide/">heavy equipment degreasing guide</a>.</p>
+<h2>Heavy equipment pressure washing in Toronto and the GTA</h2>
+<p>We wash cranes and machinery across Toronto and the Greater Toronto Area, including <a href="/pressure-washing-vaughan/">Vaughan</a>, <a href="/pressure-washing-mississauga/">Mississauga</a>, <a href="/pressure-washing-brampton/">Brampton</a> and <a href="/pressure-washing-hamilton/">Hamilton</a>. Call (416) 663-8000 or email info@livingwater-pws.com with the machine type and location for a free fixed written quote.</p>
 <p>Heavy equipment washing is part of our wider <a href="/industrial-power-washing/">industrial pressure washing</a> service, which also covers plants, silos, tanks and hydro jetting.</p>
 """,
     photos=["crane-heavy-equipment-washing", "crane-track-degreasing", "crawler-crane-washing"],
-    faqs=[("Can you degrease cranes and heavy machinery?", "Yes. Hot water and industrial degreasers remove oil, mud and build-up from tracks, undercarriages and engine bays on cranes and other heavy equipment."),
+    faqs=[("Who does heavy equipment pressure washing in Toronto?", "Living Water Pressure Wash Services pressure washes and degreases cranes, excavators and other heavy machinery across Toronto and the GTA with hot water and industrial degreasers. We are $5M insured and WSIB covered. Call (416) 663-8000 for a free fixed written quote."),
+          ("Can you degrease cranes and heavy machinery?", "Yes. Hot water and industrial degreasers remove oil, mud and build-up from tracks, undercarriages and engine bays on cranes and other heavy equipment."),
           ("Where is the equipment washed?", "Tell us where the machine is and we will assess access, water and drainage first. We quote every job in writing before work starts."),
           ("How is heavy equipment washing priced?", "By the size and condition of the equipment, access and time on site. Every job gets a fixed written quote."),
           ("Do you serve the whole GTA?", "Yes. We work across Toronto and the Greater Toronto Area. Call (416) 663-8000 or request a free quote online.")],
