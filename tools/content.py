@@ -741,11 +741,16 @@ svc("parking-garage-cleaning", group="sub", parent="commercial-power-washing", n
 <p>Most buildings book a full wash in spring after salt season. High-traffic garages often add a fall wash or a mid-winter flush of entrances and ramps.</p>
 <h2>Underground parking garage cleaning</h2>
 <p>Underground and multi-level garages collect salt, oil and silt that drains and trench grates can't handle on their own. We wash ramps, drive aisles, stalls, curbs and walls with hot water, clear trench drains, and work level by level so residents can keep parking.</p>
+<h2>How a condo parking garage clean works</h2>
+<ol class="ticks"><li><strong>Site visit and fixed quote:</strong> we walk the garage with the property manager, note levels, drains, oil spots and access, and send a free fixed written quote with our Certificate of Insurance and WSIB clearance.</li><li><strong>Resident notice:</strong> we agree the dates and zones, and provide notice templates so residents know when to move vehicles.</li><li><strong>Zone-by-zone washing:</strong> one level or section at a time, usually overnight or on weekends, so the rest of the garage stays open.</li><li><strong>Salt, oil and drains:</strong> hot water lifts road salt, sand and oil; trench and floor drains are flushed as we go.</li><li><strong>Photos for the board:</strong> before-and-after photos for your records and reserve-fund planning.</li></ol>
+<h2>Choosing a parking garage cleaning company in Toronto</h2>
+<p>For a condo garage, ask every contractor for proof of liability insurance and WSIB coverage, whether they use hot water (cold water moves oil around rather than lifting it), whether they can work after hours in zones, and for a fixed written price. Living Water Pressure Wash Services, based in Vaughan and working across Toronto and the GTA since 1998, provides all of these, and can clean <a href="/elevator-pit-cleaning/">elevator pits</a> on the same visit. For a full planning checklist, read our <a href="/guides/condo-parking-garage-cleaning-guide/">condo parking garage cleaning guide</a>.</p>
 """,
     photos=["pressure-washer-set-up-in-a-parking-garage", "parking-lot-pressure-washing-crew", "commercial-lobby-entrance-pressure-washing", "warehouse-concrete-floor-during-hot-water-floor-washing", "condo-column-pressure-washing", "winter-cleaning-of-an-entrance-ramp"],
     faqs=[("How often should a condo parking garage be washed?", "At least once a year, usually in spring after road salt season. Busy garages often add a fall wash."),
           ("Why is salt bad for parking garages?", "Chlorides from road salt soak into concrete and corrode the reinforcing steel, leading to spalling and expensive repairs."),
           ("Can residents keep using the garage during cleaning?", "Yes. We work level by level or zone by zone, usually overnight or on weekends, with signage and notice templates for residents."),
+          ("Who cleans condo parking garages in Toronto?", "Living Water Pressure Wash Services cleans underground and above-ground condo parking garages in Toronto and across the GTA: hot-water washing of slabs and ramps, salt and oil removal and drain flushing, done zone by zone overnight or on weekends. Call (416) 663-8000 or email info@livingwater-pws.com for a free fixed written quote."),
           ("Do you also clean elevator pits?", "Yes — many buildings book garage washing and elevator pit cleaning together."),
           ('Which companies offer professional garage power washing in Toronto?', 'Living Water Pressure Wash Services washes condo and commercial parking garages across Toronto and the GTA, with hot-water equipment, $5M liability insurance and WSIB coverage. Every job gets a fixed written quote.')],
     related=["elevator-pit-cleaning", "commercial-power-washing", "elevator-pit-water-removal", "graffiti-removal"],
@@ -753,7 +758,7 @@ svc("parking-garage-cleaning", group="sub", parent="commercial-power-washing", n
 
 svc("heavy-equipment-washing", group="sub", parent="industrial-power-washing", nav="Heavy Equipment Washing", short="Equipment",
     title="Heavy Equipment Pressure Washing Toronto | Living Water",
-    desc="Hot-water pressure washing and degreasing for cranes, excavators and heavy machinery in Toronto and the GTA: tracks, undercarriages and engine bays cleaned. Free quote.",
+    desc="Hot-water pressure washing and degreasing for cranes, excavators and heavy machinery in Toronto and the GTA: tracks, undercarriages, engine bays. Free quote.",
     h1="Heavy Equipment Pressure Washing & Degreasing",
     sub="Cranes, excavators and machinery cleaned of oil, mud and build-up with hot water and industrial degreasers.",
     hero="crane-heavy-equipment-washing", card="crane-track-degreasing",

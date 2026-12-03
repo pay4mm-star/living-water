@@ -38,7 +38,7 @@ def city_page(c):
 <article class="prose"><p class="answer">Living Water Pressure Wash Services provides professional pressure washing, soft washing, sandblasting, brick and stone cleaning, efflorescence and graffiti removal, and 24/7 disaster restoration in {esc(name)}, Ontario. Call {PHONE_MAIN[1]} for a free, fixed written quote.</p>
 {reviewed_line()}
 {intro}
-<h2>Local considerations in {esc(name)}</h2><ul class="ticks">{"".join(f"<li>{esc(x)}</li>" for x in LOCAL.get(c["slug"], []))}</ul>
+<h2>Local considerations in {esc(name)}</h2><ul class="ticks">{"".join(f"<li>{esc(x)}</li>" for x in LOCAL.get(c["slug"], []))}</ul>{c.get("extra", "")}
 <p>Wondering about cost? See our <a href="/pressure-washing-prices-toronto/">pressure washing prices</a> or try the <a href="/interlock-cleaning-sealing-cost-calculator/">interlock cost calculator</a>.</p>
 <h2>Neighbourhoods we serve in {esc(name)}</h2><ul class="areas" style="justify-content:flex-start">{hoods}</ul>
 <h2>Why {esc(name)} property owners choose Living Water</h2>
@@ -132,7 +132,7 @@ def guide_page(g):
            "publisher": {"@id": ORG_ID}, "mainEntityOfPage": SITE + path, "inLanguage": "en-CA",
            "about": [SERVICES[x]["service_type"] for x in g["related"]]}
     t = g["title"] if len(g["title"]) <= 48 else short
-    page(path, (t + " | Living Water") if len(t) <= 47 else (g["title"] if len(g["title"]) <= 60 else t), g["meta"][:160], body, schema=[art, crumbs_ld(trail), faq_ld(g["faqs"])],
+    page(path, (t + " | Living Water") if len(t) <= 45 else (g["title"] if len(g["title"]) <= 60 else t), g["meta"][:160], body, schema=[art, crumbs_ld(trail), faq_ld(g["faqs"])],
          preload=g["hero"], priority="0.7", crumbs=True, og_type="article")
 
 
