@@ -146,8 +146,21 @@
   document.addEventListener('submit', function (e) {
     var f = e.target; if (!f || !f.matches('form')) return;
     var s = f.querySelector('[name=service]');
-    ev('generate_lead', { form_id: f.id || 'quote', service: s ? s.value : '', currency: 'CAD', value: 1 });
+    var svc = s ? s.value : '';
+    ev('quote_form_submit', { form_id: f.id || 'quote', service: svc });
+    try { sessionStorage.setItem('lw_lead', JSON.stringify({ service: svc, from: location.pathname })); } catch (x) {}
   }, true);
+  // confirmed lead: the form service redirects to /thank-you/ only after a successful submission
+  if (/^\/thank-you\/?$/.test(location.pathname)) {
+    var d = null;
+    try { d = JSON.parse(sessionStorage.getItem('lw_lead') || 'null'); sessionStorage.removeItem('lw_lead'); } catch (x) {}
+    var done = false;
+    try { done = sessionStorage.getItem('lw_lead_done') === '1'; } catch (x) {}
+    if (!done || d) {
+      ev('generate_lead', { form_id: 'quote', service: d ? d.service : '', form_page: d ? d.from : '', currency: 'CAD', value: 1 });
+      try { sessionStorage.setItem('lw_lead_done', '1'); } catch (x) {}
+    }
+  }
   document.addEventListener('click', function (e) {
     var p = e.target.closest && e.target.closest('.tile .play'); if (p) ev('gallery_video_open');
   }, true);
