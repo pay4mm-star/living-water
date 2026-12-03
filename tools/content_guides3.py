@@ -463,4 +463,70 @@ dict(slug="remove-road-salt-stains-concrete-interlock",
         ("Does road salt damage concrete and interlock?", "Salty meltwater soaks into porous concrete and paver joints, and freeze-thaw cycles stress the surface over time. In parking garages, chlorides can reach the reinforcing steel and contribute to corrosion and spalling."),
         ("When is the best time to clean salt off a driveway?", "Spring, after the salt season ends, is best for a full clean. A rinse on a mild winter day helps at busy entrances, as long as the water will not refreeze."),
         ("Can I use vinegar or acid to remove salt stains?", "Ordinary salt residue dissolves in water, so acid is rarely needed. Acids can etch concrete and pavers, so only use a product made for the surface and test a hidden spot first.")]),
+dict(slug="remove-mortar-smears-from-brick",
+  title="How to Remove Mortar Smears and Haze from New Brick",
+  meta="How to remove mortar smears, splatter and cement haze from new brick in Toronto: timing, dry removal, safe cleaners, acid wash risks and when to call a pro.",
+  hero="new-building-brick-exterior-cleaning-after", related=["brick-cleaning-paint-removal", "efflorescence-removal", "stone-restoration"],
+  answer="Remove as much hardened mortar as possible dry, with a wooden or plastic scraper and a stiff brush, before using any liquid. Then pre-wet the wall, apply a masonry cleaner made for the brick type, scrub, and rinse thoroughly with low pressure. Acid-based cleaners must be diluted, tested on a hidden area and fully rinsed or neutralised, and they should never be used on limestone, marble or other acid-sensitive stone.",
+  body="""
+<p>Mortar smears, splatter and a grey cement haze are normal on new brick. They appear on new homes, additions, garden walls and condo lobbies once the masons finish, and they hide the true colour of the brick. This guide explains what the haze is, how it is removed without burning the brick or opening the joints, and when a job is better left to a masonry cleaning contractor.</p>
+
+<h2>What mortar smears and haze are</h2>
+<p>When bricks are laid, wet mortar is squeezed from the joints, wiped by trowels and splashed by the next course. What is left on the brick face cures into three kinds of residue:</p>
+<ul class="ticks">
+<li><strong>Lumps and splatter:</strong> hard mortar droppings on the face, sills and ledges.</li>
+<li><strong>Smears:</strong> thin, wiped streaks along the joints, often lighter than the brick.</li>
+<li><strong>Cement haze:</strong> an even grey or white film over the whole wall, sometimes only visible when the brick is dry.</li>
+</ul>
+<p>Haze is often confused with efflorescence. Efflorescence is a powdery salt bloom carried out of the masonry by moisture; it can reappear after rain and needs a different approach. See <a href="/guides/how-to-remove-efflorescence/">how to remove efflorescence</a> if the white deposit brushes off when dry and keeps coming back.</p>
+
+<h2>When to clean new brick</h2>
+<p>Mortar has to cure before the wall is cleaned, or scrubbing and rinsing can pull material from fresh joints. On the other hand, the longer smears sit, the harder they bond to the brick face. On new builds, cleaning normally happens once the masonry is complete and cured, and before final landscaping, inspection and closing, so later trades do not re-soil the walls. Avoid wet cleaning in freezing weather: water left in the masonry can freeze, and cleaners do not work properly on cold, icy surfaces.</p>
+
+<h2>Step by step: removing mortar from brick</h2>
+<ol class="steps-list">
+<li><strong>Remove what you can dry.</strong> Knock off lumps with a wooden or plastic scraper and scrub with a stiff, non-metal brush. Metal tools and wire brushes scratch the brick face and can leave rust marks.</li>
+<li><strong>Protect the surroundings.</strong> Cover windows, frames, metal, plants and paving below the wall. Masonry cleaners can etch glass and damage landscaping.</li>
+<li><strong>Test a hidden area.</strong> Try the cleaner on a small patch and let it dry fully before judging the result. Some bricks darken, bleach or stain with the wrong product.</li>
+<li><strong>Pre-wet the wall.</strong> Saturate the brick with clean water so the cleaner stays on the surface instead of soaking deep into the brick and joints.</li>
+<li><strong>Apply the cleaner and scrub.</strong> Use a masonry cleaner made for your brick type, diluted as the label says. Work in small sections from the bottom up so runs do not streak the dry wall below.</li>
+<li><strong>Rinse thoroughly.</strong> Rinse each section well with low pressure, keeping the spray at an angle to the joints. Leftover cleaner can stain the brick or leave its own residue.</li>
+<li><strong>Check once dry.</strong> Haze is easiest to judge on a dry wall. A light second pass is safer than one aggressive one.</li>
+</ol>
+
+<h2>Acid washing: when it helps and when it harms</h2>
+<p>A brick acid wash dissolves cement-based residue, which is why it is the traditional way to clean new brick. It is also the step that causes most of the damage seen on new homes. Used too strong, left too long, or put on dry brick, acid can burn the brick face, cause yellow, green or brown staining on some clay bricks, eat into the mortar joints, etch glass and corrode metal.</p>
+<table>
+<thead><tr><th>Surface</th><th>Typical approach</th><th>Watch out for</th></tr></thead>
+<tbody>
+<tr><td>Standard red clay brick</td><td>Dry removal, then a suitable masonry cleaner or diluted acid wash, fully rinsed</td><td>Burn marks and streaks from strong or dry-applied acid</td></tr>
+<tr><td>Light-coloured or buff brick</td><td>Gentler, brick-specific cleaner after a test patch</td><td>Discolouration and staining from the wrong product</td></tr>
+<tr><td>Limestone, marble and some precast</td><td>pH-appropriate stone cleaner and low pressure</td><td>Acid etches and dissolves the surface</td></tr>
+<tr><td>Interior brick and lobby walls</td><td>Low-moisture methods with full protection of the room</td><td>Water and cleaner reaching floors, fixtures and finishes</td></tr>
+</tbody>
+</table>
+<p>Many brick and stone manufacturers publish cleaning instructions for their products, so check the supplier's guidance before choosing a cleaner. Mixed facades, such as brick with a limestone base or stone accents, need each material treated on its own terms; see <a href="/stone-restoration/">stone cleaning and restoration</a>.</p>
+
+<h2>Mistakes that damage new brick</h2>
+<ul class="ticks">
+<li>High-pressure blasting the joints, which erodes the brick face and blows out fresh mortar.</li>
+<li>Applying acid to dry brick, which lets it soak in and stain from within.</li>
+<li>Skipping the test patch on light or specialty brick.</li>
+<li>Leaving cleaner to dry on the wall instead of rinsing it off.</li>
+<li>Cleaning in direct hot sun or freezing weather.</li>
+<li>Using wire brushes or metal scrapers on the brick face.</li>
+</ul>
+<p>Once a brick face is burned or scarred, the damage cannot be washed off. Abrasive blasting is not a shortcut for haze either; read <a href="/guides/is-sandblasting-safe-for-brick/">is sandblasting safe for brick</a> before trying it.</p>
+
+<h2>Mortar on older brick</h2>
+<p>Old mortar smears on an existing house, often left from a repointing job or an addition, are removed the same way, but older brick is usually softer and more porous. Test carefully and keep pressure low. Heritage buildings need extra care; see <a href="/guides/cleaning-heritage-brick-and-stone-toronto/">cleaning heritage brick and stone in Toronto</a>.</p>
+
+<h2>When to call a professional</h2>
+<p>DIY cleaning can work on a small garden wall or a few smeared bricks. A contractor makes sense for whole elevations, upper storeys, dark or specialty brick, limestone and precast accents, lobby walls inside occupied buildings, and new builds heading to inspection or closing. Living Water cleans new brick, stone and precast for homeowners, builders and property managers across the GTA, testing first and neutralising acid washes properly. See <a href="/brick-cleaning-paint-removal/">brick cleaning and paint removal</a> or our <a href="/masonry-cleaning-for-home-builders/">masonry cleaning for home builders</a>. For how jobs are priced, see the <a href="/pressure-washing-prices-toronto/">pressure washing prices page</a>; every quote is free, fixed and in writing.</p>
+""",
+  faqs=[("How do you get mortar haze off new brick?", "Scrape and brush off what you can dry, pre-wet the wall, apply a masonry cleaner suited to the brick, scrub in small sections and rinse thoroughly with low pressure. Test a hidden area first and let it dry before judging the result."),
+        ("Can you pressure wash mortar off brick?", "Pressure alone rarely removes cured mortar haze, and high pressure can erode the brick face and wash out fresh joints. Low-pressure rinsing combined with the right masonry cleaner is the safe approach."),
+        ("Will an acid wash damage my brick?", "It can if the acid is too strong, left too long or applied to dry brick. That can burn or stain the brick, attack the joints and etch glass. Acid must be diluted, tested, and fully rinsed or neutralised, and it must not be used on limestone or marble."),
+        ("How long should mortar cure before cleaning brick?", "Long enough that cleaning will not disturb the fresh joints. Follow the brick and mortar manufacturers' guidance; on new builds, cleaning is usually done after the masonry is complete and cured and before landscaping and closing."),
+        ("Is the white film on my new brick mortar haze or efflorescence?", "Mortar haze is cement residue left during construction and stays until cleaned. Efflorescence is a powdery salt bloom that comes from inside the masonry, often brushes off when dry and can reappear after rain.")]),
 ]

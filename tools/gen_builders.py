@@ -50,6 +50,7 @@ def builders_page():
 </div>
 <h2>What we remove from new masonry</h2>
 <ul class="ticks cols"><li>Mortar smears and splatter</li><li>Construction dust and dirt</li><li>White efflorescence on brick, stone and precast</li><li>Rust and metal run-off stains</li><li>Grout haze and cement residue</li><li>Efflorescence on pavers, steps and copings</li><li>Algae and organic growth on exposed walls</li><li>General soiling before final photos</li></ul>
+<p>Our guide on <a href="/guides/remove-mortar-smears-from-brick/">how to remove mortar smears and haze from new brick</a> explains why testing, pre-wetting and controlled rinsing matter on new masonry.</p>
 <h2>Before and after on new builds</h2>
 <div class="grid g3">{figs}</div>
 <div class="grid g3" style="margin-top:24px">{ba_pair}</div>
