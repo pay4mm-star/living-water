@@ -362,7 +362,7 @@ def hero_block():
 <div class="hero2-ba ba" id="hero-ba">{img(b, sz, eager=True, alt="Stone wall covered in white efflorescence before cleaning", maxw=1280)}
 <div class="after">{img(a, sz, eager=True, alt="The same stone wall after professional efflorescence removal", maxw=1280).replace('fetchpriority="high"', 'fetchpriority="low" decoding="async"')}</div>
 <span class="lbl b">Before</span><span class="lbl a">After</span><div class="bar"></div>
-<input type="range" min="0" max="100" value="62" aria-label="Drag to compare before and after: stone wall efflorescence removal">
+<input type="range" min="0" max="100" value="84" aria-label="Drag to compare before and after: stone wall efflorescence removal">
 </div>
 <div class="hero2-copy">
 <span class="pill">Professional Pressure Washing · Since 1998</span>
@@ -501,7 +501,7 @@ def service_page(s):
 <div class="hero2-ba ba">{img(sb, "100vw", eager=True, alt=M[sb]["alt"], maxw=1280)}
 <div class="after">{img(sa, "100vw", eager=True, alt=M[sa]["alt"], maxw=1280).replace('fetchpriority="high"', 'fetchpriority="low" decoding="async"')}</div>
 <span class="lbl b">Before</span><span class="lbl a">After</span><div class="bar"></div>
-<input type="range" min="0" max="100" value="72" aria-label="Drag to compare before and after: {esc(lbl)}">
+<input type="range" min="0" max="100" value="84" aria-label="Drag to compare before and after: {esc(lbl)}">
 </div>
 <div class="hero2-copy">{crumbs_html(trail)}<span class="pill">{esc(group)}</span><h1 id="h1">{esc(d["h1"])}</h1><p class="lead">{esc(d["sub"])}</p>
 <ul class="hero2-icons">{"".join(f'<li>{i}<span>{t}</span></li>' for i, t in HERO_ICONS)}</ul>

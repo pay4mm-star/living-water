@@ -421,7 +421,8 @@ h2[id],h3[id]{scroll-margin-top:90px}
 .hero2{position:relative;display:flex;align-items:center;min-height:600px;padding:0;color:#fff;background:#0b2a33;overflow:hidden}
 .hero2::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(5,28,38,.92) 0%,rgba(5,28,38,.72) 34%,rgba(5,28,38,.12) 62%,rgba(5,28,38,0) 100%)}
 .hero2-ba{position:absolute;inset:0;aspect-ratio:auto;border-radius:0;z-index:0}
-.hero2-ba .bar{width:4px;z-index:2}
+.hero2-ba .after{clip-path:inset(0 0 0 84%)}
+.hero2-ba .bar{width:4px;z-index:2;left:84%}
 .hero2-ba .bar::after{width:46px;height:46px;font-size:1.2rem;box-shadow:0 4px 16px rgba(0,0,0,.35)}
 .hero2-ba .lbl{z-index:2;top:auto;bottom:130px;font-size:1.1rem;padding:9px 24px;border-radius:999px;letter-spacing:0;text-transform:none;background:rgba(40,40,44,.78);border:2px solid rgba(255,255,255,.35)}
 .hero2-ba .lbl.b{left:0;transform:translateX(8px)}
