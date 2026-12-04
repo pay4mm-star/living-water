@@ -178,6 +178,9 @@ def page(path, title, desc, body, schema=(), og_img=None, preload=None, priority
     canonical = SITE + path
     body = add_h2_ids(body)
     body = autolink(body, path)
+    # lively compact banner on every page except the homepage and service pages (owner request)
+    if path != "/" and path != "/power-washing-services/" and path.strip("/") not in SERVICES:
+        body = body.replace('<section class="page-hero">', '<section class="page-hero hero-live">', 1)
     if not noindex and path != "/" and ('<section class="page-hero"' in body or 'class="hero2 hero2-svc"' in body):
         i = body.index("</section>") + len("</section>")
         body = body[:i] + TRUST + body[i:]
@@ -729,13 +732,16 @@ def service_areas():
          body, schema=[crumbs_ld(trail), faq_ld(faqs)], preload="brick-storefront-boom-lift-washing", priority="0.8")
 
 # ------------------------------------------------------------ CONTACT
+CONTACT_SLIDES = ["living-water-vans-on-site-at-a-new-condo-development-in-the-gta", "technician-washing-a-storefront-entrance", "hot-water-washing-a-condo-terrace-and-planter-wall"]
+
 def contact():
     trail = [("Home", "/"), ("Contact", "/contact/")]
     opts = ["Residential Power Wash", "Commercial Power Wash", "Industrial Power Wash", "Sandblasting", "Brick Cleaning & Paint Removal", "Historical Remediation", "Disaster Restoration", "Elevator Pit Cleaning", "Elevator Pit Water Removal (emergency)", "Efflorescence Removal", "Graffiti Removal", "Stone Restoration", "Metal Restoration", "Other"]
     opt_html = "".join(f"<option>{esc(o)}</option>" for o in opts)
     body = f'''
-<section class="page-hero"><picture>{hero_img("custom-home-exterior-washing", "100vw", eager=True, alt="")}</picture>
-<div class="wrap">{crumbs_html(trail)}<span class="pill">Contact Us</span><h1>Get a Free Pressure Washing Quote</h1><p>Tell us about your project and we'll come back with a fixed written quote. We'd love to hear from you.</p></div></section>
+<section class="page-hero hero-live contact-hero"><div class="ch-slides" aria-hidden="true">{"".join(f'<picture class="ch-slide">{hero_img(k, "100vw", eager=(i == 0), alt="")}</picture>' for i, k in enumerate(CONTACT_SLIDES))}</div>
+<div class="wrap">{crumbs_html(trail)}<span class="pill">Contact Us</span><h1>Get a Free Pressure Washing Quote</h1><p>Tell us about your project and we'll come back with a fixed written quote. We'd love to hear from you.</p>
+<ul class="ch-chips"><li><a href="tel:{PHONE_MAIN[0]}"><span aria-hidden="true">📞</span> {PHONE_MAIN[1]}</a></li><li><a class="ch-live" href="tel:{PHONE_EMERG[0]}"><span class="dot" aria-hidden="true"></span> 24/7 emergency {PHONE_EMERG[1]}</a></li><li><a href="https://wa.me/16478334343?text=Hi%20Living%20Water%2C%20I%27d%20like%20a%20quote." target="_blank" rel="noopener" data-wa><span aria-hidden="true">💬</span> WhatsApp</a></li><li><a href="#quote"><span aria-hidden="true">✍️</span> Quote form</a></li></ul></div></section>
 <section><div class="wrap split" style="align-items:start">
 <div class="contact-card" id="quote">
 <h2>Request a free quote</h2><p>Takes two minutes. We reply within one business day.</p>
@@ -774,7 +780,7 @@ def contact():
     cp = {"@context": "https://schema.org", "@type": "ContactPage", "url": SITE + "/contact/", "name": "Contact Living Water", "mainEntity": {"@id": ORG_ID}}
     page("/contact/", "Contact Living Water | Free Pressure Washing Quote Toronto",
          "Request a free pressure washing, sandblasting or restoration quote. Call (416) 663-8000, toll free 1-833-456-2978, or 24/7 emergency (647) 833-4343.",
-         body, schema=[cp, crumbs_ld(trail)], preload="custom-home-exterior-washing", priority="0.8")
+         body, schema=[cp, crumbs_ld(trail)], preload=CONTACT_SLIDES[0], priority="0.8")
 
 # ------------------------------------------------------------ simple pages
 def simple(path, title, desc, h1, html_body, trail_name, noindex=False, priority="0.3"):

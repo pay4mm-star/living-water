@@ -494,3 +494,35 @@ h2[id],h3[id]{scroll-margin-top:90px}
 @media(max-width:700px){.guidebar{top:64px;border-radius:12px;padding:10px 10px 6px}.gchips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}.gchips::-webkit-scrollbar{display:none}.gchips button{flex:none}.gtools select{max-width:42%}}
 .gcard[hidden]{display:none!important}
 .gwhen{white-space:nowrap}
+
+/* lively compact banner on inner pages (not home or service pages): slow zoom, light sweep, text rise */
+.page-hero.hero-live{padding:0}
+.hero-live .wrap{position:relative;z-index:2;padding:44px 20px 40px}
+.hero-live h1{margin-bottom:.3em}
+.hero-live p{margin-bottom:0}
+.hero-live>picture img,.hero-live .ch-slide img{opacity:.62;transform-origin:60% 50%;animation:hlZoom 20s ease-in-out infinite alternate}
+@keyframes hlZoom{from{transform:scale(1)}to{transform:scale(1.12) translateX(-2%)}}
+.hero-live::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(100deg,rgba(5,28,38,.9) 0%,rgba(5,28,38,.6) 50%,rgba(10,125,140,.25) 100%)}
+.hero-live .ch-shine,.hero-live::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(115deg,transparent 35%,rgba(53,214,226,.14) 50%,transparent 65%);transform:translateX(-100%);animation:hlShine 8s ease-in-out 1s infinite}
+@keyframes hlShine{0%{transform:translateX(-100%)}45%,100%{transform:translateX(100%)}}
+.hero-live .wrap>*{animation:hlUpFade .7s cubic-bezier(.2,.7,.2,1) both}
+.hero-live .wrap>h1{animation-name:hlUp}
+.hero-live .wrap>:nth-child(2){animation-delay:.05s}.hero-live .wrap>:nth-child(3){animation-delay:.12s}.hero-live .wrap>:nth-child(4){animation-delay:.22s}.hero-live .wrap>:nth-child(5){animation-delay:.32s}.hero-live .wrap>:nth-child(6){animation-delay:.4s}
+@keyframes hlUp{from{transform:translateY(14px)}to{transform:none}}
+@keyframes hlUpFade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+/* contact page: crossfading job photos and quick-contact chips */
+.contact-hero::before{display:none}
+.contact-hero .ch-slides,.contact-hero .ch-slide{position:absolute;inset:0}
+.contact-hero .ch-slide{opacity:0;animation:chFade 18s infinite}
+.contact-hero .ch-slide:nth-child(1){opacity:1;animation-name:chFade1}
+.contact-hero .ch-slide:nth-child(2){animation-delay:6s}
+.contact-hero .ch-slide:nth-child(3){animation-delay:12s}
+@keyframes chFade{0%{opacity:0}4%{opacity:1}33%{opacity:1}38%{opacity:0}100%{opacity:0}}
+@keyframes chFade1{0%{opacity:1}33%{opacity:1}38%{opacity:0}96%{opacity:0}100%{opacity:1}}
+.ch-chips{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.ch-chips a{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);color:#fff;font-weight:700;text-decoration:none;backdrop-filter:blur(4px);transition:background .2s,transform .2s,border-color .2s}
+.ch-chips a:hover,.ch-chips a:focus-visible{background:#17bcc9;border-color:#17bcc9;color:#04222b;transform:translateY(-2px)}
+.ch-live .dot{width:9px;height:9px;border-radius:50%;background:#3ee07a;animation:chPulse 1.8s infinite}
+@keyframes chPulse{0%{box-shadow:0 0 0 0 rgba(62,224,122,.7)}70%{box-shadow:0 0 0 9px rgba(62,224,122,0)}100%{box-shadow:0 0 0 0 rgba(62,224,122,0)}}
+@media(max-width:860px){.hero-live .wrap{padding:26px 20px 28px}.ch-chips a{padding:9px 13px;font-size:.92rem}}
+@media(prefers-reduced-motion:reduce){.hero-live *,.hero-live::before,.hero-live>picture img{animation:none!important}.contact-hero .ch-slide:not(:first-child){display:none}.hero-live::before,.hero-live .ch-shine{display:none}}
