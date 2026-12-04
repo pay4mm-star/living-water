@@ -336,7 +336,11 @@ HERO_STYLE = "slider"   # "classic" = original photo-background banner (see docs
 SLIDER_HEROES = {"graffiti-removal": ("graffiti-removal-block-wall-before", "graffiti-removal-block-wall-after", "graffiti removal from a block wall"),
     "efflorescence-removal": ("efflorescence-brick-facade-before", "efflorescence-brick-facade-after", "efflorescence removal on a new brick building"),
     "brick-cleaning-paint-removal": ("commercial-brick-paint-removal-before", "commercial-brick-paint-removal-after", "paint removal from a commercial brick building"),
-    "residential-power-washing": ("stone-patio-cleaning-before", "stone-patio-cleaning-after", "residential stone patio pressure washing")}
+    "residential-power-washing": ("stone-patio-cleaning-before", "stone-patio-cleaning-after", "residential stone patio pressure washing"),
+    "driveway-interlock-cleaning": ("charcoal-paver-driveway-with-white-efflorescence-blotches-before-clean", "charcoal-paver-driveway-after-efflorescence-cleaning", "paver driveway cleaning"),
+    "house-washing": ("brick-masonry-house-cleaning-before", "brick-masonry-house-cleaning-after", "brick house exterior washing"),
+    "deck-fence-cleaning": ("rooftop-deck-rust-stain-removal-before-1", "rooftop-deck-rust-stain-removal-after-1", "rooftop deck cleaning and rust stain removal"),
+    "paver-stone-sealing": ("stone-patio-cleaning-before", "stone-patio-cleaning-after", "stone patio cleaning before sealing")}
 HERO_PAIR = ("efflorescence-removal-on-a-stone-wall-before-1", "efflorescence-removal-on-a-stone-wall-after-1")
 _I = lambda p: '<svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + p + '</svg>'
 HERO_ICONS = [
