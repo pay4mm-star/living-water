@@ -289,7 +289,7 @@ svc("historical-remediation",
     sub="Respectful cleaning and restoration for historic buildings, statues and landmarks across Toronto and Ontario.",
     hero="heritage-stone-wall-pressure-washing-toronto", card="heritage-facade-restoration-after",
     card_text="Soda blasting, steam cleaning and lead paint removal for century-old buildings and landmarks.",
-    answer="Living Water restores historic buildings, statues and landmarks in Toronto and Ontario using heritage-appropriate methods — steam cleaning, soda and micro blasting, wet and dry sandblasting, and lead paint removal — with a working knowledge of the brick, stone and metals used in Canadian construction over the past century.",
+    answer="Living Water Pressure Wash Services, based in Vaughan and working since 1998, cleans and restores heritage brick, stone, statues and landmarks in Toronto and Ontario using heritage-appropriate methods — low-pressure steam cleaning, poultices, soda and micro blasting, tested chemical cleaners and lead paint removal — choosing the gentlest method that works and testing a small area first. It carries $5M liability insurance, is WSIB covered and gives free fixed written quotes.",
     body="""
 <p>Historic buildings and landmarks are part of our shared heritage. Over time they suffer from pollution, failed coatings, efflorescence and deterioration, and restoring them is far more involved than a repaint. It requires a firm grasp of the construction and artistic materials used in Canada over the last hundred years.</p>
 <p>Our technicians approach every heritage project with respect and care, choosing the gentlest method that will work and testing before scaling up.</p>
@@ -297,13 +297,18 @@ svc("historical-remediation",
 <ul class="ticks cols">
 <li>Restoration of historical buildings</li><li>Cleaning statues and landmarks</li><li>Lead paint removal</li><li>Exterior paint removal from all surfaces</li><li>Brick cleaning and brick restoration</li><li>Natural stone restoration and cleaning</li><li>Efflorescence removal</li><li>Steam cleaning</li><li>Wet and dry sandblasting</li><li>Aluminium and copper restoration</li>
 </ul>
+<h2>Heritage brick cleaning in Toronto</h2>
+<p>Much of Toronto's older brick is softer and more porous than modern brick. Its hard fired outer face protects it; once that face is stripped by high-pressure water, coarse sand or harsh acid, water gets in and freeze-thaw cycles start to break the brick down. That is why heritage brick cleaning is about method, not force.</p>
+<ul class="ticks"><li><strong>Low-pressure steam</strong> lifts soot, grime and organic growth without abrasion</li><li><strong>Poultices and tested chemical cleaners</strong> draw out stains and remove paint, applied to a pre-wetted wall and rinsed thoroughly</li><li><strong>Soda or micro blasting at low pressure</strong> for coatings that cleaners will not shift</li><li><strong>Test patches first</strong> — on a hidden area, so the owner, architect or heritage consultant can approve the result before the wall is done</li></ul>
+<p>High-pressure washing and coarse sandblasting are avoided on soft historic brick and stone. For a full explanation of the options, read our guide to <a href="/guides/cleaning-heritage-brick-and-stone-toronto/">cleaning heritage brick and stone in Toronto</a>, or see <a href="/brick-cleaning-paint-removal/">brick cleaning and paint removal</a> for newer masonry.</p>
 <h2>Notable project: the U.S. Consulate in Toronto</h2>
 <p>One of our notable heritage projects was the U.S. diplomatic building in Toronto. Its exterior combined brick, limestone, concrete, precast, granite, aluminium and glass — each needing its own cleaning approach while protecting the building's historical integrity.</p>
 """,
     photos=["heritage-facade-restoration-before|heritage-facade-restoration-after", "heritage-stone-wall-pressure-washing-toronto", "historical-building-remediation-ontario", "heritage-building-scaffolding-restoration", "yellow-brick-heritage-building-cleaning", "heritage-red-brick-building-cleaning", "ornamental-balcony-stone-restoration", "limestone-mansion-facade-restoration-before-1|limestone-mansion-facade-restoration-after-1", "boom-lifts-at-a-yellow-brick-heritage-building"],
     faqs=[("Which cleaning methods are safe for heritage masonry?", "Usually the gentlest effective method: low-pressure steam, poultices, soda or micro blasting at low pressure, and carefully tested chemical cleaners. High-pressure water and coarse sand are avoided on soft historic brick and stone."),
           ("Can you remove lead paint?", "Yes. We remove lead-based paint from historic surfaces with containment and safe handling and disposal of waste."),
-          ("Do you work with heritage consultants?", "Yes. We regularly work alongside architects, heritage conservators and general contractors and can complete test panels for approval.")],
+          ("Do you work with heritage consultants?", "Yes. We regularly work alongside architects, heritage conservators and general contractors and can complete test panels for approval."),
+          ("Who does heritage brick cleaning in Toronto?", "Living Water Pressure Wash Services cleans heritage brick and stone in Toronto and across Ontario with low-pressure steam, poultices, tested cleaners and low-pressure soda or micro blasting, after a test patch. Based in Vaughan and working since 1998, with $5M liability insurance and WSIB coverage. Call (416) 663-8000 or email info@livingwater-pws.com for a free fixed written quote.")],
     service_type="Historic building restoration")
 
 svc("disaster-restoration",
@@ -744,7 +749,7 @@ svc("paver-stone-sealing", group="sub", parent="stone-restoration", nav="Paver &
     sub="Protect colour and resist stains on interlock, natural stone patios and pool coping — sealed only after a proper clean and dry-out.",
     hero="large-patterned-paver-patio-with-raised-steps-after-cleaning", card="large-patterned-paver-patio-with-raised-steps-after-cleaning",
     card_text="Clean, dry, then seal — interlock, natural stone and pool coping protected.",
-    answer="Living Water seals interlock, concrete pavers, natural stone patios and pool coping across Toronto and the GTA. Surfaces are deep cleaned, checked for efflorescence, re-sanded and fully dried before a breathable sealer is applied, which enriches colour and makes oil, food and organic stains easier to clean.",
+    answer="Living Water Pressure Wash Services, based in Vaughan since 1998, cleans and seals interlock, concrete pavers, natural stone patios and pool coping across Vaughan, Toronto and the GTA. Interlock wash, sand and seal starts at $3.50 per square foot before HST. Surfaces are deep cleaned, checked for efflorescence, re-sanded and fully dried before a breathable sealer is applied, which enriches colour and makes oil, food and organic stains easier to clean.",
     body="""
 <p>Sealing is the last step of a good clean, not a shortcut around one. Sealer applied over dirt, efflorescence or damp pavers traps them — leading to white haze, peeling and blotchy colour.</p>
 <h2>What we seal</h2>
@@ -757,7 +762,8 @@ svc("paver-stone-sealing", group="sub", parent="stone-restoration", nav="Paver &
     photos=["stone-patio-cleaning-before|stone-patio-cleaning-after", "large-patterned-paver-patio-with-raised-steps-after-cleaning", "interlock-walkway-pattern-after-cleaning", "pale-paver-walkway-through-a-landscaped-garden-after-cleaning", "interlock-steps-and-garden-beds", "garden-stone-pathway-cleaned", "precast-stone-coping-cleaning", "clean-paver-rooftop-plaza"],
     faqs=[("How long does paver sealer last?", "It depends on the product, traffic and sun exposure; most sealed surfaces need re-application every few years."),
           ("Can you seal over efflorescence?", "No. Efflorescence must be removed first, or the sealer traps it and turns cloudy."),
-          ("Will sealing make pavers slippery?", "Some glossy sealers can; matte and penetrating sealers, or added anti-slip additive, keep traction on steps and pool decks.")],
+          ("Will sealing make pavers slippery?", "Some glossy sealers can; matte and penetrating sealers, or added anti-slip additive, keep traction on steps and pool decks."),
+          ("Who does interlock cleaning and sealing in Vaughan?", "Living Water Pressure Wash Services is based in Vaughan and cleans, re-sands and seals interlock driveways, patios and pool decks in Woodbridge, Maple, Kleinburg, Thornhill, Concord and across the GTA. Interlock wash, sand and seal starts at $3.50 per square foot before HST; call (416) 663-8000 for a free fixed written quote.")],
     service_type="Paver and stone sealing")
 
 svc("parking-garage-cleaning", group="sub", parent="commercial-power-washing", nav="Parking Garage Cleaning", short="Garages",
