@@ -529,4 +529,69 @@ dict(slug="remove-mortar-smears-from-brick",
         ("Will an acid wash damage my brick?", "It can if the acid is too strong, left too long or applied to dry brick. That can burn or stain the brick, attack the joints and etch glass. Acid must be diluted, tested, and fully rinsed or neutralised, and it must not be used on limestone or marble."),
         ("How long should mortar cure before cleaning brick?", "Long enough that cleaning will not disturb the fresh joints. Follow the brick and mortar manufacturers' guidance; on new builds, cleaning is usually done after the masonry is complete and cured and before landscaping and closing."),
         ("Is the white film on my new brick mortar haze or efflorescence?", "Mortar haze is cement residue left during construction and stays until cleaned. Efflorescence is a powdery salt bloom that comes from inside the masonry, often brushes off when dry and can reappear after rain.")]),
+    dict(slug="burst-pipe-water-damage-first-steps",
+        title="Burst Pipe Water Damage: What to Do in the First Hours",
+        meta="A burst pipe in a GTA home or building? What to do first: shut off the water, make it safe, document for insurance, extract water and dry fast to stop mould.",
+        hero="emergency-garage-clean-up-with-living-water-truck",
+        related=["disaster-restoration", "elevator-pit-water-removal"],
+        answer="When a pipe bursts, shut off the main water valve, keep people away from wet electrical equipment and turn off power to the affected area if it is safe to do so. Photograph the damage, call your insurer, then get the water extracted and the structure dried as soon as possible, because mould can begin growing within 24 to 48 hours. Living Water's 24/7 emergency line for water damage in Toronto and the GTA is (647) 833-4343.",
+        body="""
+<p>Burst pipes are one of the most common causes of water damage in Toronto and the GTA, and they peak in winter. When temperatures drop below freezing, water in a pipe that runs through a cold exterior wall, an unheated garage, a crawlspace or an attic can freeze and expand. The pipe often splits while frozen and only starts to leak when it thaws, which is why many owners discover the damage a day or two after a cold snap. This guide covers what to do in the first hours, what not to do, and how professional extraction and drying work.</p>
+<h2>What to do in the first 30 minutes</h2>
+<ol class="ticks">
+<li><strong>Shut off the water.</strong> Close the main shut-off valve, usually where the water line enters the building near the meter. In a condo suite, use the suite shut-off if there is one and call building management or security right away.</li>
+<li><strong>Make it safe.</strong> Keep everyone away from water near outlets, panels, appliances or extension cords. If you can reach the electrical panel without standing in water, turn off the circuits for the affected area. If you cannot, do not enter; wait for help.</li>
+<li><strong>Open taps to drain the lines.</strong> Opening a cold tap on the lowest floor relieves pressure and drains water still in the pipes.</li>
+<li><strong>Photograph everything</strong> before you move or throw anything away: the pipe, the water, ceilings, floors, furniture and stored items.</li>
+<li><strong>Call your insurer</strong> and ask how they want the claim documented.</li>
+<li><strong>Call for water extraction.</strong> The sooner standing water is removed, the less soaks into drywall, subfloors and insulation.</li>
+</ol>
+<h2>What not to do</h2>
+<ul class="ticks">
+<li>Do not use household vacuums or plug in fans while standing in water.</li>
+<li>Do not walk under a sagging, water-filled ceiling; it can come down without warning.</li>
+<li>Do not thaw a frozen pipe with an open flame. Use gentle heat such as warm air, and only once the water is shut off.</li>
+<li>Do not use an elevator if water has reached the elevator shaft or pit.</li>
+<li>Do not wait for things to "air dry". Water trapped inside walls and under flooring keeps causing damage after the surface looks dry.</li>
+</ul>
+<h2>Why speed matters: the first 48 hours</h2>
+<p>Water damage gets worse with time. Drywall wicks water upward, wood flooring swells and cups, and insulation and carpet underlay hold moisture against the structure. Mould can begin growing within 24 to 48 hours, which is why extraction and drying should start immediately rather than after the claim is settled. Early action also keeps the scope, and the cost of repairs, smaller.</p>
+<h2>Mitigation vs restoration</h2>
+<p>Insurers and contractors split water damage work into two stages. Knowing the difference helps you understand your claim and your contractor's scope.</p>
+<table>
+<thead><tr><th></th><th>Mitigation</th><th>Restoration</th></tr></thead>
+<tbody>
+<tr><td>Goal</td><td>Stop the damage getting worse</td><td>Repair what was damaged</td></tr>
+<tr><td>When</td><td>Immediately, often after hours</td><td>Once the structure is dry</td></tr>
+<tr><td>Typical work</td><td>Finding the source, extracting water, drying walls, floors and ceilings</td><td>Drywall, flooring and structural repairs</td></tr>
+<tr><td>Documentation</td><td>Photos of the loss and of the drying</td><td>Written scope of repairs</td></tr>
+</tbody>
+</table>
+<p>Living Water does both stages: we find and stop the source, extract standing water with industrial pumps and vacuums, dry walls, floors and ceilings with commercial dehumidifiers, then repair drywall, flooring and structural elements. See <a href="/disaster-restoration/">fire and water damage restoration</a> for the full service.</p>
+<h2>Burst pipes in condos and commercial buildings</h2>
+<p>In multi-residential and commercial buildings, one burst pipe can affect several units, a corridor and the levels below. Water from sprinkler lines, risers and domestic supply pipes runs downhill, so it often ends up in the lowest parts of the building: the parking garage, storage rooms, sump areas and elevator pits.</p>
+<ul class="ticks">
+<li><strong>Elevators:</strong> take affected cars out of service and call your elevator contractor before anyone runs them. Water in the pit needs pumping out and cleaning; see <a href="/elevator-pit-water-removal/">emergency elevator pit water removal</a>.</li>
+<li><strong>Documentation:</strong> photograph each affected unit and common area, and record times. Boards and insurers will ask for it.</li>
+<li><strong>Prevention:</strong> winter is when sump pumps, pit drains and unheated areas deserve a check. Our <a href="/guides/winter-elevator-pit-checklist/">winter elevator pit checklist</a> covers what property managers should look at.</li>
+</ul>
+<h2>How to prevent frozen and burst pipes</h2>
+<ul class="ticks">
+<li>Shut off and drain outdoor hose bibs from the inside before the first hard frost.</li>
+<li>Keep the heat on in every part of the building, including when you are away; never let an empty home or unit go unheated.</li>
+<li>Insulate pipes in garages, crawlspaces, attics and along exterior walls.</li>
+<li>During a deep cold snap, open cabinet doors under sinks on exterior walls so warm air reaches the pipes.</li>
+<li>Know where your main shut-off valve is and make sure it turns. In buildings, make sure staff and security know where every zone shut-off is.</li>
+</ul>
+<h2>What affects the cost of water damage restoration?</h2>
+<p>Every loss is different, so restoration is priced after an inspection rather than from a flat rate. The main factors are whether the water was clean or contaminated, the area and materials affected, how long the water was present, how much has to be removed and rebuilt, and whether emergency after-hours response is needed. You receive a written scope that can go to your insurer. For how we price our cleaning work, see our <a href="/pressure-washing-prices-toronto/">pricing page</a>.</p>
+<h2>Getting help in Toronto and the GTA</h2>
+<p>Living Water Pressure Wash Services is based in Vaughan and has worked across Toronto and the GTA since 1998, with $5M liability insurance and WSIB coverage. Our emergency line, <strong>(647) 833-4343</strong>, is answered 24/7 for water, fire, wind and commercial emergencies. If the damage came from a fire rather than a pipe, our guide <a href="/guides/fire-smoke-damage-first-steps/">after a fire: first steps for property owners</a> covers the different priorities.</p>
+""",
+        faqs=[
+        ("What should I do first when a pipe bursts?", "Shut off the main water valve, keep people away from wet electrical equipment and turn off power to the affected area if you can reach the panel safely. Then photograph the damage, call your insurer and arrange water extraction and drying as soon as possible."),
+        ("How quickly does water damage need to be dried?", "As soon as possible. Mould can begin growing within 24 to 48 hours, so extraction and drying should start immediately, not after the claim is settled."),
+        ("Why do pipes burst after the cold weather ends?", "A pipe often splits while the water inside is frozen, and the ice blocks the leak. When the pipe thaws, water starts flowing through the split, so the damage appears during or after the thaw."),
+        ("Do you handle burst pipe damage in condos and commercial buildings?", "Yes. Living Water responds 24/7 across Toronto and the GTA for homes, commercial units and multi-residential buildings, including water extraction, drying, repairs and pumping out flooded elevator pits."),
+        ("Will you document the damage for my insurance claim?", "Yes. We document damage with photos and written scopes that you can provide to your insurer. Contact your insurance company as soon as possible after a loss.")]),
 ]

@@ -330,7 +330,7 @@ svc("disaster-restoration",
 <li><strong>Rebuilding and restoration</strong> — structural repairs, drywall and finishing once the property is safe.</li>
 </ol>
 <h2>Water damage restoration</h2>
-<p>Floods, leaks, burst pipes and failed appliances escalate quickly into mould and structural damage. We find and stop the source, extract standing water with industrial pumps and vacuums, dry walls, floors and ceilings with commercial dehumidifiers, then repair drywall, flooring and structural elements.</p>
+<p>Floods, leaks, burst pipes and failed appliances escalate quickly into mould and structural damage. We find and stop the source, extract standing water with industrial pumps and vacuums, dry walls, floors and ceilings with commercial dehumidifiers, then repair drywall, flooring and structural elements. If a pipe has burst, read <a href="/guides/burst-pipe-water-damage-first-steps/">burst pipe water damage: what to do first</a>.</p>
 <h2>Wind and storm damage restoration</h2>
 <p>We inspect for torn roofing, broken windows, stripped siding and hidden structural damage; tarp roofs and board openings to stop water getting in; complete permanent repairs; and recommend upgrades that make the property more resilient to the next storm.</p>
 <h2>Mould removal & remediation</h2>

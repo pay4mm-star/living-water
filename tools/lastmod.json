@@ -29,7 +29,7 @@
 },
 "/disaster-restoration/": {
 "d": "2026-12-04",
-"h": "538706e90cff05a9f80a0778b4e50b6eb6131087"
+"h": "374b9096bfbdecf6200689a4a86deb7a5d3628e8"
 },
 "/driveway-interlock-cleaning/": {
 "d": "2026-12-04",
@@ -49,7 +49,7 @@
 },
 "/elevator-pit-water-removal/": {
 "d": "2026-12-04",
-"h": "2a9736fe2b02c9d222a5828598c07e907e67faec"
+"h": "594d6be037004b3e649ebb518ef17eaf97f88cbd"
 },
 "/faq/": {
 "d": "2026-12-04",
@@ -69,139 +69,143 @@
 },
 "/guides/": {
 "d": "2026-12-04",
-"h": "86e0dd6bf866701fa4084ac858318d42d5bc6454"
+"h": "c74c70de19476225968f01e29eec31f8c34ec364"
+},
+"/guides/burst-pipe-water-damage-first-steps/": {
+"d": "2026-12-04",
+"h": "3ef8d24ed1cc3e93874676aaf4e2e68a2ab1b81b"
 },
 "/guides/cleaning-heritage-brick-and-stone-toronto/": {
 "d": "2026-12-04",
-"h": "f3f947c926cf51ef0df0743a0efbbf5a81b29815"
+"h": "3826167ee642e9bdb0537fc9197e114598a237fd"
 },
 "/guides/commercial-pressure-washing-guide-property-managers/": {
 "d": "2026-12-04",
-"h": "166c44ae4664915795f1ae14655005e1948f2664"
+"h": "f4717d952a4e253058d6719051a5a0ffdf2ffdf6"
 },
 "/guides/condo-parking-garage-cleaning-guide/": {
 "d": "2026-12-04",
-"h": "e6f4a7ea4328ee1ec184af20deecc40b8511d9cd"
+"h": "f30751b05c89b3a9f7d9fcf8f37ba9e7e0494f94"
 },
 "/guides/deck-cleaning-before-staining-ontario/": {
 "d": "2026-12-04",
-"h": "23f4fd78daa9a2f6b8105ecd099fd35d403d365c"
+"h": "e0935424fe1a5332c734c89ff845ad182bcfbdef"
 },
 "/guides/elevator-pit-cleaning-guide/": {
 "d": "2026-12-04",
-"h": "eece35bde4bf663cc1f0742a6bc483efedd5a8d4"
+"h": "2aafcc9ddad8dea4439b5674c1030388ccc426c5"
 },
 "/guides/fire-smoke-damage-first-steps/": {
 "d": "2026-12-04",
-"h": "5c42fb5cdbafb85a760823fa2ac8f592f5b83aee"
+"h": "ec42cdc85963d420f57f51e8c2fb8dca687e2ca1"
 },
 "/guides/graffiti-removal-guide/": {
 "d": "2026-12-04",
-"h": "796f046393edfe222f338264a930e077beafd1f4"
+"h": "4cb72dcda894a46bac099cfe0b6c6bdd69ba0fa4"
 },
 "/guides/gum-removal-sidewalks-storefronts/": {
 "d": "2026-12-04",
-"h": "c5c48cca0df138745f3c4b7f1b6813ba90ad18bc"
+"h": "35eade3c6abcee43289e7a44e7e2158719121ae8"
 },
 "/guides/heavy-equipment-degreasing-guide/": {
 "d": "2026-12-04",
-"h": "3968086107fd79de950262ef7de3006e1e0025de"
+"h": "8375bf774df4b3f07429692497e299692dbb1f5b"
 },
 "/guides/hiring-a-pressure-washing-contractor/": {
 "d": "2026-12-04",
-"h": "f22661c518eb1231a8141080b77eecf0bf6991c8"
+"h": "09e53ab81376d905b58b9daa82d7031e0f82cc86"
 },
 "/guides/how-often-to-pressure-wash-ontario/": {
 "d": "2026-12-04",
-"h": "89bf70cbc08c8d089d2fb87810b7ff879caee010"
+"h": "8f5c412d9a153f1f7c24e7b669b4955c7c3523a9"
 },
 "/guides/how-to-choose-a-pressure-washing-company-toronto/": {
 "d": "2026-12-04",
-"h": "0f6246d7c973b4599acd1c6d52a336b3b5bbd9e5"
+"h": "95c7e212b211ebf2701558309c2253a524e18787"
 },
 "/guides/how-to-remove-efflorescence/": {
 "d": "2026-12-04",
-"h": "66df441edbe9b9e3ca8fc34d2315464cfc54059f"
+"h": "cedba7702cbe45fb352fb1e09d27ba8603cdd56d"
 },
 "/guides/hydro-jetting-vs-pressure-washing/": {
 "d": "2026-12-04",
-"h": "b3c9dfbe007c63b46726b2444a4197bd9f09d940"
+"h": "24358d9052f884e4568967149d3773b682fceb3c"
 },
 "/guides/interlock-cleaning-and-resanding/": {
 "d": "2026-12-04",
-"h": "aa30257b55e228b9fc11f7c1753a543b96d011cd"
+"h": "939f31d387ed993ff387200a229ff4a89c017af2"
 },
 "/guides/interlock-paver-sealing-guide/": {
 "d": "2026-12-04",
-"h": "ef33a96aca8081c8e1e0fb16586b70fd21cd0e9f"
+"h": "aa502e218128bf224af96322619137892bceb0ac"
 },
 "/guides/is-sandblasting-safe-for-brick/": {
 "d": "2026-12-04",
-"h": "13295463f1c011021b8d04e6d09252f5140ef320"
+"h": "824fc2df434345fde401679fa9cf7ba50b6e054b"
 },
 "/guides/patio-paver-pressure-washing-guide/": {
 "d": "2026-12-04",
-"h": "f4941328387212996f293e68a2aa22a422c93972"
+"h": "d6104e1c49eb5a76f36e1fbe0981e32888e7d3df"
 },
 "/guides/pool-shell-sandblasting-and-prep/": {
 "d": "2026-12-04",
-"h": "e5a0b312ab9c548f60d19589db91ed4d3edf150c"
+"h": "9cc4edde85381c912ffbda8ed6a0af7f0bfeaceb"
 },
 "/guides/power-washing-vs-pressure-washing/": {
 "d": "2026-12-04",
-"h": "28bf94262e776413d03dd45ebe502b391664db88"
+"h": "c33b8e3259e2be0604afa1c5d6f393a4616bcd50"
 },
 "/guides/pressure-washing-before-selling-your-home/": {
 "d": "2026-12-04",
-"h": "9c5c6653f25edb2030722c9351439423926a9503"
+"h": "43908d9dd609abfa49443a3fd1fd6734e1449ad2"
 },
 "/guides/pressure-washing-cost-factors/": {
 "d": "2026-12-04",
-"h": "591a189c8feeb7071637cb7d67f147a33de8a703"
+"h": "720ffdfcd04e4559547db0c99d01c78458422dc5"
 },
 "/guides/remove-mortar-smears-from-brick/": {
 "d": "2026-12-04",
-"h": "1f6285320c8066896ae809d05e331181d52cad50"
+"h": "3dcd0dd0652af5c672c7c52dd927b3f88aab7358"
 },
 "/guides/remove-oil-and-rust-stains-from-concrete/": {
 "d": "2026-12-04",
-"h": "99eacab744a31b88f5039a6d1836f9c936fefd36"
+"h": "64825b1279be1fbd959d6c19fb9e572ba425aa18"
 },
 "/guides/remove-paint-from-brick/": {
 "d": "2026-12-04",
-"h": "bb6309e6d2290144ec61b2ca92535faae8e43935"
+"h": "fb918f907f797e50319a69f8c7c06a9cfcb0240b"
 },
 "/guides/remove-road-salt-stains-concrete-interlock/": {
 "d": "2026-12-04",
-"h": "2d558020627989a0099781747a60df8fce6a7471"
+"h": "2530fe04e88440651f621a7916701dad30b66443"
 },
 "/guides/roof-moss-removal-ontario/": {
 "d": "2026-12-04",
-"h": "d3b792edfdc39754e8bd653847a2a8af30ec3248"
+"h": "02e3e251298e2ea68aa315d9d36ed43295cee0c5"
 },
 "/guides/sandblasting-vs-soda-vs-dry-ice-blasting/": {
 "d": "2026-12-04",
-"h": "6febbcdf9f674863b27396f22292dcb8f865d2c3"
+"h": "3bf2f1e7dcd685e96d7396751ea01884cb0500d0"
 },
 "/guides/soft-washing-vs-pressure-washing/": {
 "d": "2026-12-04",
-"h": "4cbb4b44f7f3ac69c873cef28194c67428edcdf3"
+"h": "660d8a1e06f5e0ed7e98ab1787a084706e023496"
 },
 "/guides/spring-pressure-washing-checklist-toronto/": {
 "d": "2026-12-04",
-"h": "30e4ffe15ed236e44cd2341783880189594c8d17"
+"h": "f23576dc3044aaa52d90bada1ea1555bb1e562d2"
 },
 "/guides/warehouse-floor-loading-dock-pressure-washing/": {
 "d": "2026-12-04",
-"h": "9e1fc34512e316f4baa3f380317e52a5357bccb2"
+"h": "5032be164d412e21a07be04b7d5974ac286673e4"
 },
 "/guides/winter-elevator-pit-checklist/": {
 "d": "2026-12-04",
-"h": "99ac1ee8f9a054ad20f376139c0ce4dd277f406d"
+"h": "05abd245d954c5a09745dd9578bd8bdfea0a0540"
 },
 "/guides/winter-pressure-washing-ontario/": {
 "d": "2026-12-04",
-"h": "ae9f1fe19b8141d13133c38f62ac462db8fe70d8"
+"h": "0fa54599546eb1d959edf58ed20746fcb9e84236"
 },
 "/heavy-equipment-washing/": {
 "d": "2026-12-04",
@@ -505,7 +509,7 @@
 },
 "/sitemap/": {
 "d": "2026-12-04",
-"h": "7b71bb0816a8ba2b672bc81c59138c8e4c7364c5"
+"h": "c97e6e6f7c545d575eabc76b912b2da5fd8ad99a"
 },
 "/stone-restoration/": {
 "d": "2026-12-04",

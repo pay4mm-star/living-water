@@ -82,7 +82,7 @@ GUIDE_CAT = {
     "condo-parking-garage-cleaning-guide": "condo-commercial", "elevator-pit-cleaning-guide": "condo-commercial",
     "winter-elevator-pit-checklist": "condo-commercial", "graffiti-removal-guide": "condo-commercial",
     "cleaning-heritage-brick-and-stone-toronto": "masonry", "how-to-remove-efflorescence": "masonry", "is-sandblasting-safe-for-brick": "masonry",
-    "remove-paint-from-brick": "masonry", "remove-mortar-smears-from-brick": "masonry", "sandblasting-vs-soda-vs-dry-ice-blasting": "masonry", "fire-smoke-damage-first-steps": "masonry",
+    "remove-paint-from-brick": "masonry", "remove-mortar-smears-from-brick": "masonry", "sandblasting-vs-soda-vs-dry-ice-blasting": "masonry", "fire-smoke-damage-first-steps": "masonry", "burst-pipe-water-damage-first-steps": "masonry",
     "soft-washing-vs-pressure-washing": "methods", "power-washing-vs-pressure-washing": "methods", "winter-pressure-washing-ontario": "methods",
     "how-often-to-pressure-wash-ontario": "methods",
     "pressure-washing-cost-factors": "costs",
