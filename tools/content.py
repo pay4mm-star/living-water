@@ -675,20 +675,20 @@ svc("house-washing", group="sub", parent="residential-power-washing", nav="House
     service_type="House washing")
 
 svc("roof-cleaning", group="sub", parent="residential-power-washing", nav="Roof Cleaning & Moss Removal", short="Roofs",
-    title="Roof Moss Removal & Cleaning Toronto & GTA | Living Water",
-    desc="Roof cleaning and moss removal in Toronto & the GTA: soft washing for asphalt shingles, cedar shakes, ceramic tile and metal roofs. No high pressure.",
-    h1="Roof Cleaning & Moss Removal",
+    title="Roof Moss Removal Toronto | Soft Wash Roof Cleaning",
+    desc="Roof moss removal and soft wash roof cleaning in Toronto & the GTA. Moss, algae and lichen killed at the root, no high pressure. Free written quote.",
+    h1="Roof Moss Removal & Roof Cleaning in Toronto & the GTA",
     sub="Moss, algae streaks and lichen removed from asphalt, cedar, ceramic and metal roofs — with low-pressure soft washing, never a high-pressure wand.",
     hero="roof-moss-removal-soft-wash", card="roof-moss-washing-ladder",
     card_text="Soft-wash moss and algae removal for shingle, cedar, ceramic and metal roofs.",
-    answer="Living Water removes moss, algae and lichen from asphalt shingle, cedar shake, ceramic tile and metal roofs across Toronto and the GTA using low-pressure soft washing with cleaners that kill growth at the root. High-pressure washing is not used on roofs because it strips shingle granules and splits cedar.",
+    answer="Living Water removes moss, algae and lichen from asphalt shingle, cedar shake, ceramic tile and metal roofs across Toronto and the GTA using low-pressure soft washing with cleaners that kill growth at the root. High-pressure washing is not used on roofs because it strips shingle granules and splits cedar. We are a Vaughan-based contractor working since 1998, carry $5M liability insurance and WSIB coverage, and give a free fixed written quote: call (416) 663-8000 or request a quote online.",
     body="""
 <p>Roof moss removal, also called roof demossing, treats moss, algae and lichen at the root instead of scraping or blasting it off. Black streaks on shingles are algae; green cushions are moss. Both hold moisture against the roof, lift shingle edges and speed up wear — especially on north-facing and tree-shaded slopes common across the GTA.</p>
 <h2>Roofs we clean</h2>
 <ul class="ticks cols"><li>Asphalt shingle roofs</li><li>Cedar shake and shingle roofs</li><li>Ceramic and clay tile</li><li>Metal roofs</li><li>Flat roofs and rooftop terraces</li><li>Gutters and downspouts</li></ul>
 <h2>Why we never pressure wash shingles</h2>
 <ul class="ticks"><li>High pressure blasts off protective granules, shortening roof life.</li><li>It can lift and break shingles and force water under them.</li><li>Cedar shakes split and fur when hit with high pressure.</li></ul>
-<h2>Our soft-wash process</h2>
+<h2>Soft wash roof cleaning: our process</h2>
 <p>Treatment is applied at low pressure, dwells to kill moss and algae, and the dead growth is gently rinsed or left to weather away. Landscaping is pre-wet and protected, and gutters are cleared of debris.</p>
 <h2>Moss, algae or lichen: what is growing on your roof?</h2>
 <ul class="ticks"><li><strong>Algae</strong> shows as black or dark streaks, usually on the shaded or north-facing slope. It is mostly cosmetic early on, but it spreads.</li><li><strong>Moss</strong> forms thick green or brown cushions that hold water against the shingles and lift their edges. This is the one that does real damage.</li><li><strong>Lichen</strong> is flat, crusty grey-green patches that grip the surface and are the hardest to remove.</li></ul>
@@ -700,6 +700,13 @@ svc("roof-cleaning", group="sub", parent="residential-power-washing", nav="Roof 
 <p>We assess the roof type and pitch, protect plants and fixtures, apply the treatment from the ground or ladder where safe, rinse at low pressure and clear the gutters. You get a free written quote first; see <a href="/pressure-washing-prices-toronto/">pressure washing prices and what affects cost</a>. We are fully insured ($5M liability) and WSIB-covered.</p>
 <h2>Roof demossing and moss removal services</h2>
 <p>Our roof demossing service treats moss, algae and lichen with a low-pressure soft wash so the growth dies back to the root, then rinses gently. It protects the shingle granules that high pressure would strip, and we can advise on keeping moss from returning.</p>
+<h2>What affects the cost of roof moss removal</h2>
+<ul class="ticks"><li><strong>Roof size</strong> and how many slopes have growth.</li><li><strong>Pitch and height</strong>, which set the access and safety setup needed.</li><li><strong>Roof material</strong>: asphalt, cedar, tile and metal each need a different cleaner and care.</li><li><strong>How heavy the growth is</strong>: thick moss cushions take longer than light algae streaks.</li><li><strong>Extras</strong> such as gutter clearing or washing the siding and driveway on the same visit.</li></ul>
+<p>We price each roof after seeing it and put the figure in a fixed written quote, so the number does not change on the day. See <a href="/pressure-washing-prices-toronto/">pressure washing prices in Toronto</a> for how our pricing works.</p>
+<h2>Choosing a roof moss removal company</h2>
+<p>Ask any roof cleaning company how they remove moss. If the answer is a high-pressure wand on shingles, look elsewhere. Also ask for proof of liability insurance and WSIB coverage, since roof work happens at height, and for a written quote before work starts. Living Water uses low-pressure soft washing only, carries $5M liability insurance and WSIB, and has served GTA homeowners and property managers since 1998. Our guide to <a href="/guides/hiring-a-pressure-washing-contractor/">hiring a pressure washing contractor</a> lists more questions to ask.</p>
+<h2>Roof cleaning near you in the GTA</h2>
+<p>We remove roof moss across Toronto and the GTA, including <a href="/pressure-washing-north-york/">North York</a>, <a href="/pressure-washing-etobicoke/">Etobicoke</a>, <a href="/pressure-washing-scarborough/">Scarborough</a>, <a href="/pressure-washing-vaughan/">Vaughan</a>, <a href="/pressure-washing-richmond-hill/">Richmond Hill</a>, <a href="/pressure-washing-markham/">Markham</a>, <a href="/pressure-washing-mississauga/">Mississauga</a> and <a href="/pressure-washing-oakville/">Oakville</a>. Many homeowners pair a roof soft wash with <a href="/house-washing/">house washing</a> and <a href="/driveway-interlock-cleaning/">driveway cleaning</a> in one visit.</p>
 """,
     photos=["roof-moss-removal-soft-wash", "roof-moss-washing-ladder", "roof-moss-removal-before-1|roof-moss-removal-after-1", "roof-moss-removal-1"],
     faqs=[("Does moss damage a roof?", "Yes. Moss holds moisture, lifts shingle edges and can let water in, shortening the life of the roof."),
@@ -707,17 +714,19 @@ svc("roof-cleaning", group="sub", parent="residential-power-washing", nav="Roof 
           ("When is the best time to clean a roof?", "Spring and fall, when moss is actively growing and temperatures are above freezing."),
           ("How do you remove moss from a roof without damaging it?", "We apply a low-pressure cleaner that kills moss, algae and lichen at the root, then rinse gently. We never use a high-pressure wand on shingles, which strips protective granules."),
           ("Will moss grow back after roof cleaning?", "It can return on shaded, damp slopes over time. Trimming overhanging branches and keeping gutters clear slows regrowth, and a repeat soft wash every few years keeps it under control."),
-          ("Do you clean roofs across the whole GTA?", "Yes: Toronto, Vaughan, Markham, Richmond Hill, Mississauga, Brampton, Oakville and surrounding areas.")],
+          ("Do you clean roofs across the whole GTA?", "Yes: Toronto, Vaughan, Markham, Richmond Hill, Mississauga, Brampton, Oakville and surrounding areas."),
+          ("Who does roof moss removal in Toronto?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, removes roof moss across Toronto and the GTA with low-pressure soft washing. It carries $5M liability insurance and WSIB coverage and gives a free fixed written quote."),
+          ("Is roof demossing the same as roof cleaning?", "Roof demossing is the part of roof cleaning that kills and removes moss. A full roof cleaning also treats algae streaks and lichen and clears debris from the gutters.")],
     service_type="Roof cleaning")
 
 svc("deck-fence-cleaning", group="sub", parent="residential-power-washing", nav="Deck & Fence Cleaning", short="Decks",
-    title="Deck & Fence Pressure Washing Toronto & GTA | Living Water",
-    desc="Deck and fence cleaning in Toronto & the GTA: wood, composite and PVC washed at safe pressure to remove grey, mildew and stains before staining.",
-    h1="Deck & Fence Cleaning",
+    title="Deck Cleaning Toronto | Deck & Fence Pressure Washing",
+    desc="Deck and fence cleaning in Toronto & the GTA: wood, composite and PVC decks washed at low pressure to remove grey, mildew and stains. Ready to stain.",
+    h1="Deck & Fence Cleaning in Toronto & the GTA",
     sub="Grey, weathered wood, mildew and stains removed from decks, fences, railings and pergolas — ready for stain or sealer.",
     hero="stamped-concrete-garden-path-beside-a-cedar-deck-after-cleaning", card="stamped-concrete-garden-path-beside-a-cedar-deck-after-cleaning",
     card_text="Wood, composite and PVC decks and fences cleaned at safe pressure, ready to stain.",
-    answer="Living Water cleans wood, composite and PVC decks, fences, railings and pergolas across Toronto and the GTA using low pressure and wood-safe cleaners that remove greying, mildew and stains without raising or furring the grain, leaving the wood ready for stain or sealer.",
+    answer="Living Water cleans wood, composite and PVC decks, fences, railings and pergolas across Toronto and the GTA using low pressure and wood-safe cleaners that remove greying, mildew and stains without raising or furring the grain, leaving the wood ready for stain or sealer. We are a Vaughan-based contractor working since 1998 with $5M liability insurance and WSIB coverage, and every job starts with a free fixed written quote: call (416) 663-8000 or request a quote online.",
     body="""
 <p>Sun and rain turn wood grey, shade grows mildew, and composite boards collect mould and pollen in their texture. Too much pressure gouges and furs wood, so decks and fences need a gentler approach than concrete.</p>
 <h2>What we clean</h2>
@@ -733,13 +742,24 @@ svc("deck-fence-cleaning", group="sub", parent="residential-power-washing", nav=
 <p>Late spring through early fall, once the wood has dried out and nights stay above freezing, gives the best result and lets stain cure properly. If you plan to stain, book the cleaning first and allow the wood to dry fully. For help with what drives the price, see <a href="/pressure-washing-prices-toronto/">pressure washing prices in Toronto</a>. Every job comes with a free written quote, $5M liability insurance and WSIB clearance.</p>
 <h2>Deck pressure washing in Toronto, done gently</h2>
 <p>Deck pressure washing should never mean blasting the wood. We use low pressure and a wood-safe cleaner so the fibres stay intact, leaving the boards clean and ready for you or your painter to stain or seal.</p>
+<h2>Deck cleaning before staining</h2>
+<p>We do the cleaning and prep, not the staining. A clean, fully dry deck is what lets a new stain soak in evenly, so we leave the boards ready for you or your painter and tell you when the wood should be dry enough. Our guide to <a href="/guides/deck-cleaning-before-staining-ontario/">deck cleaning before staining in Ontario</a> walks through the full order.</p>
+<h2>Fence cleaning in Toronto</h2>
+<p>Fences take the same weather as decks but are often harder to reach: one side faces a neighbour, the base sits in soil and planting, and shaded runs grow mildew. We clean wood, vinyl and composite fences panel by panel with a cleaner and pressure matched to the material, protect the plants along the fence line, and can wash both sides where access is arranged.</p>
+<h2>What affects the price of deck and fence cleaning</h2>
+<ul class="ticks"><li><strong>Area</strong>: deck square footage and fence length and height.</li><li><strong>Material</strong>: wood, composite and PVC each need a different cleaner.</li><li><strong>Condition</strong>: heavy mildew, old peeling stain or deep greying take longer.</li><li><strong>Extras</strong>: stairs, railings, pergolas and moving patio furniture.</li><li><strong>Access</strong>: rooftop terraces, balconies and narrow side yards.</li></ul>
+<p>We price after seeing the job and put it in a fixed written quote. See <a href="/pressure-washing-prices-toronto/">pressure washing prices in Toronto</a> for how pricing works.</p>
+<h2>Deck cleaning near you in the GTA</h2>
+<p>We clean decks and fences across Toronto and the GTA, including <a href="/pressure-washing-north-york/">North York</a>, <a href="/pressure-washing-etobicoke/">Etobicoke</a>, <a href="/pressure-washing-vaughan/">Vaughan</a>, <a href="/pressure-washing-richmond-hill/">Richmond Hill</a>, <a href="/pressure-washing-markham/">Markham</a>, <a href="/pressure-washing-mississauga/">Mississauga</a> and <a href="/pressure-washing-oakville/">Oakville</a>. Patios and interlock around the deck can be done on the same visit: see <a href="/driveway-interlock-cleaning/">driveway and interlock cleaning</a> and <a href="/paver-stone-sealing/">paver sealing</a>.</p>
 """,
     photos=["stamped-concrete-garden-path-beside-a-cedar-deck-after-cleaning", "boat-deck-mobile-power-wash-before|boat-deck-mobile-power-wash-after", "rooftop-deck-rust-stain-removal-before-1|rooftop-deck-rust-stain-removal-after-1", "rooftop-terrace-pressure-washing-crew", "hot-water-washing-a-condo-terrace-and-planter-wall", "flagstone-garden-path-cleaning-2"],
     faqs=[("Should a deck be cleaned before staining?", "Yes. Cleaning removes grey fibres, mildew and old residue so new stain penetrates evenly."),
           ("Can composite decks be pressure washed?", "Yes, at low pressure with a suitable cleaner. Check your manufacturer's guidelines."),
           ("How long before I can stain after cleaning?", "Wood usually needs 24–48 hours of dry weather; the stain manufacturer's instructions take priority."),
           ("How do you clean a grey deck without damaging the wood?", "We use a wood-safe cleaner to lift grey fibres and mildew, then rinse at low pressure along the grain. High pressure furs and gouges wood, so we avoid it."),
-          ("Do you clean decks and fences across the GTA?", "Yes: Toronto, Vaughan, Markham, Richmond Hill, Mississauga, Brampton, Oakville and nearby areas. Request a free quote and we will confirm timing.")],
+          ("Do you clean decks and fences across the GTA?", "Yes: Toronto, Vaughan, Markham, Richmond Hill, Mississauga, Brampton, Oakville and nearby areas. Request a free quote and we will confirm timing."),
+          ("Do you also stain decks?", "No. We clean and prepare decks and fences so they are ready for you or your painter to stain or seal, and we tell you when the wood should be dry enough."),
+          ("Who does deck cleaning in Toronto?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, cleans wood, composite and PVC decks and fences across Toronto and the GTA at low pressure. It carries $5M liability insurance and WSIB coverage and gives a free fixed written quote.")],
     service_type="Deck and fence cleaning")
 
 svc("paver-stone-sealing", group="sub", parent="stone-restoration", nav="Paver & Stone Sealing", short="Sealing",
