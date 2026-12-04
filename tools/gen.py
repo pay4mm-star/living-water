@@ -331,7 +331,7 @@ CLIENT_LOGOS = [("city-of-toronto", "City of Toronto"), ("cbre", "CBRE"), ("thys
 HERO_STYLE = "slider"   # "classic" = original photo-background banner (see docs/hero-backup/)
 # service pages with a before/after slider banner: slug -> (before, after, label)
 SLIDER_HEROES = {"graffiti-removal": ("graffiti-removal-block-wall-before", "graffiti-removal-block-wall-after", "graffiti removal from a block wall"),
-    "efflorescence-removal": ("efflorescence-removal-brick-facade-before", "efflorescence-removal-brick-facade-after", "efflorescence removal on a new brick building"),
+    "efflorescence-removal": ("efflorescence-brick-facade-before", "efflorescence-brick-facade-after", "efflorescence removal on a new brick building"),
     "brick-cleaning-paint-removal": ("commercial-brick-paint-removal-before", "commercial-brick-paint-removal-after", "paint removal from a commercial brick building"),
     "residential-power-washing": ("stone-patio-cleaning-before", "stone-patio-cleaning-after", "residential stone patio pressure washing")}
 HERO_PAIR = ("efflorescence-removal-on-a-stone-wall-before-1", "efflorescence-removal-on-a-stone-wall-after-1")
