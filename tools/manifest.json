@@ -4759,7 +4759,7 @@
   ]
  },
  "new-condo-lobby-brick-cleaning-before": {
-  "alt": "Dark brick lobby wall beside the entry intercom with grey mortar haze and smears before masonry cleaning",
+  "alt": "Dark brick lobby wall beside the entry intercom covered in white efflorescence before removal",
   "w": 1446,
   "h": 1807,
   "sizes": [
@@ -4772,7 +4772,7 @@
   ]
  },
  "new-condo-lobby-brick-cleaning-after": {
-  "alt": "Same lobby brick wall after cleaning, mortar haze removed and the intercom masked off",
+  "alt": "Same lobby brick wall after efflorescence removal, with the intercom masked off",
   "w": 1446,
   "h": 1807,
   "sizes": [
@@ -4785,7 +4785,7 @@
   ]
  },
  "new-building-brick-exterior-cleaning-before": {
-  "alt": "New mid-rise building brick exterior with hazy mortar residue before post-construction masonry cleaning",
+  "alt": "New mid-rise building brick exterior with white efflorescence before removal",
   "w": 1253,
   "h": 1566,
   "sizes": [
@@ -4797,9 +4797,33 @@
   ]
  },
  "new-building-brick-exterior-cleaning-after": {
-  "alt": "Same building brick exterior after post-construction masonry cleaning, even dark colour restored",
+  "alt": "Same building brick exterior after efflorescence removal, even dark colour restored",
   "w": 1253,
   "h": 1566,
+  "sizes": [
+   320,
+   480,
+   640,
+   800,
+   960
+  ]
+ },
+ "efflorescence-removal-new-brick-building-before": {
+  "alt": "New brick building facade streaked with white efflorescence before removal",
+  "w": 1253,
+  "h": 940,
+  "sizes": [
+   320,
+   480,
+   640,
+   800,
+   960
+  ]
+ },
+ "efflorescence-removal-new-brick-building-after": {
+  "alt": "The same brick facade after efflorescence removal, even dark colour restored",
+  "w": 1253,
+  "h": 940,
   "sizes": [
    320,
    480,
