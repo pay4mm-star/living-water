@@ -466,7 +466,7 @@ dict(slug="remove-road-salt-stains-concrete-interlock",
 dict(slug="remove-mortar-smears-from-brick",
   title="How to Remove Mortar Smears and Haze from New Brick",
   meta="How to remove mortar smears, splatter and cement haze from new brick in Toronto: timing, dry removal, safe cleaners, acid wash risks and when to call a pro.",
-  hero="new-building-brick-exterior-cleaning-after", related=["brick-cleaning-paint-removal", "efflorescence-removal", "stone-restoration"],
+  hero="brick-masonry-house-cleaning-after", related=["brick-cleaning-paint-removal", "efflorescence-removal", "stone-restoration"],
   answer="Remove as much hardened mortar as possible dry, with a wooden or plastic scraper and a stiff brush, before using any liquid. Then pre-wet the wall, apply a masonry cleaner made for the brick type, scrub, and rinse thoroughly with low pressure. Acid-based cleaners must be diluted, tested on a hidden area and fully rinsed or neutralised, and they should never be used on limestone, marble or other acid-sensitive stone.",
   body="""
 <p>Mortar smears, splatter and a grey cement haze are normal on new brick. They appear on new homes, additions, garden walls and condo lobbies once the masons finish, and they hide the true colour of the brick. This guide explains what the haze is, how it is removed without burning the brick or opening the joints, and when a job is better left to a masonry cleaning contractor.</p>
