@@ -4,11 +4,30 @@
   if (toggle && nav) toggle.addEventListener('click', function () {
     var open = nav.classList.toggle('open'); toggle.setAttribute('aria-expanded', open);
   });
-  document.querySelectorAll('.has-sub > button').forEach(function (b) {
-    b.addEventListener('click', function () {
-      var li = b.parentElement, open = li.classList.toggle('open'); b.setAttribute('aria-expanded', open);
+  // only one dropdown open at a time (a clicked menu used to stay open while hovering another)
+  var subs = Array.prototype.slice.call(document.querySelectorAll('.has-sub'));
+  function closeOthers(keep) {
+    subs.forEach(function (li) {
+      if (li === keep) return;
+      li.classList.remove('open');
+      var bt = li.querySelector(':scope > button'); if (bt) bt.setAttribute('aria-expanded', 'false');
+      if (li.contains(document.activeElement)) document.activeElement.blur();
     });
+  }
+  subs.forEach(function (li) {
+    var b = li.querySelector(':scope > button');
+    if (b) b.addEventListener('click', function () {
+      closeOthers(li);
+      var open = li.classList.toggle('open'); b.setAttribute('aria-expanded', open);
+    });
+    li.addEventListener('mouseenter', function () { if (window.innerWidth > 1000) closeOthers(li); });
+    li.addEventListener('mouseleave', function () {
+      if (window.innerWidth > 1000) { li.classList.remove('open'); if (b) b.setAttribute('aria-expanded', 'false'); if (li.contains(document.activeElement)) document.activeElement.blur(); }
+    });
+    li.addEventListener('focusin', function () { closeOthers(li); });
   });
+  document.addEventListener('click', function (e) { if (!e.target.closest('.has-sub')) closeOthers(null); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeOthers(null); });
   // before/after sliders
   document.querySelectorAll('.ba').forEach(function (ba) {
     var r = ba.querySelector('input'), a = ba.querySelector('.after'), bar = ba.querySelector('.bar');
