@@ -4808,10 +4808,10 @@
    960
   ]
  },
- "efflorescence-removal-new-brick-building-before": {
-  "alt": "New brick building facade streaked with white efflorescence before removal",
+ "efflorescence-removal-brick-facade-before": {
+  "alt": "Dark brick facade of a new building streaked with white efflorescence below the windows before removal",
   "w": 1253,
-  "h": 940,
+  "h": 800,
   "sizes": [
    320,
    480,
@@ -4820,10 +4820,10 @@
    960
   ]
  },
- "efflorescence-removal-new-brick-building-after": {
+ "efflorescence-removal-brick-facade-after": {
   "alt": "The same brick facade after efflorescence removal, even dark colour restored",
   "w": 1253,
-  "h": 940,
+  "h": 800,
   "sizes": [
    320,
    480,
