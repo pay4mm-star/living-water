@@ -44,7 +44,9 @@ def export(src, key, alt, manifest):
     w, h = im.size
     sizes = []
     for tw in WIDTHS:
-        if tw > w and sizes: break
+        if tw > w and sizes:
+            if sizes[-1] < w: tw = w   # keep the full-size image too
+            else: break
         tw = min(tw, w)
         im.resize((tw, round(h * tw / w)), Image.LANCZOS).save(f"{IMG}/{key}-{tw}.webp", "WEBP", quality=72, method=6)
         sizes.append(tw)

@@ -4768,7 +4768,8 @@
    640,
    800,
    960,
-   1280
+   1280,
+   1446
   ]
  },
  "new-condo-lobby-brick-cleaning-after": {
@@ -4781,7 +4782,8 @@
    640,
    800,
    960,
-   1280
+   1280,
+   1446
   ]
  },
  "new-building-brick-exterior-cleaning-before": {
@@ -4793,7 +4795,8 @@
    480,
    640,
    800,
-   960
+   960,
+   1253
   ]
  },
  "new-building-brick-exterior-cleaning-after": {
@@ -4805,7 +4808,8 @@
    480,
    640,
    800,
-   960
+   960,
+   1253
   ]
  },
  "efflorescence-brick-facade-before": {
@@ -4817,7 +4821,8 @@
    480,
    640,
    800,
-   960
+   960,
+   1253
   ]
  },
  "efflorescence-brick-facade-after": {
@@ -4829,7 +4834,8 @@
    480,
    640,
    800,
-   960
+   960,
+   1253
   ]
  }
 }
