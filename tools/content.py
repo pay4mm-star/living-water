@@ -271,13 +271,13 @@ svc("sandblasting-services",
 
 svc("brick-cleaning-paint-removal",
     group="core", nav="Brick Cleaning & Paint Removal", short="Brick & Paint",
-    title="Brick Cleaning & Paint Removal Toronto | Living Water",
-    desc="Brick cleaning, acid washing and paint removal for homes and commercial buildings in Toronto & the GTA — without damaging brick, mortar or windows.",
-    h1="Brick Cleaning & Paint Removal in Toronto",
+    title="Brick Cleaning Toronto | Brick Wash & Paint Removal",
+    desc="Professional brick cleaning in Toronto & the GTA: brick washing, acid washing and paint removal for homes and buildings, without harming brick or mortar.",
+    h1="Brick Cleaning & Paint Removal in Toronto & the GTA",
     sub="Professional brick cleaning and paint stripping without unnecessary damage to brick, mortar, windows or landscaping.",
     hero="brick-wall-paint-removal-pressure-washing", card="brick-masonry-house-cleaning-after",
     card_text="Patient, technology-led brick cleaning and paint removal — because masonry damage can't be undone.",
-    answer="Living Water cleans brick and removes paint from interior and exterior masonry across Toronto and the GTA, choosing between chemical cleaning, controlled pressure washing and abrasive blasting after assessing the brick and the coating — so mortar, windows and plants are protected.",
+    answer="Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, cleans brick and removes paint from interior and exterior masonry on homes, condos and commercial buildings across Toronto and the GTA. We test a small area first, then choose chemical cleaning, controlled low-pressure washing or gentle media blasting to suit the brick and what is on it, so mortar, windows and plants are protected. We carry $5M liability insurance and WSIB coverage, and every job gets a free fixed written quote: call (416) 663-8000.",
     body="""
 <p>Brick collects years of dirt, staining, paint, efflorescence and other build-up. Removing it is not simply a matter of more pressure — the wrong method can scar brick faces, wash out mortar, etch glass and kill landscaping. Once that damage is done, there is no going back.</p>
 <p>That is why we assess the brick and the material to be removed before selecting a cleaning, chemical or blasting method — and always neutralise acid washes properly.</p>
@@ -287,11 +287,25 @@ svc("brick-cleaning-paint-removal",
 </ul>
 <h2>Brick pressure washing, done safely</h2>
 <p>Brick pressure washing is about control, not force. Too much pressure erodes the face of the brick and blows out mortar, so we test first, use the lowest pressure that works and combine it with masonry-safe cleaners. For older brick, read <a href="/guides/is-sandblasting-safe-for-brick/">is sandblasting safe for brick</a> and <a href="/guides/cleaning-heritage-brick-and-stone-toronto/">cleaning heritage brick and stone</a>. For mortar smears and cement haze on new brick, see <a href="/guides/remove-mortar-smears-from-brick/">how to remove mortar smears from brick</a>.</p>
+<h2>What we remove from brick</h2>
+<ul class="ticks"><li><strong>Dirt, soot and traffic grime</strong> on street-facing walls, chimneys and storefronts.</li><li><strong>Paint and old coatings</strong>, including painted brick homes going back to natural brick. See our guide on <a href="/guides/remove-paint-from-brick/">how to remove paint from brick</a>.</li><li><strong>Mortar smears and cement haze</strong> left on new brick by construction.</li><li><strong>Efflorescence</strong>, the white salt bloom on brick; for larger or recurring problems see <a href="/efflorescence-removal/">efflorescence removal</a>.</li><li><strong>Graffiti</strong> on brick walls; see <a href="/graffiti-removal/">graffiti removal</a>.</li><li><strong>Algae, moss and rust or metal staining</strong> on shaded or wet walls.</li></ul>
+<h2>How a brick cleaning job works</h2>
+<ol><li><strong>Assessment and quote.</strong> We look at the brick type, its age and condition, the mortar and what needs removing, from photos or a site visit, and give you a free fixed written quote.</li><li><strong>Test patch.</strong> The cleaner or stripper is tried on a small, out-of-the-way area so you can see the result before we do the wall.</li><li><strong>Protection.</strong> Windows, doors, trim and plants are masked or pre-wet, and the work area is set up.</li><li><strong>Cleaning.</strong> The cleaner or stripper is applied and given time to work, then rinsed at low pressure. Acid washes are diluted correctly and neutralised.</li><li><strong>Rinse and walkthrough.</strong> We rinse down, clean up and check the wall with you.</li></ol>
+<h2>Homes, condos and commercial buildings</h2>
+<p>We clean brick on houses, townhomes, condo buildings, plazas, storefronts and new developments. For new homes and subdivisions, see <a href="/masonry-cleaning-for-home-builders/">masonry cleaning for home builders</a>; for condo lobbies and facades, our <a href="/condo-property-manager-pressure-washing-toronto/">condo and property manager page</a>. Older and heritage brick is softer and needs gentler methods, which we cover on our <a href="/historical-remediation/">heritage restoration</a> page. Commercial work can be scheduled after hours.</p>
+<h2>What affects the price of brick cleaning</h2>
+<ul class="ticks"><li><strong>Wall area</strong> and how many elevations need cleaning.</li><li><strong>What is being removed</strong>: light dirt is quicker than layers of paint or heavy staining.</li><li><strong>Brick type and condition</strong>, which decide how gentle the method has to be.</li><li><strong>Height and access</strong>, such as ladders, lifts or work over landscaping.</li><li><strong>Protection needed</strong> for windows, plants and neighbouring property.</li></ul>
+<p>We price each job after seeing it and put the figure in a fixed written quote. See <a href="/pressure-washing-prices-toronto/">pressure washing prices in Toronto</a> for how our pricing works.</p>
+<h2>Brick cleaning near you in the GTA</h2>
+<p>We clean brick across Toronto and the GTA, including <a href="/pressure-washing-north-york/">North York</a>, <a href="/pressure-washing-etobicoke/">Etobicoke</a>, <a href="/pressure-washing-scarborough/">Scarborough</a>, <a href="/pressure-washing-vaughan/">Vaughan</a>, <a href="/pressure-washing-richmond-hill/">Richmond Hill</a>, <a href="/pressure-washing-markham/">Markham</a>, <a href="/pressure-washing-mississauga/">Mississauga</a> and <a href="/pressure-washing-brampton/">Brampton</a>. For heavy coatings on durable masonry, see <a href="/sandblasting-services/">sandblasting</a>.</p>
 """,
     photos=["commercial-brick-paint-removal-before|commercial-brick-paint-removal-after", "downtown-toronto-masonry-restoration-before|downtown-toronto-masonry-restoration-after", "new-building-brick-exterior-cleaning-before|new-building-brick-exterior-cleaning-after", "new-condo-lobby-brick-cleaning-before|new-condo-lobby-brick-cleaning-after", "brick-masonry-house-cleaning-before|brick-masonry-house-cleaning-after", "brick-arch-window-cleaning", "yellow-brick-wall-cleaning", "brick-wall-cleaning-technician", "red-brick-wall-cleaning-before-1|red-brick-wall-cleaning-after-1", "technician-masking-windows-beside-a-brick-wall-before-paint-removal", "interior-brick-wall-paint-removal"],
     faqs=[("Can paint be removed from brick without damaging it?", "In most cases, yes. We use chemical strippers and controlled low-pressure rinsing, or gentle media blasting for stubborn coatings, after testing a small area."),
           ("What is a brick acid wash?", "An acid wash dissolves mortar smears and mineral stains from new or old brick. It must be correctly diluted, tested and neutralised to avoid burning the brick."),
-          ("Do you clean interior brick?", "Yes — interior brick walls and fireplaces can be cleaned with low-moisture methods and full protection of the room.")],
+          ("Do you clean interior brick?", "Yes — interior brick walls and fireplaces can be cleaned with low-moisture methods and full protection of the room."),
+          ("Can you pressure wash brick?", "Yes, but with control. High pressure can erode the brick face and blow out mortar, so we use the lowest pressure that works together with a masonry-safe cleaner, after a test patch."),
+          ("How much does brick cleaning cost in Toronto?", "It depends on the wall area, what is being removed, the brick's condition, height and access. We give a free fixed written quote after seeing photos or the site."),
+          ("Who does brick cleaning in Toronto?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, cleans brick and removes paint on homes and commercial buildings across Toronto and the GTA. It carries $5M liability insurance and WSIB coverage and gives free fixed written quotes.")],
     service_type="Brick cleaning and paint removal")
 
 svc("historical-remediation",
@@ -471,13 +485,13 @@ svc("elevator-pit-water-removal",
 
 svc("efflorescence-removal",
     group="special", nav="Efflorescence Removal", short="Efflorescence",
-    title="Efflorescence Removal Toronto & GTA | Living Water",
-    desc="White efflorescence and mineral deposits removed from brick, stone, concrete and interlock in the GTA. Warranty provider for Ontario stone makers.",
-    h1="Efflorescence Removal for Brick, Stone & Masonry",
+    title="Efflorescence Removal Toronto | Brick & Masonry Cleaning",
+    desc="Efflorescence removal in Toronto & the GTA for homes and commercial buildings: white salt deposits cleaned off brick, stone, precast, concrete and pavers.",
+    h1="Efflorescence Removal in Toronto for Brick, Stone & Masonry",
     sub="White, powdery mineral deposits removed safely from brick, stone, concrete and interlock.",
     hero="efflorescence-removal-front-steps-after", card="efflorescence-removal-on-black-granite-stairs-after-1",
     card_text="Trusted as the exclusive warranty service provider for many Ontario stone manufacturers.",
-    answer="Efflorescence is the white, powdery salt deposit left when moisture moves through masonry and evaporates. Living Water removes it from brick, natural stone, concrete and interlock across Toronto and the GTA, and is trusted as the warranty service provider for many Ontario stone manufacturers.",
+    answer="Efflorescence is the white, powdery salt deposit left when moisture moves through masonry and evaporates. Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, removes it from brick, natural stone, precast, concrete and interlock on homes, condos and commercial buildings across Toronto and the GTA. We test a masonry cleaner on each material, then pre-wet, clean and rinse at controlled pressure. We are trusted as the warranty service provider for many Ontario stone manufacturers, carry $5M liability insurance and WSIB coverage, and give free fixed written quotes: (416) 663-8000.",
     body="""
 <p>Living Water has an extensive track record fixing new and old efflorescence problems. We assess the material first and choose the right cleaning method rather than treating every surface the same — especially important for older brick, stone and heritage masonry, where aggressive cleaning causes damage.</p>
 <h2>Efflorescence services</h2>
@@ -488,12 +502,23 @@ svc("efflorescence-removal",
 <p>It can return if moisture keeps moving through the material. New masonry often blooms for a season while it cures. We explain the cause on your property and the right approach — including when sealing helps.</p>
 <h2>Commercial masonry cleaning and efflorescence removal</h2>
 <p>On commercial buildings, condos and new developments, efflorescence shows up on brick facades, precast panels, retaining walls, entrance steps and parking structures. We clean commercial masonry in phases around tenants and traffic, test the cleaner on each material first, and document the work with before-and-after photos for property managers and builders. Builders can also see our <a href="/masonry-cleaning-for-home-builders/">masonry cleaning for home builders</a>, and condo managers our <a href="/condo-property-manager-pressure-washing-toronto/">condo and property manager page</a>.</p>
+<h2>How we remove efflorescence</h2>
+<ol><li><strong>Identify it.</strong> We confirm the white marks are efflorescence and not mortar haze, road salt or lime run, because each needs a different cleaner.</li><li><strong>Test.</strong> The cleaner is tried on a small area of each material, since brick, natural stone, precast and pavers react differently.</li><li><strong>Protect and pre-wet.</strong> Windows, metal, plants and nearby surfaces are protected, and the masonry is soaked so the cleaner stays on the surface.</li><li><strong>Clean and rinse.</strong> The masonry cleaner is applied, given time to dissolve the deposit, then rinsed at controlled pressure.</li><li><strong>Advise.</strong> We point out the likely moisture source and when sealing makes sense.</li></ol>
+<h2>When to book efflorescence removal</h2>
+<p>Clean in dry, above-freezing weather, after the masonry has had time to dry out. On new construction, it often pays to let the first bloom finish before cleaning. Deposits that keep coming back after rain usually point to a moisture problem to fix first, such as gutters, downspouts or grading. For pavers, see <a href="/paver-stone-sealing/">paver and stone sealing</a>; for brick walls with paint or heavy grime as well, <a href="/brick-cleaning-paint-removal/">brick cleaning and paint removal</a>; and for natural stone, <a href="/stone-restoration/">stone restoration</a>.</p>
+<h2>What affects the price</h2>
+<ul class="ticks"><li><strong>Area</strong> and how many walls, steps or paver sections are affected.</li><li><strong>Material</strong>: brick, natural stone, precast and pavers need different cleaners.</li><li><strong>How established the deposit is</strong>: fresh bloom is quicker than hard, built-up crust.</li><li><strong>Height and access</strong>, and protection needed for windows and plants.</li></ul>
+<p>Every job gets a free fixed written quote; see <a href="/pressure-washing-prices-toronto/">pressure washing prices in Toronto</a>.</p>
+<h2>Efflorescence removal across the GTA</h2>
+<p>We remove efflorescence across Toronto and the GTA, including <a href="/pressure-washing-vaughan/">Vaughan</a>, <a href="/pressure-washing-north-york/">North York</a>, <a href="/pressure-washing-markham/">Markham</a>, <a href="/pressure-washing-richmond-hill/">Richmond Hill</a>, <a href="/pressure-washing-mississauga/">Mississauga</a>, <a href="/pressure-washing-brampton/">Brampton</a>, <a href="/pressure-washing-oakville/">Oakville</a> and <a href="/pressure-washing-hamilton/">Hamilton</a>.</p>
 <p>For light deposits you can handle yourself, read our guide on <a href="/guides/how-to-remove-efflorescence/">how to remove efflorescence</a>.</p>
 """,
     photos=["new-condo-lobby-brick-cleaning-before|new-condo-lobby-brick-cleaning-after", "efflorescence-removal-front-steps-before|efflorescence-removal-front-steps-after", "efflorescence-removal-on-black-granite-stairs-before-1|efflorescence-removal-on-black-granite-stairs-after-1", "charcoal-paver-driveway-with-white-efflorescence-blotches-before-clean|charcoal-paver-driveway-after-efflorescence-cleaning", "efflorescence-removal-on-precast-steps-before-1|efflorescence-removal-on-precast-steps-after-1", "efflorescence-removal-on-a-stone-wall-before-1|efflorescence-removal-on-a-stone-wall-after-1", "white-efflorescence-on-a-new-dark-brick-corner-before-cleaning", "precast-stone-coping-cleaning"],
     faqs=[("What causes efflorescence?", "Water dissolves salts inside brick, mortar, concrete or stone, carries them to the surface and evaporates, leaving a white crystalline deposit."),
           ("Can pressure washing alone remove efflorescence?", "Light, fresh efflorescence sometimes brushes or rinses off, but established deposits usually need a suitable masonry cleaner followed by controlled rinsing."),
-          ("Is efflorescence covered by my stone warranty?", "Many Ontario stone and paver manufacturers use Living Water as their warranty service provider. Check with your supplier or contact us.")],
+          ("Is efflorescence covered by my stone warranty?", "Many Ontario stone and paver manufacturers use Living Water as their warranty service provider. Check with your supplier or contact us."),
+          ("Do you remove efflorescence from commercial buildings?", "Yes. We clean efflorescence off brick facades, precast panels, retaining walls, entrance steps and parking structures on condos, commercial buildings and new developments, working in phases around tenants and traffic."),
+          ("Who does efflorescence removal in Toronto?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, removes efflorescence from brick, stone, precast, concrete and pavers across Toronto and the GTA. It is the warranty service provider for many Ontario stone manufacturers, carries $5M liability insurance and WSIB coverage, and gives free fixed written quotes.")],
     service_type="Efflorescence removal")
 
 svc("graffiti-removal",
