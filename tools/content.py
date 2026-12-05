@@ -175,7 +175,7 @@ svc("industrial-power-washing",
     sub="Plants, silos, tanks, food facilities and heavy equipment cleaned safely — from blasting condenser pipes to restoring a whole facility.",
     hero="industrial-pressure-washing-crew-gta", card="silo-tank-exterior-cleaning-boom-lift",
     card_text="Hydro jetting, tank and silo cleaning, and degreasing for plants and heavy equipment.",
-    answer="Living Water provides industrial pressure washing and hydro jetting across Ontario — cleaning silos and tanks inside and out, manufacturing and food plants, bridges and dams, condenser pipes and heavy equipment — with safety-first planning and 24/7 emergency response.",
+    answer="Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, provides industrial pressure washing and hydro jetting across Toronto, the GTA and Ontario — cleaning silos and tanks inside and out, manufacturing and food plants, warehouse floors and loading docks, bridges and dams, condenser pipes and heavy equipment — with hot-water equipment, certified boom and scissor lift operators, work scheduled around your shifts and 24/7 emergency response. We carry $5M liability insurance and WSIB coverage and give a free fixed written quote.",
     body="""
 <p>Industrial cleaning demands more than horsepower. It needs a plan that protects your people, your equipment and your production schedule. The Living Water team has extensive experience with the unique requirements of industrial cleaning and remediation, and health and safety come first on every site.</p>
 <p>Keeping equipment and machinery clean keeps it running smoothly and extends its working life. We work with you to build a cleaning schedule that is safe for your business, your employees and your workplace.</p>
@@ -189,12 +189,25 @@ svc("industrial-power-washing",
 <p>Hydro jetting, also called high-pressure water jetting or hydro blasting, uses very high-pressure water to strip scale, sludge, coatings and build-up from pipes, condensers, tanks, floors and equipment without abrasive media. We bring the right pressure and nozzle for each job to plants, warehouses and job sites across Toronto, from Leslieville, Parkdale and Etobicoke to Scarborough and Markham, and throughout the GTA.</p>
 <h2>Warehouse and factory pressure washing</h2>
 <p>We wash warehouse and factory floors, loading docks, walls and outdoor yards, using hot water to cut oil and grease, and schedule the work around your shifts so production keeps running. For machinery, see our <a href="/heavy-equipment-washing/">heavy equipment washing</a> service.</p>
+<h2>Choosing an industrial pressure washing contractor in the GTA</h2>
+<p>Before you book industrial pressure washing, check these points with any contractor:</p>
+<ul class="ticks">
+<li><strong>Insurance and WSIB</strong> — Living Water carries $5M commercial general liability insurance and is WSIB covered, and can send certificates for your site file.</li>
+<li><strong>Work at height</strong> — our technicians are certified boom and scissor lift operators for tanks, silos, high bays and facades.</li>
+<li><strong>Wash water and runoff</strong> — municipal sewer bylaws restrict what can enter storm drains, so we plan how wash water will be directed or recovered during the site walk, based on the site's drainage and the local rules.</li>
+<li><strong>Hot water</strong> — hot-water equipment cuts oil, grease and food residue that cold water leaves behind.</li>
+<li><strong>Scheduling</strong> — work is planned around your shifts, after hours if needed, with a 24/7 emergency line: (647) 833-4343.</li>
+<li><strong>Experience</strong> — Living Water has cleaned plants, tanks and equipment since 1998.</li>
+</ul>
+<h2>Industrial pressure washing across the GTA</h2>
+<p>From our base in Vaughan we serve industrial sites across the GTA, including <a href="/pressure-washing-vaughan/">Vaughan</a>, <a href="/pressure-washing-brampton/">Brampton</a>, <a href="/pressure-washing-mississauga/">Mississauga</a>, <a href="/pressure-washing-etobicoke/">Etobicoke</a>, <a href="/pressure-washing-scarborough/">Scarborough</a>, <a href="/pressure-washing-markham/">Markham</a>, <a href="/pressure-washing-milton/">Milton</a> and <a href="/pressure-washing-hamilton/">Hamilton</a>. For rust, scale or coatings that water alone will not remove, see <a href="/sandblasting-services/">sandblasting and media blasting</a>.</p>
 """,
     photos=["silo-tank-exterior-cleaning-boom-lift", "industrial-tank-pressure-washing", "crane-heavy-equipment-washing", "crane-track-degreasing", "industrial-pressure-washing-crew-gta", "storage-tank-exterior-cleaning-1", "industrial-plant-cleaning-at-night-1", "warehouse-concrete-floor-during-hot-water-floor-washing", "industrial-bay-floor-wet-from-pressure-washing"],
     faqs=[("What is hydro jetting?", "Hydro jetting uses very high-pressure water streams to scour build-up from the inside of pipes, condensers and lines without abrasive media."),
           ("Do you offer emergency industrial cleaning?", "Yes. Industrial and commercial clients can reach our 24/7 emergency line at (647) 833-4343."),
           ("Can you clean food processing plants?", "Yes. We provide pressure washing, sanitation and disinfection for food plants, scheduled around production."),
           ('Is hydro jetting the same as pressure washing?', 'Both use water under pressure, but hydro jetting runs at much higher pressure through specialised nozzles to clear pipes, condensers and heavy build-up, while pressure washing cleans surfaces such as floors, walls and equipment. We assess the job and use the right method.'),
+          ("Who does industrial pressure washing in the GTA?", "Living Water Pressure Wash Services, based in Vaughan and working since 1998, provides industrial pressure washing, hydro jetting and degreasing for plants, silos, tanks, warehouses and heavy equipment across Toronto and the GTA. It is $5M insured and WSIB covered, and quotes are free and fixed in writing: call (416) 663-8000."),
           ('Do you use hot water pressure washers?', 'Yes. Hot water is far more effective on oil, grease and food residue, so we use it on warehouse floors, loading docks, garages and equipment.')],
     service_type="Industrial pressure washing")
 
