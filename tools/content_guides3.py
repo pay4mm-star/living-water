@@ -594,4 +594,85 @@ dict(slug="remove-mortar-smears-from-brick",
         ("Why do pipes burst after the cold weather ends?", "A pipe often splits while the water inside is frozen, and the ice blocks the leak. When the pipe thaws, water starts flowing through the split, so the damage appears during or after the thaw."),
         ("Do you handle burst pipe damage in condos and commercial buildings?", "Yes. Living Water responds 24/7 across Toronto and the GTA for homes, commercial units and multi-residential buildings, including water extraction, drying, repairs and pumping out flooded elevator pits."),
         ("Will you document the damage for my insurance claim?", "Yes. We document damage with photos and written scopes that you can provide to your insurer. Contact your insurance company as soon as possible after a loss.")]),
+    dict(
+        slug="rusty-metal-railings-rust-removal",
+        title="How to Remove Rust from Metal Railings Before Painting",
+        meta="How to deal with rusty metal railings in Toronto: why road salt speeds rust, when a wire brush is enough, when blasting is needed and how to prep for paint.",
+        hero="rooftop-deck-rust-stain-removal-1",
+        related=["metal-restoration", "sandblasting-services", "graffiti-removal"],
+        answer="Light surface rust on a metal railing can be cleaned off, sanded back to sound metal and recoated, but rust that has lifted the paint, flaked into scale or pitted the steel usually needs blasting to get back to a clean surface. In Toronto and the GTA, road salt is the main reason railings, posts and steel doors rust from the bottom up, so rinsing salt off and treating rust early keeps the job small. Living Water removes rust and old coatings from steel, aluminium and other metal across the GTA and gives a free fixed written quote.",
+        body="""
+<p>Metal railings take a beating in a GTA winter. Steps, porches, balconies, ramps and parking garage handrails sit in slush that is loaded with road salt and de-icer for months, and the base of every post stays wet far longer than the rail above it. By spring, the paint around the feet of the posts has often blistered, rust is bleeding onto the concrete or stone below, and what looked like a small chip in November has spread.</p>
+<p>This guide explains why railings rust where they do, how to judge how far the rust has gone, which removal method fits each stage, and how to prepare the metal so the new coating lasts.</p>
+
+<h2>Why railings rust from the bottom up</h2>
+<p>Rust needs bare steel, water and oxygen. Salt speeds the process up because salty water conducts better and keeps the surface damp for longer. On railings, that combination concentrates in a few predictable places:</p>
+<ul class="ticks">
+<li><strong>Post bases and anchor plates</strong>, where slush and meltwater sit against the metal.</li>
+<li><strong>Welds, joints and fasteners</strong>, where paint is thinnest and water can creep behind it.</li>
+<li><strong>Chips and scratches</strong> from shovels, snow blowers and salt spreaders.</li>
+<li><strong>Horizontal surfaces</strong> such as the top rail and bottom rail, where water and salt crystals collect.</li>
+</ul>
+<p>Once water gets under the paint, rust spreads sideways beneath the coating. That is why a railing can look fine from a distance while the paint near the base lifts off in sheets when you touch it.</p>
+
+<h2>How bad is it? Three stages of rust</h2>
+<table>
+<thead><tr><th>Stage</th><th>What you see</th><th>Usual approach</th></tr></thead>
+<tbody>
+<tr><td>Surface rust</td><td>Orange staining or light rust at chips; paint around it is still firmly bonded</td><td>Clean, sand or wire-brush to sound metal, prime and touch up</td></tr>
+<tr><td>Scale and failing paint</td><td>Paint blistering or peeling, flaky rust that comes off in layers</td><td>Strip back to bare metal, often by blasting, then a full recoat</td></tr>
+<tr><td>Pitting or section loss</td><td>Craters in the steel, thin or perforated sections, loose posts</td><td>Have the railing checked for safety and repair before any cosmetic work</td></tr>
+</tbody>
+</table>
+<p>A simple test: push a scraper under the paint at the edge of the rust. If the paint stays put, you are dealing with surface rust. If it lifts easily, rust has spread under the coating and spot repairs will not hold for long.</p>
+<p>Railings are a safety item. If a post moves, a base plate is rusted through or a section has visibly thinned, have it assessed and repaired before you think about appearance.</p>
+
+<h2>Removing light surface rust</h2>
+<p>Small areas of surface rust on a railing that is otherwise sound can usually be handled as maintenance:</p>
+<ol class="ticks">
+<li><strong>Wash off salt and grime</strong> first. Painting over salt residue traps it under the new coating.</li>
+<li><strong>Remove loose rust and paint</strong> with a wire brush, scraper or abrasive pad until you reach firmly bonded paint and clean metal.</li>
+<li><strong>Feather the edges</strong> of the surrounding paint so the touch-up does not leave a ridge.</li>
+<li><strong>Clean and dry</strong> the area, then prime bare metal promptly, before new rust forms.</li>
+<li><strong>Topcoat</strong> with a paint suited to exterior metal, following the product's temperature and drying instructions.</li>
+</ol>
+<p>Rust converters can help on hard-to-reach spots, but they work only on thin, tightly bonded rust. They are not a substitute for removing loose scale.</p>
+
+<h2>When blasting is the better option</h2>
+<p>Hand tools struggle once rust has turned to scale or spread under the paint. On ornamental railings with scrolls, pickets and tight corners, wire-brushing every surface back to clean metal is slow and rarely complete, and any rust left behind keeps growing under the new paint.</p>
+<p>Abrasive blasting removes rust, scale and old coatings from every face of the metal in one pass and leaves a clean surface ready for coating. The media and pressure are chosen for the metal: steel can take abrasive or dustless (wet) blasting, while aluminium and finishes that must not be profiled call for gentler media. Our guide to <a href="/sandblasting-services/">sandblasting and media blasting</a> explains the options, and <a href="/metal-restoration/">metal restoration and rust removal</a> covers how we assess railings, doors, gates and architectural metal before choosing a method.</p>
+<p>Blasting on site also means protecting what is around the railing: brick, stone, glass, landscaping and parked cars. That planning is part of every quote.</p>
+
+<h2>Preparing for the new coating</h2>
+<p>Most coating failures on railings come down to preparation, not the paint itself. A few points make the biggest difference:</p>
+<ul class="ticks">
+<li><strong>No salt, no grease, no loose rust.</strong> Coatings do not bond to contamination.</li>
+<li><strong>Prime bare steel quickly.</strong> Freshly cleaned steel starts to flash rust when it is left exposed to damp air.</li>
+<li><strong>Respect the weather.</strong> Most exterior metal coatings list a minimum temperature and need dry conditions to cure, so in Ontario full recoats are normally planned for spring through fall.</li>
+<li><strong>Pay attention to the post bases.</strong> They are where the next round of rust will start, so they deserve the most careful prep and coverage.</li>
+</ul>
+
+<h2>Condos, plazas and commercial properties</h2>
+<p>On multi-residential and commercial sites, railings are rarely a single job. Balcony guards, exterior stairs, ramps, parking garage handrails and loading dock rails tend to rust in the same places for the same reasons. Grouping them into one scope, scheduled around residents, tenants and traffic, is usually more efficient than chasing individual posts. Property managers can see how we plan multi-area work on our <a href="/condo-property-manager-pressure-washing-toronto/">condo and property manager page</a>.</p>
+<p>Rust also leaves a second problem behind: orange stains on the concrete, pavers or stone under the railing. Those can often be removed once the source is dealt with; see <a href="/guides/remove-oil-and-rust-stains-from-concrete/">how to remove oil and rust stains from concrete</a>.</p>
+
+<h2>Keeping railings rust-free</h2>
+<ul class="ticks">
+<li>Rinse salt off railings, post bases and steps during mild spells and again in early spring.</li>
+<li>Keep salt and de-icer spreading away from the base of posts where you can.</li>
+<li>Touch up chips as soon as you see them, before rust gets under the paint.</li>
+<li>Check post bases, welds and fasteners each spring, when the damage from winter is easiest to see.</li>
+</ul>
+
+<h2>What affects the cost of railing rust removal</h2>
+<p>The main factors are the length and height of the railing, how ornate it is, how much rust and old coating has to come off, the method needed, access, and how much protection the surrounding surfaces need. We do not price railings by guesswork: send photos to info@livingwater-pws.com or call (416) 663-8000 for a free fixed written quote, and see <a href="/pressure-washing-prices-toronto/">our pricing page</a> for how quotes work.</p>
+""",
+        faqs=[
+            ("Why do metal railings rust at the bottom first?", "The base of a post sits in slush, meltwater and road salt for much of the winter and stays wet longest. Salt keeps the surface damp and speeds corrosion, so rust usually starts at post bases, welds and chips and spreads under the paint from there."),
+            ("Can I paint over rust on a railing?", "Not reliably. Paint applied over loose rust and failing coatings tends to fail early. Loose rust, scale and flaking paint should be removed and bare metal primed before the topcoat."),
+            ("Is sandblasting safe for metal railings?", "Yes, when the media and pressure are chosen for the metal. Steel railings can be abrasive or dustless blasted back to clean metal; aluminium and finishes that must not be profiled need gentler media. Surrounding brick, stone, glass and landscaping are protected during the work."),
+            ("When is the best time to repaint rusty railings in Ontario?", "Rust can be removed in most seasons, but full recoats are normally planned for spring through fall, because exterior metal coatings need dry conditions and a minimum temperature to cure properly."),
+            ("Do you remove rust from condo and commercial railings?", "Yes. Living Water removes rust and old coatings from railings, doors, gates and other metal for homes, condos and commercial properties across Toronto and the GTA, with a free fixed written quote."),
+        ],
+    ),
 ]
