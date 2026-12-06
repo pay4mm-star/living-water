@@ -622,6 +622,7 @@ svc("stone-restoration",
 <li>Natural stone cleaning</li><li>Stone stain removal</li><li>Dirt and surface build-up removal</li><li>Stone facade cleaning</li><li>Walkway and patio stone cleaning</li><li>Mineral deposit removal</li><li>Surface restoration</li><li>Stone sealing where appropriate</li><li>Monument cleaning</li>
 </ul>
 <p>Every stone is different, so we assess the material before starting. From a small residential patio to a large commercial or heritage facade, we recommend the right approach.</p>
+<p>For a step-by-step look at safe methods, and what to avoid on acid-sensitive stone, read our guide on <a href="/guides/how-to-clean-limestone-and-natural-stone/">how to clean limestone and natural stone</a>.</p>
 """,
     photos=["ornamental-balcony-stone-restoration", "limestone-wall-hand-cleaning", "stone-house-exterior-cleaning", "precast-stone-coping-cleaning", "modern-stone-home-exterior-cleaning", "rust-stain-removal-on-stone-cladding-before-1|rust-stain-removal-on-stone-cladding-after-1", "flagstone-garden-path-cleaning-before-1|flagstone-garden-path-cleaning-after-1", "natural-stone-steps-cleaning-1|natural-stone-steps-cleaning-4", "stone-pool-wall-cleaning-4"],
     faqs=[("Can you clean limestone and marble safely?", "Yes. Soft, acid-sensitive stones like limestone and marble are cleaned with pH-appropriate products and low pressure — never harsh acids."),

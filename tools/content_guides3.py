@@ -675,4 +675,83 @@ dict(slug="remove-mortar-smears-from-brick",
             ("Do you remove rust from condo and commercial railings?", "Yes. Living Water removes rust and old coatings from railings, doors, gates and other metal for homes, condos and commercial properties across Toronto and the GTA, with a free fixed written quote."),
         ],
     ),
+    dict(
+        slug="how-to-clean-limestone-and-natural-stone",
+        title="How to Clean Limestone and Natural Stone Safely",
+        meta="How to clean limestone, marble, sandstone and granite on GTA homes and buildings: match the method to the stone, test first, avoid acids and high pressure.",
+        hero="technician-washing-the-limestone-base-of-a-new-dark-brick-condo",
+        related=["stone-restoration", "historical-remediation", "paver-stone-sealing"],
+        answer="Identify the stone first, because limestone, marble and some precast are acid-sensitive while granite is much harder. Test a small hidden area, pre-wet the stone, use a pH-appropriate cleaner made for that stone, agitate with a soft brush and rinse at low pressure. Never use muriatic acid, vinegar or high pressure on limestone or marble.",
+        body="""
+<h2>Start by identifying the stone</h2>
+<p>"Natural stone" covers materials that behave very differently when they are cleaned. The method that is safe on one can etch, stain or erode another, so the first step is always knowing what you have. On GTA homes and buildings the common ones are:</p>
+<table>
+<thead><tr><th>Stone</th><th>Where you see it</th><th>What to watch for</th></tr></thead>
+<tbody>
+<tr><td>Limestone</td><td>Facades, sills, lintels, trim, condo podiums, older Toronto buildings</td><td>Acid-sensitive and fairly soft; acids etch it and high pressure can erode the face</td></tr>
+<tr><td>Marble</td><td>Entrances, steps, monuments, lobby details</td><td>Acid-sensitive; etches and dulls easily</td></tr>
+<tr><td>Sandstone</td><td>Heritage buildings, garden walls, older foundations</td><td>Soft and porous; the surface can be scoured away by pressure or abrasive blasting</td></tr>
+<tr><td>Granite</td><td>Steps, cladding, curbs, coping</td><td>Hard and dense; tolerates more, but polished faces still need care</td></tr>
+<tr><td>Flagstone and slate</td><td>Walkways, porches, patios, steps</td><td>Layered stone can flake if blasted with too much pressure</td></tr>
+<tr><td>Precast and cast stone</td><td>Coping, trim, columns, newer facades</td><td>Cement-based and often acid-sensitive; treat it like limestone until tested</td></tr>
+</tbody>
+</table>
+<p>If you are not sure, treat the stone as acid-sensitive and soft. Many newer GTA homes also use stone-look cladding or veneer, and the manufacturer's cleaning instructions should be checked before anything is applied.</p>
+
+<h2>What is actually on the stone?</h2>
+<p>The second question is what you are removing, because each deposit needs a different approach:</p>
+<ul class="ticks">
+<li><strong>General dirt and traffic grime</strong> on steps, walkways and facades.</li>
+<li><strong>Black soiling and soot</strong> on facades near busy roads and on older downtown buildings.</li>
+<li><strong>Algae, moss and lichen</strong> on shaded or north-facing stone, garden walls and pool surrounds.</li>
+<li><strong>Efflorescence</strong>, the white mineral bloom left when moisture moves salts to the surface. See <a href="/efflorescence-removal/">efflorescence removal</a>.</li>
+<li><strong>Rust stains</strong> from railings, fasteners and metal fixtures that bleed onto stone below.</li>
+<li><strong>Road salt residue</strong> on stone steps, landings and walkways after winter.</li>
+<li><strong>Paint, graffiti and mortar smears</strong>, which usually need specialist products.</li>
+</ul>
+
+<h2>Step by step: cleaning limestone and natural stone</h2>
+<ol class="ticks">
+<li><strong>Identify the stone and the deposit.</strong> This decides the cleaner and the pressure.</li>
+<li><strong>Protect what is around it.</strong> Cover plants, glass, metal and wood trim, and keep runoff away from where it should not go.</li>
+<li><strong>Test a small, hidden area.</strong> Let it dry fully before judging it, because wet stone hides etching and discolouration.</li>
+<li><strong>Pre-wet the stone.</strong> Saturating porous stone with clean water first stops cleaner from soaking deep into it.</li>
+<li><strong>Apply a pH-appropriate cleaner made for that stone.</strong> On limestone, marble and precast that means a product made for acid-sensitive stone, never a general acid brick cleaner.</li>
+<li><strong>Agitate gently.</strong> Use a soft natural or nylon brush. Wire brushes can scratch stone and leave metal particles that rust.</li>
+<li><strong>Rinse thoroughly at low pressure.</strong> The goal is to carry the cleaner and the dirt away, not to blast the surface. Rinse until no cleaner is left in the stone.</li>
+<li><strong>Let it dry and assess.</strong> Stubborn stains may need a second, targeted treatment rather than more pressure.</li>
+</ol>
+
+<h2>What to avoid on natural stone</h2>
+<ul class="ticks">
+<li><strong>Acids on limestone, marble and precast.</strong> Muriatic acid, vinegar and many "brick cleaners" etch calcium-based stone and can leave it dull, rough or blotchy.</li>
+<li><strong>High pressure and turbo nozzles.</strong> A rental pressure washer can cut into soft stone and blow out mortar joints. The damage is permanent and lets more water into the wall.</li>
+<li><strong>Coarse sandblasting on soft stone.</strong> It strips the protective outer face. Where blasting is needed, gentler media at low pressure is the safer choice; read <a href="/guides/is-sandblasting-safe-for-brick/">is sandblasting safe for brick</a> for how media and pressure are chosen.</li>
+<li><strong>Bleach without rinsing.</strong> Products left on porous stone can stain it or keep leaching out.</li>
+<li><strong>Cleaning in a hard frost.</strong> Water left in porous stone can freeze and damage the surface, so major cleaning is best done in above-freezing weather.</li>
+</ul>
+
+<h2>Winter: road salt on stone steps and walkways</h2>
+<p>In Toronto and the GTA, stone steps, porches and walkways spend months under slush and de-icer. Salt residue leaves white marks and keeps the stone wet, and repeated freeze-thaw cycles are hard on porous stone. During mild spells, a rinse with clean water helps, and a thorough clean in spring removes what is left. Our guide to <a href="/guides/remove-road-salt-stains-concrete-interlock/">removing road salt stains</a> explains the difference between salt residue and efflorescence. Where possible, use a de-icer the stone manufacturer approves and shovel before salting so less is needed.</p>
+
+<h2>Heritage and older stone</h2>
+<p>Older Toronto buildings often combine limestone, sandstone and brick with lime-based mortar. These materials are softer than modern ones, and the outer face of the stone is part of what protects it. Cleaning should use the gentlest method that works, starting with a test area. Our guide to <a href="/guides/cleaning-heritage-brick-and-stone-toronto/">cleaning heritage brick and stone in Toronto</a> covers this in detail, and designated buildings may need approval before work starts; see <a href="/historical-remediation/">heritage and historical restoration</a>.</p>
+
+<h2>Should natural stone be sealed after cleaning?</h2>
+<p>Often, yes, especially patios, steps and pool coping, where sealing helps the stone resist staining. It is not right for every stone or every wall, so it should be decided by stone type and use. Stone must be clean and fully dry before sealing. See <a href="/paver-stone-sealing/">paver and natural stone sealing</a> for how we approach it.</p>
+
+<h2>DIY or professional?</h2>
+<p>A small granite step or a flagstone path with light dirt is often a reasonable DIY job with a stone-safe cleaner, a soft brush and a garden hose. A professional makes sense for limestone and marble, facades and upper storeys, heritage buildings, monuments, rust or efflorescence that keeps coming back, and any stone you cannot identify. Living Water assesses the stone before starting and uses pH-appropriate products and low pressure on soft and acid-sensitive stone. See <a href="/stone-restoration/">stone cleaning and restoration</a> for the full service.</p>
+
+<h2>What affects the cost of stone cleaning</h2>
+<p>The main factors are the type of stone, the size and height of the area, what has to be removed, access and protection of surrounding surfaces, and whether sealing is added. We give a free fixed written quote after seeing photos or the site; see <a href="/pressure-washing-prices-toronto/">our pricing page</a> for how quotes work.</p>
+""",
+        faqs=[
+            ("Can you pressure wash limestone?", "Only at low pressure and with a cleaner made for acid-sensitive stone. Limestone is fairly soft, and high pressure can erode its face and blow out mortar joints. Test a small hidden area first."),
+            ("Will vinegar damage limestone or marble?", "Yes. Vinegar is an acid, and limestone and marble are acid-sensitive stones. Acids etch the surface and can leave it dull or blotchy, so use a pH-appropriate cleaner made for that stone."),
+            ("How do you remove black stains from a stone facade?", "Black soiling and soot are removed with a cleaner suited to the stone, gentle agitation and low-pressure rinsing, starting with a test area. On soft or heritage stone, the gentlest method that works is used rather than more pressure or abrasive blasting."),
+            ("When is the best time to clean natural stone in Ontario?", "Major cleaning is best done in above-freezing weather, usually spring through fall, so water does not freeze in porous stone. Rinsing road salt off stone steps during mild winter spells is still worthwhile."),
+            ("Does Living Water clean natural stone in Toronto?", "Yes. Living Water cleans and restores marble, granite, limestone, sandstone and precast on homes, commercial buildings and heritage properties across Toronto and the GTA. Call (416) 663-8000 for a free fixed written quote."),
+        ],
+    ),
 ]
