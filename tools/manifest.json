@@ -4837,5 +4837,47 @@
    960,
    1253
   ]
+ },
+ "interior-brick-paint-removal-before": {
+  "alt": "Interior brick wall still covered in white paint, with a technician stripping it, before paint removal",
+  "w": 1319,
+  "h": 1000,
+  "sizes": [
+   320,
+   480,
+   640,
+   800,
+   960,
+   1280,
+   1319
+  ]
+ },
+ "interior-brick-paint-removal-after": {
+  "alt": "The same interior brick wall after paint removal, original red brick exposed",
+  "w": 1319,
+  "h": 1000,
+  "sizes": [
+   320,
+   480,
+   640,
+   800,
+   960,
+   1280,
+   1319
+  ]
+ },
+ "interior-brick-wall-paint-stripping-in-progress": {
+  "alt": "Interior brick wall covered with paint-stripping sheets during paint removal",
+  "w": 1600,
+  "h": 1200,
+  "sizes": [
+   320,
+   480,
+   640,
+   800,
+   960,
+   1280,
+   1600
+  ]
  }
 }

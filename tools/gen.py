@@ -335,7 +335,7 @@ HERO_STYLE = "slider"   # "classic" = original photo-background banner (see docs
 # service pages with a before/after slider banner: slug -> (before, after, label)
 SLIDER_HEROES = {"graffiti-removal": ("graffiti-removal-block-wall-before", "graffiti-removal-block-wall-after", "graffiti removal from a block wall"),
     "efflorescence-removal": ("efflorescence-brick-facade-before", "efflorescence-brick-facade-after", "efflorescence removal on a new brick building"),
-    "brick-cleaning-paint-removal": ("commercial-brick-paint-removal-before", "commercial-brick-paint-removal-after", "paint removal from a commercial brick building"),
+    "brick-cleaning-paint-removal": ("interior-brick-paint-removal-before", "interior-brick-paint-removal-after", "paint removal from an interior brick wall"),
     "residential-power-washing": ("stone-patio-cleaning-before", "stone-patio-cleaning-after", "residential stone patio pressure washing"),
     "driveway-interlock-cleaning": ("charcoal-paver-driveway-with-white-efflorescence-blotches-before-clean", "charcoal-paver-driveway-after-efflorescence-cleaning", "paver driveway cleaning"),
     "house-washing": ("brick-masonry-house-cleaning-before", "brick-masonry-house-cleaning-after", "brick house exterior washing"),
@@ -653,6 +653,9 @@ def gallery():
     trail = [("Home", "/"), ("Gallery", "/gallery/")]
     items = []
     proj_keys = set()
+    # OWNER RULE: newest before/after pairs (GALLERY_PAIRS, newest first) lead the gallery
+    for b, a, t, c_ in GALLERY_PAIRS:
+        c = cat_of_key(a); items.append(_tile("pair", f"{c} pairs", _pair_media(b, a), t, c))
     for p in PROJECTS:
         c = cat_of_service(p.get("service"))
         link = f'<a class="proj-link" href="/projects/{p["slug"]}/" aria-label="View case study: {p["title"].replace(chr(34), chr(39))}">View case study →</a>'
@@ -662,8 +665,6 @@ def gallery():
             proj_keys.add(v["poster"]); items.append(_tile("video", f"{c} videos", _video_media(v, p["title"]), p["title"], c, link))
         for k in p["photos"]:
             proj_keys.add(k); items.append(_tile("photo", f"{c} photos", _photo_media(k), M[k]["alt"], c, link))
-    for b, a, t, c_ in GALLERY_PAIRS:
-        c = cat_of_key(a); items.append(_tile("pair", f"{c} pairs", _pair_media(b, a), t, c))
     GEX = json.load(open(os.path.join(HERE, "gallery_extra.json"))) if os.path.exists(os.path.join(HERE, "gallery_extra.json")) else []
     gex = {e["key"] for e in GEX}
     for e in GEX:
