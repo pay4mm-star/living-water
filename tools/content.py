@@ -728,6 +728,8 @@ svc("roof-cleaning", group="sub", parent="residential-power-washing", nav="Roof 
 <ul class="ticks"><li>High pressure blasts off protective granules, shortening roof life.</li><li>It can lift and break shingles and force water under them.</li><li>Cedar shakes split and fur when hit with high pressure.</li></ul>
 <h2>Soft wash roof cleaning: our process</h2>
 <p>Treatment is applied at low pressure, dwells to kill moss and algae, and the dead growth is gently rinsed or left to weather away. Landscaping is pre-wet and protected, and gutters are cleared of debris.</p>
+<h2>Cedar shake roof moss removal</h2>
+<p>Cedar shake and cedar shingle roofs hold moisture longer than asphalt, so moss and lichen spread quickly on shaded slopes. High pressure splits and furs the wood, so cedar roofs get the same low-pressure soft wash with a cleaner suited to wood, a gentle rinse and gutter clearing. As with every roof, we assess the type, pitch and condition before quoting.</p>
 <h2>Moss, algae or lichen: what is growing on your roof?</h2>
 <ul class="ticks"><li><strong>Algae</strong> shows as black or dark streaks, usually on the shaded or north-facing slope. It is mostly cosmetic early on, but it spreads.</li><li><strong>Moss</strong> forms thick green or brown cushions that hold water against the shingles and lift their edges. This is the one that does real damage.</li><li><strong>Lichen</strong> is flat, crusty grey-green patches that grip the surface and are the hardest to remove.</li></ul>
 <h2>Signs your roof needs moss removal</h2>
@@ -754,6 +756,8 @@ svc("roof-cleaning", group="sub", parent="residential-power-washing", nav="Roof 
           ("Will moss grow back after roof cleaning?", "It can return on shaded, damp slopes over time. Trimming overhanging branches and keeping gutters clear slows regrowth, and a repeat soft wash every few years keeps it under control."),
           ("Do you clean roofs across the whole GTA?", "Yes: Toronto, Vaughan, Markham, Richmond Hill, Mississauga, Brampton, Oakville and surrounding areas."),
           ("Who does roof moss removal in Toronto?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, removes roof moss across Toronto and the GTA with low-pressure soft washing. It carries $5M liability insurance and WSIB coverage and gives a free fixed written quote."),
+          ("Can roof moss be removed in winter?", "Roof soft washing is done in spring and fall, when moss is actively growing and temperatures are above freezing. Roofs are not cleaned in icy conditions for safety, so winter enquiries can still get a free written quote, with the work scheduled for suitable weather."),
+          ("Will roof cleaning harm my plants or garden?", "No. Landscaping around the house is pre-wet and protected before treatment, and the roof is rinsed at low pressure, so gardens and shrubs are not harmed."),
           ("Is roof demossing the same as roof cleaning?", "Roof demossing is the part of roof cleaning that kills and removes moss. A full roof cleaning also treats algae streaks and lichen and clears debris from the gutters.")],
     service_type="Roof cleaning")
 

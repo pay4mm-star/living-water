@@ -70,7 +70,10 @@ CITIES = [
          intro=["Oakville's lakefront estates in Eastlake, Morrison and Old Oakville are finished in natural stone, limestone and premium brick, with large stone patios and pool decks exposed to lake-effect moisture and algae.",
                 "Living Water brings gentle stone restoration, soft washing and sealing to Oakville homes, and commercial washing to plazas and businesses in Kerr Village, Bronte and Glen Abbey."],
          services=["stone-restoration", "residential-power-washing", "efflorescence-removal", "brick-cleaning-paint-removal", "commercial-power-washing", "metal-restoration"],
-         hero="stone-patio-cleaning-after", nearby=["burlington", "mississauga", "brampton", "etobicoke"]),
+         hero="stone-patio-cleaning-after", nearby=["burlington", "mississauga", "brampton", "etobicoke"],
+         extra="""<h2>Roof moss removal and patio care in Oakville</h2>
+<p>Mature trees in Old Oakville, Glen Abbey and Joshua Creek keep many roofs shaded and damp, which is where moss, algae and lichen take hold. Living Water provides <a href="/roof-cleaning/">roof moss removal by low-pressure soft washing</a> for asphalt shingle, cedar shake, tile and metal roofs, with no high-pressure wand on the roof and landscaping pre-wet and protected. Roofs are treated in spring and fall, not in icy conditions.</p>
+<p>For lakefront stone patios, pool decks and interlock driveways, see <a href="/stone-restoration/">stone restoration</a>, <a href="/paver-stone-sealing/">paver and stone sealing</a> and our <a href="/interlock-wash-sand-seal-3-50-per-sq-ft/">interlock wash, sand and seal at $3.50 per sq ft</a>. Every Oakville job gets a free fixed written quote: call (416) 663-8000.</p>"""),
     dict(slug="burlington", name="Burlington", region="Halton Region",
          hoods=["Downtown Burlington", "Aldershot", "Roseland", "Tyandaga", "Alton Village", "Millcroft", "Orchard", "Headon Forest", "Shoreacres"],
          intro=["Burlington's lakeside neighbourhoods like Roseland and Shoreacres, and newer communities like Alton Village and the Orchard, share the same problems: algae on shaded siding, moss on roofs and staining on interlock and stone.",
