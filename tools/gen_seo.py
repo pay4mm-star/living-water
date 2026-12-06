@@ -23,10 +23,13 @@ EXTRA_FAQS = {
  ("How messy is mobile sandblasting?", "We contain the work area, protect landscaping and windows, and collect the debris. Dustless blasting uses water to cut dust dramatically compared with dry blasting."),
  ("How much does sandblasting cost?", f"It depends on the surface, the coating being removed and access. {_Q}")],
 "brick-cleaning-paint-removal": [
- ("How much does paint removal from brick cost?", f"It varies with the type of paint, how many layers there are, and the size and height of the wall. {_Q}"),
- ("Will cleaning change the colour of my brick?", "Cleaning reveals the brick's original colour by removing soot, paint and staining. We test a small area first so you can see the result before we continue."),
- ("How long does brick paint removal take?", "A small house wall can take a day or two. Larger buildings take longer, depending on the coating and access. We confirm the schedule in your quote."),
+ ("Will cleaning change the colour of my brick?", "Cleaning reveals the brick's original colour by removing soot, dirt and staining. We test a small area first so you can see the result before we continue."),
+ ("How long does brick cleaning take?", "A house wall usually takes a day. Larger buildings take longer, depending on what is being removed and access. We confirm the schedule in your quote."),
  ("Can you clean tall brick buildings?", "Yes. We clean from boom lifts and lift baskets, mask windows and protect surrounding areas before starting.")],
+"paint-removal": [
+ ("Can you remove paint from stone and concrete too?", "Yes. Stone, block and concrete can be stripped the same way, with the method matched to the surface after a test patch."),
+ ("Should old paint be tested for lead before stripping?", "Yes. Paint on older buildings can contain lead, so it should be tested before stripping starts."),
+ ("Can you strip paint from a whole painted brick house?", "Yes. We work one elevation at a time, mask windows and trim, and protect landscaping before taking the paint back to natural brick.")],
 "historical-remediation": [
  ("How do you protect heritage masonry during cleaning?", "We test methods on a small hidden area, use the gentlest method that works, contain overspray and runoff, and mask windows, trim and landscaping."),
  ("Do you restore churches, monuments and statues?", "Yes. We have cleaned heritage stone walls, limestone entrances and balconies and ornamental details across Toronto and Ontario."),

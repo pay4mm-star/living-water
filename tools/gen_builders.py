@@ -28,7 +28,7 @@ BLD_FAQS = [
 
 def builders_page():
     path = BLD_URL
-    trail = [("Home", "/"), ("Services", "/power-washing-services/"), ("Brick Cleaning & Paint Removal", "/brick-cleaning-paint-removal/"), ("Masonry Cleaning for Home Builders", path)]
+    trail = [("Home", "/"), ("Services", "/power-washing-services/"), ("Brick Cleaning", "/brick-cleaning-paint-removal/"), ("Masonry Cleaning for Home Builders", path)]
     hero = "new-condo-townhome-blocks-in-dark-brick-and-glass-during-construction-"
     answer = ("Living Water provides post-construction masonry cleaning for home builders across Ontario: removing mortar smears, construction dust, rust marks and white efflorescence from new brick, stone and precast "
               "on single homes, townhome blocks and condo towers, scheduled around your trades and ready for final inspection and closing. We carry $5M liability insurance and WSIB clearance, and quote each project at a fixed price.")

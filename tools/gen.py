@@ -114,8 +114,9 @@ def nav_html(current):
     def a(href, label):
         cur = ' aria-current="page"' if href == current else ""
         return f'<a href="{href}"{cur}>{label}</a>'
-    core = "".join(f"<li>{a('/'+s+'/', SERVICES[s]['nav'])}</li>" for s in SERVICE_ORDER_CORE if s != 'disaster-restoration')
-    spec = "".join(f"<li>{a('/'+s+'/', SERVICES[s]['nav'])}</li>" for s in ['disaster-restoration'] + SERVICE_ORDER_SPECIAL)  # 6+6+6 keeps the 2-col menu gap-free
+    _moved = ['historical-remediation', 'disaster-restoration']  # restoration services sit under the Specialised label so the core block stays an even 2-column grid
+    core = "".join(f"<li>{a('/'+s+'/', SERVICES[s]['nav'])}</li>" for s in SERVICE_ORDER_CORE if s not in _moved)
+    spec = "".join(f"<li>{a('/'+s+'/', SERVICES[s]['nav'])}</li>" for s in _moved + SERVICE_ORDER_SPECIAL)
     return f'''<nav class="nav" id="nav" aria-label="Main">
 <ul>
 <li>{a("/", "Home")}</li>
@@ -335,7 +336,8 @@ HERO_STYLE = "slider"   # "classic" = original photo-background banner (see docs
 # service pages with a before/after slider banner: slug -> (before, after, label)
 SLIDER_HEROES = {"graffiti-removal": ("graffiti-removal-block-wall-before", "graffiti-removal-block-wall-after", "graffiti removal from a block wall"),
     "efflorescence-removal": ("efflorescence-brick-facade-before", "efflorescence-brick-facade-after", "efflorescence removal on a new brick building"),
-    "brick-cleaning-paint-removal": ("interior-brick-paint-removal-before", "interior-brick-paint-removal-after", "paint removal from an interior brick wall"),
+    "brick-cleaning-paint-removal": ("new-condo-lobby-brick-cleaning-before", "new-condo-lobby-brick-cleaning-after", "brick wall cleaning in a condo lobby"),
+    "paint-removal": ("interior-brick-paint-removal-before", "interior-brick-paint-removal-after", "paint removal from an interior brick wall"),
     "residential-power-washing": ("stone-patio-cleaning-before", "stone-patio-cleaning-after", "residential stone patio pressure washing"),
     "driveway-interlock-cleaning": ("charcoal-paver-driveway-with-white-efflorescence-blotches-before-clean", "charcoal-paver-driveway-after-efflorescence-cleaning", "paver driveway cleaning"),
     "house-washing": ("brick-masonry-house-cleaning-before", "brick-masonry-house-cleaning-after", "brick house exterior washing"),
@@ -578,7 +580,7 @@ def services_hub():
 <tr><td>Gum, grease and grime at a plaza or garage</td><td><a href="/commercial-power-washing/">Commercial power washing</a></td><td>Hot-water pressure wash, degreaser</td></tr>
 <tr><td>Tanks, silos, plant equipment, condenser pipes</td><td><a href="/industrial-power-washing/">Industrial power washing</a></td><td>High pressure, hydro jetting</td></tr>
 <tr><td>Rust, epoxy or failing paint on metal, concrete or pools</td><td><a href="/sandblasting-services/">Sandblasting</a></td><td>Dustless, soda, micro or dry ice blasting</td></tr>
-<tr><td>Painted or stained brick</td><td><a href="/brick-cleaning-paint-removal/">Brick cleaning &amp; paint removal</a></td><td>Chemical stripping, low-pressure rinse</td></tr>
+<tr><td>Painted or stained brick</td><td><a href="/paint-removal/">Paint removal</a> / <a href="/brick-cleaning-paint-removal/">brick cleaning</a></td><td>Chemical stripping, low-pressure rinse</td></tr>
 <tr><td>White powder on brick, stone or pavers</td><td><a href="/efflorescence-removal/">Efflorescence removal</a></td><td>Material-specific cleaner, controlled rinse</td></tr>
 <tr><td>Tags and spray paint</td><td><a href="/graffiti-removal/">Graffiti removal</a></td><td>Bio-friendly remover, anti-graffiti coat</td></tr>
 <tr><td>Water, oil or debris in an elevator pit</td><td><a href="/elevator-pit-cleaning/">Elevator pit cleaning</a></td><td>Pump-out, degrease, sanitize</td></tr>

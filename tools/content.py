@@ -270,25 +270,26 @@ svc("sandblasting-services",
     service_type="Sandblasting")
 
 svc("brick-cleaning-paint-removal",
-    group="core", nav="Brick Cleaning & Paint Removal", short="Brick & Paint",
-    title="Brick Cleaning Toronto | Brick Wash & Paint Removal",
-    desc="Professional brick cleaning in Toronto & the GTA: brick washing, acid washing and paint removal for homes and buildings, without harming brick or mortar.",
-    h1="Brick Cleaning & Paint Removal in Toronto & the GTA",
-    sub="Professional brick cleaning and paint stripping without unnecessary damage to brick, mortar, windows or landscaping.",
+    group="core", nav="Brick Cleaning", short="Brick",
+    title="Brick Cleaning Toronto | Brick Washing & Acid Washing",
+    desc="Brick cleaning in Toronto & the GTA: brick washing, acid washing and stain, soot and mortar-haze removal for homes and buildings, without harming the mortar.",
+    h1="Brick Cleaning in Toronto & the GTA",
+    sub="Professional brick washing and acid washing without unnecessary damage to brick, mortar, windows or landscaping.",
     hero="brick-wall-paint-removal-pressure-washing", card="brick-masonry-house-cleaning-after",
-    card_text="Patient, technology-led brick cleaning and paint removal — because masonry damage can't be undone.",
-    answer="Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, cleans brick and removes paint from interior and exterior masonry on homes, condos and commercial buildings across Toronto and the GTA. We test a small area first, then choose chemical cleaning, controlled low-pressure washing or gentle media blasting to suit the brick and what is on it, so mortar, windows and plants are protected. We carry $5M liability insurance and WSIB coverage, and every job gets a free fixed written quote: call (416) 663-8000.",
+    card_text="Patient, test-first brick washing and acid washing — because masonry damage can't be undone.",
+    answer="Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, cleans interior and exterior brick on homes, condos and commercial buildings across Toronto and the GTA, removing dirt, soot, stains, mortar haze and efflorescence. We test a small area first, then choose chemical cleaning, a neutralised acid wash or controlled low-pressure washing to suit the brick, so mortar, windows and plants are protected. We carry $5M liability insurance and WSIB coverage, and every job gets a free fixed written quote: call (416) 663-8000.",
     body="""
 <p>Brick collects years of dirt, staining, paint, efflorescence and other build-up. Removing it is not simply a matter of more pressure — the wrong method can scar brick faces, wash out mortar, etch glass and kill landscaping. Once that damage is done, there is no going back.</p>
 <p>That is why we assess the brick and the material to be removed before selecting a cleaning, chemical or blasting method — and always neutralise acid washes properly.</p>
-<h2>Brick cleaning & paint removal services</h2>
+<h2>Brick cleaning services</h2>
 <ul class="ticks cols">
-<li>Exterior brick cleaning</li><li>Interior brick cleaning</li><li>Brick paint removal</li><li>Old coating removal</li><li>Dirt and grime removal</li><li>Efflorescence removal</li><li>Brick stain removal</li><li>Chemical brick cleaning and acid washing</li><li>Sandblasting and abrasive blasting where appropriate</li><li>Brick restoration and surface preparation</li>
+<li>Exterior brick cleaning</li><li>Interior brick cleaning</li><li>Brick washing</li><li>Dirt, soot and grime removal</li><li>Mortar smear and cement haze removal</li><li>Efflorescence removal</li><li>Brick stain removal</li><li>Chemical brick cleaning and acid washing</li><li>Brick restoration and surface preparation</li>
 </ul>
+<p>Need paint or an old coating taken off brick? That is its own service: see <a href="/paint-removal/">paint removal</a>.</p>
 <h2>Brick pressure washing, done safely</h2>
 <p>Brick pressure washing is about control, not force. Too much pressure erodes the face of the brick and blows out mortar, so we test first, use the lowest pressure that works and combine it with masonry-safe cleaners. For older brick, read <a href="/guides/is-sandblasting-safe-for-brick/">is sandblasting safe for brick</a> and <a href="/guides/cleaning-heritage-brick-and-stone-toronto/">cleaning heritage brick and stone</a>. For mortar smears and cement haze on new brick, see <a href="/guides/remove-mortar-smears-from-brick/">how to remove mortar smears from brick</a>.</p>
 <h2>What we remove from brick</h2>
-<ul class="ticks"><li><strong>Dirt, soot and traffic grime</strong> on street-facing walls, chimneys and storefronts.</li><li><strong>Paint and old coatings</strong>, including painted brick homes going back to natural brick. See our guide on <a href="/guides/remove-paint-from-brick/">how to remove paint from brick</a>.</li><li><strong>Mortar smears and cement haze</strong> left on new brick by construction.</li><li><strong>Efflorescence</strong>, the white salt bloom on brick; for larger or recurring problems see <a href="/efflorescence-removal/">efflorescence removal</a>.</li><li><strong>Graffiti</strong> on brick walls; see <a href="/graffiti-removal/">graffiti removal</a>.</li><li><strong>Algae, moss and rust or metal staining</strong> on shaded or wet walls.</li></ul>
+<ul class="ticks"><li><strong>Dirt, soot and traffic grime</strong> on street-facing walls, chimneys and storefronts.</li><li><strong>Paint and old coatings</strong> are handled by our <a href="/paint-removal/">paint removal</a> service, which takes painted brick back to natural brick.</li><li><strong>Mortar smears and cement haze</strong> left on new brick by construction.</li><li><strong>Efflorescence</strong>, the white salt bloom on brick; for larger or recurring problems see <a href="/efflorescence-removal/">efflorescence removal</a>.</li><li><strong>Graffiti</strong> on brick walls; see <a href="/graffiti-removal/">graffiti removal</a>.</li><li><strong>Algae, moss and rust or metal staining</strong> on shaded or wet walls.</li></ul>
 <h2>How a brick cleaning job works</h2>
 <ol><li><strong>Assessment and quote.</strong> We look at the brick type, its age and condition, the mortar and what needs removing, from photos or a site visit, and give you a free fixed written quote.</li><li><strong>Test patch.</strong> The cleaner or stripper is tried on a small, out-of-the-way area so you can see the result before we do the wall.</li><li><strong>Protection.</strong> Windows, doors, trim and plants are masked or pre-wet, and the work area is set up.</li><li><strong>Cleaning.</strong> The cleaner or stripper is applied and given time to work, then rinsed at low pressure. Acid washes are diluted correctly and neutralised.</li><li><strong>Rinse and walkthrough.</strong> We rinse down, clean up and check the wall with you.</li></ol>
 <h2>Homes, condos and commercial buildings</h2>
@@ -299,14 +300,54 @@ svc("brick-cleaning-paint-removal",
 <h2>Brick cleaning near you in the GTA</h2>
 <p>We clean brick across Toronto and the GTA, including <a href="/pressure-washing-north-york/">North York</a>, <a href="/pressure-washing-etobicoke/">Etobicoke</a>, <a href="/pressure-washing-scarborough/">Scarborough</a>, <a href="/pressure-washing-vaughan/">Vaughan</a>, <a href="/pressure-washing-richmond-hill/">Richmond Hill</a>, <a href="/pressure-washing-markham/">Markham</a>, <a href="/pressure-washing-mississauga/">Mississauga</a> and <a href="/pressure-washing-brampton/">Brampton</a>. For heavy coatings on durable masonry, see <a href="/sandblasting-services/">sandblasting</a>.</p>
 """,
-    photos=["interior-brick-paint-removal-before|interior-brick-paint-removal-after", "commercial-brick-paint-removal-before|commercial-brick-paint-removal-after", "interior-brick-wall-paint-stripping-in-progress", "downtown-toronto-masonry-restoration-before|downtown-toronto-masonry-restoration-after", "new-building-brick-exterior-cleaning-before|new-building-brick-exterior-cleaning-after", "new-condo-lobby-brick-cleaning-before|new-condo-lobby-brick-cleaning-after", "brick-masonry-house-cleaning-before|brick-masonry-house-cleaning-after", "brick-arch-window-cleaning", "yellow-brick-wall-cleaning", "brick-wall-cleaning-technician", "red-brick-wall-cleaning-before-1|red-brick-wall-cleaning-after-1", "technician-masking-windows-beside-a-brick-wall-before-paint-removal", "interior-brick-wall-paint-removal"],
-    faqs=[("Can paint be removed from brick without damaging it?", "In most cases, yes. We use chemical strippers and controlled low-pressure rinsing, or gentle media blasting for stubborn coatings, after testing a small area."),
+    photos=["new-condo-lobby-brick-cleaning-before|new-condo-lobby-brick-cleaning-after", "downtown-toronto-masonry-restoration-before|downtown-toronto-masonry-restoration-after", "new-building-brick-exterior-cleaning-before|new-building-brick-exterior-cleaning-after", "new-condo-lobby-brick-cleaning-before|new-condo-lobby-brick-cleaning-after", "brick-masonry-house-cleaning-before|brick-masonry-house-cleaning-after", "brick-arch-window-cleaning", "yellow-brick-wall-cleaning", "brick-wall-cleaning-technician", "red-brick-wall-cleaning-before-1|red-brick-wall-cleaning-after-1", "interior-brick-paint-removal-before|interior-brick-paint-removal-after"],
+    faqs=[("Do you also remove paint from brick?", "Yes. Paint and old coatings are handled by our separate paint removal service, which uses chemical strippers, low-pressure rinsing or gentle media blasting after a test patch."),
           ("What is a brick acid wash?", "An acid wash dissolves mortar smears and mineral stains from new or old brick. It must be correctly diluted, tested and neutralised to avoid burning the brick."),
           ("Do you clean interior brick?", "Yes — interior brick walls and fireplaces can be cleaned with low-moisture methods and full protection of the room."),
           ("Can you pressure wash brick?", "Yes, but with control. High pressure can erode the brick face and blow out mortar, so we use the lowest pressure that works together with a masonry-safe cleaner, after a test patch."),
           ("How much does brick cleaning cost in Toronto?", "It depends on the wall area, what is being removed, the brick's condition, height and access. We give a free fixed written quote after seeing photos or the site."),
-          ("Who does brick cleaning in Toronto?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, cleans brick and removes paint on homes and commercial buildings across Toronto and the GTA. It carries $5M liability insurance and WSIB coverage and gives free fixed written quotes.")],
-    service_type="Brick cleaning and paint removal")
+          ("Who does brick cleaning in Toronto?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, cleans interior and exterior brick on homes, condos and commercial buildings across Toronto and the GTA. It carries $5M liability insurance and WSIB coverage and gives free fixed written quotes.")],
+    service_type="Brick cleaning")
+
+svc("paint-removal",
+    group="core", nav="Paint Removal", short="Paint Removal",
+    title="Paint Removal Toronto | Brick & Masonry Paint Stripping",
+    desc="Paint removal in Toronto & the GTA: paint stripping from interior and exterior brick, stone and concrete, back to the natural surface. Free written quotes.",
+    h1="Paint Removal & Paint Stripping in Toronto & the GTA",
+    sub="Painted brick, stone and concrete taken back to the natural surface, inside and out, without scarring the masonry.",
+    hero="brick-wall-paint-removal-pressure-washing", card="interior-brick-paint-removal-after",
+    card_text="Painted brick and masonry stripped back to the original surface, inside and out.",
+    answer="Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, removes paint from interior and exterior brick, stone, block and concrete on homes, condos and commercial buildings across Toronto and the GTA. We test a small area first, then use chemical or paste strippers with low-pressure rinsing, or gentle media blasting for stubborn coatings, so the masonry, mortar, windows and plants are protected. We carry $5M liability insurance and WSIB coverage, and every job gets a free fixed written quote: call (416) 663-8000.",
+    body="""
+<p>Paint traps moisture in masonry, peels, and hides the brick or stone underneath. Taking it off is slow, careful work: the wrong stripper or too much pressure scars the brick face and washes out mortar, and that damage cannot be undone.</p>
+<h2>Paint removal services</h2>
+<ul class="ticks cols">
+<li>Interior brick paint removal</li><li>Exterior brick paint removal</li><li>Painted brick homes back to natural brick</li><li>Stone and block paint stripping</li><li>Concrete paint and coating removal</li><li>Old sealer and coating removal</li><li>Commercial and storefront paint removal</li><li>Surface preparation for repointing or new finishes</li>
+</ul>
+<h2>How we strip paint from brick and masonry</h2>
+<p>The method follows the surface and the paint, and it is chosen after a test patch:</p>
+<ul class="ticks"><li><strong>Chemical and paste strippers.</strong> A stripper is applied, often as a paste under protective sheets, and left to soften the layers so they lift with the sheet or rinse off.</li><li><strong>Low-pressure rinsing.</strong> Softened paint and residue are rinsed at the lowest pressure that works, so the brick face and mortar stay intact.</li><li><strong>Gentle media blasting.</strong> For stubborn coatings on durable masonry, soda, dry ice or other media can be used instead of harsh sand. See <a href="/sandblasting-services/">sandblasting and media blasting</a> and <a href="/guides/is-sandblasting-safe-for-brick/">is sandblasting safe for brick</a>.</li></ul>
+<h2>Interior paint removal</h2>
+<p>Inside a building, the room is protected first: floors, windows, doors and fixtures are covered, and wet methods are kept to a minimum. Exposed brick walls in lofts, offices, shops and restaurants are a common request, and we schedule commercial interiors around your trades and opening hours.</p>
+<h2>Painted brick homes and exteriors</h2>
+<p>Many Toronto houses had their brick painted decades ago. Stripping it back to natural brick refreshes the look and lets the wall breathe again. We mask windows and trim, protect landscaping and work one elevation at a time. Our guide on <a href="/guides/remove-paint-from-brick/">how to remove paint from brick</a> explains the options.</p>
+<h2>Older and heritage buildings</h2>
+<p>Older brick is softer and needs the gentlest method that works; harsh blasting is avoided on soft historic masonry. See <a href="/historical-remediation/">heritage restoration</a> and <a href="/guides/cleaning-heritage-brick-and-stone-toronto/">cleaning heritage brick and stone</a>. Paint on older buildings can contain lead, so it should be tested before any stripping starts.</p>
+<h2>How a paint removal job works</h2>
+<ol><li><strong>Assessment and quote.</strong> We look at the surface, the paint and how many layers there are, from photos or a site visit, and give you a free fixed written quote.</li><li><strong>Test patch.</strong> The stripper or method is tried on a small area so you can see the result first.</li><li><strong>Protection.</strong> Windows, doors, trim, floors and plants are masked or covered.</li><li><strong>Stripping.</strong> The stripper is applied and given time to work, then removed and rinsed at low pressure; stubborn spots get a second pass or gentle blasting.</li><li><strong>Clean-up and walkthrough.</strong> We clean up and check the wall with you.</li></ol>
+<h2>What affects the price of paint removal</h2>
+<ul class="ticks"><li><strong>Wall area</strong> and how many walls or elevations.</li><li><strong>Type of paint and number of layers.</strong></li><li><strong>Surface type and condition</strong>, which decide how gentle the method must be.</li><li><strong>Interior or exterior</strong>, plus height and access.</li><li><strong>Protection needed</strong> for the room, windows, plants and neighbours.</li></ul>
+<p>We price each job after seeing it and put the figure in a fixed written quote. See <a href="/pressure-washing-prices-toronto/">pressure washing prices in Toronto</a> for how our pricing works.</p>
+<h2>Paint removal near you in the GTA</h2>
+<p>We strip paint across Toronto and the GTA, including <a href="/pressure-washing-north-york/">North York</a>, <a href="/pressure-washing-etobicoke/">Etobicoke</a>, <a href="/pressure-washing-scarborough/">Scarborough</a>, <a href="/pressure-washing-vaughan/">Vaughan</a>, <a href="/pressure-washing-richmond-hill/">Richmond Hill</a>, <a href="/pressure-washing-markham/">Markham</a>, <a href="/pressure-washing-mississauga/">Mississauga</a> and <a href="/pressure-washing-brampton/">Brampton</a>. For dirt, soot and stains rather than paint, see <a href="/brick-cleaning-paint-removal/">brick cleaning</a>; for spray paint, see <a href="/graffiti-removal/">graffiti removal</a>.</p>
+""",
+    photos=["interior-brick-paint-removal-before|interior-brick-paint-removal-after", "commercial-brick-paint-removal-before|commercial-brick-paint-removal-after", "interior-brick-wall-paint-stripping-in-progress", "paint-stripping-on-a-painted-brick-home-before-1|paint-stripping-on-a-painted-brick-home-after-1", "technician-masking-windows-beside-a-brick-wall-before-paint-removal", "interior-brick-wall-paint-removal", "brick-wall-paint-removal-pressure-washing"],
+    faqs=[("Can paint be removed from brick without damaging it?", "In most cases, yes. We test a small area first, then use chemical or paste strippers with low-pressure rinsing, or gentle media blasting for stubborn coatings."),
+          ("Do you remove paint from interior brick walls?", "Yes. We protect the room, keep water to a minimum and strip interior brick in homes, lofts, offices, shops and restaurants."),
+          ("How long does paint removal from brick take?", "A single wall or small area can take a day or two; whole buildings take longer depending on the paint, layers and access. We confirm the schedule in your quote."),
+          ("How much does paint removal cost in Toronto?", "It depends on the area, the type and layers of paint, the surface, interior or exterior and access. We give a free fixed written quote after seeing photos or the site."),
+          ("Who does paint removal from brick in Toronto?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, removes paint from interior and exterior brick, stone and concrete across Toronto and the GTA. It carries $5M liability insurance and WSIB coverage and gives free fixed written quotes.")],
+    service_type="Paint removal")
 
 svc("historical-remediation",
     group="core", nav="Historical Remediation", short="Heritage",
@@ -641,7 +682,7 @@ svc("metal-restoration",
     related=["sandblasting-services", "industrial-power-washing", "heavy-equipment-washing"],
     service_type="Metal restoration")
 
-SERVICE_ORDER_CORE = ["residential-power-washing", "commercial-power-washing", "industrial-power-washing", "sandblasting-services", "brick-cleaning-paint-removal", "historical-remediation", "disaster-restoration"]
+SERVICE_ORDER_CORE = ["residential-power-washing", "commercial-power-washing", "industrial-power-washing", "sandblasting-services", "brick-cleaning-paint-removal", "paint-removal", "historical-remediation", "disaster-restoration"]
 SERVICE_ORDER_SPECIAL = ["elevator-pit-cleaning", "efflorescence-removal", "graffiti-removal", "stone-restoration", "metal-restoration"]
 
 # OWNER RULE: new before/after pairs always go at the TOP of this list (newest first) so they show first in the gallery.

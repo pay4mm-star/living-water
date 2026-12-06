@@ -44,7 +44,8 @@ SERVICE_FACTS = {
     "commercial-power-washing": ("Plazas, storefronts, sidewalks, parking lots and garages, schools, restaurants", "Hot-water pressure washing, degreasing, gum and graffiti removal", "Property managers, condo boards, businesses", "Overnight and weekend scheduling; 24/7 emergency line"),
     "industrial-power-washing": ("Plants, silos and tanks, food facilities, bridges, heavy equipment", "High-pressure washing, hydro jetting, degreasing, sanitation", "Manufacturers, plants, municipalities", "24/7 emergency response"),
     "sandblasting-services": ("Steel, aluminium, concrete, pools, durable masonry, coatings", "Dustless wet blasting, dry blasting, micro, soda and dry ice blasting", "Contractors, pool companies, restoration firms, owners", "Mobile service across the GTA"),
-    "brick-cleaning-paint-removal": ("Interior and exterior brick, painted masonry, mortar smears", "Chemical cleaning, neutralised acid washing, controlled rinsing, micro blasting", "Homeowners, builders, commercial owners", "Test patch before full work"),
+    "brick-cleaning-paint-removal": ("Interior and exterior brick, soot, stains, mortar smears", "Chemical cleaning, neutralised acid washing, controlled low-pressure rinsing", "Homeowners, builders, commercial owners", "Test patch before full work"),
+    "paint-removal": ("Painted brick, stone, block and concrete, inside and out", "Chemical and paste strippers, low-pressure rinsing, gentle media blasting", "Homeowners, commercial owners, renovators", "Test patch before full work"),
     "historical-remediation": ("Heritage brick, stone, statues, monuments, copper and aluminium", "Steam, soda and micro blasting, poultices, lead paint removal", "Conservators, architects, municipalities, owners", "Test panels for approval"),
     "disaster-restoration": ("Fire, smoke, water, wind and mould damage", "Securing, extraction, drying, soot remediation, antimicrobial treatment, rebuild", "Homeowners, businesses, property managers", "24/7 emergency line (647) 833-4343"),
     "elevator-pit-cleaning": ("Condo, rental, office, retail and institutional elevator pits", "Debris and water removal, oil and sludge clean-up, pressure washing, sanitizing", "Condo boards, property managers, elevator contractors", "After-hours scheduling; 24/7 emergency line"),
@@ -100,7 +101,7 @@ GUIDES_MORE = [
     dict(slug="remove-paint-from-brick",
          title="How to Remove Paint from Brick Without Damaging It",
          meta="Safe ways to strip paint from interior and exterior brick — chemical strippers, low-pressure rinsing and micro blasting — and what to avoid.",
-         hero="commercial-brick-paint-removal-after", related=["brick-cleaning-paint-removal", "historical-remediation", "sandblasting-services"],
+         hero="interior-brick-paint-removal-after", related=["paint-removal", "brick-cleaning-paint-removal", "sandblasting-services"],
          answer="The safest way to remove paint from brick is a chemical paint stripper matched to the coating, left to dwell (often under a cover), then removed with low-pressure rinsing or scraping — with gentle micro or soda blasting only for stubborn residue. Avoid high-pressure washing and coarse sandblasting, which strip the brick's fired face and lead to water damage.",
          body="""
 <h2>Start with a test patch</h2>
