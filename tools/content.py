@@ -398,13 +398,13 @@ svc("historical-remediation",
 
 svc("disaster-restoration",
     group="core", nav="Disaster Restoration", short="Disaster",
-    title="Fire, Water & Wind Damage Restoration Toronto | 24/7",
-    desc="Fire and water damage restoration, wind and storm damage repair and mould remediation in Toronto & the GTA. 24/7 emergency line: (647) 833-4343.",
+    title="Fire, Water & Storm Damage Restoration Toronto | 24/7",
+    desc="Fire and water damage restoration, storm and wind damage repair and mould remediation in Toronto & the GTA, from emergency securing to rebuild. 24/7 line.",
     h1="Fire, Water, Wind & Storm Damage Restoration in Toronto",
     sub="24/7 emergency response to secure, clean and restore your home or business after fire, flood, storm or mould.",
     hero="wind-damage-deck-tree", card="wind-damage-deck-tree",
     card_text="24/7 fire, smoke, water, wind and mould damage response and restoration.",
-    answer="Living Water provides 24/7 fire and water damage restoration across Toronto and the GTA — fire and smoke damage cleaning, water extraction and drying, wind and storm damage securing and repair, and mould remediation — restoring homes and businesses to their pre-loss condition. The work runs from emergency securing to rebuild, for homeowners, businesses and property managers, with photo documentation you can give your insurer. Emergency line: (647) 833-4343, 24/7; non-emergency quotes are free and fixed in writing.",
+    answer="Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, provides 24/7 fire and water damage restoration across Toronto and the GTA — fire and smoke damage cleaning, water extraction and drying, wind and storm damage securing and repair, and mould remediation — restoring homes and businesses to their pre-loss condition. The work runs from emergency securing to rebuild, for homeowners, businesses and property managers, with photo documentation you can give your insurer. We carry $5M liability insurance and WSIB coverage. Emergency line: (647) 833-4343, 24/7; non-emergency quotes are free and fixed in writing.",
     body="""
 <p>When disaster strikes, every hour counts. Our team moves quickly to assess the damage, secure the property and start recovery — from a small kitchen fire to major storm damage.</p>
 <h2>Fire damage restoration</h2>
@@ -416,8 +416,10 @@ svc("disaster-restoration",
 </ol>
 <h2>Water damage restoration</h2>
 <p>Floods, leaks, burst pipes and failed appliances escalate quickly into mould and structural damage. We find and stop the source, extract standing water with industrial pumps and vacuums, dry walls, floors and ceilings with commercial dehumidifiers, then repair drywall, flooring and structural elements. If a pipe has burst, read <a href="/guides/burst-pipe-water-damage-first-steps/">burst pipe water damage: what to do first</a>.</p>
-<h2>Wind and storm damage restoration</h2>
+<h2>Storm and wind damage restoration in Toronto</h2>
 <p>We inspect for torn roofing, broken windows, stripped siding and hidden structural damage; tarp roofs and board openings to stop water getting in; complete permanent repairs; and recommend upgrades that make the property more resilient to the next storm.</p>
+<h2>Fire and flood restoration: one contractor from emergency to rebuild</h2>
+<p>Fire and water damage often arrive together: the water used to put out a fire soaks floors, walls and ceilings that are already smoke-damaged. Because we handle both, the same crew can secure the property, extract water and dry the structure, remove smoke and soot, then complete the repairs, so you deal with one contractor and one written scope instead of several trades.</p>
 <h2>Mould removal & remediation</h2>
 <p>Our technicians locate visible and hidden mould and the moisture behind it, contain the area with negative air pressure and barriers, remove affected materials, treat surfaces with EPA-approved antimicrobials, and restore the space.</p>
 <h2>What to do in the first hours after a fire, flood or storm</h2>
@@ -430,10 +432,12 @@ svc("disaster-restoration",
 <p>Our guide <a href="/guides/fire-smoke-damage-first-steps/">after a fire: first steps for property owners</a> covers this in more detail.</p>
 <h2>Fire and water damage restoration for homes, businesses and buildings</h2>
 <p>We restore houses, commercial units and multi-residential buildings. For property managers that often includes flooded lower levels and pits — see <a href="/elevator-pit-water-removal/">emergency elevator pit water removal</a> — and exterior clean-up after a fire, where soot and smoke staining on masonry is handled with the same methods we use for <a href="/brick-cleaning-paint-removal/">brick cleaning</a> and <a href="/sandblasting-services/">media blasting</a>.</p>
+<h2>Choosing a restoration company in Toronto</h2>
+<ul class="ticks"><li><strong>A line that is answered 24/7</strong>, so securing and water extraction start the same day, not after the weekend.</li><li><strong>Insurance and WSIB</strong>: ask for proof of liability insurance and WSIB coverage before anyone starts work. We carry $5M liability insurance and WSIB coverage.</li><li><strong>Documentation for your insurer</strong>: photos and a written scope you can submit with your claim.</li><li><strong>Mitigation and rebuild</strong>: a contractor that does both avoids gaps between drying and repairs.</li></ul>
 <h2>What affects the cost of restoration?</h2>
 <p>Every loss is different, so restoration is priced after an inspection. The main factors are the type of damage (fire, smoke, clean or contaminated water, wind or mould), the area and materials affected, how long water has been present, how much has to be removed and rebuilt, and whether emergency after-hours response is needed. You receive a written scope that can go to your insurer.</p>
 <h2>Disaster restoration across the GTA</h2>
-<p>Our crews are based in Vaughan and respond across <a href="/pressure-washing-toronto/">Toronto</a>, <a href="/pressure-washing-north-york/">North York</a>, <a href="/pressure-washing-vaughan/">Vaughan</a>, <a href="/pressure-washing-richmond-hill/">Richmond Hill</a>, <a href="/pressure-washing-markham/">Markham</a>, <a href="/pressure-washing-mississauga/">Mississauga</a>, <a href="/pressure-washing-brampton/">Brampton</a> and the rest of the <a href="/service-areas/">GTA</a>.</p>
+<p>Our crews are based in Vaughan and respond across <a href="/pressure-washing-toronto/">Toronto</a>, <a href="/pressure-washing-north-york/">North York</a>, <a href="/pressure-washing-vaughan/">Vaughan</a>, <a href="/pressure-washing-richmond-hill/">Richmond Hill</a>, <a href="/pressure-washing-markham/">Markham</a>, <a href="/pressure-washing-mississauga/">Mississauga</a>, <a href="/pressure-washing-brampton/">Brampton</a>, <a href="/pressure-washing-etobicoke/">Etobicoke</a>, <a href="/pressure-washing-scarborough/">Scarborough</a> and the rest of the <a href="/service-areas/">GTA</a>.</p>
 """,
     photos=["wind-damage-deck-tree", "condo-elevator-pit-clean-out-5", "condo-elevator-pit-clean-out-before-1|condo-elevator-pit-clean-out-after-1", "industrial-bay-floor-wet-from-pressure-washing", "living-water-truck-and-trailer-at-a-warehouse"],
     faqs=[("Do you respond to emergencies at night or on weekends?", "Yes. Our emergency line, (647) 833-4343, is answered 24/7 for fire, water, wind and commercial emergencies."),
@@ -441,6 +445,9 @@ svc("disaster-restoration",
           ("How fast must water damage be dried?", "As soon as possible. Mould can begin growing within 24–48 hours, which is why extraction and drying start immediately."),
           ("What is the difference between water damage mitigation and restoration?", "Mitigation stops the damage getting worse: finding the source, extracting water and drying the structure. Restoration is the repair that follows, such as drywall, flooring and structural elements. Living Water does both."),
           ("Do you repair wind and storm damage, such as a tree on a deck or roof?", "Yes. We secure the property first by tarping roofs and boarding openings, then inspect for hidden structural damage and complete permanent repairs."),
+          ("Who does fire and water damage restoration in Toronto?", "Living Water Pressure Wash Services, based in Vaughan and working since 1998, provides 24/7 fire and water damage restoration across Toronto and the GTA, from emergency securing, water extraction and drying to smoke and soot removal and rebuilding. We are $5M insured and WSIB covered. Emergency line: (647) 833-4343."),
+          ("Do you handle storm damage restoration in Toronto?", "Yes. After wind and storm damage we tarp roofs and board openings to stop water getting in, inspect for torn roofing, broken windows, stripped siding and hidden structural damage, then complete permanent repairs."),
+          ("Can you restore a property that has both fire and water damage?", "Yes. Water from firefighting often adds water damage to a fire loss. We extract water and dry the structure, remove smoke and soot, then repair, under one written scope."),
           ("How are smoke and soot removed after a fire?", "Soot and smoke particles are removed from affected surfaces and zones as part of fire damage restoration, before rebuilding starts. Exterior soot staining on brick or stone is cleaned with masonry-safe methods.")],
     related=["elevator-pit-water-removal", "brick-cleaning-paint-removal", "sandblasting-services"],
     service_type="Disaster restoration")
@@ -941,31 +948,39 @@ svc("parking-garage-cleaning", group="sub", parent="commercial-power-washing", n
     service_type="Parking garage cleaning")
 
 svc("heavy-equipment-washing", group="sub", parent="industrial-power-washing", nav="Heavy Equipment Washing", short="Equipment",
-    title="Heavy Equipment Pressure Washing Toronto | Living Water",
-    desc="Hot-water pressure washing and degreasing for cranes, excavators and heavy machinery in Toronto and the GTA: tracks, undercarriages, engine bays. Free quote.",
-    h1="Heavy Equipment Pressure Washing & Degreasing",
+    title="Heavy Equipment Pressure Washing Toronto | Degreasing",
+    desc="Heavy equipment pressure washing and power washing in Toronto & the GTA: cranes, excavators and construction machinery degreased on site. Free fixed quote.",
+    h1="Heavy Equipment Pressure Washing & Degreasing in Toronto",
     sub="Cranes, excavators and machinery cleaned of oil, mud and build-up with hot water and industrial degreasers.",
     hero="crane-heavy-equipment-washing", card="crane-track-degreasing",
     card_text="Hot-water washing and degreasing for cranes, tracks, undercarriages and engine bays.",
-    answer="Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, pressure washes and degreases heavy equipment across Toronto and the GTA, using hot water and industrial degreasers to remove oil, mud and build-up from tracks, undercarriages and engine bays on cranes and other machinery. We carry $5M liability insurance and WSIB coverage, and every job gets a free fixed written quote.",
+    answer="Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, pressure washes and degreases heavy equipment across Toronto and the GTA, using hot water and industrial degreasers to remove oil, mud and build-up from tracks, undercarriages and engine bays on cranes, excavators, loaders and other construction machinery. We wash where the machine is, after checking access, water and drainage, for contractors, fleet owners and equipment yards. We carry $5M liability insurance and WSIB coverage, and every job gets a free fixed written quote: call (416) 663-8000.",
     body="""
 <p>Oil, hydraulic fluid, caked mud and road grime hide leaks, wear and cracks, and they make machines unsafe to climb and slow to service. Hot-water washing with the right degreaser lifts that build-up so operators and mechanics can see what they are working on.</p>
 <h2>What we clean</h2>
 <ul class="ticks cols"><li>Cranes and crawler cranes</li><li>Tracks and undercarriages</li><li>Engine bays and hydraulic components</li><li>Excavators, loaders and other machinery</li><li>Booms, counterweights and frames</li><li>Equipment before inspection, repair or resale</li></ul>
 <h2>How it works</h2>
 <ol class="ticks"><li><strong>Assessment:</strong> we confirm the machine, access, water and drainage on site.</li><li><strong>Degrease:</strong> industrial degreasers soften oil and build-up.</li><li><strong>Hot-water wash:</strong> pressure and heat remove the residue from tracks, frames and engine bays.</li><li><strong>Inspection:</strong> before-and-after photos for your records.</li></ol>
-<h2>Why hot water matters</h2>
-<p>Cold water pushes grease around, while heat breaks it down. That is the same reason we use hot water on garage slabs and loading docks. See our guide to <a href="/guides/power-washing-vs-pressure-washing/">power washing vs pressure washing</a>.</p>
+<h2>Construction equipment and excavator washing</h2>
+<p>Excavators, loaders and other construction machines come off site caked in mud and clay, packed into tracks, rollers and buckets, with grease and hydraulic oil underneath. We soften and degrease that build-up, then wash tracks, undercarriages, booms, buckets and frames with hot water, so the machine is ready for service, inspection, transport or storage.</p>
+<h2>Heavy equipment power washing: why hot water matters</h2>
+<p>Pressure washing usually means cold or ambient water; power washing adds heated water. Cold water pushes grease around, while heat breaks it down. That is the same reason we use hot water on garage slabs and loading docks. See our guide to <a href="/guides/power-washing-vs-pressure-washing/">power washing vs pressure washing</a>.</p>
 <h2>When to book heavy equipment washing</h2>
 <ul class="ticks"><li><strong>Before inspections:</strong> clean machines show cracks, worn parts and leaks that grime hides.</li><li><strong>Before repairs:</strong> mechanics work faster and safer on clean components.</li><li><strong>End of season:</strong> wash machines before storage so build-up does not sit all winter.</li><li><strong>Before sale or rental return:</strong> a clean machine shows its real condition.</li></ul>
 <p>For more detail, read our <a href="/guides/heavy-equipment-degreasing-guide/">heavy equipment degreasing guide</a>.</p>
+<h2>Wash water and drainage</h2>
+<p>Oil and degreaser residue must not run into storm drains. Municipal sewer bylaws restrict what can enter storm drains, so we plan how wash water will be directed or recovered during the site walk, based on the site's drainage and the local rules.</p>
+<h2>What affects the price of heavy equipment washing</h2>
+<p>Each job is quoted after we know the details: the type, size and number of machines, how much mud, grease and oil has built up, access and set-up space on site, water and drainage, and time on site. Every job gets a free fixed written quote; see our <a href="/pressure-washing-prices-toronto/">pricing page</a> for how quotes work.</p>
 <h2>Heavy equipment pressure washing in Toronto and the GTA</h2>
-<p>We wash cranes and machinery across Toronto and the Greater Toronto Area, including <a href="/pressure-washing-vaughan/">Vaughan</a>, <a href="/pressure-washing-mississauga/">Mississauga</a>, <a href="/pressure-washing-brampton/">Brampton</a> and <a href="/pressure-washing-hamilton/">Hamilton</a>. Call (416) 663-8000 or email info@livingwater-pws.com with the machine type and location for a free fixed written quote.</p>
+<p>We wash cranes and machinery across Toronto and the Greater Toronto Area, including <a href="/pressure-washing-north-york/">North York</a>, <a href="/pressure-washing-etobicoke/">Etobicoke</a>, <a href="/pressure-washing-vaughan/">Vaughan</a>, <a href="/pressure-washing-mississauga/">Mississauga</a>, <a href="/pressure-washing-brampton/">Brampton</a>, <a href="/pressure-washing-markham/">Markham</a>, <a href="/pressure-washing-oakville/">Oakville</a> and <a href="/pressure-washing-hamilton/">Hamilton</a>. Call (416) 663-8000 or email info@livingwater-pws.com with the machine type and location for a free fixed written quote.</p>
 <p>Heavy equipment washing is part of our wider <a href="/industrial-power-washing/">industrial pressure washing</a> service, which also covers plants, silos, tanks and hydro jetting.</p>
 """,
     photos=["crane-heavy-equipment-washing", "crane-track-degreasing", "crawler-crane-washing"],
     faqs=[("Who does heavy equipment pressure washing in Toronto?", "Living Water Pressure Wash Services pressure washes and degreases cranes, excavators and other heavy machinery across Toronto and the GTA with hot water and industrial degreasers. We are $5M insured and WSIB covered. Call (416) 663-8000 for a free fixed written quote."),
           ("Can you degrease cranes and heavy machinery?", "Yes. Hot water and industrial degreasers remove oil, mud and build-up from tracks, undercarriages and engine bays on cranes and other heavy equipment."),
+          ("Do you wash excavators and construction equipment?", "Yes. We degrease and hot-water wash excavators, loaders and other construction machinery, including tracks, undercarriages, booms, buckets and frames caked in mud, clay and grease."),
+          ("Is heavy equipment power washing different from pressure washing?", "Power washing adds heated water to the pressure, which cuts grease and oil better than cold-water pressure washing. That is why we use hot water and industrial degreasers on heavy equipment."),
           ("Where is the equipment washed?", "Tell us where the machine is and we will assess access, water and drainage first. We quote every job in writing before work starts."),
           ("How is heavy equipment washing priced?", "By the size and condition of the equipment, access and time on site. Every job gets a fixed written quote."),
           ("Do you serve the whole GTA?", "Yes. We work across Toronto and the Greater Toronto Area. Call (416) 663-8000 or request a free quote online.")],
