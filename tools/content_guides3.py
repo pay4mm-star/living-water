@@ -754,4 +754,82 @@ dict(slug="remove-mortar-smears-from-brick",
             ("Does Living Water clean natural stone in Toronto?", "Yes. Living Water cleans and restores marble, granite, limestone, sandstone and precast on homes, commercial buildings and heritage properties across Toronto and the GTA. Call (416) 663-8000 for a free fixed written quote."),
         ],
     ),
+    dict(
+        slug="plant-shutdown-cleaning-checklist",
+        title="Plant Shutdown Cleaning: A Checklist for GTA Facilities",
+        meta="Planning plant shutdown cleaning in the GTA: what to clean while lines are down, how to scope it, book a contractor, and get a fixed quote before the shutdown.",
+        hero="industrial-plant-cleaning-at-night-2",
+        related=["industrial-power-washing", "heavy-equipment-washing", "sandblasting-services"],
+        answer="Plant shutdown cleaning works best when the scope is set weeks ahead: list the tanks, lines, floors, equipment and structures that can only be reached while production is stopped, walk them with the contractor, and agree a fixed written price and schedule before the shutdown starts. Book early, because shutdown windows such as the December holidays are short and contractors' calendars fill up.",
+        body="""
+<h2>Why shutdowns are the time to clean</h2>
+<p>Many GTA manufacturers, food plants and warehouses stop or slow production for a planned maintenance shutdown, often over the December holidays or in summer. It is the one time when lines are cold, tanks can be emptied and equipment can be locked out long enough to clean it properly. Work that would interrupt production on a normal week, such as hydro jetting condenser pipes, degreasing crane tracks or washing the inside of a silo, fits into the shutdown window instead.</p>
+<p>The catch is time. A shutdown is usually days, not weeks, and every trade wants the same window. Cleaning that is planned and priced in advance gets done; cleaning that is left until the line stops often gets cut.</p>
+
+<h2>What to clean while the plant is down</h2>
+<p>Start with the things you cannot safely or practically reach while the plant is running. Typical shutdown cleaning includes:</p>
+<ul>
+<li><strong>Silos and tanks</strong>, inside and out, with tall structures reached by boom lift.</li>
+<li><strong>Condenser pipes and process lines</strong>, where scale and sludge are cleared by hydro jetting (very high-pressure water, no abrasive media).</li>
+<li><strong>Production equipment and machinery</strong>, degreased with hot water.</li>
+<li><strong>Crane tracks, structural steel and high bays</strong>, which need work at height.</li>
+<li><strong>Floors, loading docks and yards</strong>, where hot water cuts oil and grease that cold water leaves behind.</li>
+<li><strong>Food plant areas</strong> that need pressure washing, sanitation and disinfection.</li>
+<li><strong>Rust, scale and failing coatings</strong> on steel that will be recoated, removed by <a href="/sandblasting-services/">sandblasting or media blasting</a>.</li>
+</ul>
+<p>Our guide to <a href="/guides/hydro-jetting-vs-pressure-washing/">hydro jetting vs pressure washing</a> explains which method suits which job.</p>
+
+<h2>A shutdown cleaning planning checklist</h2>
+<table>
+<thead><tr><th>When</th><th>What to do</th></tr></thead>
+<tbody>
+<tr><td>6 to 8 weeks before</td><td>List every area and asset to be cleaned, with photos, heights and what is on it (oil, grease, food residue, scale, rust, old coatings).</td></tr>
+<tr><td>4 to 6 weeks before</td><td>Walk the site with the contractor; agree methods, access, wash water handling and a fixed written quote.</td></tr>
+<tr><td>2 to 4 weeks before</td><td>Fix the schedule around other trades; collect the certificate of insurance and WSIB clearance for your site file.</td></tr>
+<tr><td>The week before</td><td>Confirm lockout, power and water points, lift access, parking for trucks and who signs off each area.</td></tr>
+<tr><td>During the shutdown</td><td>Walk each area as it is finished, so anything missed is fixed before the line restarts.</td></tr>
+<tr><td>After restart</td><td>Keep before-and-after photos and notes on what to clean next time.</td></tr>
+</tbody>
+</table>
+
+<h2>How to scope the work</h2>
+<p>A clear scope is what makes a fixed price possible. For each area, note:</p>
+<ul>
+<li><strong>Size and height</strong>: floor area, tank and silo heights, and whether a boom or scissor lift is needed.</li>
+<li><strong>What has to come off</strong>: oil and grease, food residue, scale and sludge in lines, rust, or old paint and coatings.</li>
+<li><strong>Surfaces and sensitivities</strong>: electrical equipment, controls and finishes that need protecting.</li>
+<li><strong>Wash water</strong>: where it can go. Municipal sewer bylaws restrict what can enter storm drains, so how wash water is directed or recovered is planned during the site walk, based on the site's drainage and local rules.</li>
+<li><strong>Access and timing</strong>: which areas are free on which days, and which must be finished first.</li>
+</ul>
+
+<h2>Safety and paperwork</h2>
+<p>Industrial cleaning during a shutdown overlaps with other trades, so it should run on a plan everyone has seen. Ask every contractor for current liability insurance and WSIB coverage before they arrive. Living Water carries $5M commercial general liability insurance, is WSIB covered and can send certificates for your site file. Our technicians are certified boom and scissor lift operators, so tall tanks, silos, high bays and facades can be cleaned without waiting for scaffolding.</p>
+
+<h2>Choosing a contractor for shutdown work</h2>
+<p>Look for a contractor who has done this kind of work before, uses hot-water equipment, can work at height, plans wash water handling up front and will schedule around your shifts, after hours if needed. Living Water has cleaned plants, tanks and equipment across Toronto and the GTA since 1998; see <a href="/industrial-power-washing/">industrial pressure washing and hydro jetting</a> for the full service, and <a href="/heavy-equipment-washing/">heavy equipment washing</a> for cranes and machinery. For a general checklist, read <a href="/guides/how-to-choose-a-pressure-washing-company-toronto/">how to choose a pressure washing company</a>.</p>
+
+<h2>Common shutdown cleaning mistakes</h2>
+<ul>
+<li><strong>Booking too late.</strong> Waiting until the shutdown dates are final often means the contractor, the lifts or the water supply are not available when the line stops.</li>
+<li><strong>A vague scope.</strong> "Clean the plant" cannot be priced or checked. A list of areas, heights and contaminants can.</li>
+<li><strong>Forgetting wash water.</strong> Deciding where the water goes on the day causes delays; agree it at the site walk.</li>
+<li><strong>Cold water on grease.</strong> Cold water tends to move oil and grease around rather than lift it. Hot water does the job in one pass far more often.</li>
+<li><strong>Cleaning before other trades finish.</strong> If welding, grinding or coating work is happening in the same area, sequence the cleaning so the final wash is not undone.</li>
+<li><strong>No sign-off.</strong> Walking each area as it is finished catches anything missed while there is still time to fix it.</li>
+</ul>
+
+<h2>What affects the price of shutdown cleaning</h2>
+<p>The main factors are the number and size of areas, height and access, what has to be removed, the methods needed (pressure washing, hydro jetting or blasting), wash water handling, and after-hours or compressed schedules. We walk the site or review photos and give a free, fixed written quote; see <a href="/pressure-washing-prices-toronto/">our pricing page</a> for how quotes work.</p>
+
+<h2>If something goes wrong mid-shutdown</h2>
+<p>Shutdowns sometimes uncover more than planned: a line that is more blocked than expected, or a spill or flood. Living Water's 24/7 emergency line for industrial and commercial clients is (647) 833-4343.</p>
+""",
+        faqs=[
+            ("What is plant shutdown cleaning?", "It is cleaning done while production is stopped for a planned maintenance shutdown, so tanks, lines, equipment, crane tracks and floors that cannot be reached safely during normal running can be cleaned properly."),
+            ("How far ahead should shutdown cleaning be booked?", "Ideally several weeks before the shutdown. That leaves time for a site walk, a fixed written quote, insurance paperwork and a schedule that fits around the other trades using the same window."),
+            ("Can tanks and silos be cleaned during a shutdown?", "Yes. Silos and tanks can be cleaned inside and out while they are empty. Living Water's technicians are certified boom and scissor lift operators for tall tanks and silos."),
+            ("What happens to the wash water?", "Municipal sewer bylaws restrict what can enter storm drains, so how wash water is directed or recovered is planned during the site walk, based on the site's drainage and the local rules."),
+            ("Does Living Water do industrial shutdown cleaning in the GTA?", "Yes. Living Water provides industrial pressure washing, hydro jetting, degreasing and blasting for plants, tanks, silos and equipment across Toronto and the GTA, scheduled around your shifts. Call (416) 663-8000 for a free fixed written quote."),
+        ],
+    ),
 ]

@@ -86,7 +86,7 @@ GUIDE_CAT = {
     "soft-washing-vs-pressure-washing": "methods", "power-washing-vs-pressure-washing": "methods", "winter-pressure-washing-ontario": "methods",
     "how-often-to-pressure-wash-ontario": "methods",
     "pressure-washing-cost-factors": "costs",
-    "hydro-jetting-vs-pressure-washing": "industrial", "heavy-equipment-degreasing-guide": "industrial", "warehouse-floor-loading-dock-pressure-washing": "industrial",
+    "hydro-jetting-vs-pressure-washing": "industrial", "heavy-equipment-degreasing-guide": "industrial", "warehouse-floor-loading-dock-pressure-washing": "industrial", "plant-shutdown-cleaning-checklist": "industrial",
     "commercial-pressure-washing-guide-property-managers": "condo-commercial", "gum-removal-sidewalks-storefronts": "condo-commercial",
     "deck-cleaning-before-staining-ontario": "homeowners", "patio-paver-pressure-washing-guide": "homeowners", "hiring-a-pressure-washing-contractor": "costs", "how-to-choose-a-pressure-washing-company-toronto": "costs",
 }
