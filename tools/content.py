@@ -129,7 +129,7 @@ svc("commercial-power-washing",
     sub="Storefronts, plazas, parking garages, schools and warehouses cleaned on a schedule that works around your business.",
     hero="commercial-lobby-entrance-pressure-washing", card="commercial-building-exterior-washing",
     card_text="Plazas, storefronts, parking lots and garages cleaned on a schedule that suits your business.",
-    answer="Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, provides commercial pressure washing across Toronto and the GTA for retail plazas, office buildings, parking lots and garages, schools, restaurants, warehouses and construction sites — removing gum, grease, graffiti and stains with hot-water equipment, after hours if needed, while keeping the property open and safe. We carry $5M liability insurance and WSIB coverage and give a free fixed written quote.",
+    answer="Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, provides commercial pressure washing across Toronto and the GTA for retail plazas, office buildings, parking lots and garages, schools, restaurants, warehouses and construction sites — removing gum, grease, graffiti and stains with hot-water equipment, after hours if needed, while keeping the property open and safe. Property managers can book one-off cleans or a seasonal or monthly maintenance schedule, for one site or several. We carry $5M liability insurance and WSIB coverage, send a Certificate of Insurance with every quote and give a free fixed written quote: call (416) 663-8000.",
     body="""
 <p>A clean property builds trust before a customer walks in. Living Water serves small businesses and large commercial organizations across Ontario, and many of our clients are property managers, condominium boards and facility managers who need dependable, insured contractors.</p>
 <p>We specialise in removing stains, gum, graffiti and hazardous grease build-up, and in restoring brick and concrete. Work can be scheduled overnight or on weekends to avoid disrupting tenants and customers.</p>
@@ -156,6 +156,22 @@ svc("commercial-power-washing",
 <p>Municipal sewer bylaws restrict what can enter storm drains. We plan how wash water will be directed or recovered during the site walk, based on the property's drainage and the local rules, and confirm the approach with the property manager before work starts.</p>
 <h2>Storefront, sidewalk and sign cleaning</h2>
 <p>Clean entrances bring customers in. We wash storefronts, sidewalks, patios and signage, remove gum and grease stains, and clean dumpster pads and drive lanes, early in the morning or after hours so your business stays open.</p>
+<h2>Commercial pressure washing services</h2>
+<p>Most commercial jobs combine several services, quoted together on one written scope:</p>
+<ul class="ticks">
+<li><a href="/parking-garage-cleaning/">Parking garage pressure washing</a> for underground and multi-level garages, ramps and stairwells</li>
+<li><a href="/graffiti-removal/">Graffiti removal</a> from brick, concrete, metal and glass, with anti-graffiti coatings available</li>
+<li><a href="/elevator-pit-cleaning/">Elevator pit cleaning</a>, coordinated with your elevator contractor</li>
+<li><a href="/brick-cleaning-paint-removal/">Brick cleaning</a> and <a href="/efflorescence-removal/">efflorescence removal</a> on facades, entrances and planters</li>
+<li>Gum, grease and oil stain removal from sidewalks, patios, dumpster pads and drive lanes</li>
+</ul>
+<p>Plants, silos, tanks and process equipment are covered by our <a href="/industrial-power-washing/">industrial pressure washing</a> service, and fleets and machinery by <a href="/heavy-equipment-washing/">heavy equipment washing</a>.</p>
+<h2>Maintenance schedules for property managers</h2>
+<p>Many property managers and condominium boards book commercial pressure washing on a schedule rather than one job at a time: entrances, walkways, garages and dumpster areas on a seasonal or monthly cycle, with a spring wash after salt season and a fall clean before winter. We can schedule several properties across the GTA together and send a Certificate of Insurance and WSIB clearance for each site. See <a href="/condo-property-manager-pressure-washing-toronto/">pressure washing for condo and property managers</a>.</p>
+<h2>What affects the price of commercial pressure washing</h2>
+<p>Every commercial job gets a free, fixed written quote after a site walk or photos. The price depends on the area to be cleaned, the type and depth of staining (gum, oil, grease, salt, graffiti), access and work at height, hot water and wash-water handling, after-hours or weekend scheduling, and how often the property is cleaned. See our <a href="/pressure-washing-prices-toronto/">pressure washing prices</a> for published rates.</p>
+<h2>Commercial pressure washing across the GTA</h2>
+<p>From our base in Vaughan we clean commercial properties across <a href="/pressure-washing-toronto/">Toronto</a>, <a href="/pressure-washing-north-york/">North York</a>, <a href="/pressure-washing-etobicoke/">Etobicoke</a>, <a href="/pressure-washing-scarborough/">Scarborough</a>, <a href="/pressure-washing-mississauga/">Mississauga</a>, <a href="/pressure-washing-vaughan/">Vaughan</a>, <a href="/pressure-washing-markham/">Markham</a> and <a href="/pressure-washing-richmond-hill/">Richmond Hill</a>, and throughout the GTA.</p>
 """,
     photos=["commercial-building-exterior-washing", "parking-lot-pressure-washing-crew", "brick-storefront-boom-lift-washing", "condo-column-pressure-washing", "storefront-sidewalk-hot-water-cleaning-1", "office-building-facade-washing", "hospital-facade-washing-at-sunnybrook-health-sciences-centre-toronto-1", "hot-water-washing-of-a-plaza", "commercial-column-restoration"],
     faqs=[("Can you work after hours?", "Yes. We regularly schedule commercial work overnight and on weekends so tenants, shoppers and staff are not disrupted."),
@@ -164,6 +180,7 @@ svc("commercial-power-washing",
           ("How do I choose a commercial pressure washing company in Toronto?", "Look for current liability insurance and WSIB clearance, a certificate of insurance naming your property, after-hours scheduling, a written scope and similar completed commercial jobs. See our checklist for choosing a pressure washing company."),
           ('Who offers reliable commercial pressure washing services in Toronto?', 'Living Water Pressure Wash Services has cleaned commercial, condo and industrial properties across Toronto and the GTA since 1998. We carry $5M liability insurance, are WSIB covered, provide a Certificate of Insurance on request and give a fixed written quote before work starts.'),
           ("How do you manage wash water and runoff?", "We plan it during the site walk: wash water is directed or recovered as the property's drainage and local rules require, and we confirm the approach with the property manager before work starts."),
+          ("How much does commercial pressure washing cost in Toronto?", "It depends on the area, the type of staining, access, wash-water handling and whether the work is after hours. We walk the site or review photos and give a free, fixed written quote, so the price does not change once the job starts."),
           ('Can you clean several properties on one schedule?', 'Yes. We quote each site and can schedule multiple properties across the GTA together, which suits property managers and businesses with more than one location.')],
     service_type="Commercial pressure washing")
 
