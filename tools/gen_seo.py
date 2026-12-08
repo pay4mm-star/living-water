@@ -51,7 +51,9 @@ EXTRA_FAQS = {
 "graffiti-removal": [
  ("How much does graffiti removal cost?", f"It depends on the surface, the paint and the area. {_Q}"),
  ("Can graffiti be removed from brick without damaging it?", "Yes. We choose the gentlest remover and pressure setting that works on the brick, mortar and paint, and test first."),
- ("Do you offer recurring graffiti removal for property managers?", "Yes. We set up one-off or recurring response for properties that are hit repeatedly, often removing graffiti within the same week.")],
+ ("Do you offer recurring graffiti removal for property managers?", "Yes. We set up one-off or recurring response for properties that are hit repeatedly, often removing graffiti within the same week."),
+ ("Can graffiti be removed from stone?", "Yes. We test a small area first and use a remover matched to the stone and the paint, with low pressure, so limestone, granite and other natural stone are not etched. Poultices help draw paint out of porous stone and reduce ghosting."),
+ ("Can you pressure wash graffiti off a wall?", "Pressure alone can push paint deeper into brick and concrete and leave a ghost of the tag. We apply a graffiti remover first, then rinse with controlled pressure suited to the surface.")],
 "stone-restoration": [
  ("How do you clean natural stone steps and walls?", "We match the cleaner and pressure to the stone, rinse thoroughly and test a small area first, removing grime, algae, mineral deposits and stains without etching or eroding the surface."),
  ("Can rust stains be removed from stone?", "Usually yes. Rust is treated with a specialised remover chosen for the stone, as we have done on stone cladding and rooftop decks."),
@@ -67,7 +69,9 @@ EXTRA_FAQS = {
 "house-washing": [
  ("How much does it cost to pressure wash a house in Toronto?", f"It depends on the size, the siding or masonry and how dirty it is. {_Q}"),
  ("Is house washing safe for windows and plants?", "Yes. We use low pressure and biodegradable cleaners, mask or protect sensitive areas, and rinse nearby plants before and after."),
- ("Do you wash soffits, fascia and trim?", "Yes. Soffits, fascia, trim and gutters' exteriors can be included in a house wash.")],
+ ("Do you wash soffits, fascia and trim?", "Yes. Soffits, fascia, trim and gutters' exteriors can be included in a house wash."),
+ ("Who does house washing and soft washing in Toronto and North York?", "Living Water Pressure Wash Services, based in Vaughan and working since 1998, soft washes homes across Toronto, North York and the GTA. We are $5M insured and WSIB covered. Call (416) 663-8000 for a free fixed written quote."),
+ ("When is the best time to wash a house in Ontario?", "From spring to fall, when temperatures stay above freezing and the walls can dry. Spring removes winter grime, and many homeowners also wash before selling or before painting.")],
 "roof-cleaning": [
  ("How much does roof cleaning cost?", f"It depends on the roof size, pitch and type. {_Q}"),
  ("How long does it take for moss to disappear after roof cleaning?", "Moss is killed by the treatment and then rinses away, with most visible results appearing in the following days to weeks."),

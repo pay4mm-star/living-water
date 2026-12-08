@@ -596,13 +596,13 @@ svc("efflorescence-removal",
 
 svc("graffiti-removal",
     group="special", nav="Graffiti Removal", short="Graffiti",
-    title="Graffiti Removal Toronto & GTA | Living Water",
-    desc="Same-week graffiti removal from brick, stone, concrete, metal and glass across Toronto and the GTA, plus anti-graffiti coatings. Call (416) 663-8000.",
-    h1="Graffiti Removal Without Damaging the Surface",
+    title="Graffiti Removal Toronto & North York | Same-Week Service",
+    desc="Graffiti removal company in Toronto, North York and the GTA: same-week removal from brick, stone, concrete and metal, plus anti-graffiti coatings.",
+    h1="Graffiti Removal in Toronto Without Damaging the Surface",
     sub="Same-week tag removal from brick, concrete, stone, metal, glass and painted surfaces — plus anti-graffiti coatings.",
     hero="graffiti-removal-house-wall", card="graffiti-removal-on-a-yellow-brick-building-after-1",
     card_text="Same-week removal from brick, concrete, glass and painted surfaces, plus anti-graffiti coating.",
-    answer="Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, removes graffiti from brick, concrete, stone, metal and glass on private property across Toronto and the GTA — usually within the same week — using bio-friendly chemical removers and controlled pressure washing selected for the surface, and can apply anti-graffiti coatings afterwards. We carry $5M liability insurance and WSIB coverage, and quote every job in writing.",
+    answer="Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, removes graffiti from brick, concrete, stone, metal and glass on private property across Toronto and the GTA — usually within the same week — using bio-friendly chemical removers and controlled pressure washing selected for the surface, and can apply anti-graffiti coatings afterwards. It suits storefronts, plazas, condos, offices, homes and fences that have been tagged or have received a bylaw notice. We carry $5M liability insurance and WSIB coverage. For a free fixed written quote, call (416) 663-8000 or send photos to info@livingwater-pws.com.",
     body="""
 <p>Graffiti changes how people see your building — and removing it is not just a matter of pressure. The wrong method leaves ghosting or damages brick, stone and concrete. We look at the surface, the type of paint or marker and the condition of the material before choosing a method.</p>
 <h2>Graffiti removal services in Toronto and North York</h2>
@@ -628,6 +628,15 @@ svc("graffiti-removal",
 </div>
 <h2>Anti-graffiti coatings</h2>
 <p>For walls that get tagged again and again, a clear anti-graffiti coating makes the next removal faster and gentler on the surface. Ask us which coating suits your brick, stone, concrete or metal. The City also recommends better lighting and cameras, limiting access, and planting vines or shrubs against large blank walls to discourage tagging.</p>
+<h2>Can you pressure wash graffiti off a wall?</h2>
+<p>Pressure alone is rarely the right tool. High pressure can drive paint deeper into porous brick and concrete, leave a clean "outline" of the tag (ghosting) and erode the surface or the mortar joints. We apply a remover matched to the paint and the surface first, let it work, and then rinse with controlled pressure. Our <a href="/guides/graffiti-removal-guide/">graffiti removal guide</a> explains the methods in more detail.</p>
+<h2>Commercial graffiti removal for property managers</h2>
+<p>Storefronts, plazas, condo buildings, offices and industrial sites are often tagged repeatedly. We remove graffiti as a one-off job or on a recurring basis for properties that are hit again and again, and can work early in the morning or after hours so the business stays open. Condo boards and managers can see how we work on the <a href="/condo-property-manager-pressure-washing-toronto/">condo and property manager page</a>, and building washing is covered by <a href="/commercial-power-washing/">commercial pressure washing</a>. Paint on masonry that is not a tag, such as an old painted wall, is handled by <a href="/paint-removal/">paint removal</a>.</p>
+<h2>What affects the cost of graffiti removal</h2>
+<ul class="ticks"><li><strong>The surface:</strong> porous brick and stone take more work than glass, metal or sealed surfaces.</li><li><strong>The paint and its age:</strong> fresh spray paint and marker come off more easily than old tags that have soaked in.</li><li><strong>The area and the number of tags</strong>, and whether a lift or ladder is needed to reach them.</li><li><strong>Access and timing:</strong> after-hours work or a bylaw deadline.</li><li><strong>Protection afterwards:</strong> whether you want an anti-graffiti coating applied.</li></ul>
+<p>Every job gets a free, fixed written quote, usually from photos. See our <a href="/pressure-washing-prices-toronto/">pressure washing prices</a> page for how quotes work.</p>
+<h2>Graffiti removal across the GTA</h2>
+<p>From our base in Vaughan we remove graffiti across Toronto and the GTA, including <a href="/pressure-washing-north-york/">North York</a>, <a href="/pressure-washing-scarborough/">Scarborough</a>, <a href="/pressure-washing-etobicoke/">Etobicoke</a>, <a href="/pressure-washing-mississauga/">Mississauga</a>, <a href="/pressure-washing-brampton/">Brampton</a>, <a href="/pressure-washing-vaughan/">Vaughan</a>, <a href="/pressure-washing-markham/">Markham</a> and <a href="/pressure-washing-richmond-hill/">Richmond Hill</a>. Graffiti on brick that also needs a full clean can be combined with <a href="/brick-cleaning-paint-removal/">brick cleaning</a>.</p>
 """,
     photos=["graffiti-removal-house-wall", "graffiti-removal-on-a-yellow-brick-building-before-1|graffiti-removal-on-a-yellow-brick-building-after-1", "graffiti-removal-on-a-brick-wall", "graffiti-removal-on-a-light-brick-wall", "red-graffiti-on-a-concrete-wall-before-removal", "mural-wall-and-bollards-cleaned-on-a-commercial-lot"],
     faqs=[("How fast can graffiti be removed?", "We typically remove graffiti within the same week, and sooner for offensive tags or commercial clients."),
@@ -774,13 +783,13 @@ svc("driveway-interlock-cleaning", group="sub", parent="residential-power-washin
     service_type="Driveway and interlock cleaning")
 
 svc("house-washing", group="sub", parent="residential-power-washing", nav="House Washing (Siding, Brick & Stucco)", short="House Washing",
-    title="House Washing, Soft Washing & Siding Cleaning Toronto",
-    desc="Soft-wash house washing for vinyl siding, aluminium, brick, stone and stucco across Toronto & the GTA — algae, mildew and grime removed safely.",
-    h1="House Washing: Siding, Brick, Stone & Stucco",
+    title="House Washing Toronto | Soft Washing & Siding Cleaning",
+    desc="House washing and soft washing in Toronto, North York and the GTA: siding, brick, stone and stucco cleaned at low pressure. Free fixed written quotes.",
+    h1="House Washing & Soft Washing in Toronto: Siding, Brick & Stucco",
     sub="Green algae, black mildew, spider webs and road grime removed from your home's exterior with low-pressure soft washing.",
     hero="century-home-pressure-washing", card="custom-home-exterior-washing",
     card_text="Soft washing for siding, brick, stone and stucco — no damage, longer-lasting results.",
-    answer="Living Water washes house exteriors across Toronto and the GTA — vinyl and aluminium siding, brick, stone, stucco, soffits, fascia and trim — using low-pressure soft washing with biodegradable cleaners that kill algae and mildew instead of blasting them, protecting siding, mortar and window seals.",
+    answer="For house washing in Toronto and the GTA, Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, cleans home exteriors (vinyl and aluminium siding, brick, stone, stucco, soffits, fascia and trim) using low-pressure soft washing with biodegradable cleaners that kill algae and mildew instead of blasting them, protecting siding, mortar and window seals. It suits homeowners with green or black streaks, a spring clean-up or a home going on the market. We carry $5M liability insurance and WSIB coverage. For a free fixed written quote, call (416) 663-8000 or send photos through the form.",
     body="""
 <p>Shaded walls turn green with algae, north faces collect black mildew, and every home picks up road dust and spider webs. High-pressure washing can crack siding, force water behind panels and wash out mortar — so we soft wash.</p>
 <h2>Surfaces we wash</h2>
@@ -788,6 +797,16 @@ svc("house-washing", group="sub", parent="residential-power-washing", nav="House
 <h2>How soft washing works</h2>
 <ol class="ticks"><li>Plants, fixtures and outlets are protected and pre-wet.</li><li>A biodegradable cleaning solution is applied at low pressure.</li><li>It dwells to kill algae, mould and mildew at the root.</li><li>Surfaces are gently rinsed top to bottom.</li></ol>
 <p>Because the growth is killed rather than knocked off, results typically last much longer than a pressure-only wash.</p>
+<h2>Soft washing or pressure washing a house?</h2>
+<p>Most siding, stucco and older brick is soft washed: low pressure plus a cleaner that does the work. Concrete steps, walkways and the driveway in front of the house can take more pressure and hot water, so they are cleaned separately as <a href="/driveway-interlock-cleaning/">driveway and interlock cleaning</a>. The full comparison is in our <a href="/guides/soft-washing-vs-pressure-washing/">soft washing vs pressure washing</a> guide, and moss on the roof is covered by <a href="/roof-cleaning/">roof moss removal</a>.</p>
+<h2>When to wash your house</h2>
+<ul class="ticks"><li><strong>Spring to fall</strong>, when temperatures stay above freezing and the walls can dry.</li><li><strong>When green algae or black mildew appears</strong>, usually first on shaded and north-facing walls.</li><li><strong>Before selling</strong>, so the exterior photographs and shows well. See <a href="/guides/pressure-washing-before-selling-your-home/">pressure washing before selling your home</a>.</li><li><strong>Before painting or sealing</strong>, so new coatings bond to a clean surface.</li></ul>
+<p>Homes on shaded or wooded lots usually need washing more often. Our guide on <a href="/guides/how-often-to-pressure-wash-ontario/">how often to pressure wash</a> covers typical intervals.</p>
+<h2>What affects the price of house washing</h2>
+<ul class="ticks"><li>The size of the house and the number of storeys.</li><li>The siding or masonry: vinyl, aluminium, brick, stone or stucco.</li><li>How much algae, mildew and grime has built up.</li><li>Access around the house, landscaping and what else is included (soffits, fascia, gutter exteriors).</li></ul>
+<p>Every house wash gets a free, fixed written quote, usually from photos. See our <a href="/pressure-washing-prices-toronto/">pressure washing prices</a> page.</p>
+<h2>House washing near you in the GTA</h2>
+<p>We wash homes across Toronto and the GTA, including <a href="/pressure-washing-north-york/">North York</a>, <a href="/pressure-washing-scarborough/">Scarborough</a>, <a href="/pressure-washing-etobicoke/">Etobicoke</a>, <a href="/pressure-washing-vaughan/">Vaughan</a>, <a href="/pressure-washing-richmond-hill/">Richmond Hill</a>, <a href="/pressure-washing-markham/">Markham</a>, <a href="/pressure-washing-mississauga/">Mississauga</a> and <a href="/pressure-washing-oakville/">Oakville</a>. For the rest of the property, see <a href="/residential-power-washing/">residential pressure washing</a> and <a href="/deck-fence-cleaning/">deck and fence cleaning</a>.</p>
 """,
     photos=["century-home-pressure-washing", "custom-home-exterior-washing", "modern-stone-home-exterior-clean", "brick-masonry-house-cleaning-before|brick-masonry-house-cleaning-after", "stone-house-exterior-cleaning", "technician-soft-washing-dark-siding", "black-home-exterior-during-washing|black-home-after-cleaning", "crew-washing-a-semi-detached-home", "red-brick-house-exterior-wash"],
     faqs=[("Is soft washing safe for vinyl siding?", "Yes. Soft washing uses low pressure, so it won't crack panels or force water behind them."),
