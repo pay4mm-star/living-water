@@ -832,4 +832,77 @@ dict(slug="remove-mortar-smears-from-brick",
             ("Does Living Water do industrial shutdown cleaning in the GTA?", "Yes. Living Water provides industrial pressure washing, hydro jetting, degreasing and blasting for plants, tanks, silos and equipment across Toronto and the GTA, scheduled around your shifts. Call (416) 663-8000 for a free fixed written quote."),
         ],
     ),
+    dict(
+        slug="how-to-clean-a-dumpster-pad",
+        title="How to Clean a Dumpster Pad: Grease, Odour and Stains",
+        meta="How to clean a dumpster pad: why hot water and degreaser work on grease and food residue, how often to wash, wash water rules, and planning it for GTA sites.",
+        hero="concrete-surface-cleaning-residue-removal",
+        related=["commercial-power-washing", "parking-garage-cleaning", "graffiti-removal"],
+        answer="A dumpster pad is cleaned by clearing loose debris, applying a degreaser to the grease and food residue, then washing the concrete with hot water and steady pressure so the residue lifts instead of being pushed around. Plan where the wash water goes before you start, because municipal sewer bylaws restrict what can enter storm drains. Busy restaurant and plaza pads usually need it on a regular schedule, not once a year.",
+        body="""
+<h2>Why dumpster pads get so dirty</h2>
+<p>A dumpster pad takes more abuse than any other part of a commercial property. Bags leak, bins are overfilled, grease and food waste drip onto the concrete, and trucks drive over the same spot every pickup. In Toronto and the GTA, winter adds road salt and grit, and spring meltwater spreads all of it across the drive lane. The result is a dark, slippery pad that smells, attracts pests and makes the back of an otherwise clean building look neglected.</p>
+<p>The problem is the mix. Grease and food residue soak into porous concrete, dirt sticks to the grease, and each layer makes the next one harder to remove. Rinsing with a hose or a cold-water washer usually moves the top layer around and leaves the rest.</p>
+
+<h2>What you are actually removing</h2>
+<table>
+<thead><tr><th>Residue</th><th>Where it shows up</th><th>What works</th></tr></thead>
+<tbody>
+<tr><td>Cooking grease and oil</td><td>Restaurant pads, grease bin areas, drive lanes</td><td>Degreaser, then hot water</td></tr>
+<tr><td>Food waste and leaking bags</td><td>Around and under bins</td><td>Debris removal, degreaser, hot-water wash</td></tr>
+<tr><td>Truck oil and tire marks</td><td>Approach and pickup area</td><td>Degreaser and hot water; old stains may only lighten</td></tr>
+<tr><td>Salt and grit</td><td>Whole pad after winter</td><td>Thorough wash and rinse in spring</td></tr>
+<tr><td>Graffiti</td><td>Enclosure walls and gates</td><td>Surface-specific remover and a controlled rinse</td></tr>
+</tbody>
+</table>
+
+<h2>How to clean a dumpster pad, step by step</h2>
+<ol>
+<li><strong>Coordinate with the hauler.</strong> Clean right after a pickup, when bins are emptiest and can be moved or the pad is clear.</li>
+<li><strong>Clear loose debris.</strong> Sweep up litter, broken glass and spilled waste before any water goes down.</li>
+<li><strong>Plan the wash water.</strong> Find the nearest drains and decide how wash water will be directed or recovered before you start (see below).</li>
+<li><strong>Apply degreaser.</strong> Work it into the grease and food stains and give it time to break them down.</li>
+<li><strong>Wash with hot water.</strong> Heat is what does the work here. Cold water pushes grease and oil around; hot water breaks it down and lifts it in fewer passes.</li>
+<li><strong>Do the bins and enclosure.</strong> Wash the outside of the bins, the enclosure walls, gates and bollards so residue is not tracked straight back onto the pad.</li>
+<li><strong>Rinse and check.</strong> Rinse the pad and the drive lane, then walk it and re-treat any stains that remain.</li>
+</ol>
+<p>Old oil and grease stains on porous concrete may lighten a lot without disappearing completely. Our guide to <a href="/guides/remove-oil-and-rust-stains-from-concrete/">removing oil and rust stains from concrete</a> explains why.</p>
+
+<h2>Why hot water matters on grease</h2>
+<p>Most of what makes a dumpster pad dirty is fat, oil and food residue. A cold-water pressure washer can blast loose dirt away, but it tends to smear grease rather than remove it, and turning the pressure up to compensate can scar the concrete surface. Hot water softens and loosens grease so it washes off at a sensible pressure. That is why Living Water uses hot-water equipment on dumpster pads, loading docks, restaurant patios and parking garages.</p>
+
+<h2>Wash water and storm drains</h2>
+<p>This is the step most often skipped. Municipal sewer bylaws restrict what can enter storm drains, and dumpster pad wash water carries grease, food waste and oil. Before cleaning, work out where the water will go based on the property's drainage and the local rules, and whether it needs to be directed or recovered. On a commercial job, Living Water plans this during the site walk and confirms the approach with the property manager before work starts.</p>
+
+<h2>How often should a dumpster pad be cleaned?</h2>
+<p>It depends on what goes in the bins and how much traffic the area gets:</p>
+<ul>
+<li><strong>Restaurants and food service:</strong> grease and food waste build up fast, so many sites put the pad on a regular (often monthly) cleaning schedule, with extra attention in summer when odours are worst.</li>
+<li><strong>Retail plazas and office buildings:</strong> a seasonal schedule is often enough, with a spring wash after salt season and a fall clean before winter.</li>
+<li><strong>Condo and apartment buildings:</strong> garbage rooms and pickup areas can be added to the same schedule as entrances, walkways and garages.</li>
+</ul>
+<p>If you manage several properties, it is simpler to put every site on one schedule. See <a href="/condo-property-manager-pressure-washing-toronto/">pressure washing for condo and property managers</a>.</p>
+
+<h2>Doing it yourself vs hiring a contractor</h2>
+<p>A small, lightly used pad can be kept in reasonable shape with sweeping, a degreaser and a rinse between professional cleans. A professional clean makes sense when:</p>
+<ul>
+<li>Grease and stains have built up over months and cold water is not touching them</li>
+<li>The pad is part of a busy restaurant, plaza or multi-tenant building</li>
+<li>Wash water has to be directed or recovered, not just rinsed into the nearest drain</li>
+<li>The work has to happen early in the morning, overnight or on weekends so the business stays open</li>
+<li>You need insurance paperwork: Living Water carries $5M liability insurance and WSIB coverage and can send a Certificate of Insurance with the quote</li>
+</ul>
+<p>Dumpster pad cleaning usually goes well with the rest of a commercial wash: storefronts, sidewalks, drive lanes and <a href="/guides/gum-removal-sidewalks-storefronts/">gum removal at entrances</a>. Graffiti on enclosure walls is handled separately through <a href="/graffiti-removal/">graffiti removal</a>, matched to the surface.</p>
+
+<h2>What affects the cost</h2>
+<p>The price depends on the size of the pad and drive lane, how heavy and how old the grease build-up is, whether the bins and enclosure are included, wash-water handling, access, after-hours or weekend scheduling, and how often the property is cleaned. Living Water gives a free, fixed written quote after a site walk or photos, so the price does not change once the job starts. See <a href="/pressure-washing-prices-toronto/">our pressure washing prices</a> for how quotes work, and <a href="/commercial-power-washing/">commercial pressure washing</a> for the full service.</p>
+""",
+        faqs=[
+            ("What is the best way to clean a dumpster pad?", "Clear the loose debris, apply a degreaser to the grease and food residue, then wash with hot water and steady pressure and rinse. Hot water breaks grease down instead of pushing it around, so it does the job in fewer passes."),
+            ("Can you pressure wash a dumpster pad with cold water?", "You can remove loose dirt with cold water, but grease and food residue tend to smear rather than lift. Hot water with a degreaser works much better on restaurant and plaza pads."),
+            ("Where does the wash water go?", "Municipal sewer bylaws restrict what can enter storm drains, so plan before cleaning how wash water will be directed or recovered, based on the property's drainage and local rules. Living Water plans this during the site walk."),
+            ("How often should a restaurant clean its dumpster pad?", "Restaurants build up grease and food waste quickly, so many put the pad on a regular, often monthly, schedule, with extra attention in summer. Plazas and offices are often fine on a seasonal schedule."),
+            ("Does Living Water clean dumpster pads in the GTA?", "Yes. Living Water cleans dumpster pads, drive lanes, storefronts and sidewalks for restaurants, plazas and commercial buildings across Toronto and the GTA, with hot-water equipment and after-hours scheduling. Call (416) 663-8000 for a free fixed written quote."),
+        ],
+    ),
 ]
