@@ -123,8 +123,8 @@ svc("residential-power-washing",
 
 svc("commercial-power-washing",
     group="core", nav="Commercial Pressure Washing", short="Commercial",
-    title="Commercial Pressure Washing Toronto & GTA | Living Water",
-    desc="Commercial pressure washing for plazas, storefronts, parking garages, schools, restaurants and warehouses across the GTA. $5M insured, WSIB covered.",
+    title="Commercial Pressure Washing Company Toronto & GTA",
+    desc="Commercial pressure washing company in Toronto & the GTA: buildings, plazas, storefronts, garages and restaurants. After hours, $5M insured, WSIB covered.",
     h1="Commercial Pressure Washing for GTA Properties",
     sub="Storefronts, plazas, parking garages, schools and warehouses cleaned on a schedule that works around your business.",
     hero="commercial-lobby-entrance-pressure-washing", card="commercial-building-exterior-washing",
@@ -139,6 +139,15 @@ svc("commercial-power-washing",
 <li><strong>Enhanced safety</strong> — removing grime, algae and grease helps prevent slips and falls.</li>
 <li><strong>Longer surface life</strong> — regular cleaning slows deterioration and avoids costly repairs and replacement.</li>
 </ul>
+<h2>Commercial building pressure washing: how a job runs</h2>
+<ol>
+<li><strong>Site walk or photos.</strong> We look at the surfaces, the staining, access, drainage and where tenants and customers move.</li>
+<li><strong>Fixed written quote.</strong> One scope and one price, with the Certificate of Insurance and WSIB clearance attached.</li>
+<li><strong>Method matched to the surface.</strong> Hot water on concrete, garages and grease; lower pressure or soft washing on facades, signage and painted surfaces.</li>
+<li><strong>Scheduled around you.</strong> Overnight, early morning or weekend work in zones, so entrances and parking stay usable.</li>
+<li><strong>Walk-through.</strong> We review the finished areas with you before we leave.</li>
+</ol>
+<p>Salt is the main winter problem on commercial entrances and lots; see <a href="/guides/remove-road-salt-stains-concrete-interlock/">how to remove road salt stains</a> and <a href="/guides/how-often-to-pressure-wash-ontario/">how often to pressure wash in Ontario</a> for timing.</p>
 <h2>Choosing a commercial pressure washing company in Toronto</h2>
 <p>When you hire a commercial pressure washing company, ask for a certificate of insurance and WSIB clearance, confirm after-hours scheduling, and get the scope in writing. Our <a href="/guides/how-to-choose-a-pressure-washing-company-toronto/">checklist for choosing a pressure washing company</a> lists the questions to ask, and we send the COI and WSIB clearance with every commercial quote.</p>
 <h2>Commercial properties we clean</h2>
@@ -181,12 +190,14 @@ svc("commercial-power-washing",
           ('Who offers reliable commercial pressure washing services in Toronto?', 'Living Water Pressure Wash Services has cleaned commercial, condo and industrial properties across Toronto and the GTA since 1998. We carry $5M liability insurance, are WSIB covered, provide a Certificate of Insurance on request and give a fixed written quote before work starts.'),
           ("How do you manage wash water and runoff?", "We plan it during the site walk: wash water is directed or recovered as the property's drainage and local rules require, and we confirm the approach with the property manager before work starts."),
           ("How much does commercial pressure washing cost in Toronto?", "It depends on the area, the type of staining, access, wash-water handling and whether the work is after hours. We walk the site or review photos and give a free, fixed written quote, so the price does not change once the job starts."),
-          ('Can you clean several properties on one schedule?', 'Yes. We quote each site and can schedule multiple properties across the GTA together, which suits property managers and businesses with more than one location.')],
+          ('Can you clean several properties on one schedule?', 'Yes. We quote each site and can schedule multiple properties across the GTA together, which suits property managers and businesses with more than one location.'),
+          ('Do you pressure wash commercial buildings and storefronts?', 'Yes. We wash building exteriors, entrances, storefronts, sidewalks and signage, choosing hot water, lower pressure or soft washing to suit each surface, and we can work early morning or after hours so the business stays open.'),
+          ('Do you use hot water for commercial pressure washing?', 'Yes. Hot-water equipment cuts grease, oil and gum that cold water only pushes around, so we use it on garages, dumpster pads, loading docks and sidewalks.')],
     service_type="Commercial pressure washing")
 
 svc("industrial-power-washing",
     group="core", nav="Industrial Pressure Washing", short="Industrial",
-    title="Industrial Pressure Washing & Hydro Jetting Toronto",
+    title="Industrial Pressure & Power Washing, Hydro Jetting Toronto",
     desc="Industrial pressure washing, hydro jetting and degreasing for plants, silos, tanks and food facilities in Toronto & the GTA. 24/7 emergency. Free quotes.",
     h1="Industrial Pressure Washing & Hydro Jetting",
     sub="Plants, silos, tanks, food facilities and heavy equipment cleaned safely — from blasting condenser pipes to restoring a whole facility.",
@@ -200,6 +211,14 @@ svc("industrial-power-washing",
 <ul class="ticks cols">
 <li>Silo and tank cleaning, exterior and interior</li><li>Industrial plant pressure washing and sanitation</li><li>Food plant sanitation and disinfection</li><li>Manufacturing facility cleaning</li><li>Hydro jetting of condenser pipes and lines</li><li>Heavy equipment and crane degreasing</li><li>Bridges and dams — sandblasting or pressure washing</li><li>Mould remediation on equipment and facilities</li><li>Professional paint and coating removal</li>
 </ul>
+<h2>Industrial power washing: how a job is planned</h2>
+<ol>
+<li><strong>Site walk.</strong> We review what is being cleaned (floors, tanks, silos, lines or equipment), access, work at height and the safety rules for your site.</li>
+<li><strong>Method.</strong> Hot-water pressure washing for floors, docks and equipment; hydro jetting for pipes, condensers and heavy build-up; blasting where water alone will not strip rust or coatings.</li>
+<li><strong>Wash water and runoff.</strong> We plan where water goes before work starts, based on your drainage and local bylaws.</li>
+<li><strong>Schedule.</strong> Work is set around your shifts, a shutdown or after hours, with a 24/7 emergency line.</li>
+<li><strong>Fixed written quote.</strong> Price depends on area, type of build-up, access, hot water and scheduling. See <a href="/guides/hydro-jetting-vs-pressure-washing/">hydro jetting vs pressure washing</a> to choose the method.</li>
+</ol>
 <h2>Certified for work at height</h2>
 <p>Our technicians are certified boom and scissor lift operators, so tall tanks, silos and facades can be cleaned without scaffolding delays.</p>
 <h2>High-pressure water jetting in Toronto and the GTA</h2>
@@ -225,7 +244,9 @@ svc("industrial-power-washing",
           ("Can you clean food processing plants?", "Yes. We provide pressure washing, sanitation and disinfection for food plants, scheduled around production."),
           ('Is hydro jetting the same as pressure washing?', 'Both use water under pressure, but hydro jetting runs at much higher pressure through specialised nozzles to clear pipes, condensers and heavy build-up, while pressure washing cleans surfaces such as floors, walls and equipment. We assess the job and use the right method.'),
           ("Who does industrial pressure washing in the GTA?", "Living Water Pressure Wash Services, based in Vaughan and working since 1998, provides industrial pressure washing, hydro jetting and degreasing for plants, silos, tanks, warehouses and heavy equipment across Toronto and the GTA. It is $5M insured and WSIB covered, and quotes are free and fixed in writing: call (416) 663-8000."),
-          ('Do you use hot water pressure washers?', 'Yes. Hot water is far more effective on oil, grease and food residue, so we use it on warehouse floors, loading docks, garages and equipment.')],
+          ('Do you use hot water pressure washers?', 'Yes. Hot water is far more effective on oil, grease and food residue, so we use it on warehouse floors, loading docks, garages and equipment.'),
+          ('What affects the price of industrial pressure washing?', 'The area and surfaces, the type and depth of build-up (oil, grease, scale, sludge), access and work at height, hot water or hydro jetting, wash-water handling, and whether the work is after hours or during a shutdown. We give a free, fixed written quote after a site walk.'),
+          ('Do you clean during plant shutdowns?', 'Yes. We plan shutdown cleaning around your timeline; see our plant shutdown cleaning checklist for scoping and scheduling.')],
     service_type="Industrial pressure washing")
 
 svc("sandblasting-services",
