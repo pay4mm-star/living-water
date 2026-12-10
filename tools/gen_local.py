@@ -32,7 +32,7 @@ def city_page(c):
     body = f"""
 <section class="page-hero"><picture>{hero_img(c["hero"], "100vw", eager=True, alt="")}</picture>
 <div class="wrap">{crumbs_html(trail)}<span class="pill">{esc(c["region"])}</span><h1>Pressure Washing &amp; Restoration in {esc(name)}</h1>
-<p>Residential, commercial and industrial pressure washing, sandblasting, brick and stone restoration in {esc(name)} — $5M insured, WSIB covered, rated 4.9★ on Google, serving the GTA since 1998.</p>
+<p>Residential, commercial and industrial pressure washing, sandblasting, brick and stone restoration in {esc(name)} — $5M insured, WSIB covered, rated 5.0★ on Google, serving the GTA since 1998.</p>
 <div class="cta-row" style="justify-content:flex-start"><a class="btn" href="/contact/#quote">Get a Free Quote</a><a class="btn ghost" href="tel:{PHONE_MAIN[0]}">Call {PHONE_MAIN[1]}</a></div></div></section>
 <section><div class="wrap layout">
 <article class="prose"><p class="answer">Living Water Pressure Wash Services provides professional pressure washing, soft washing, sandblasting, brick and stone cleaning, efflorescence and graffiti removal, and 24/7 disaster restoration in {esc(name)}, Ontario. Call {PHONE_MAIN[1]} for a free, fixed written quote.</p>
@@ -64,9 +64,9 @@ def city_page(c):
         title = f"Pressure Washing {name} | Living Water"
     if len(title) > 60:
         title = f"Pressure Washing {name}"
-    desc = f"Pressure washing, sandblasting, brick & stone cleaning in {name}. Since 1998, $5M insured, 4.9★ Google. Free fixed quotes: {PHONE_MAIN[1]}."
+    desc = f"Pressure washing, sandblasting, brick & stone cleaning in {name}. Since 1998, $5M insured, 5.0★ Google. Free fixed quotes: {PHONE_MAIN[1]}."
     if len(desc) > 158:
-        desc = f"Pressure washing, sandblasting and brick & stone cleaning in {name}. Since 1998, $5M insured, 4.9★ on Google. Free quotes."
+        desc = f"Pressure washing, sandblasting and brick & stone cleaning in {name}. Since 1998, $5M insured, 5.0★ on Google. Free quotes."
     title = c.get("title", title)
     desc = c.get("desc", desc)
     page(path, title, desc, body, schema=[svc_ld, crumbs_ld(trail), faq_ld(faqs)], preload=c["hero"], priority="0.8", crumbs=True)

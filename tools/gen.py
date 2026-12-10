@@ -139,7 +139,7 @@ def footer_html():
 <div>
 <img src="/assets/img/living-water-logo-footer.png" width="300" height="70" alt="Living Water Pressure Wash Services logo" loading="lazy">
 <p style="margin-top:16px">Trusted surface restoration, done with integrity. Pressure washing, sandblasting and restoration across the Greater Toronto Area since 1998.</p>
-<div class="badges"><span>Since 1998</span><span>$5M Insured</span><span>WSIB</span><span>ISSA-GBAC</span><span>4.9★ Google</span></div>
+<div class="badges"><span>Since 1998</span><span>$5M Insured</span><span>WSIB</span><span>ISSA-GBAC</span><span>5.0★ Google</span></div>
 </div>
 <div><h3>Services</h3><ul>{core}</ul></div>
 <div><h3>Specialised</h3><ul>{spec}{"".join(f'<li><a href="/{x}/">{SERVICES[x]["nav"]}</a></li>' for x in SERVICE_ORDER_SUB)}</ul><h3 style="margin-top:22px">Resources</h3><ul><li><a href="/guides/">Expert Guides</a></li><li><a href="/pressure-washing-prices-toronto/">Pricing</a></li><li><a href="/reviews/">Reviews</a></li><li><a href="/industries/">Industries</a></li><li><a href="/faq/">FAQ</a></li><li><a href="/glossary/">Glossary</a></li><li><a href="/gallery/">Project Gallery</a></li><li><a href="/interlock-cleaning-sealing-cost-calculator/">Interlock Cost Calculator</a></li><li><a href="/masonry-cleaning-for-home-builders/">For Home Builders</a></li><li><a href="/about-us/">About Us</a></li></ul></div>
@@ -262,7 +262,7 @@ def service_cards(slugs, tag_attr="short"):
 def reviews_block():
     items = "".join(f'<figure class="review"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“{esc(t)}”</blockquote><figcaption><cite>{esc(n)}</cite><small>Google review</small></figcaption></figure>' for n, t in REVIEWS)
     return f'''<section class="soft"><div class="wrap">
-<div class="section-head"><span class="pill light">Verified Feedback</span><h2>What Our Clients Say</h2><p>Rated 4.9 / 5 on Google by homeowners, property management firms, condominium boards and facility managers across the GTA.</p></div>
+<div class="section-head"><span class="pill light">Verified Feedback</span><h2>What Our Clients Say</h2><p>Rated 5.0 / 5 on Google by homeowners, property management firms, condominium boards and facility managers across the GTA.</p></div>
 <div class="reviews">{items}</div><p class="swipe-hint" aria-hidden="true">Swipe for more reviews →</p>
 <p class="center" style="margin-top:30px"><a class="btn line" href="/reviews/">Read all reviews</a></p>
 </div></section>'''
@@ -306,7 +306,7 @@ def facts_block():
 <dt>Founded</dt><dd>1998 — 28 years in business</dd>
 <dt>Projects</dt><dd>7,500+ residential, commercial, industrial and heritage properties</dd>
 <dt>Insurance</dt><dd>$5M commercial general liability · WSIB covered · ISSA-GBAC certified</dd>
-<dt>Rating</dt><dd>4.9 / 5 on Google</dd>
+<dt>Rating</dt><dd>5.0 / 5 on Google</dd>
 <dt>Service area</dt><dd>Toronto, the GTA, Hamilton, Niagara, Guelph, Cambridge, Barrie &amp; Simcoe County</dd>
 <dt>Phone</dt><dd><a href="tel:{PHONE_MAIN[0]}">{PHONE_MAIN[1]}</a> · 24/7 emergency <a href="tel:{PHONE_EMERG[0]}">{PHONE_EMERG[1]}</a></dd>
 </dl></div>'''
@@ -360,7 +360,7 @@ def hero_block():
 <div class="wrap">
 <span class="pill">Professional Pressure Washing · Since 1998</span>
 <h1 id="h1">Pressure Washing, Restoration &amp; Sandblasting <em>across Toronto &amp; the GTA</em></h1>
-<p class="lead">Living Water has cleaned and restored more than 7,500 homes, commercial buildings, industrial sites and heritage landmarks across the Greater Toronto Area since 1998 — $5M insured, WSIB covered and rated 4.9★ on Google.</p>
+<p class="lead">Living Water has cleaned and restored more than 7,500 homes, commercial buildings, industrial sites and heritage landmarks across the Greater Toronto Area since 1998 — $5M insured, WSIB covered and rated 5.0★ on Google.</p>
 <div class="cta-row"><a class="btn" href="/contact/#quote">Get Your Free Quote</a><a class="btn ghost" href="tel:{PHONE_MAIN[0]}">Call {PHONE_MAIN[1]}</a></div>
 </div></section>'''
     b, a = HERO_PAIR
@@ -376,7 +376,7 @@ def hero_block():
 <div class="hero2-copy">
 <span class="pill">Professional Pressure Washing · Since 1998</span>
 <h1 id="h1">Pressure Washing, Restoration &amp; Sandblasting <em>Across Toronto &amp; the GTA</em></h1>
-<p class="lead">Bring back the beauty and protect your property with our expert cleaning and restoration services. $5M insured, WSIB covered and rated 4.9★ on Google.</p>
+<p class="lead">Bring back the beauty and protect your property with our expert cleaning and restoration services. $5M insured, WSIB covered and rated 5.0★ on Google.</p>
 <ul class="hero2-icons">{icons}</ul>
 <div class="cta-row"><a class="btn" href="/contact/#quote">Get a Free Quote</a><a class="btn ghost" href="tel:{PHONE_MAIN[0]}">Call {PHONE_MAIN[1]}</a></div>
 </div>
@@ -388,7 +388,7 @@ def home():
 <div class="stat"><b>28</b><span>years in business</span><p>Washing, blasting and restoring across the GTA since 1998.</p></div>
 <div class="stat"><b>7,500+</b><span>properties cleaned</span><p>Residential, commercial, industrial and heritage.</p></div>
 <div class="stat"><b>$5M</b><span>liability insured</span><p>Plus full WSIB coverage. COI issued before we start.</p></div>
-<div class="stat"><b>4.9★</b><span>rating on Google</span><p>From homeowners and property managers across the GTA.</p></div></div>'''
+<div class="stat"><b>5.0★</b><span>rating on Google</span><p>From homeowners and property managers across the GTA.</p></div></div>'''
     newp = [(pr[0], pr[1], p["title"], "", p["slug"]) for p in PROJECTS for pr in p["pairs"][:1]][:3]
     work = "".join(ba(b, a, t, "").replace("</figcaption></figure>", f' <a class="proj-link" href="/projects/{s_}/" aria-label="View case study: {t.replace(chr(34), chr(39))}">View case study →</a></figcaption></figure>') for b, a, t, c, s_ in newp)
     work += "".join(ba(b, a, t, " — " + c) for b, a, t, c in GALLERY_PAIRS[:max(0, 3 - len(newp))])
@@ -459,7 +459,7 @@ def home():
 {faq_block(GENERAL_FAQ)}
 {cta_block()}'''
     page("/", "Pressure Washing & Power Washing Toronto | Living Water",
-         "Pressure washing & power washing, sandblasting, brick cleaning and restoration across Toronto & the GTA since 1998. $5M insured, 4.9★ Google. Free quotes.",
+         "Pressure washing & power washing, sandblasting, brick cleaning and restoration across Toronto & the GTA since 1998. $5M insured, 5.0★ Google. Free quotes.",
          body, schema=[faq_ld(GENERAL_FAQ)], preload=(HERO_PAIR[0] if HERO_STYLE == "slider" else "heritage-stone-wall-pressure-washing-toronto"), priority="1.0")
 
 # ------------------------------------------------------------ SERVICE PAGES
@@ -485,7 +485,7 @@ def hero_video(s):
 HERO_PRICE_CHIP = {"driveway-interlock-cleaning": "$3.50/sq ft wash, sand &amp; seal"}
 
 def hero_chips(s):
-    chips = ["4.9★ on Google", "$5M insured · WSIB", "28 years in the GTA"]
+    chips = ["5.0★ on Google", "$5M insured · WSIB", "28 years in the GTA"]
     if s in HERO_PRICE_CHIP:
         chips.insert(0, HERO_PRICE_CHIP[s])
     return '<ul class="chips">' + "".join(f'<li{" class=\"hot\"" if i == 0 and s in HERO_PRICE_CHIP else ""}>{c}</li>' for i, c in enumerate(chips)) + "</ul>"
@@ -623,7 +623,7 @@ def about():
 {cta_block()}'''
     about_ld = {"@context": "https://schema.org", "@type": "AboutPage", "url": SITE + "/about-us/", "name": "About Living Water Pressure Wash Services", "mainEntity": {"@id": ORG_ID}}
     page("/about-us/", "About Living Water | GTA Pressure Washing Since 1998",
-         "Living Water has cleaned and restored 7,500+ GTA properties since 1998. $5M insured, WSIB covered, ISSA-GBAC certified and rated 4.9★ on Google.",
+         "Living Water has cleaned and restored 7,500+ GTA properties since 1998. $5M insured, WSIB covered, ISSA-GBAC certified and rated 5.0★ on Google.",
          body, schema=[about_ld, crumbs_ld(trail), faq_ld(GENERAL_FAQ)], preload="century-home-pressure-washing", priority="0.8")
 
 # ------------------------------------------------------------ GALLERY
@@ -867,7 +867,7 @@ Sitemap: {SITE}/sitemap.xml
     faq_lines = "\n".join(f"**{q}**\n{a}\n" for q, a in GENERAL_FAQ)
     open(OUT + "/llms.txt", "w").write(f"""# {NAME}
 
-> {LEGAL} is a pressure washing, sandblasting and surface restoration company serving Toronto and the Greater Toronto Area (Ontario, Canada) since 1998. It cleans and restores residential, commercial, industrial and heritage properties, has completed 7,500+ projects, carries $5M commercial general liability insurance, is WSIB covered and ISSA-GBAC certified, and is rated 4.9/5 on Google.
+> {LEGAL} is a pressure washing, sandblasting and surface restoration company serving Toronto and the Greater Toronto Area (Ontario, Canada) since 1998. It cleans and restores residential, commercial, industrial and heritage properties, has completed 7,500+ projects, carries $5M commercial general liability insurance, is WSIB covered and ISSA-GBAC certified, and is rated 5.0/5 on Google.
 
 ## Key facts
 - Founded: 1998 (28 years in business)

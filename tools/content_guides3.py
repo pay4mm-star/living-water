@@ -203,7 +203,7 @@ dict(slug="how-to-choose-a-pressure-washing-company-toronto",
 <h2>Ask what happens if you are not happy</h2>
 <p>Ask about the re-clean policy before you book. Living Water offers free assessments and fixed written quotes, and if you are not thrilled with the result we come back and re-clean it.</p>
 <h2>Why Toronto property owners choose Living Water</h2>
-<p>We have cleaned and restored homes, commercial buildings, industrial sites and heritage properties across the GTA since 1998, with more than 7,500 projects completed. We are $5M insured, WSIB covered and rated 4.9 stars on Google. <a href="/contact/">Request a free quote</a> or call (416) 663-8000.</p>
+<p>We have cleaned and restored homes, commercial buildings, industrial sites and heritage properties across the GTA since 1998, with more than 7,500 projects completed. We are $5M insured, WSIB covered and rated 5.0 stars on Google. <a href="/contact/">Request a free quote</a> or call (416) 663-8000.</p>
 """,
   faqs=[("How do I choose a commercial pressure washing company in Toronto?", "Check for current liability insurance and WSIB clearance, ask for a certificate of insurance naming your property, confirm they can work after hours, and ask for similar completed commercial jobs and references."),
         ("What should a pressure washing quote include?", "The areas and surfaces covered, the method and cleaners, any extras such as sealing or re-sanding, access requirements, whether HST is included and the total price in writing."),

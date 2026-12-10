@@ -7,6 +7,28 @@ CITIES = [
          intro=["Toronto's older neighbourhoods are built from soft Victorian and Edwardian red brick, sandstone and limestone — materials that are easily scarred by a rental pressure washer. Downtown, storefronts, condo podiums and heritage facades collect soot, gum and graffiti that need the right chemistry, not more pressure.",
                 "Living Water has worked across the city since 1998 — on homes, heritage facades, commercial plazas and condo garages. We bring hot-water units, soda and micro blasting, and boom-lift-certified crews for multi-storey work."],
          services=["historical-remediation", "brick-cleaning-paint-removal", "paint-removal", "graffiti-removal", "commercial-power-washing", "residential-power-washing", "elevator-pit-cleaning"],
+         extra="""<h2>Which pressure washing service does your Toronto property need?</h2>
+<p>Toronto properties vary a great deal, so the right method depends on the surface, not the address. These are the jobs we are called for most often in the city:</p>
+<ul class="ticks">
+<li><strong>Houses, driveways and patios:</strong> <a href="/residential-power-washing/">residential power washing</a>, <a href="/driveway-interlock-cleaning/">driveway and interlock cleaning</a> and <a href="/paver-stone-sealing/">interlock and stone sealing</a>.</li>
+<li><strong>Brick, stone and heritage facades:</strong> <a href="/brick-cleaning-paint-removal/">brick cleaning</a>, <a href="/stone-restoration/">stone cleaning and restoration</a> and <a href="/historical-remediation/">heritage restoration</a> with the gentlest method that works.</li>
+<li><strong>White salt bloom on brick, concrete or stone:</strong> <a href="/efflorescence-removal/">efflorescence removal</a>.</li>
+<li><strong>Storefronts, plazas and office buildings:</strong> <a href="/commercial-power-washing/">commercial power washing</a>, scheduled around your hours.</li>
+<li><strong>Condo garages, dumpster areas and elevator pits:</strong> <a href="/parking-garage-cleaning/">parking garage cleaning</a>, <a href="/elevator-pit-cleaning/">elevator pit cleaning</a> and <a href="/elevator-pit-water-removal/">24/7 elevator pit water removal</a>.</li>
+<li><strong>Tags and paint on walls:</strong> <a href="/graffiti-removal/">graffiti removal</a> and <a href="/paint-removal/">paint removal</a>.</li>
+<li><strong>Factories, warehouses and equipment:</strong> <a href="/industrial-power-washing/">industrial power washing</a> and <a href="/heavy-equipment-washing/">heavy equipment washing</a>.</li>
+</ul>
+<h2>How a pressure washing job in Toronto works</h2>
+<ol>
+<li><strong>Free quote.</strong> Call (416) 663-8000 or use the <a href="/contact/#quote">quote form</a>. We confirm the surface, the access and the area, and send a fixed written quote.</li>
+<li><strong>Method chosen for the surface.</strong> Soft wash, hot-water pressure, steam or media blasting, matched to the material so soft brick and old stone are not damaged.</li>
+<li><strong>Protection and set-up.</strong> We protect plants, doors and nearby surfaces, and book after-hours work for commercial sites.</li>
+<li><strong>Cleaning and finishing.</strong> The surface is cleaned, rinsed and checked with you, and sealed afterwards if you asked for sealing.</li>
+</ol>
+<h2>When to book pressure washing in Toronto</h2>
+<p>Most Toronto owners book in spring, once the winter salt has stopped, to remove salt residue, algae and grime before the season outdoors; a second wash in fall clears leaves, moss and debris before freeze-up. Condo and commercial properties often put garages, entrances and walkways on a seasonal schedule. See our guides to <a href="/guides/spring-pressure-washing-checklist-toronto/">spring pressure washing in Toronto</a> and <a href="/guides/how-often-to-pressure-wash-ontario/">how often to pressure wash in Ontario</a>. Emergencies such as water in an elevator pit, fire or flooding are handled around the clock on <a href="tel:+16478334343">(647) 833-4343</a>.</p>
+<h2>Insured, WSIB-covered and based just north of the city</h2>
+<p>Living Water has served Toronto from its Vaughan base since 1998. We carry $5M liability insurance and WSIB coverage, and can send a Certificate of Insurance and WSIB clearance before a commercial job. Read our <a href="/reviews/">Google reviews</a>, see <a href="/pressure-washing-prices-toronto/">how pressure washing is priced</a> or <a href="/about-us/">learn about the company</a>.</p>""",
          hero="heritage-red-brick-building-cleaning", nearby=["north-york", "scarborough", "etobicoke", "vaughan"]),
     dict(slug="north-york", name="North York", region="City of Toronto",
          hoods=["Willowdale", "York Mills", "Bayview Village", "Don Mills", "Hoggs Hollow", "Bathurst Manor", "Downsview", "Newtonbrook", "Armour Heights"],

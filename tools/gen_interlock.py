@@ -175,7 +175,7 @@ def calc_page():
 <h2>How often should interlock be resealed?</h2>
 <p>Most sealed interlock needs re-sealing every two to four years. Sun-baked driveways and high-traffic areas wear sooner; sheltered walkways last longer. If water no longer beads on the surface or joint sand keeps washing out, it is time for a check. We will tell you honestly whether it needs sealing again.</p>
 <h2>Why homeowners choose Living Water</h2>
-<p>Living Water has washed more than 7,500 properties across the GTA since 1998, carries $5M liability insurance and WSIB coverage, and holds a 4.9 / 5 rating on Google. See the <a href="/driveway-interlock-cleaning/">driveway and interlock cleaning service</a>, the <a href="/paver-stone-sealing/">paver and stone sealing service</a>, or our <a href="{OFFER_URL}">$3.50 per sq ft wash, sand and seal offer</a>.</p>
+<p>Living Water has washed more than 7,500 properties across the GTA since 1998, carries $5M liability insurance and WSIB coverage, and holds a 5.0 / 5 rating on Google. See the <a href="/driveway-interlock-cleaning/">driveway and interlock cleaning service</a>, the <a href="/paver-stone-sealing/">paver and stone sealing service</a>, or our <a href="{OFFER_URL}">$3.50 per sq ft wash, sand and seal offer</a>.</p>
 </article>'''
     body = f'''
 <section class="page-hero"><picture>{hero_img(hero, "100vw", eager=True, alt="")}</picture>

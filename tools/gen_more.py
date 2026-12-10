@@ -6,7 +6,7 @@ TRUST = """<div class="trust"><div class="wrap"><ul>
 <li><span class="ti"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="tt"><b>7,500+</b><small>properties cleaned</small></span></li>
 <li><span class="ti"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></span><span class="tt"><b>$5M</b><small>liability insured</small></span></li>
 <li><span class="ti"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></span><span class="tt"><b>WSIB</b><small>covered &amp; ISSA-GBAC</small></span></li>
-<li><span class="ti"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg></span><span class="tt"><b>4.9 / 5</b><small>rated on Google</small></span></li>
+<li><span class="ti"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg></span><span class="tt"><b>5.0 / 5</b><small>rated on Google</small></span></li>
 </ul></div></div>"""
 
 
@@ -58,16 +58,16 @@ def reviews_page():
     items = "".join(f'<figure class="review"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“{esc(t)}”</blockquote><figcaption><cite>{esc(n)}</cite><small>Google review</small></figcaption></figure>' for n, t in REVIEWS_FULL)
     body = f"""
 <section class="page-hero"><picture>{hero_img("stone-patio-cleaning-after", "100vw", eager=True, alt="")}</picture>
-<div class="wrap">{crumbs_html(trail)}<span class="pill">Verified Feedback</span><h1>Living Water Reviews</h1><p>Rated 4.9 out of 5 across {GBP_COUNT} Google reviews by homeowners, property managers and businesses across Toronto and the GTA.</p></div></section>
+<div class="wrap">{crumbs_html(trail)}<span class="pill">Verified Feedback</span><h1>Living Water Reviews</h1><p>Rated 5.0 out of 5 across {GBP_COUNT} Google reviews by homeowners, property managers and businesses across Toronto and the GTA.</p></div></section>
 <section><div class="wrap">
-<p class="answer">Living Water Pressure Wash Services is rated 4.9 / 5 on Google. Customers most often mention meticulous work, professionalism, fair pricing and results that make old patios, driveways and stone look new again.</p>
+<p class="answer">Living Water Pressure Wash Services is rated 5.0 / 5 on Google. Customers most often mention meticulous work, professionalism, fair pricing and results that make old patios, driveways and stone look new again.</p>
 <div class="reviews">{items}</div>
 <p class="center" style="margin-top:30px"><a class="btn line" href="{GBP_MAPS}" rel="noopener" target="_blank">Read all {GBP_COUNT} reviews on Google</a> <a class="btn" href="{GBP_REVIEW}" rel="noopener" target="_blank">★ Leave us a review</a></p>
 </div></section>
 <section class="soft"><div class="wrap"><div class="section-head"><h2>See the results for yourself</h2></div><div class="grid g3">{"".join(ba(b, a, t, " — " + c) for b, a, t, c in GALLERY_PAIRS[:3])}</div></div></section>
 {cta_block()}"""
-    page(path, "Living Water Reviews | 4.9★ Pressure Washing GTA",
-         "Read Google reviews of Living Water Pressure Wash Services — rated 4.9/5 by GTA homeowners, property managers and businesses since 1998.",
+    page(path, "Living Water Reviews | 5.0★ Pressure Washing GTA",
+         "Read Google reviews of Living Water Pressure Wash Services — rated 5.0/5 by GTA homeowners, property managers and businesses since 1998.",
          body, schema=[crumbs_ld(trail)], preload="stone-patio-cleaning-after", priority="0.7", crumbs=True)
 
 

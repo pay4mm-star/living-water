@@ -14,7 +14,7 @@ GEO = (43.847417, -79.4671317)
 HOURS_TXT = "Mon–Fri 7:00 am – 6:00 pm · Emergency line 24/7"
 GBP_MAPS = "https://maps.google.com/?cid=3293989718493407238"
 GBP_REVIEW = "https://g.page/r/CQaollgymrYtEBM/review"
-GBP_RATING, GBP_COUNT = "4.9", 39
+GBP_RATING, GBP_COUNT = "5.0", 40
 SAME_AS = [GBP_MAPS, "https://www.instagram.com/livingwaterpws/", "https://www.linkedin.com/company/109673491", "https://www.facebook.com/profile.php?id=61591422574209"]
 GA_ID = "G-38Z601679N"
 
@@ -208,6 +208,7 @@ svc("industrial-power-washing",
     body="""
 <p>Industrial cleaning demands more than horsepower. It needs a plan that protects your people, your equipment and your production schedule. The Living Water team has extensive experience with the unique requirements of industrial cleaning and remediation, and health and safety come first on every site.</p>
 <p>Keeping equipment and machinery clean keeps it running smoothly and extends its working life. We work with you to build a cleaning schedule that is safe for your business, your employees and your workplace.</p>
+<p>Mixed-use and commercial property portfolios, including condominium sites, are covered on our <a href="/condo-property-manager-pressure-washing-toronto/">property manager page</a>.</p>
 <h2>Our industrial services</h2>
 <ul class="ticks cols">
 <li>Silo and tank cleaning, exterior and interior</li><li>Industrial plant pressure washing and sanitation</li><li>Food plant sanitation and disinfection</li><li>Manufacturing facility cleaning</li><li>Hydro jetting of condenser pipes and lines</li><li>Heavy equipment and crane degreasing</li><li>Bridges and dams — sandblasting or pressure washing</li><li>Mould remediation on equipment and facilities</li><li>Professional paint and coating removal</li>
@@ -564,6 +565,7 @@ svc("elevator-pit-water-removal",
     card_text="24/7 pump-out, sludge, oil and sewage clean-up for flooded elevator pits.",
     answer="If an elevator pit has standing water, take the elevator out of service, call your elevator contractor, and call Living Water's 24/7 line at (647) 833-4343. We pump out the water, remove sludge, oil and debris, sanitize after sewage backups, and provide before-and-after photos for your records and insurance.",
     body="""
+<p>For buildings that want one provider for garages, pits and exterior cleaning, see our <a href="/condo-property-manager-pressure-washing-toronto/">condo and property manager services</a>.</p>
 <h2>What to do right now</h2>
 <ol class="ticks"><li><strong>Stop using the elevator.</strong> TSSA warns never to use elevators in a flooded building or where water has leaked onto elevator components.</li><li><strong>Call your elevator contractor</strong> to take the car out of service and assess the equipment.</li><li><strong>Find and stop the source</strong> if it is safe to do so — a burst pipe, sprinkler, sump or roof drain.</li><li><strong>Call Living Water 24/7</strong> on (647) 833-4343 for pump-out and clean-up.</li><li><strong>Take photos</strong> and notify your insurer if damage is significant.</li></ol>
 <h2>What we do</h2>
@@ -996,6 +998,7 @@ svc("parking-garage-cleaning", group="sub", parent="commercial-power-washing", n
     answer="Living Water Pressure Wash Services, based in Vaughan and working across Toronto and the GTA since 1998, pressure washes underground and above-ground parking garages for condominium corporations, property managers and commercial buildings. Hot water removes winter road salt, sand, oil and tire grime from slabs, ramps, curbs and walls, drains are flushed, and the work is done level by level after hours so the garage stays usable. We carry $5M liability insurance and WSIB coverage; call (416) 663-8000 for a free fixed written quote.",
     body="""
 <p>Road salt carried in on tires and slush sits on garage slabs all winter. Left in place, chlorides soak into concrete and attack the reinforcing steel — one of the main causes of costly garage repairs. A thorough spring wash removes salt before it does more damage.</p>
+<p>Condominium boards and property managers can book garages on a recurring schedule with elevator pits and dumpster areas on the same visit. See <a href="/condo-property-manager-pressure-washing-toronto/">pressure washing for condo and property managers in Toronto</a>.</p>
 <h2>What's included</h2>
 <ul class="ticks cols"><li>Hot-water washing of slabs, ramps and drive aisles</li><li>Salt, sand and grit removal</li><li>Oil and tire mark treatment</li><li>Curbs, columns and lower walls</li><li>Trench and floor drain flushing</li><li>Stairwells and vestibules</li><li>Elevator lobby and pit cleaning</li><li>Level-by-level scheduling and signage</li></ul>
 <h2>Built for property managers</h2>
