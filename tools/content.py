@@ -671,13 +671,13 @@ svc("graffiti-removal",
 
 svc("stone-restoration",
     group="special", nav="Stone Restoration", short="Stone",
-    title="Stone Cleaning & Restoration Toronto | Living Water",
-    desc="Natural stone cleaning and restoration — marble, granite, limestone, sandstone and precast — for homes, commercial and heritage properties in the GTA.",
-    h1="Stone Cleaning & Restoration",
+    title="Stone Cleaning Toronto | Natural Stone Restoration",
+    desc="Stone cleaning in Toronto & the GTA: marble, granite, limestone, sandstone and precast for homes, commercial and heritage buildings. Free fixed quotes.",
+    h1="Stone Cleaning & Restoration in Toronto & the GTA",
     sub="Marble, granite, limestone, sandstone, natural stone and precast brought back to life without damage.",
     hero="ornamental-balcony-stone-restoration", card="stone-house-exterior-cleaning",
     card_text="Marble, granite, limestone, sandstone and precast restored without damaging the surface.",
-    answer="Living Water cleans and restores natural stone — marble, granite, limestone, sandstone and precast — on homes, commercial buildings and heritage properties across Toronto and the GTA, removing stains, mineral deposits and organic growth with methods matched to the stone.",
+    answer="Living Water cleans and restores natural stone — marble, granite, limestone, sandstone and precast — on homes, commercial buildings and heritage properties across Toronto and the GTA, removing stains, mineral deposits and organic growth with methods matched to the stone. It suits homeowners, property managers and heritage owners, and every job starts with an assessment of the stone. Based in Vaughan since 1998, $5M insured and WSIB covered, with free fixed written quotes: call (416) 663-8000.",
     body="""
 <p>Stone collects dirt, stains, mineral deposits and organic growth over time, and heavy-handed cleaning can permanently damage it — especially older or softer stone. Living Water has built a reputation for bringing old, discoloured stone back to life.</p>
 <h2>Stone restoration services</h2>
@@ -686,10 +686,20 @@ svc("stone-restoration",
 </ul>
 <p>Every stone is different, so we assess the material before starting. From a small residential patio to a large commercial or heritage facade, we recommend the right approach.</p>
 <p>For a step-by-step look at safe methods, and what to avoid on acid-sensitive stone, read our guide on <a href="/guides/how-to-clean-limestone-and-natural-stone/">how to clean limestone and natural stone</a>.</p>
+<h2>How a stone cleaning job works</h2>
+<ol class="ticks"><li><strong>Assess the stone.</strong> We identify the stone and the problem: dirt, organic growth, mineral deposits, salt, rust or old coatings.</li><li><strong>Test a small area.</strong> The gentlest effective method and cleaner are confirmed first.</li><li><strong>Clean with the right method.</strong> pH-appropriate products and low pressure on soft or acid-sensitive stone, hot water or stronger methods only on stone that can take them.</li><li><strong>Treat stains.</strong> Rust, efflorescence and salt are treated separately; see <a href="/efflorescence-removal/">efflorescence removal</a> and <a href="/metal-restoration/">rust removal</a>.</li><li><strong>Seal where it helps.</strong> Patios and pool coping are often sealed afterwards; see <a href="/paver-stone-sealing/">paver and stone sealing</a>.</li></ol>
+<h2>Stone we clean</h2>
+<p>Marble, granite, limestone, sandstone, flagstone, precast stone and stone cladding, on walkways, steps, patios, pool coping, facades and monuments. Heritage buildings follow the approach on our <a href="/historical-remediation/">heritage restoration</a> page, and masonry on new builds is covered for <a href="/masonry-cleaning-for-home-builders/">home builders</a>.</p>
+<h2>What affects the price of stone cleaning</h2>
+<p>The price depends on the stone type and condition, the area, the type and depth of staining, access and work at height, and whether sealing is added. We give a free, fixed written quote after a visit or photos; see <a href="/pressure-washing-prices-toronto/">pressure washing prices</a>.</p>
+<h2>Stone cleaning across the GTA</h2>
+<p>From Vaughan we clean stone in <a href="/pressure-washing-toronto/">Toronto</a>, <a href="/pressure-washing-vaughan/">Vaughan</a>, <a href="/pressure-washing-north-york/">North York</a>, <a href="/pressure-washing-etobicoke/">Etobicoke</a>, <a href="/pressure-washing-mississauga/">Mississauga</a>, <a href="/pressure-washing-markham/">Markham</a>, <a href="/pressure-washing-richmond-hill/">Richmond Hill</a> and <a href="/pressure-washing-oakville/">Oakville</a>.</p>
 """,
     photos=["ornamental-balcony-stone-restoration", "limestone-wall-hand-cleaning", "stone-house-exterior-cleaning", "precast-stone-coping-cleaning", "modern-stone-home-exterior-cleaning", "rust-stain-removal-on-stone-cladding-before-1|rust-stain-removal-on-stone-cladding-after-1", "flagstone-garden-path-cleaning-before-1|flagstone-garden-path-cleaning-after-1", "natural-stone-steps-cleaning-1|natural-stone-steps-cleaning-4", "stone-pool-wall-cleaning-4"],
     faqs=[("Can you clean limestone and marble safely?", "Yes. Soft, acid-sensitive stones like limestone and marble are cleaned with pH-appropriate products and low pressure — never harsh acids."),
           ("Should natural stone be sealed?", "Often, yes — especially patios and pool coping. Sealing helps resist staining. We advise based on the stone type and use."),
+          ("Who does stone cleaning in Toronto?", "Living Water Pressure Wash Services, based in Vaughan and working since 1998, cleans natural stone, precast and stone facades for homes, commercial buildings and heritage properties across Toronto and the GTA. It is $5M insured and WSIB covered, and quotes are free and fixed in writing: call (416) 663-8000."),
+          ("Can you remove rust or salt stains from stone?", "Yes. Rust, efflorescence and road salt are treated with products chosen for the stone, after a test patch, because the wrong acid can etch limestone and marble."),
           ("Do you clean monuments and statues?", "Yes. Monuments, memorials and statues are cleaned with gentle, conservation-appropriate methods.")],
     service_type="Stone restoration")
 
@@ -929,9 +939,9 @@ svc("deck-fence-cleaning", group="sub", parent="residential-power-washing", nav=
     service_type="Deck and fence cleaning")
 
 svc("paver-stone-sealing", group="sub", parent="stone-restoration", nav="Paver & Stone Sealing", short="Sealing",
-    title="Paver & Natural Stone Sealing Toronto & GTA | Living Water",
-    desc="Interlock, paver, natural stone and pool coping sealing in the GTA: deep clean, efflorescence check, then breathable sealer for colour and stain protection.",
-    h1="Paver, Interlock & Natural Stone Sealing",
+    title="Interlock & Stone Sealing Toronto | Paver Sealing GTA",
+    desc="Interlock sealing and stone sealing in Toronto & the GTA: deep clean, efflorescence check, re-sand, then breathable sealer. $3.50/sq ft wash, sand & seal.",
+    h1="Interlock Sealing & Paver Sealing in Toronto & the GTA",
     sub="Protect colour and resist stains on interlock, natural stone patios and pool coping — sealed only after a proper clean and dry-out.",
     hero="large-patterned-paver-patio-with-raised-steps-after-cleaning", card="large-patterned-paver-patio-with-raised-steps-after-cleaning",
     card_text="Clean, dry, then seal — interlock, natural stone and pool coping protected.",
@@ -942,12 +952,24 @@ svc("paver-stone-sealing", group="sub", parent="stone-restoration", nav="Paver &
 <ul class="ticks cols"><li>Interlock driveways and walkways</li><li>Concrete paver patios</li><li>Natural stone and flagstone</li><li>Pool decks and coping</li><li>Precast steps and caps</li><li>Removal of old, failing sealer</li></ul>
 <h2>Our process</h2>
 <ol class="ticks"><li><strong>Deep clean</strong> and stain pre-treatment</li><li><strong>Efflorescence check</strong> and treatment if present</li><li><strong>Re-sand</strong> joints with polymeric sand</li><li><strong>Dry-out</strong> — sealer goes on dry surfaces only</li><li><strong>Seal</strong> with a breathable sealer suited to the material and the finish you want</li></ol>
+<h2>Choosing a sealer finish</h2>
+<ul class="ticks"><li><strong>Natural / matte</strong> — looks like clean, unsealed stone with subtle protection.</li><li><strong>Enhanced / wet look</strong> — deepens colour and adds sheen, but shows wear more.</li><li><strong>Breathable penetrating sealers</strong> — often the better choice for natural stone.</li></ul>
+<p>Our <a href="/guides/interlock-paver-sealing-guide/">interlock and paver sealing guide</a> compares finishes, timing and what to expect.</p>
 <h2>Is sealing worth it?</h2>
 <p>For driveways, pool decks and light-coloured stone, sealing makes cleaning easier and keeps colour richer. For some natural stone a breathable penetrating sealer is better than a film-forming one. We'll tell you honestly whether your surface benefits.</p>
+<h2>When to seal interlock and stone</h2>
+<p>Sealer needs a clean, completely dry surface and suitable temperatures, so exterior sealing is usually done from spring through fall. Many owners clean and re-sand first, then seal once the surface has dried out. Sealing is not permanent and is re-applied every few years depending on traffic and sun. Salt-stained or efflorescence-marked pavers are treated first: see <a href="/guides/remove-road-salt-stains-concrete-interlock/">how to remove road salt stains</a> and <a href="/efflorescence-removal/">efflorescence removal</a>.</p>
+<h2>What affects the price of sealing</h2>
+<p>Interlock wash, sand and seal starts at $3.50 per square foot before HST (<a href="/interlock-wash-sand-seal-3-50-per-sq-ft/">see the offer</a> or use the <a href="/interlock-cleaning-sealing-cost-calculator/">cost calculator</a>). The final quote depends on the area, the condition of the joints and surface, stain or efflorescence treatment, old sealer removal, the finish you choose and access. We give a free fixed written quote; see <a href="/pressure-washing-prices-toronto/">pressure washing prices</a>.</p>
+<h2>Interlock and stone sealing across the GTA</h2>
+<p>From our Vaughan base we clean and seal interlock, pavers and natural stone in <a href="/pressure-washing-toronto/">Toronto</a>, <a href="/pressure-washing-vaughan/">Vaughan</a>, <a href="/pressure-washing-north-york/">North York</a>, <a href="/pressure-washing-etobicoke/">Etobicoke</a>, <a href="/pressure-washing-mississauga/">Mississauga</a>, <a href="/pressure-washing-markham/">Markham</a>, <a href="/pressure-washing-richmond-hill/">Richmond Hill</a> and <a href="/pressure-washing-oakville/">Oakville</a>. Clean-only jobs are covered by <a href="/driveway-interlock-cleaning/">driveway and interlock cleaning</a>, and natural stone cleaning by <a href="/stone-restoration/">stone restoration</a>.</p>
 """,
     photos=["stone-patio-cleaning-before|stone-patio-cleaning-after", "large-patterned-paver-patio-with-raised-steps-after-cleaning", "interlock-walkway-pattern-after-cleaning", "pale-paver-walkway-through-a-landscaped-garden-after-cleaning", "interlock-steps-and-garden-beds", "garden-stone-pathway-cleaned", "precast-stone-coping-cleaning", "clean-paver-rooftop-plaza"],
     faqs=[("How long does paver sealer last?", "It depends on the product, traffic and sun exposure; most sealed surfaces need re-application every few years."),
           ("Can you seal over efflorescence?", "No. Efflorescence must be removed first, or the sealer traps it and turns cloudy."),
+          ("How much does interlock sealing cost in Toronto?", "Interlock wash, sand and seal starts at $3.50 per square foot before HST. The final price depends on the area, the condition of the joints, stain or efflorescence treatment, old sealer removal and the finish. We give a free, fixed written quote."),
+          ("When is the best time to seal pavers in Ontario?", "Most sealers need a dry surface and suitable temperatures, so exterior sealing is usually done from spring through fall, after the pavers have been cleaned, re-sanded and fully dried."),
+          ("Can you seal natural stone and pool coping?", "Yes. We seal natural stone patios, flagstone and pool coping after cleaning, usually with a breathable penetrating sealer so moisture can escape, and we advise by stone type and use."),
           ("Will sealing make pavers slippery?", "Some glossy sealers can; matte and penetrating sealers, or added anti-slip additive, keep traction on steps and pool decks."),
           ("Who does interlock cleaning and sealing in Vaughan?", "Living Water Pressure Wash Services is based in Vaughan and cleans, re-sands and seals interlock driveways, patios and pool decks in Woodbridge, Maple, Kleinburg, Thornhill, Concord and across the GTA. Interlock wash, sand and seal starts at $3.50 per square foot before HST; call (416) 663-8000 for a free fixed written quote.")],
     service_type="Paver and stone sealing")
