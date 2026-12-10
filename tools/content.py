@@ -174,6 +174,7 @@ svc("commercial-power-washing",
 <li><a href="/brick-cleaning-paint-removal/">Brick cleaning</a> and <a href="/efflorescence-removal/">efflorescence removal</a> on facades, entrances and planters</li>
 <li>Gum, grease and oil stain removal from sidewalks, patios, dumpster pads and drive lanes</li>
 </ul>
+<p>If a building has suffered a flood, fire or storm, our <a href="/disaster-restoration/">disaster restoration</a> service handles the clean-up, with a 24/7 emergency line on (647) 833-4343.</p>
 <p>Plants, silos, tanks and process equipment are covered by our <a href="/industrial-power-washing/">industrial pressure washing</a> service, and fleets and machinery by <a href="/heavy-equipment-washing/">heavy equipment washing</a>.</p>
 <h2>Maintenance schedules for property managers</h2>
 <p>Many property managers and condominium boards book commercial pressure washing on a schedule rather than one job at a time: entrances, walkways, garages and dumpster areas on a seasonal or monthly cycle, with a spring wash after salt season and a fall clean before winter. We can schedule several properties across the GTA together and send a Certificate of Insurance and WSIB clearance for each site. See <a href="/condo-property-manager-pressure-washing-toronto/">pressure washing for condo and property managers</a>.</p>
