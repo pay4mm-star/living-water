@@ -85,6 +85,11 @@ CITIES = [
          intro=["Burlington's lakeside neighbourhoods like Roseland and Shoreacres, and newer communities like Alton Village and the Orchard, share the same problems: algae on shaded siding, moss on roofs and staining on interlock and stone.",
                 "Living Water provides residential soft washing and pressure washing, stone cleaning and commercial maintenance across Burlington, and serves industrial clients along the QEW and Highway 403."],
          services=["residential-power-washing", "stone-restoration", "commercial-power-washing", "industrial-power-washing", "efflorescence-removal", "graffiti-removal"],
+         title="Power Washing Services Burlington | Pressure Washing",
+         desc="Power washing services in Burlington: homes, interlock, roofs, stone and commercial buildings. Hot water, $5M insured, WSIB covered. Free fixed quotes.",
+         extra="""<h2>Power washing services in Burlington</h2>
+<p>Living Water provides power washing and pressure washing in Burlington for homes, condos and commercial properties, using hot-water equipment where grease, oil or salt needs it and lower-pressure soft washing where siding, roofs and mortar need it. Typical Burlington jobs include <a href="/residential-power-washing/">residential power washing</a> of driveways, interlock, patios and siding, <a href="/roof-cleaning/">roof moss removal</a> in shaded lakeside neighbourhoods, <a href="/stone-restoration/">stone cleaning</a>, and <a href="/commercial-power-washing/">commercial pressure washing</a> and <a href="/industrial-power-washing/">industrial cleaning</a> near the QEW and Highway 403.</p>
+<p>Every job gets a free, fixed written quote, and we send our $5M liability certificate and WSIB clearance with it. See <a href="/pressure-washing-prices-toronto/">pressure washing prices</a> or call (416) 663-8000.</p>""",
          hero="roof-moss-removal-soft-wash", nearby=["oakville", "hamilton", "mississauga", "brampton"]),
     dict(slug="oshawa", name="Oshawa", region="Durham Region",
          hoods=["Downtown Oshawa", "Northglen", "Kedron", "Windfields", "Lakeview", "Samac", "Eastdale", "Taunton", "O'Neill"],
@@ -103,6 +108,11 @@ CITIES = [
          intro=["Hamilton's Durand, Kirkendall and Westdale neighbourhoods are full of century brick and stone homes, and its downtown has many heritage commercial buildings — classic candidates for careful masonry cleaning and paint removal.",
                 "Hamilton's steel and manufacturing heritage also means heavy industrial cleaning needs. Living Water travels to Hamilton for heritage, commercial and industrial projects, including sandblasting, hydro jetting and metal restoration."],
          services=["historical-remediation", "brick-cleaning-paint-removal", "paint-removal", "industrial-power-washing", "sandblasting-services", "metal-restoration", "residential-power-washing"],
+         title="Power Washing Services Hamilton & Dundas",
+         desc="Power washing services in Hamilton, Dundas and Ancaster: heritage brick, commercial and industrial cleaning, hot water. $5M insured, WSIB. Free fixed quotes.",
+         extra="""<h2>Power washing services in Hamilton, Dundas and Ancaster</h2>
+<p>Living Water travels from Vaughan to Hamilton, Dundas, Ancaster, Stoney Creek and Waterdown for power washing and pressure washing, with hot-water equipment for grease, oil and salt. The work we are most often booked for here is <a href="/historical-remediation/">heritage brick cleaning</a>, <a href="/brick-cleaning-paint-removal/">brick cleaning</a> and <a href="/paint-removal/">paint removal</a> on century homes and downtown buildings, <a href="/industrial-power-washing/">industrial pressure washing</a> and <a href="/sandblasting-services/">sandblasting</a> for plants and equipment, and <a href="/metal-restoration/">metal restoration</a>. <a href="/residential-power-washing/">Residential power washing</a> can be quoted too.</p>
+<p>Every job gets a free, fixed written quote with our $5M liability certificate and WSIB clearance. See <a href="/pressure-washing-prices-toronto/">pressure washing prices</a> or call (416) 663-8000.</p>""",
          hero="historical-building-remediation-ontario", nearby=["burlington", "oakville", "mississauga", "brampton"]),
 ]
 

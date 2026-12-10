@@ -67,6 +67,8 @@ def city_page(c):
     desc = f"Pressure washing, sandblasting, brick & stone cleaning in {name}. Since 1998, $5M insured, 4.9★ Google. Free fixed quotes: {PHONE_MAIN[1]}."
     if len(desc) > 158:
         desc = f"Pressure washing, sandblasting and brick & stone cleaning in {name}. Since 1998, $5M insured, 4.9★ on Google. Free quotes."
+    title = c.get("title", title)
+    desc = c.get("desc", desc)
     page(path, title, desc, body, schema=[svc_ld, crumbs_ld(trail), faq_ld(faqs)], preload=c["hero"], priority="0.8", crumbs=True)
 
 

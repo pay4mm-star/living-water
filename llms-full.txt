@@ -852,6 +852,17 @@ Double pitFrom $2,500Full clean and sanitize, ready for paint
 Triple pitFrom $3,500Full clean and sanitize, ready for paint
 Four pitsFrom $4,500Full clean and sanitize, ready for paint
 Estimate interlock jobs instantly with the interlock cost calculator.
+## Pressure washing cost in Toronto: how each service is priced
+Pressure washing cost and power washing cost are the same question: we use both terms for hot-water cleaning, and the price comes from the job, not the name. This is how each type of work is priced:
+How Living Water prices each type of work
+Type of workHow it is pricedWhat moves the price most
+Interlock wash, sand and sealPublished: $3.50 per sq ft before HSTArea, joint condition, efflorescence, old sealer
+Driveway and patio cleaningFixed quote after we measure the areaArea, staining, oil, moss, access
+House washing and roof cleaningFixed quote per jobHeight, number of elevations, surface, growth
+Commercial pressure washingFixed quote per site, one-off or scheduledArea, grease and gum, after-hours work, wash-water handling
+Industrial and heavy equipment washingFixed quote per job after a site walkSize, build-up, access and height, hot water or hydro jetting
+Elevator pit cleaningPublished: from $1,500 per single pitNumber of pits, water, sludge and oil
+Graffiti removal, paint removal and sandblastingFixed quote per job after a test or visitSurface, paint or coating type, area, containment
 ## Services quoted per job
 These vary too much by site to publish one number, so we quote each after a photo review or visit:
 - Residential power washing
@@ -874,6 +885,14 @@ These vary too much by site to publish one number, so we quote each after a phot
 Our guide to pressure washing cost factors explains these in more detail.
 ## Is pressure washing priced per square foot?
 Flat surfaces such as interlock, driveways and parking areas are usually priced by the square foot, while house washing, roofs, decks and commercial work are priced per job because height, access and detail matter more than area. Our interlock wash, sand and seal is a published per-square-foot price; for a driveway pressure washing cost or any other job, we measure the area and give you one fixed number.
+## What to check before you accept a pressure washing quote
+Two quotes for the same driveway or building can differ because they do not cover the same work. Before you compare prices, ask:
+- Is the price fixed and in writing, or hourly?
+- Does it include hot water, degreasing, edge detail, re-sanding or sealing?
+- Does the contractor carry liability insurance and WSIB, and will they send certificates?
+- How will wash water be handled?
+- What happens if the result is not what was agreed?
+Our guide on how to choose a pressure washing company covers this in more detail, and power washing vs pressure washing explains the equipment difference.
 ## How to get a power washing quote
 Send photos and the address through our quote form, WhatsApp or (416) 663-8000. We reply with a fixed written quote, and larger commercial or condo jobs get a site visit first.
 ## What you get with every quote
@@ -899,6 +918,12 @@ Do you offer free quotes?
 Yes. Assessments are free and you get a fixed written price, with our Certificate of Insurance and WSIB clearance, before any work starts.
 What makes a job cost more?
 Height or hard access, heavy staining or paint, delicate surfaces that need slower methods, after-hours work, travel distance and added services such as sealing.
+How much does it cost to pressure wash a driveway in Toronto?
+A plain driveway wash is quoted per job after we measure the area and see the staining. For interlock driveways that also need re-sanding and sealing, our published price is $3.50 per square foot before HST, and the online calculator gives an instant estimate.
+Is power washing more expensive than pressure washing?
+The terms are used for the same kind of work. Hot-water equipment, which we use where grease, oil or salt needs it, is part of the quote rather than a separate charge. Every quote states what is included.
+Do you give free quotes for commercial pressure washing?
+Yes. Commercial, condo and industrial jobs get a free assessment, usually with a site walk, and a fixed written quote with our Certificate of Insurance and WSIB clearance.
 Can I get an instant estimate?
 For interlock wash, sand and seal, yes: use our online estimator. For other services, send photos and your address for a quick quote.
 GTA Coverage
@@ -3962,6 +3987,7 @@ QuoteFree assessment, fixed written price
 - 
 - 
 - 
+- 
 Historic buildings and landmarks are part of our shared heritage. Over time they suffer from pollution, failed coatings, efflorescence and deterioration, and restoring them is far more involved than a repaint. It requires a firm grasp of the construction and artistic materials used in Canada over the last hundred years.
 Our technicians approach every heritage project with respect and care, choosing the gentlest method that will work and testing before scaling up.
 ## Historical remediation services
@@ -3989,6 +4015,8 @@ High-pressure washing and coarse sandblasting are avoided on soft historic brick
 - Moss, algae and organic growth — cleaned with steam and suitable cleaners, without abrasion
 ## Heritage designation, test panels and approvals
 If a building is designated or sits in a heritage conservation district, check with the municipality's heritage planning staff whether exterior cleaning or paint removal needs approval before work starts. We prepare test patches on a hidden area so the owner, architect, heritage consultant or city staff can approve the method and the result before the full wall is done, and we regularly work alongside architects, heritage conservators and general contractors.
+## Heritage restoration in Vaughan, King City and York Region
+Living Water is based in Vaughan, so heritage masonry in Vaughan (including Woodbridge and Kleinburg), King City, Markham Village and Unionville, Richmond Hill and Newmarket and Aurora is close to home. The approach is the same: identify the brick or stone, test a small area, and use the gentlest effective method. Historic stone, statues and monuments are covered by stone restoration, and old paint on masonry by paint removal.
 ## Heritage brick cleaning across the GTA
 Our Vaughan-based crew cleans heritage brick and stone in Toronto, North York, Etobicoke, Markham, Richmond Hill, Oakville, Hamilton and Vaughan. For stone on its own, see stone restoration.
 ## Notable project: the U.S. Consulate in Toronto
@@ -4880,6 +4908,8 @@ QuoteFree assessment, fixed written price
 - 
 - 
 - 
+- 
+- 
 ## What to do right now
 - Stop using the elevator. TSSA warns never to use elevators in a flooded building or where water has leaked onto elevator components.
 - Call your elevator contractor to take the car out of service and assess the equipment.
@@ -4895,6 +4925,14 @@ QuoteFree assessment, fixed written price
 - Pressure wash and deodorize the pit
 - Photo documentation for insurance and the board
 - Notes on leaks, cracks or sump problems we find
+## How an elevator pit water removal call works
+- Call the 24/7 line. We take the building address, what happened and whether the car is already out of service.
+- Dispatch and assess. Our crew, based in Vaughan, checks how much water there is, whether it is clean water, oil or sewage, and how to reach the pit.
+- Pump out and clean. Water is pumped out, sludge and debris removed, oil contained, and the pit washed and sanitized as needed.
+- Document. You get before-and-after photos for your insurer, board or property manager, plus notes on leaks, cracks or sump problems we saw.
+- Hand back. Your elevator contractor inspects and returns the car to service.
+## Water removal in Toronto, Vaughan and the GTA
+Living Water responds to flooded elevator pits in Toronto, Vaughan, North York, Mississauga, Markham, Brampton and across the GTA, for condominiums, commercial buildings and elevator contractors. Planned cleaning of a dry or lightly wet pit is covered by elevator pit cleaning (see the winter elevator pit checklist), and the burst pipe first-steps guide covers the building side. Larger floods and fire or storm damage are handled by disaster restoration.
 ## Common causes of a flooded pit
 - Groundwater seepage during thaws and heavy rain
 - Failed or undersized sump pumps
@@ -4956,6 +4994,14 @@ How fast can you respond?
 Our emergency line, (647) 833-4343, is answered 24/7 for commercial and condominium clients across the GTA.
 Do you handle sewage in elevator pits?
 Yes. We remove sewage-contaminated water and debris, then clean, sanitize and deodorize the pit.
+Who does elevator pit water removal in Toronto and Vaughan?
+Living Water Pressure Wash Services, based in Vaughan and working since 1998, pumps out and cleans flooded elevator pits across Toronto, Vaughan and the GTA, 24/7 on (647) 833-4343. It is $5M insured and WSIB covered, and provides before-and-after photos for insurers and boards.
+What causes water in an elevator pit?
+Groundwater seepage in thaws and heavy rain, failed sump pumps, burst or frozen pipes, sprinkler discharge, floor-washing water and sewer backups. We note leaks and cracks we find so the source can be fixed.
+Will you give me photos for my insurance?
+Yes. We take before-and-after photos and record what we find, so your insurer, condo board or property manager has documentation.
+Is elevator pit water removal the same as elevator pit cleaning?
+Water removal is the emergency pump-out and clean-up of a flooded pit. Elevator pit cleaning is the planned clean of sludge, salt and oil from a pit, and has its own page with published starting prices.
 How much does elevator pit water removal cost?
 Our elevator pit cleaning starts at $1,500 for a single pit with up to 4 inches of water, including full cleaning and sanitizing ready for paint. Deeper water, oil or sewage is quoted separately. See elevator pit cleaning prices.
 Who should I call first if there is water in an elevator pit?
@@ -6276,6 +6322,7 @@ QuoteFree assessment, fixed written price
 - 
 - 
 - 
+- 
 Driveways take the worst of Ontario weather: road salt and slush all winter, oil drips, tire marks, rust from furniture and planters, and moss and weeds wherever joint sand has washed out. A professional clean restores the colour and helps the surface last longer. For winter residue, see our guide on removing road salt stains from concrete and interlock.
 ## Interlock wash, sand & seal: $3.50 per sq ft
 One price for the hot-water wash, polymeric sand and protective sealer. Price your own driveway, walkway or patio in seconds.Open the cost calculator See what is included
@@ -6290,6 +6337,8 @@ One price for the hot-water wash, polymeric sand and protective sealer. Price yo
 - Optional sealing once fully dry
 - Removal of old, failing sealer
 - Efflorescence treatment on new pavers
+## Driveway pressure cleaning in Toronto
+Driveway pressure cleaning removes oil, tire marks, road salt, moss and weed growth from concrete, asphalt-edge and interlock driveways. We use hot water and a surface cleaner for an even finish without wand marks, treat oil spots first, and re-sand interlock joints afterwards where needed. Homeowners in Toronto, North York, Etobicoke and across the GTA book it in spring after salt season and again before winter; see how to remove road salt stains.
 ## Why a surface cleaner matters
 A bare pressure-washer wand leaves stripes and can erode the paver face. We use rotary surface cleaners with hot water, which clean evenly at a safe distance and lift oil far better than cold water.
 ## Re-sanding and sealing
@@ -10291,6 +10340,9 @@ Living Water provides residential soft washing and pressure washing, stone clean
 - Roseland and Shoreacres homes near the lake see algae on shaded siding and roofs.
 - Newer Alton Village and Orchard homes often need interlock cleaning and re-sanding.
 - Industrial sites along the QEW and Highway 403 need degreasing and equipment washing.
+## Power washing services in Burlington
+Living Water provides power washing and pressure washing in Burlington for homes, condos and commercial properties, using hot-water equipment where grease, oil or salt needs it and lower-pressure soft washing where siding, roofs and mortar need it. Typical Burlington jobs include residential power washing of driveways, interlock, patios and siding, roof moss removal in shaded lakeside neighbourhoods, stone cleaning, and commercial pressure washing and industrial cleaning near the QEW and Highway 403.
+Every job gets a free, fixed written quote, and we send our $5M liability certificate and WSIB clearance with it. See pressure washing prices or call (416) 663-8000.
 Wondering about cost? See our pressure washing prices or try the interlock cost calculator.
 ## Neighbourhoods we serve in Burlington
 - Downtown Burlington
@@ -10918,6 +10970,9 @@ Hamilton's steel and manufacturing heritage also means heavy industrial cleaning
 - Durand and Kirkendall century homes often have painted or soot-darkened brick suited to chemical stripping and gentle blasting.
 - Downtown heritage commercial buildings call for test-panel masonry restoration.
 - Steel and manufacturing facilities need sandblasting, hydro jetting and metal restoration.
+## Power washing services in Hamilton, Dundas and Ancaster
+Living Water travels from Vaughan to Hamilton, Dundas, Ancaster, Stoney Creek and Waterdown for power washing and pressure washing, with hot-water equipment for grease, oil and salt. The work we are most often booked for here is heritage brick cleaning, brick cleaning and paint removal on century homes and downtown buildings, industrial pressure washing and sandblasting for plants and equipment, and metal restoration. Residential power washing can be quoted too.
+Every job gets a free, fixed written quote with our $5M liability certificate and WSIB clearance. See pressure washing prices or call (416) 663-8000.
 Wondering about cost? See our pressure washing prices or try the interlock cost calculator.
 ## Neighbourhoods we serve in Hamilton
 - Downtown Hamilton
