@@ -27,7 +27,7 @@ def city_page(c):
          f"Pricing in {name} depends on the surface, area, access and how soiled it is, so we give a free fixed written quote before work starts. Published starting prices: interlock wash, sand and seal at $3.50 per sq ft, and elevator pit cleaning from $1,500 per pit, both before HST."),
         (f"Which services are most requested in {name}?",
          "Most requested here: " + ", ".join(SERVICES[x]["nav"] for x in c["services"][:4]) + "."),
-    ]
+    ] + c.get("faqs", [])
     intro = "".join(f"<p>{esc(p)}</p>" for p in c["intro"])
     body = f"""
 <section class="page-hero"><picture>{hero_img(c["hero"], "100vw", eager=True, alt="")}</picture>
