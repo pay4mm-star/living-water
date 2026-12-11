@@ -721,7 +721,7 @@ svc("metal-restoration",
     desc="Metal restoration, metal cleaning and rust removal in Toronto & the GTA: rust, oxidation and old coatings removed from steel, stainless, aluminium and copper.",
     h1="Metal Restoration, Cleaning & Rust Removal in Toronto",
     sub="Stainless steel, copper and aluminium cleaned, de-rusted and prepared so they look new again.",
-    hero="industrial-tank-pressure-washing", card="crane-track-degreasing",
+    hero="industrial-tank-pressure-washing", card="storage-tank-exterior-cleaning-2",
     card_text="Stainless steel, copper and aluminium cleaned, de-rusted and prepared for coating.",
     answer="Living Water provides metal restoration and rust removal across Toronto and the GTA — removing rust, oxidation, old paint and coatings from steel, stainless steel, aluminium and copper — using cleaning, sandblasting or media blasting chosen for the metal and the finish required. It suits industrial plants, contractors, building owners and heritage projects that need metal cleaned or prepared for coating. Quotes are free and fixed in writing: call (416) 663-8000.",
     body="""
