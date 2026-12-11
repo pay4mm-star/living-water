@@ -905,6 +905,7 @@ Sitemap: {SITE}/sitemap.xml
 - [Pressure washing prices in Toronto (published starting prices)]({SITE}/pressure-washing-prices-toronto/)
 - [Condo and property manager services]({SITE}/condo-property-manager-pressure-washing-toronto/)
 - [Masonry cleaning for home builders]({SITE}/masonry-cleaning-for-home-builders/)
+- [Heritage masonry cleaning and historical restoration in Vaughan and King City]({SITE}/heritage-restoration-vaughan/)
 - [Pressure washing guides]({SITE}/guides/)
 - [Customer reviews]({SITE}/reviews/)
 - [FAQ]({SITE}/faq/)

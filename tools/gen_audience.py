@@ -90,3 +90,59 @@ def audience_pages():
 
 
 audience_pages()
+
+# ---- Local heritage landing page: Vaughan & King City (GSC: "historical restoration vaughan" 43 impr pos 30,
+# "heritage masonry restoration vaughan", "historical brick restoration vaughan", "historical restoration king city").
+# Municipal facts verified Dec 11 2026 on vaughan.ca (four HCDs; villages amalgamated 1974; KNHCD heritage styles) and king.ca (heritage register, permit process).
+HV_URL = "/heritage-restoration-vaughan/"
+HV_FAQS = [
+    ("Who does heritage masonry cleaning in Vaughan?",
+     "Living Water Pressure Wash Services is based in Vaughan and has cleaned and restored brick, stone and historic buildings since 1998. We work in Kleinburg, Woodbridge, Maple, Thornhill and King City with low-pressure steam, poultices, tested cleaners and low-pressure soda or micro blasting, always after a test patch. Call (416) 663-8000."),
+    ("Do I need a heritage permit to clean a building in Vaughan?",
+     "It depends on the property. Vaughan has four Heritage Conservation Districts (Kleinburg-Nashville, Maple, Thornhill and Woodbridge), and properties in them or individually designated under the Ontario Heritage Act may need approval for exterior changes. Ask the City of Vaughan's heritage planning staff before cleaning or paint removal; we can provide test patches and a written scope for the review."),
+    ("What about heritage properties in King City and King Township?",
+     "King Township keeps a heritage register of designated and listed properties, and designated properties go through a heritage permit process for alterations. Check with the Township's heritage planning staff, then we can prepare a test patch for approval."),
+    ("Can you remove paint from old brick without damaging it?",
+     "Usually, yes. We test first, then use paint strippers applied under sheeting, low-pressure rinsing, or low-pressure soda or micro blasting. Paint on older buildings can contain lead, so it is tested before removal and handled with containment."),
+    ("Is pressure washing safe for heritage brick?",
+     "High-pressure washing and coarse sandblasting are not used on soft historic brick and stone, because they strip the fired face and let water in. Heritage cleaning relies on the gentlest method that works, proven on a hidden test patch."),
+    ("How much does heritage restoration cost?",
+     "Every heritage job is quoted individually after a site visit or photo review, because the price depends on the surface, the staining or coating, access, the method and any approvals. You get a fixed written price before work starts."),
+]
+
+
+def heritage_vaughan_page():
+    sections = '''<h2>Vaughan's four heritage conservation districts</h2>
+<p>The City of Vaughan grew out of historic villages that were brought together in 1974. Four of them are now Heritage Conservation Districts under the Ontario Heritage Act: <strong>Kleinburg-Nashville, Maple, Thornhill and Woodbridge</strong>. Their buildings range from early 1800s Georgian houses to Victorian Gothic Revival homes, with farmhouses and barns in the countryside around them.</p>
+<p>Most of that masonry is softer and more porous than modern brick and stone. Its fired outer face is what keeps water out, so the cleaning method matters more than the cleaning power.</p>
+<h2>How we clean heritage brick and stone</h2>
+<ul class="ticks"><li><strong>Test patch first</strong> on a hidden area, so you, your architect or heritage consultant, or city staff can approve the method and the result before the full wall</li>
+<li><strong>Low-pressure steam</strong> for soot, grime and organic growth, with no abrasion</li>
+<li><strong>Poultices and tested masonry cleaners</strong> for staining, applied to a pre-wetted wall and rinsed thoroughly</li>
+<li><strong>Low-pressure soda or micro blasting</strong> only for coatings that cleaners will not remove</li>
+<li><strong>Lead-safe paint removal</strong>: older paint is tested, then removed with containment and proper disposal</li></ul>
+<p>High-pressure washing and coarse sandblasting are not used on historic masonry. For the full background, read our guide to <a href="/guides/cleaning-heritage-brick-and-stone-toronto/">cleaning heritage brick and stone</a> and see our main <a href="/historical-remediation/">heritage and historical restoration</a> service.</p>
+<h2>Heritage permits and approvals in Vaughan and King</h2>
+<p>If a property is individually designated (Part IV of the Ontario Heritage Act) or sits inside a Heritage Conservation District (Part V), exterior alterations can need a heritage permit. Whether cleaning or paint removal counts depends on the work and the property, so ask the City of Vaughan's heritage planning staff, or King Township's heritage planning staff for King City, Nobleton and Schomberg, before work starts. We support that review with a test patch, before-and-after photos and a written scope and method with your quote.</p>
+<h2>What we restore</h2>
+<ul class="ticks cols"><li>Heritage brick homes and storefronts</li><li>Fieldstone and cut-stone walls and foundations</li><li>Churches, halls and institutional buildings</li><li>Painted brick returned to bare masonry</li><li>Efflorescence and salt staining</li><li>Soot, carbon and biological growth</li><li>Stone steps, sills and monuments</li><li>Metal railings, fences and ironwork</li></ul>
+<p>Related services: <a href="/paint-removal/">paint removal</a>, <a href="/brick-cleaning-paint-removal/">brick cleaning</a>, <a href="/efflorescence-removal/">efflorescence removal</a>, <a href="/stone-restoration/">stone restoration</a> and <a href="/metal-restoration/">metal restoration</a>.</p>
+<h2>Close to home in Vaughan</h2>
+<p>Our office is at 130 Cook's Mill Crescent in Vaughan, so Kleinburg, Woodbridge, Maple, Thornhill, Concord and King City are short trips for site visits, test patches and follow-ups. We also clean heritage masonry in <a href="/pressure-washing-richmond-hill/">Richmond Hill</a>, <a href="/pressure-washing-markham/">Markham</a>, <a href="/pressure-washing-newmarket-aurora/">Newmarket and Aurora</a> and across <a href="/pressure-washing-toronto/">Toronto</a>. See all <a href="/pressure-washing-vaughan/">pressure washing services in Vaughan</a>.</p>'''
+    figs = ["heritage-facade-restoration-after", "yellow-brick-heritage-building-cleaning", "brick-heritage-building-with-arched-door",
+            "limestone-wall-hand-cleaning", "heritage-red-brick-building-cleaning", "heritage-building-contained-blasting"]
+    _aud_page(HV_URL,
+              [("Home", "/"), ("Services", "/power-washing-services/"), ("Historical Remediation", "/historical-remediation/"), ("Vaughan & King City", HV_URL)],
+              "Heritage Restoration · Vaughan",
+              "Heritage Masonry Cleaning &amp; Historical Restoration in Vaughan",
+              "Test-first cleaning and restoration for heritage brick and stone in Kleinburg, Woodbridge, Maple, Thornhill and King City.",
+              "heritage-facade-restoration-after",
+              "Living Water Pressure Wash Services, based in Vaughan and working since 1998, cleans and restores heritage brick, stone and historic buildings in Vaughan's Kleinburg-Nashville, Maple, Thornhill and Woodbridge heritage districts and in King City, using test patches, low-pressure steam, poultices, tested masonry cleaners and low-pressure soda or micro blasting instead of high pressure. $5M insured, WSIB covered, free fixed written quotes.",
+              sections, figs, HV_FAQS,
+              "Heritage Restoration Vaughan & King City | Masonry Cleaning",
+              "Heritage masonry cleaning and historical restoration in Vaughan: Kleinburg, Woodbridge, Maple, Thornhill and King City. Test-first, low-pressure methods.",
+              [("/historical-remediation/", "Heritage & historical restoration"), ("/guides/cleaning-heritage-brick-and-stone-toronto/", "Heritage cleaning guide"),
+               ("/paint-removal/", "Paint removal"), ("/pressure-washing-vaughan/", "Pressure washing in Vaughan"), ("/projects/limestone-mansion-restoration/", "Limestone mansion case study")])
+
+
+heritage_vaughan_page()
