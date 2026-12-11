@@ -315,7 +315,8 @@ def quote_aside():
     return f'''<div class="contact-card"><h2 class="h3">Get a free quote</h2><p>Fixed written price before any work starts.</p>
 <p><a class="btn" style="width:100%;justify-content:center" href="/contact/#quote">Request a quote</a></p>
 <p style="text-align:center;margin:-6px 0 14px"><a href="/pressure-washing-prices-toronto/">See pricing &amp; what affects cost →</a></p>
-<ul class="contact-list"><li><b>Main office</b><a href="tel:{PHONE_MAIN[0]}">{PHONE_MAIN[1]}</a></li><li><b>24/7 emergency</b><a href="tel:{PHONE_EMERG[0]}">{PHONE_EMERG[1]}</a></li></ul></div>'''
+<ul class="contact-list"><li><b>Main office</b><a href="tel:{PHONE_MAIN[0]}">{PHONE_MAIN[1]}</a></li><li><b>24/7 emergency</b><a href="tel:{PHONE_EMERG[0]}">{PHONE_EMERG[1]}</a></li></ul>
+<p class="qa-trust"><a href="{GBP_MAPS}" target="_blank" rel="noopener">★ {GBP_RATING} from {GBP_COUNT} Google reviews</a><br>$5M insured · WSIB covered · Since 1998</p></div>'''
 
 # ------------------------------------------------------------ HOME
 def featured_video():
@@ -375,8 +376,8 @@ def hero_block():
 </div>
 <div class="hero2-copy">
 <span class="pill">Professional Pressure Washing · Since 1998</span>
-<h1 id="h1">Pressure Washing, Restoration &amp; Sandblasting <em>Across Toronto &amp; the GTA</em></h1>
-<p class="lead">Bring back the beauty and protect your property with our expert cleaning and restoration services. $5M insured, WSIB covered and rated 5.0★ on Google.</p>
+<h1 id="h1">Pressure &amp; Power Washing Company <em>Across Toronto &amp; the GTA</em></h1>
+<p class="lead">Commercial, condo, industrial and home exterior cleaning since 1998, plus brick cleaning, sandblasting and restoration. $5M insured, WSIB covered, rated {GBP_RATING}★ from {GBP_COUNT} Google reviews.</p>
 <ul class="hero2-icons">{icons}</ul>
 <div class="cta-row"><a class="btn" href="/contact/#quote">Get a Free Quote</a><a class="btn ghost" href="tel:{PHONE_MAIN[0]}">Call {PHONE_MAIN[1]}</a></div>
 </div>
@@ -410,6 +411,14 @@ def home():
 </div></section>
 
 <section class="soft"><div class="wrap split">
+<div><span class="pill light">For Property Managers</span><h2>Commercial pressure washing in Toronto</h2>
+<p>We clean plazas, storefronts, office and condo buildings, parking garages, loading docks, warehouses and plants across Toronto and the GTA. We can schedule around your tenants, including early mornings, after hours and weekends, and send a Certificate of Insurance and WSIB clearance before we start.</p>
+<ul class="ticks"><li><a href="/commercial-power-washing/">Commercial pressure washing</a> for storefronts, sidewalks, plazas and building exteriors</li><li><a href="/condo-property-manager-pressure-washing-toronto/">Condo and property management</a>: facades, garages, <a href="/elevator-pit-cleaning/">elevator pits</a> and <a href="/graffiti-removal/">graffiti</a></li><li><a href="/industrial-power-washing/">Industrial pressure washing</a> and hydro jetting for plants, floors and equipment</li><li>One fixed written quote per property, with before-and-after photos for your records</li></ul>
+<a class="btn" href="/contact/#quote">Get a commercial quote</a></div>
+<div>{img("crew-washing-a-plaza", "(max-width:1000px) 100vw, 45vw")}</div>
+</div></section>
+
+<section><div class="wrap split">
 <div><span class="pill light">Why Living Water</span><h2>Twenty-eight years of not ruining anyone's brick.</h2>
 <p>Anyone can rent a pressure washer. The difference is knowing when <em>not</em> to use one — soft washing siding, soda blasting heritage masonry, neutralising an acid wash properly. That judgement is what 7,500+ property owners have trusted us with.</p>
 <ul class="ticks"><li>28+ years serving commercial, industrial and residential GTA sites</li><li>Fully licensed, with $5M comprehensive general liability</li><li>WSIB covered — protecting building owners from liability</li><li>Certified boom and scissor lift operators</li><li>Satisfaction guaranteed: not thrilled? We re-clean for free</li></ul>
@@ -458,8 +467,8 @@ def home():
 {areas_block()}
 {faq_block(GENERAL_FAQ)}
 {cta_block()}'''
-    page("/", "Pressure Washing & Power Washing Toronto | Living Water",
-         "Pressure washing & power washing, sandblasting, brick cleaning and restoration across Toronto & the GTA since 1998. $5M insured, 5.0★ Google. Free quotes.",
+    page("/", "Pressure & Power Washing Company Toronto | Commercial & Home",
+         "Toronto pressure washing company since 1998 for commercial, condo, industrial and home exteriors. 5.0★ from 40 Google reviews, $5M insured. Free fixed quote.",
          body, schema=[faq_ld(GENERAL_FAQ)], preload=(HERO_PAIR[0] if HERO_STYLE == "slider" else "heritage-stone-wall-pressure-washing-toronto"), priority="1.0")
 
 # ------------------------------------------------------------ SERVICE PAGES
@@ -751,7 +760,8 @@ def contact():
 <ul class="ch-chips"><li><a href="tel:{PHONE_MAIN[0]}"><span aria-hidden="true">📞</span> {PHONE_MAIN[1]}</a></li><li><a class="ch-live" href="tel:{PHONE_EMERG[0]}"><span class="dot" aria-hidden="true"></span> 24/7 emergency {PHONE_EMERG[1]}</a></li><li><a href="https://wa.me/16478334343?text=Hi%20Living%20Water%2C%20I%27d%20like%20a%20quote." target="_blank" rel="noopener" data-wa><span aria-hidden="true">💬</span> WhatsApp</a></li><li><a href="#quote"><span aria-hidden="true">✍️</span> Quote form</a></li></ul></div></section>
 <section><div class="wrap split" style="align-items:start">
 <div class="contact-card" id="quote">
-<h2>Request a free quote</h2><p>Takes two minutes. We reply within one business day.</p>
+<h2>Request a free quote</h2><p>Takes two minutes. We reply within one business day. In a hurry? Call <a href="tel:{PHONE_MAIN[0]}">{PHONE_MAIN[1]}</a>.</p>
+<p class="qa-trust" style="text-align:left"><a href="{GBP_MAPS}" target="_blank" rel="noopener">★ {GBP_RATING} from {GBP_COUNT} Google reviews</a> · $5M insured · WSIB covered · Since 1998</p>
 <form action="https://api.web3forms.com/submit" method="POST">
 <input type="hidden" name="access_key" value="{W3F_KEY}">
 <input type="hidden" name="subject" value="New quote request — livingwater-pws.com">
@@ -759,7 +769,7 @@ def contact():
 <input type="hidden" name="redirect" value="{SITE}/thank-you/">
 <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
 <div class="row"><div class="field"><label for="fn">First name *</label><input id="fn" name="first_name" autocomplete="given-name" required></div>
-<div class="field"><label for="ln">Last name *</label><input id="ln" name="last_name" autocomplete="family-name" required></div></div>
+<div class="field"><label for="ln">Last name</label><input id="ln" name="last_name" autocomplete="family-name"></div></div>
 <div class="row"><div class="field"><label for="em">Email *</label><input id="em" type="email" name="email" autocomplete="email" required></div>
 <div class="field"><label for="ph">Phone *</label><input id="ph" type="tel" name="phone" autocomplete="tel" required></div></div>
 <div class="row"><div class="field"><label for="sv">Service *</label><select id="sv" name="service" required><option value="">Choose a service…</option>{opt_html}</select></div>

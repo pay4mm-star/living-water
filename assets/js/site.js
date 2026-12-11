@@ -156,7 +156,7 @@
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a'); if (!a) return;
     var h = a.getAttribute('href') || '';
-    if (h.indexOf('tel:') === 0) ev('phone_call_click', { phone_number: h.slice(4), link_location: a.closest('header,footer,.topbar,.cta-bar') ? 'site_chrome' : 'page' });
+    if (h.indexOf('tel:') === 0) ev('phone_call_click', { phone_number: h.slice(4), link_location: a.closest('.mobile-bar') ? 'mobile_bar' : a.closest('header,footer,.topbar,.cta-bar') ? 'site_chrome' : 'page' });
     else if (h.indexOf('mailto:') === 0) ev('email_click', { link_location: location.pathname });
     else if (/g\.page\/r\/.+\/review/.test(h)) ev('review_link_click');
     else if (/maps\.google|google\.com\/maps/.test(h)) ev('map_click');

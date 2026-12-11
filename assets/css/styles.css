@@ -526,3 +526,5 @@ h2[id],h3[id]{scroll-margin-top:90px}
 @keyframes chPulse{0%{box-shadow:0 0 0 0 rgba(62,224,122,.7)}70%{box-shadow:0 0 0 9px rgba(62,224,122,0)}100%{box-shadow:0 0 0 0 rgba(62,224,122,0)}}
 @media(max-width:860px){.hero-live .wrap{padding:26px 20px 28px}.ch-chips a{padding:9px 13px;font-size:.92rem}}
 @media(prefers-reduced-motion:reduce){.hero-live *,.hero-live::before,.hero-live>picture img{animation:none!important}.contact-hero .ch-slide:not(:first-child){display:none}.hero-live::before,.hero-live .ch-shine{display:none}}
+/* trust line near quote CTAs */
+.qa-trust{font-size:.86rem;line-height:1.5;text-align:center;margin:12px 0 0;color:var(--slate)}.qa-trust a{font-weight:700;color:var(--teal-d);text-decoration:none}
