@@ -3074,7 +3074,7 @@ Our technicians are certified boom and scissor lift operators, so tall tanks, si
 ## High-pressure water jetting in Toronto and the GTA
 Hydro jetting, also called high-pressure water jetting or hydro blasting, uses very high-pressure water to strip scale, sludge, coatings and build-up from pipes, condensers, tanks, floors and equipment without abrasive media. We bring the right pressure and nozzle for each job to plants, warehouses and job sites across Toronto, from Leslieville, Parkdale and Etobicoke to Scarborough and Markham, and throughout the GTA.
 ## Warehouse and factory pressure washing
-We wash warehouse and factory floors, loading docks, walls and outdoor yards, using hot water to cut oil and grease, and schedule the work around your shifts so production keeps running. For machinery, see our heavy equipment washing service. Planning a maintenance shutdown? Our plant shutdown cleaning checklist covers scoping, scheduling and paperwork.
+We wash warehouse and factory floors, loading docks, walls and outdoor yards, using hot water to cut oil and grease, and schedule the work around your shifts so production keeps running. For machinery, see our heavy equipment washing service. Planning a maintenance shutdown? Our plant shutdown cleaning checklist covers scoping, scheduling and paperwork. For tanks and silos, our silo and storage tank cleaning guide explains methods, lift access and planning.
 ## Choosing an industrial pressure washing contractor in the GTA
 Before you book industrial pressure washing, check these points with any contractor:
 - Insurance and WSIB — Living Water carries $5M commercial general liability insurance and is WSIB covered, and can send certificates for your site file.
@@ -12538,12 +12538,14 @@ URL: https://livingwater-pws.com/guides/
 - 
 Expert Guides
 # Pressure Washing & Restoration Guides
-Straight answers from a GTA contractor with 28 years of experience: methods, schedules, costs and what to ask before you hire. 39 guides, newest first.
-All guides 39Homeowners 10Condo & Commercial 7Masonry & Restoration 10Industrial & Equipment 4Methods & Seasons 5Costs & Hiring 3
+Straight answers from a GTA contractor with 28 years of experience: methods, schedules, costs and what to ask before you hire. 40 guides, newest first.
+All guides 40Homeowners 10Condo & Commercial 7Masonry & Restoration 10Industrial & Equipment 5Methods & Seasons 5Costs & Hiring 3
 Search guides
 Sort guidesNewest firstOldest firstA to Z
-Showing all 39 guides
-## All guidesMethods & SeasonsDec 10, 2026 · 6 min read
+Showing all 40 guides
+## All guidesIndustrial & EquipmentDec 11, 2026 · 7 min read
+### Silo and Storage Tank Cleaning: Methods and Planning
+How silos and storage tanks are cleaned inside and out: pressure washing, hot water, hydro jetting and blasting, lift access and planning for GTA plants.Read guide →Methods & SeasonsDec 10, 2026 · 6 min read
 ### Can Pressure Washing Damage Surfaces? Safe Methods by Material
 Can pressure washing damage brick, siding, wood, concrete or pavers? What damage looks like, which surfaces need soft washing, and how to avoid it in Ontario.Read guide →Condo & CommercialDec 8, 2026 · 6 min read
 ### How to Clean a Dumpster Pad: Grease, Odour and Stains
@@ -19638,6 +19640,215 @@ Request a quote onlineCall (416) 663-8000
 -
 
 ---
+URL: https://livingwater-pws.com/guides/silo-and-storage-tank-cleaning/
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+Expert Guide
+# Silo and Storage Tank Cleaning: Methods and Planning
+By the Living Water team · 28 years cleaning and restoring GTA properties · Published Dec 11, 2026 · Updated December 2026 · 7 min read
+Short answer: Silos and storage tanks are cleaned on the outside with pressure washing (often with hot water and a degreaser) from boom or scissor lifts, and on the inside with pressure washing or hydro jetting once the vessel is empty, isolated and cleared for entry. The method depends on the residue, the coating and the height, so start with a site walk and a test patch, then book the work into a shutdown or quiet period.
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+Silos and storage tanks collect dust, product residue, grease, exhaust film, bird droppings, algae and rust staining, and on a busy plant they are easy to ignore until an inspection, a repaint or a product change makes cleaning urgent. This guide covers how tank and silo cleaning is done, how to choose a method, and how to plan the job so it fits around production at a GTA plant or yard.
+## Why clean silos and tanks at all?
+- Inspection and maintenance: dirt and residue hide corrosion, cracked welds, failing coatings and leaks. A clean shell can actually be inspected.
+- Product quality: build-up inside a silo or tank can cake, contaminate the next batch or cut usable capacity.
+- Coating life: grime, salt and residue that sit on paint and steel speed up rust. Washing is also the first step before any recoating.
+- Appearance and audits: tanks are often the tallest, most visible structures on a site, and customers, auditors and neighbours notice them.
+## Exterior cleaning: walls, roofs and structures
+Most exterior work is pressure washing from a boom or scissor lift, working top to bottom so dirty water never runs over cleaned steel. Hot water and a suitable degreaser cut oily exhaust film and grease far faster than cold water alone, which matters through Ontario's cooler months. Tank roofs, ladders, platforms and railings are washed along with the walls, since they collect the most debris.
+Painted tanks need controlled pressure: enough to lift dirt and loose material, not so much that sound paint is stripped or water is driven into seams. That is why a test patch comes first. Where the paint is already failing and the tank is due for recoating, the goal changes to surface preparation, covered below.
+Living Water's technicians are certified boom and scissor lift operators, so tall tanks and silos can be cleaned without waiting for scaffolding. You can see this kind of work in our storage tank roof and wall washing project.
+## Interior cleaning: empty, isolated, then washed
+Inside cleaning only starts once the vessel is empty and the owner has isolated it: inlets and outlets blanked or locked out, agitators and conveyors locked out, and the space ventilated. A silo or tank interior is usually a confined space under Ontario's confined space rules, so your site's entry program, permits and atmospheric testing apply. Agree who supplies what before the day.
+The method depends on the residue:
+- Loose dust and light residue: pressure washing, often with hot water, and a rinse to drain.
+- Grease, fats and sticky product: hot water and degreaser, with time for the cleaner to work.
+- Hardened scale, sludge and caked build-up: hydro jetting, which uses much higher water pressure through specialised nozzles. Our guide to hydro jetting vs pressure washing explains the difference.
+- Old coatings, heavy rust or a full recoat: abrasive blasting to bare, profiled steel.
+## Choosing a method
+ProblemUsual methodNotes
+Dirt, dust, algae, bird droppings on exteriorPressure washing from a liftControlled pressure on painted steel; test patch first
+Oily exhaust film, greaseHot water + degreaserFaster and more thorough than cold water
+Caked product, scale, sludge insideHydro jettingVessel empty, isolated and cleared for entry
+Failing paint, rust before recoatingAbrasive blastingLeaves clean steel ready for primer
+Rust staining on otherwise sound paintWashing plus spot treatmentCheck whether the steel underneath needs repair
+## Cleaning before recoating
+If the tank is being repainted, the coating supplier's surface preparation requirements decide the method. New paint will not bond to grease, salt, chalky old paint or loose rust. Washing removes contaminants; sandblasting removes failed coatings and rust and leaves a profile for the primer to grip. For railings, ladders and platforms around the tank, see our metal restoration service.
+## Planning the job
+- List the vessels. Number, height and diameter, roof type, inside or outside, and what each one holds.
+- Describe the residue. Dust, grease, sticky product, scale or old coatings. Photos help.
+- Walk the site. Lift access, ground conditions, overhead lines and pipe racks, and where the wash water will go.
+- Agree isolation and entry. Who locks out, who issues permits, who tests the atmosphere, and when the vessel will be empty.
+- Set the timing. Interior work usually fits a planned maintenance or holiday shutdown; exterior work can often run around production or after hours. Our plant shutdown cleaning checklist helps with the wider scope.
+- Get it in writing. Scope, method, schedule and a fixed price.
+## Wash water and site rules
+Water from a tank wash can carry product, grease, paint chips and cleaning chemicals. Agree in advance where it drains, whether it needs to be contained or collected, and what your site and municipal sewer rules require. Protect nearby equipment, electrical panels and vehicles from overspray, and keep the work zone below the lift clear.
+## Common mistakes
+- Too much pressure on sound paint, which strips good coating and shortens its life.
+- Cold water on greasy steel, which smears the film instead of removing it.
+- Booking interior cleaning before the vessel is truly empty and isolated.
+- Washing bottom to top, so dirty runoff streaks the clean shell.
+- Leaving wash water and disposal to be sorted out on the day.
+## What affects the cost?
+Price depends on the number and size of vessels, height and lift access, inside or outside, the type of residue, the method, containment needs and the schedule (after-hours or shutdown work). There is no useful per-tank price until the site is seen, which is why industrial jobs are quoted after a site walk. See how our pricing works.
+## Silo and tank cleaning in Toronto and the GTA
+Living Water has cleaned plants, silos, tanks and equipment since 1998 from our base in Vaughan, with hot-water equipment, certified lift operators, work scheduled around your shifts and 24/7 emergency response. We carry $5M liability insurance and WSIB coverage. For the full range of plant work, see our industrial pressure washing service, or call (416) 663-8000 for a free fixed written quote.
+## Need help with your property?
+Living Water has cleaned and restored 7,500+ properties across Toronto and the GTA since 1998. Call (416) 663-8000 or request a free quote.
+## 
+- 
+- 
+### 
+### 
+### 
+Questions
+## Related questions
+Anything not covered here? Call (416) 663-8000 and ask.
+How are silos cleaned on the outside?
+Usually by pressure washing from a boom or scissor lift, working from the top down, with hot water and a degreaser where there is oily film or grease. Painted silos are washed at controlled pressure after a test patch so sound paint is not stripped.
+Can you clean the inside of a storage tank?
+Yes, once it is empty and the owner has isolated it and cleared it for entry. A tank interior is usually a confined space, so the site's entry permits, lockout and atmospheric testing apply. Pressure washing handles light residue; hydro jetting handles hardened scale and caked product.
+What is the difference between washing and blasting a tank?
+Washing removes dirt, grease and loose material and leaves sound paint in place. Abrasive blasting removes paint and rust down to bare steel and is used when the tank is being recoated.
+When is the best time to clean silos and tanks?
+Interior cleaning fits best into a planned maintenance or holiday shutdown, when vessels can be emptied and locked out. Exterior washing can often run around production or after hours, in milder weather where possible.
+How much does silo or tank cleaning cost?
+It depends on the number and size of vessels, height and access, inside or outside work, the residue, the method and containment needs. Industrial jobs are priced after a site walk with a free fixed written quote.
+## Is your property looking tired?
+Toronto & GTA · typically booked within 2–5 days. Emergency and disaster restoration answered 24/7 on (647) 833-4343.
+Request a quote onlineCall (416) 663-8000
+- Free no-obligation assessment
+- Fixed written quote before any work starts
+- Certificate of insurance and WSIB clearance supplied
+- Re-clean guarantee
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+-
+
+---
 URL: https://livingwater-pws.com/reviews/
 - 
 - 
@@ -20858,6 +21069,7 @@ URL: https://livingwater-pws.com/sitemap/
 - Plant Shutdown Cleaning: A Checklist for GTA Facilities
 - How to Clean a Dumpster Pad: Grease, Odour and Stains
 - Can Pressure Washing Damage Surfaces? Safe Methods by Material
+- Silo and Storage Tank Cleaning: Methods and Planning
 ## Case studies
 - All case studies
 - Commercial facade washing from a boom lift
