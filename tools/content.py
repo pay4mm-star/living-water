@@ -502,8 +502,8 @@ svc("disaster-restoration",
 
 svc("elevator-pit-cleaning",
     group="special", nav="Elevator Pit Cleaning", short="Elevator Pits",
-    title="Elevator Pit Cleaning Service Toronto – From $1,500",
-    desc="Elevator pit cleaning service in Toronto & the GTA from $1,500 per pit: water, sludge, oil and debris removed, sanitized, ready for paint. COI + WSIB.",
+    title="Elevator Pit Cleaning Toronto | Sludge & Water, From $1,500",
+    desc="Elevator pit & sludge pit cleaning in Toronto & the GTA from $1,500: water, sludge, oil, debris removed, sanitized, ready for paint. After hours, COI + WSIB.",
     h1="Elevator Pit Cleaning Service for Condos & Commercial Buildings",
     sub="Winter is pit season. Salt slush, meltwater and debris end up in your elevator pits — we clean, pump and sanitize them after hours, with the paperwork property managers need.",
     hero="elevator-pit-cleaning-toronto", card="condo-elevator-pit-clean-out-after-1",
@@ -551,6 +551,8 @@ svc("elevator-pit-cleaning",
 <h2>Elevator pit cleaning across the GTA</h2>
 <p>We clean elevator pits in condominium towers and commercial buildings across <a href="/pressure-washing-toronto/">downtown Toronto</a>, <a href="/pressure-washing-north-york/">North York</a> along the Yonge corridor, <a href="/pressure-washing-etobicoke/">Etobicoke</a>'s Humber Bay Shores, <a href="/pressure-washing-scarborough/">Scarborough</a>, <a href="/pressure-washing-mississauga/">Mississauga</a> City Centre, <a href="/pressure-washing-vaughan/">Vaughan</a> Metropolitan Centre, <a href="/pressure-washing-markham/">Markham</a>, <a href="/pressure-washing-richmond-hill/">Richmond Hill</a>, <a href="/pressure-washing-oakville/">Oakville</a>, <a href="/pressure-washing-burlington/">Burlington</a> and <a href="/pressure-washing-hamilton/">Hamilton</a>.</p>
 <p>Many buildings pair pit cleaning with a spring <a href="/parking-garage-cleaning/">parking garage wash</a> to remove the winter's road salt from slabs, ramps and drains in the same visit.</p>
+<h2>Planning pit cleaning for your building</h2>
+<p>For a full walk-through of what a pit clean involves and how to schedule it with your elevator contractor, read our <a href="/guides/elevator-pit-cleaning-guide/">elevator pit cleaning guide</a>. Ahead of the thaw, the <a href="/guides/winter-elevator-pit-checklist/">winter elevator pit checklist</a> lists what to check in each pit. Managing several buildings? See how we support <a href="/condo-property-manager-pressure-washing-toronto/">condo boards and property managers</a> with pit, garage and building washing on one schedule.</p>
 <p><strong>Water in a pit right now?</strong> See <a href="/elevator-pit-water-removal/">emergency elevator pit water removal</a> or call <a href="tel:+1-647-833-4343">(647) 833-4343</a>, 24/7.</p>
 """,
     photos=["condo-elevator-pit-clean-out-before-1|condo-elevator-pit-clean-out-after-1", "elevator-pit-cleaning-toronto", "elevator-pit-pressure-washing", "condo-elevator-pit-clean-out-1", "condo-elevator-pit-clean-out-before-2|condo-elevator-pit-clean-out-after-2", "elevator-pit-buffer-cleaning", "elevator-pit-springs-cleaned", "condo-elevator-pit-clean-out-3"],
@@ -565,6 +567,8 @@ svc("elevator-pit-cleaning",
           ("Do you provide insurance and WSIB documents?", "Yes. We send our Certificate of Insurance ($5M commercial general liability) and WSIB clearance with every quote."),
           ("Can you clean pits in multiple buildings?", "Yes. We set up one-time, seasonal or recurring programs across property management portfolios in Toronto and the GTA."),
           ("What is elevator pit sludge and how is it removed?", "It is a mix of road salt, grit, silt and debris carried in by meltwater, sometimes with oil or hydraulic fluid. We pump out standing water, remove the sludge and debris, clean up and properly dispose of oily waste, then pressure wash, degrease and sanitize the pit."),
+          ("What is sludge pit cleaning?", "In a building, sludge pit cleaning means pumping out standing water and removing the settled layer of salt, grit, silt, debris and sometimes oil from the bottom of an elevator pit or sump, then washing, degreasing and sanitizing the pit. Living Water does this for condos and commercial buildings across Toronto and the GTA, with oily or contaminated waste disposed of properly."),
+          ("Is lift pit cleaning the same as elevator pit cleaning?", "Yes. The lift pit is another name for the elevator pit at the bottom of the hoistway. Living Water cleans lift pits in condos, offices and commercial buildings the same way: water and sludge removed, pit washed, degreased and sanitized, coordinated with your elevator contractor."),
           ("What are the signs an elevator pit needs cleaning?", "Standing water, mud or sludge, an oil sheen, garbage or dust build-up, foul odours or white salt residue after winter. Booking a cleaning before an inspection, warranty walk-through or pit painting is also common."),
           ("What causes water in an elevator pit?", "Common causes are groundwater seepage, failed sump pumps, meltwater and salt slush tracked in during winter, sprinkler discharge, burst pipes and floor-washing water entering the hoistway.")],
     related=["parking-garage-cleaning", "elevator-pit-water-removal", "commercial-power-washing"],
@@ -732,8 +736,8 @@ svc("stone-restoration",
 
 svc("metal-restoration",
     group="special", nav="Metal Restoration", short="Metal",
-    title="Metal Restoration Toronto | Rust Removal & Metal Cleaning",
-    desc="Metal restoration, metal cleaning and rust removal in Toronto & the GTA: rust, oxidation and old coatings removed from steel, stainless, aluminium and copper.",
+    title="Metal Restoration & Metal Cleaning Toronto | Rust Removal",
+    desc="Architectural metal restoration, metal cleaning and rust removal in Toronto & the GTA: rust, oxidation and old coatings removed from steel, aluminium & copper.",
     h1="Metal Restoration, Cleaning & Rust Removal in Toronto",
     sub="Stainless steel, copper and aluminium cleaned, de-rusted and prepared so they look new again.",
     hero="industrial-tank-pressure-washing", card="storage-tank-exterior-cleaning-2",
@@ -759,6 +763,10 @@ svc("metal-restoration",
 <p>Treating rust early usually means a lighter method and less surface preparation. Once rust lifts paint or pits the steel, blasting is normally needed to get back to a clean surface for coating.</p>
 <h2>Metal cleaning vs metal restoration</h2>
 <p><strong>Metal cleaning</strong> removes dirt, grease and light oxidation and leaves the existing finish in place — often with hot-water pressure washing. <strong>Metal restoration</strong> goes further: it removes rust, scale and old paint or coatings so the metal can be recoated or brought back to its original look. We assess which one your job needs before quoting, so you do not pay for more than the surface requires.</p>
+<h2>Architectural metal restoration</h2>
+<p>Architectural metal is the metal people see on a building: railings, steps and posts, steel elements on commercial facades, and copper and aluminium details on older buildings. Road salt, weather and age leave it rusted, dull or flaking. We clean or strip it with a method matched to the metal, protect the masonry, glass and landscaping around it, and leave it clean and ready for primer and paint or a protective coating. On historic buildings the work is planned with the masonry restoration so the metal and stone are treated together; see <a href="/historical-remediation/">heritage restoration</a>. For salt-damaged railings, our guide on <a href="/guides/rusty-metal-railings-rust-removal/">rust removal from metal railings</a> explains what to expect.</p>
+<h2>Industrial metal cleaning</h2>
+<p>On industrial sites, metal cleaning is often part of a larger wash: tank and silo exteriors, structural steel, crane tracks and machinery degreased with hot water, then blasted where rust or coatings have to come off. Many plants book it during a planned shutdown; see our <a href="/guides/plant-shutdown-cleaning-checklist/">plant shutdown cleaning checklist</a> and <a href="/guides/silo-and-storage-tank-cleaning/">silo and storage tank cleaning</a> guide.</p>
 <h2>Who we restore metal for</h2>
 <ul class="ticks"><li><strong>Industrial plants and contractors</strong> — tanks, machinery, structural steel and crane tracks</li><li><strong>Commercial building owners and property managers</strong> — architectural metal and steel elements</li><li><strong>Heritage projects</strong> — copper and aluminium elements on historic buildings, alongside <a href="/historical-remediation/">heritage masonry restoration</a></li></ul>
 <h2>How a metal restoration job works</h2>
@@ -771,7 +779,7 @@ svc("metal-restoration",
 </ol>
 <h2>What affects the price of metal restoration?</h2>
 <p>The type of metal, the area, how heavy the rust or coating is, the method needed, access and height, protection of nearby surfaces and waste clean-up. Every job gets a free fixed written quote.</p>
-<p>We work across <a href="/pressure-washing-toronto/">Toronto</a>, <a href="/pressure-washing-vaughan/">Vaughan</a>, <a href="/pressure-washing-mississauga/">Mississauga</a>, <a href="/pressure-washing-hamilton/">Hamilton</a> and the rest of the <a href="/service-areas/">GTA</a>.</p>
+<p>We provide metal cleaning and restoration across <a href="/pressure-washing-toronto/">Toronto</a>, <a href="/pressure-washing-vaughan/">Vaughan</a>, <a href="/pressure-washing-mississauga/">Mississauga</a>, <a href="/pressure-washing-brampton/">Brampton</a>, <a href="/pressure-washing-markham/">Markham</a>, <a href="/pressure-washing-oakville/">Oakville</a>, <a href="/pressure-washing-hamilton/">Hamilton</a> and the rest of our <a href="/service-areas/">service area</a>, including Guelph, Cambridge, Barrie and Niagara.</p>
 """,
     photos=["industrial-tank-pressure-washing", "crane-track-degreasing", "crane-heavy-equipment-washing", "industrial-plant-cleaning-at-night-4", "technician-abrasive-blasting-the-inside-of-a-pool-shell", "rooftop-deck-rust-stain-removal-before-1|rooftop-deck-rust-stain-removal-after-1", "storage-tank-exterior-cleaning-2"],
     faqs=[("Can you remove rust without damaging the metal?", "Yes. We select the blasting media and pressure to suit the metal so the substrate is cleaned without unnecessary profile or thinning."),
@@ -779,6 +787,8 @@ svc("metal-restoration",
           ("What is the best way to remove rust from steel?", "For light rust and grime, cleaning and hot-water pressure washing may be enough. Heavy rust, scale and failing paint are best removed by abrasive or dustless blasting, which leaves the steel clean and ready for coating."),
           ("How much does metal restoration cost?", "It depends on the metal, the area, how heavy the rust or coating is, the method and access. We give a free fixed written quote after seeing photos or the site."),
           ("What is the difference between metal cleaning and metal restoration?", "Metal cleaning removes dirt, grease and light oxidation and keeps the existing finish. Metal restoration removes rust, scale and old coatings so the metal can be recoated or returned to its original look."),
+          ("Do you restore architectural metal on commercial buildings?", "Yes. Living Water cleans and restores architectural metal such as railings, steps, posts, steel facade elements and copper or aluminium details for building owners, property managers and contractors across Toronto and the GTA, and leaves it ready for coating."),
+          ("Where do you offer metal cleaning services in Ontario?", "From our base in Vaughan we serve Toronto and the whole GTA, plus Hamilton, Guelph, Cambridge, Barrie, St. Catharines and Niagara Falls. Call (416) 663-8000 or send photos for a free fixed written quote."),
           ("Should rust be removed before painting metal?", "Yes. Paint applied over rust and loose coatings tends to fail early, so rust, scale and failing paint should be removed and the surface left clean and ready for primer and paint.")],
     related=["sandblasting-services", "industrial-power-washing", "heavy-equipment-washing"],
     service_type="Metal restoration")

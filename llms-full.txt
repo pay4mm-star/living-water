@@ -1,6 +1,6 @@
 # Living Water Pressure Wash Services — full site content
 
-Source: https://livingwater-pws.com/ · Updated 2026-12-11
+Source: https://livingwater-pws.com/ · Updated 2026-12-12
 
 
 ---
@@ -4814,6 +4814,7 @@ QuoteFree assessment, fixed written price
 - 
 - 
 - 
+- 
 ## Why winter is elevator pit season
 From December to April, GTA buildings track in snow, slush and road salt every day. Meltwater runs through door sills and into the hoistway, salt and grit settle in the pit, and freeze-thaw cycles and spring melt push groundwater through cracks and failing sumps. Left alone, that mix becomes corrosive sludge around buffers, rails and pit equipment — and a slip hazard for the mechanics who have to work there.
 - Salt-laden meltwater corrodes pit steel, buffers and rail brackets
@@ -4895,6 +4896,8 @@ The starting prices above cover a standard pit. Every job is confirmed as a fixe
 ## Elevator pit cleaning across the GTA
 We clean elevator pits in condominium towers and commercial buildings across downtown Toronto, North York along the Yonge corridor, Etobicoke's Humber Bay Shores, Scarborough, Mississauga City Centre, Vaughan Metropolitan Centre, Markham, Richmond Hill, Oakville, Burlington and Hamilton.
 Many buildings pair pit cleaning with a spring parking garage wash to remove the winter's road salt from slabs, ramps and drains in the same visit.
+## Planning pit cleaning for your building
+For a full walk-through of what a pit clean involves and how to schedule it with your elevator contractor, read our elevator pit cleaning guide. Ahead of the thaw, the winter elevator pit checklist lists what to check in each pit. Managing several buildings? See how we support condo boards and property managers with pit, garage and building washing on one schedule.
 Water in a pit right now? See emergency elevator pit water removal or call (647) 833-4343, 24/7.
 ## 
 - 
@@ -4966,6 +4969,10 @@ Can you clean pits in multiple buildings?
 Yes. We set up one-time, seasonal or recurring programs across property management portfolios in Toronto and the GTA.
 What is elevator pit sludge and how is it removed?
 It is a mix of road salt, grit, silt and debris carried in by meltwater, sometimes with oil or hydraulic fluid. We pump out standing water, remove the sludge and debris, clean up and properly dispose of oily waste, then pressure wash, degrease and sanitize the pit.
+What is sludge pit cleaning?
+In a building, sludge pit cleaning means pumping out standing water and removing the settled layer of salt, grit, silt, debris and sometimes oil from the bottom of an elevator pit or sump, then washing, degreasing and sanitizing the pit. Living Water does this for condos and commercial buildings across Toronto and the GTA, with oily or contaminated waste disposed of properly.
+Is lift pit cleaning the same as elevator pit cleaning?
+Yes. The lift pit is another name for the elevator pit at the bottom of the hoistway. Living Water cleans lift pits in condos, offices and commercial buildings the same way: water and sludge removed, pit washed, degreased and sanitized, coordinated with your elevator contractor.
 What are the signs an elevator pit needs cleaning?
 Standing water, mud or sludge, an oil sheen, garbage or dust build-up, foul odours or white salt residue after winter. Booking a cleaning before an inspection, warranty walk-through or pit painting is also common.
 What causes water in an elevator pit?
@@ -6301,6 +6308,8 @@ QuoteFree assessment, fixed written price
 - 
 - 
 - 
+- 
+- 
 Stainless steel, copper and aluminium are durable, but all need maintenance to keep looking new. Rust, oxidation, old paint and grime affect both appearance and condition.
 For some projects, blasting or another specialised method is better than standard pressure washing. With sandblasting and media blasting in-house, we select the approach based on the surface and the result you want.
 ## Metal restoration services
@@ -6328,6 +6337,10 @@ Steel and stainless steel, aluminium and copper — including tanks, machinery, 
 Treating rust early usually means a lighter method and less surface preparation. Once rust lifts paint or pits the steel, blasting is normally needed to get back to a clean surface for coating.
 ## Metal cleaning vs metal restoration
 Metal cleaning removes dirt, grease and light oxidation and leaves the existing finish in place — often with hot-water pressure washing. Metal restoration goes further: it removes rust, scale and old paint or coatings so the metal can be recoated or brought back to its original look. We assess which one your job needs before quoting, so you do not pay for more than the surface requires.
+## Architectural metal restoration
+Architectural metal is the metal people see on a building: railings, steps and posts, steel elements on commercial facades, and copper and aluminium details on older buildings. Road salt, weather and age leave it rusted, dull or flaking. We clean or strip it with a method matched to the metal, protect the masonry, glass and landscaping around it, and leave it clean and ready for primer and paint or a protective coating. On historic buildings the work is planned with the masonry restoration so the metal and stone are treated together; see heritage restoration. For salt-damaged railings, our guide on rust removal from metal railings explains what to expect.
+## Industrial metal cleaning
+On industrial sites, metal cleaning is often part of a larger wash: tank and silo exteriors, structural steel, crane tracks and machinery degreased with hot water, then blasted where rust or coatings have to come off. Many plants book it during a planned shutdown; see our plant shutdown cleaning checklist and silo and storage tank cleaning guide.
 ## Who we restore metal for
 - Industrial plants and contractors — tanks, machinery, structural steel and crane tracks
 - Commercial building owners and property managers — architectural metal and steel elements
@@ -6340,7 +6353,7 @@ Metal cleaning removes dirt, grease and light oxidation and leaves the existing 
 - Hand over — the surface is left clean and ready for coating, with before-and-after photos.
 ## What affects the price of metal restoration?
 The type of metal, the area, how heavy the rust or coating is, the method needed, access and height, protection of nearby surfaces and waste clean-up. Every job gets a free fixed written quote.
-We work across Toronto, Vaughan, Mississauga, Hamilton and the rest of the GTA.
+We provide metal cleaning and restoration across Toronto, Vaughan, Mississauga, Brampton, Markham, Oakville, Hamilton and the rest of our service area, including Guelph, Cambridge, Barrie and Niagara.
 ## 
 - 
 - 
@@ -6373,6 +6386,10 @@ How much does metal restoration cost?
 It depends on the metal, the area, how heavy the rust or coating is, the method and access. We give a free fixed written quote after seeing photos or the site.
 What is the difference between metal cleaning and metal restoration?
 Metal cleaning removes dirt, grease and light oxidation and keeps the existing finish. Metal restoration removes rust, scale and old coatings so the metal can be recoated or returned to its original look.
+Do you restore architectural metal on commercial buildings?
+Yes. Living Water cleans and restores architectural metal such as railings, steps, posts, steel facade elements and copper or aluminium details for building owners, property managers and contractors across Toronto and the GTA, and leaves it ready for coating.
+Where do you offer metal cleaning services in Ontario?
+From our base in Vaughan we serve Toronto and the whole GTA, plus Hamilton, Guelph, Cambridge, Barrie, St. Catharines and Niagara Falls. Call (416) 663-8000 or send photos for a free fixed written quote.
 Should rust be removed before painting metal?
 Yes. Paint applied over rust and loose coatings tends to fail early, so rust, scale and failing paint should be removed and the surface left clean and ready for primer and paint.
 How is rust removed from metal?
@@ -20286,6 +20303,10 @@ Can you clean pits in multiple buildings?
 Yes. We set up one-time, seasonal or recurring programs across property management portfolios in Toronto and the GTA.
 What is elevator pit sludge and how is it removed?
 It is a mix of road salt, grit, silt and debris carried in by meltwater, sometimes with oil or hydraulic fluid. We pump out standing water, remove the sludge and debris, clean up and properly dispose of oily waste, then pressure wash, degrease and sanitize the pit.
+What is sludge pit cleaning?
+In a building, sludge pit cleaning means pumping out standing water and removing the settled layer of salt, grit, silt, debris and sometimes oil from the bottom of an elevator pit or sump, then washing, degreasing and sanitizing the pit. Living Water does this for condos and commercial buildings across Toronto and the GTA, with oily or contaminated waste disposed of properly.
+Is lift pit cleaning the same as elevator pit cleaning?
+Yes. The lift pit is another name for the elevator pit at the bottom of the hoistway. Living Water cleans lift pits in condos, offices and commercial buildings the same way: water and sludge removed, pit washed, degreased and sanitized, coordinated with your elevator contractor.
 What are the signs an elevator pit needs cleaning?
 Standing water, mud or sludge, an oil sheen, garbage or dust build-up, foul odours or white salt residue after winter. Booking a cleaning before an inspection, warranty walk-through or pit painting is also common.
 What causes water in an elevator pit?
@@ -20362,6 +20383,10 @@ How much does metal restoration cost?
 It depends on the metal, the area, how heavy the rust or coating is, the method and access. We give a free fixed written quote after seeing photos or the site.
 What is the difference between metal cleaning and metal restoration?
 Metal cleaning removes dirt, grease and light oxidation and keeps the existing finish. Metal restoration removes rust, scale and old coatings so the metal can be recoated or returned to its original look.
+Do you restore architectural metal on commercial buildings?
+Yes. Living Water cleans and restores architectural metal such as railings, steps, posts, steel facade elements and copper or aluminium details for building owners, property managers and contractors across Toronto and the GTA, and leaves it ready for coating.
+Where do you offer metal cleaning services in Ontario?
+From our base in Vaughan we serve Toronto and the whole GTA, plus Hamilton, Guelph, Cambridge, Barrie, St. Catharines and Niagara Falls. Call (416) 663-8000 or send photos for a free fixed written quote.
 Should rust be removed before painting metal?
 Yes. Paint applied over rust and loose coatings tends to fail early, so rust, scale and failing paint should be removed and the surface left clean and ready for primer and paint.
 How is rust removed from metal?
