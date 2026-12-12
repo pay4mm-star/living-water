@@ -248,7 +248,8 @@ svc("industrial-power-washing",
           ("Who does industrial pressure washing in the GTA?", "Living Water Pressure Wash Services, based in Vaughan and working since 1998, provides industrial pressure washing, hydro jetting and degreasing for plants, silos, tanks, warehouses and heavy equipment across Toronto and the GTA. It is $5M insured and WSIB covered, and quotes are free and fixed in writing: call (416) 663-8000."),
           ('Do you use hot water pressure washers?', 'Yes. Hot water is far more effective on oil, grease and food residue, so we use it on warehouse floors, loading docks, garages and equipment.'),
           ('What affects the price of industrial pressure washing?', 'The area and surfaces, the type and depth of build-up (oil, grease, scale, sludge), access and work at height, hot water or hydro jetting, wash-water handling, and whether the work is after hours or during a shutdown. We give a free, fixed written quote after a site walk.'),
-          ('Do you clean during plant shutdowns?', 'Yes. We plan shutdown cleaning around your timeline; see our plant shutdown cleaning checklist for scoping and scheduling.')],
+          ('Do you clean during plant shutdowns?', 'Yes. We plan shutdown cleaning around your timeline; see our plant shutdown cleaning checklist for scoping and scheduling.'),
+          ("How do you handle wash water on industrial sites?", "Municipal sewer bylaws restrict what can enter storm drains, so we plan how wash water will be directed or recovered during the site walk, based on the site's drainage and the local rules, and confirm the approach with the site contact before work starts.")],
     service_type="Industrial pressure washing")
 
 svc("sandblasting-services",
@@ -920,6 +921,7 @@ svc("roof-cleaning", group="sub", parent="residential-power-washing", nav="Roof 
           ("Who does roof moss removal in Toronto?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, removes roof moss across Toronto and the GTA with low-pressure soft washing. It carries $5M liability insurance and WSIB coverage and gives a free fixed written quote."),
           ("Can roof moss be removed in winter?", "Roof soft washing is done in spring and fall, when moss is actively growing and temperatures are above freezing. Roofs are not cleaned in icy conditions for safety, so winter enquiries can still get a free written quote, with the work scheduled for suitable weather."),
           ("Will roof cleaning harm my plants or garden?", "No. Landscaping around the house is pre-wet and protected before treatment, and the roof is rinsed at low pressure, so gardens and shrubs are not harmed."),
+          ("How much does roof moss removal cost in Toronto?", "Roofs are priced per job, not by the square foot, because size, pitch, height, roof material and how heavy the growth is all change the work. We look at the roof and give a free fixed written quote; call (416) 663-8000 or see our pressure washing prices page for how jobs are priced."),
           ("Is roof demossing the same as roof cleaning?", "Roof demossing is the part of roof cleaning that kills and removes moss. A full roof cleaning also treats algae streaks and lichen and clears debris from the gutters.")],
     service_type="Roof cleaning")
 
