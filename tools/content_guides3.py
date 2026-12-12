@@ -1066,4 +1066,98 @@ dict(slug="remove-mortar-smears-from-brick",
             ("How much does silo or tank cleaning cost?", "It depends on the number and size of vessels, height and access, inside or outside work, the residue, the method and containment needs. Industrial jobs are priced after a site walk with a free fixed written quote."),
         ],
     ),
+    dict(
+        slug="how-to-clean-vinyl-siding",
+        title="How to Clean Vinyl Siding: Algae, Mildew and Grime",
+        meta="How to clean vinyl siding on a GTA home: green algae, black mildew and road grime, DIY steps, soft washing, what to avoid and when to book a house wash.",
+        hero="technician-soft-washing-dark-siding",
+        related=["house-washing", "residential-power-washing", "roof-cleaning"],
+        answer="Clean vinyl siding with low pressure, not force: wet the wall, apply a siding-safe cleaner, let it dwell, scrub stubborn spots with a soft brush and rinse from the top down. Green algae and black mildew should be killed by the cleaner rather than blasted off, because high pressure can crack panels and push water behind them. In the GTA, siding is washed from spring to fall when temperatures stay above freezing.",
+        body="""
+<p>Vinyl siding is low maintenance, not no maintenance. On Toronto and GTA homes it picks up green algae on shaded walls, black mildew on north faces, road dust and exhaust film near busy streets, and spider webs under the soffits. This guide covers what those stains are, how to clean siding yourself without damaging it, what to avoid, and when a professional soft wash makes more sense.</p>
+
+<h2>What is on your siding?</h2>
+<p>Different marks need different treatment, so identify them first.</p>
+<table>
+<thead><tr><th>What you see</th><th>Usually</th><th>Where it shows up</th><th>How it is cleaned</th></tr></thead>
+<tbody>
+<tr><td>Green film or streaks</td><td>Algae</td><td>Shaded, damp walls; near trees and hedges</td><td>Cleaner that kills growth, low-pressure rinse</td></tr>
+<tr><td>Black or grey spots</td><td>Mildew or mould</td><td>North-facing walls, under eaves</td><td>Cleaner with dwell time, soft brush on heavy spots</td></tr>
+<tr><td>Grey film, dull colour</td><td>Road dust and exhaust</td><td>Street side, lower courses</td><td>Detergent and rinse</td></tr>
+<tr><td>Dark streaks below gutters</td><td>Runoff staining ("tiger-striping")</td><td>Gutter faces and the wall below</td><td>Detergent, gentle hand scrubbing</td></tr>
+<tr><td>Orange or brown marks</td><td>Rust from fasteners, fixtures or sprinklers</td><td>Under hose bibs, lights, railings</td><td>Spot treatment; ask before using strong products</td></tr>
+</tbody>
+</table>
+
+<h2>How to clean vinyl siding yourself</h2>
+<p>For a bungalow or a few low walls, a careful DIY wash works. Check your siding manufacturer's care instructions first, then:</p>
+<ol class="steps-list">
+<li><strong>Prepare.</strong> Close windows, cover outdoor outlets and light fixtures, move furniture away, and wet plants and grass so cleaner does not sit on them.</li>
+<li><strong>Pre-wet the wall</strong> with a garden hose.</li>
+<li><strong>Apply a siding-safe cleaner</strong>, following its label, one section at a time. Work from the bottom up so the cleaner does not run down dry siding and leave streaks.</li>
+<li><strong>Let it dwell</strong> for the time the label gives. Do not let it dry on the wall, especially in sun.</li>
+<li><strong>Scrub only where needed</strong> with a soft-bristle brush on an extension pole. Heavy algae and mildew patches usually need this; general grime often does not.</li>
+<li><strong>Rinse from the top down</strong> with the hose, keeping the spray level or angled down.</li>
+<li><strong>Rinse plants again</strong> when you finish.</li>
+</ol>
+<p>Work on a calm, overcast day if you can. Wind blows cleaner onto windows and plants, and direct sun dries it before it can work.</p>
+
+<h2>What to avoid on vinyl siding</h2>
+<ul class="ticks">
+<li><strong>High pressure and narrow nozzles.</strong> They can crack or chip panels, especially in cooler weather when vinyl is less flexible, and strip the surface finish.</li>
+<li><strong>Spraying upward.</strong> Vinyl laps overlap from the top down. Water aimed up drives behind the panels, into the sheathing, soffits and window frames.</li>
+<li><strong>Abrasive pads and stiff brushes.</strong> They scratch and dull the finish.</li>
+<li><strong>Strong solvents.</strong> Some can soften or stain vinyl. If in doubt, test a hidden spot first.</li>
+<li><strong>Ladders with a pressure washer.</strong> Recoil from a wand on a ladder is a common way homeowners get hurt. Second-storey walls are best left to a crew with the right access.</li>
+</ul>
+<p>More on which materials take pressure and which do not is in our guide <a href="/guides/can-pressure-washing-damage-surfaces/">can pressure washing damage surfaces</a>.</p>
+
+<h2>Why soft washing works better than pressure</h2>
+<p>Pressure knocks algae and mildew off the surface, but it leaves living growth in the texture of the panel, so streaks come back quickly. Soft washing applies a biodegradable cleaning solution at low pressure, lets it dwell to kill the growth at the root, and then rinses the wall gently from top to bottom. Because the growth is killed rather than knocked off, results typically last much longer. The full comparison is in <a href="/guides/soft-washing-vs-pressure-washing/">soft washing vs pressure washing</a>.</p>
+<p>A professional <a href="/house-washing/">house wash</a> follows the same order as a careful DIY job, with more control:</p>
+<ol class="steps-list">
+<li>Plants, fixtures and outlets are protected and pre-wet.</li>
+<li>The cleaning solution is applied at low pressure.</li>
+<li>It dwells to kill algae, mould and mildew.</li>
+<li>Siding, soffits, fascia and gutter faces are rinsed top to bottom.</li>
+</ol>
+
+<h2>DIY or hire a professional?</h2>
+<table>
+<thead><tr><th>Situation</th><th>DIY is reasonable</th><th>Book a house wash</th></tr></thead>
+<tbody>
+<tr><td>Height</td><td>Single storey, reachable from the ground</td><td>Two or three storeys, peaks and dormers</td></tr>
+<tr><td>Growth</td><td>Light film on one or two walls</td><td>Heavy green or black growth on several walls</td></tr>
+<tr><td>Mixed materials</td><td>Vinyl only</td><td>Vinyl with brick, stone or stucco that needs its own method</td></tr>
+<tr><td>Timing</td><td>A free weekend in good weather</td><td>Before a sale, a painting job or an event</td></tr>
+</tbody>
+</table>
+<p>Many GTA homes mix siding with brick or stone. Each material is washed with its own method, which is easier to get right when it is done as one job. If the roof is streaked too, <a href="/roof-cleaning/">roof moss removal</a> is usually scheduled at the same visit.</p>
+
+<h2>When to clean siding in Toronto and the GTA</h2>
+<ul class="ticks">
+<li><strong>Spring to fall</strong>, when temperatures stay above freezing and the walls can dry. Siding is not washed in freezing weather.</li>
+<li><strong>When green or black growth appears</strong>, usually first on shaded and north-facing walls.</li>
+<li><strong>Before selling</strong>, so the home photographs well. See <a href="/guides/pressure-washing-before-selling-your-home/">pressure washing before selling your home</a>.</li>
+<li><strong>Before painting or sealing</strong> trim and other surfaces nearby, so new coatings bond to clean surfaces.</li>
+</ul>
+<p>Homes on wooded or shaded lots need washing more often; see <a href="/guides/how-often-to-pressure-wash-ontario/">how often to pressure wash in Ontario</a>. In winter, the practical step is to get a quote, often from photos, and book a spring date.</p>
+
+<h2>What affects the cost of a house wash</h2>
+<ul class="ticks">
+<li>The size of the house and the number of storeys.</li>
+<li>The materials: vinyl, aluminium, brick, stone or stucco.</li>
+<li>How much algae and mildew has built up.</li>
+<li>Access, landscaping and extras such as soffits, fascia and gutter faces.</li>
+</ul>
+<p>Living Water gives a free fixed written quote for every house wash. See our <a href="/pressure-washing-prices-toronto/">pressure washing prices</a> page, or call (416) 663-8000. We are a Vaughan-based contractor working since 1998, with $5M liability insurance and WSIB coverage.</p>
+""",
+        faqs=[
+            ("Can you pressure wash vinyl siding?", "Not at high pressure. High pressure can crack panels and drive water behind them. Vinyl siding is cleaned with low-pressure soft washing: a cleaner does the work and the wall is rinsed gently from the top down."),
+            ("What kills green algae on vinyl siding?", "A siding-safe cleaning solution left to dwell for the time on its label kills algae and mildew at the root. Rinsing alone only removes the surface layer, so the green comes back sooner."),
+            ("Should I scrub vinyl siding?", "Only where the cleaner has not lifted heavy growth, and only with a soft-bristle brush. Abrasive pads and stiff brushes scratch and dull the finish."),
+            ("Can vinyl siding be washed in winter?", "Not in freezing weather. In Toronto and the GTA siding is washed from spring to fall, when temperatures stay above freezing and the walls can dry. Winter is a good time to get a quote and book a spring date."),
+            ("Do you wash brick and stone on the same house?", "Yes. Brick, stone and stucco are washed with methods suited to each material, usually in the same visit as the siding."),
+        ],
+    ),
 ]
