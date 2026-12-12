@@ -46,7 +46,7 @@ def city_page(c):
 </article>
 <aside class="side">{quote_aside()}<div><h3>Nearby areas</h3><nav class="related" aria-label="Nearby areas">{near_html}<a href="/service-areas/">All service areas →</a></nav></div></aside>
 </div></section>
-<section class="soft"><div class="wrap"><div class="section-head"><span class="pill light">Services in {esc(name)}</span><h2>Most requested services in {esc(name)}</h2></div>{service_cards(c["services"])}</div></section>
+<section class="soft"><div class="wrap"><div class="section-head"><span class="pill light">Services in {esc(name)}</span><h2>Pressure washing services in {esc(name)}</h2><p>The pressure washing services {esc(name)} clients book most often. Every job gets a free, fixed written quote from our team.</p></div>{service_cards(c["services"])}</div></section>
 <section><div class="wrap"><div class="section-head"><span class="pill light">Our Work</span><h2>Recent Living Water projects</h2><p>Real photos from Living Water jobs across Toronto and the GTA.</p></div><div class="grid g3">{photos}</div></div></section>
 {projects_section(location=name.split(" & ")[0])}
 {faq_block(faqs, "Pressure washing in " + esc(name) + ": FAQ")}
