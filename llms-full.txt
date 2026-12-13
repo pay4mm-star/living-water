@@ -1,6 +1,6 @@
 # Living Water Pressure Wash Services — full site content
 
-Source: https://livingwater-pws.com/ · Updated 2026-12-12
+Source: https://livingwater-pws.com/ · Updated 2026-12-13
 
 
 ---
@@ -2448,6 +2448,7 @@ QuoteFree assessment, fixed written price
 - 
 - 
 - 
+- 
 Ontario weather is hard on a house. Road salt, spring pollen, summer algae and autumn leaves leave driveways stained, interlock green and brick dull. Residential power washing removes that build-up safely, restoring curb appeal and protecting the materials you paid for.
 High pressure is not always the answer. It can strip sand from interlock joints, etch soft stone, blow out mortar and force water behind siding. Our technicians choose between soft washing, hot-water pressure washing and gentle media cleaning for each surface — the judgement that comes from washing 7,500+ properties since 1998.
 ## What we clean at your home
@@ -2475,6 +2476,8 @@ Once interlock, natural stone or pool coping is clean and dry, sealing can help 
 - White salts on brick and stone — treated as efflorescence, not just washed, so it does not come straight back.
 ## When to pressure wash your house
 Spring is the busiest time, once winter road salt and grit can be cleared from driveways, walkways and steps — our spring pressure washing checklist covers what to clean first. Other good times are before listing a home (see pressure washing before selling your home), before sealing interlock or staining a deck, and whenever moss, algae or oil stains appear. For a rough schedule, read how often to pressure wash in Ontario.
+## Power washing your house yourself vs hiring a pro
+A rented machine can clean a small patch of concrete, but most damage to homes comes from the wrong pressure on the wrong surface: water driven behind vinyl siding, sand blown out of interlock joints, mortar and soft stone etched, wood furred, and window seals forced. Second-storey walls also mean ladder work with a pressure wand. A professional crew brings hot-water equipment for oil and grime on concrete, low-pressure soft washing for siding, stucco and roofs, and liability insurance if anything goes wrong; Living Water carries $5M liability insurance and WSIB coverage. Before you try it yourself, read can pressure washing damage surfaces?, our step-by-step guide to cleaning vinyl siding, and power washing vs pressure washing.
 ## How a residential pressure washing visit works
 - Quote — tell us the surfaces and your postal code, or send photos. Straightforward homes get a phone quote; you receive a fixed written price before any work starts.
 - Protect — plants, windows, doors and nearby surfaces are protected and patio furniture is moved.
@@ -2546,6 +2549,10 @@ How much does residential pressure washing cost in Toronto?
 It depends on the area, the surface, how heavy the staining is and access. Interlock wash, sand and seal starts at $3.50 per square foot before HST; other residential work gets a free fixed written quote, usually by phone or from photos.
 Is pressure washing safe for my house siding and brick?
 Yes, when the method matches the surface. Siding, stucco and older brick are soft washed at low pressure so water is not forced behind the cladding or into mortar; high pressure and hot water are kept for concrete and interlock.
+Can I power wash my house myself?
+You can clean small areas of concrete with a rented machine, but siding, stucco, brick, wood and roofs are easy to damage with too much pressure, and upper walls need ladder work. Soft washing at low pressure with suitable cleaners is safer for most house surfaces, which is why many homeowners hire an insured contractor.
+What is the difference between power washing and pressure washing a house?
+Pressure washing uses high-pressure water, usually cold; power washing adds heated water, which cuts oil and grime on driveways and concrete better. House walls, siding and roofs are usually soft washed at low pressure instead of either.
 Should I pressure wash my house before selling it?
 Often, yes. Clean driveways, walkways, steps and siding improve first impressions in listing photos and showings. Book the cleaning before listing photos are taken so surfaces are clean and dry.
 Is pressure washing safe for my lawn and plants?
@@ -7453,6 +7460,8 @@ QuoteFree assessment, fixed written price
 - 
 - 
 - 
+- 
+- 
 Sun and rain turn wood grey, shade grows mildew, and composite boards collect mould and pollen in their texture. Too much pressure gouges and furs wood, so decks and fences need a gentler approach than concrete.
 ## What we clean
 - Pressure-treated and cedar decks
@@ -7491,6 +7500,13 @@ Fences take the same weather as decks but are often harder to reach: one side fa
 - Extras: stairs, railings, pergolas and moving patio furniture.
 - Access: rooftop terraces, balconies and narrow side yards.
 We price after seeing the job and put it in a fixed written quote. See pressure washing prices in Toronto for how pricing works.
+## What a deck cleaning visit includes
+- Quote: send photos or tell us the deck size, material and fence length; you get a fixed written price before any work starts.
+- Protect: patio furniture and planters are moved, and plants along the deck and fence line are protected.
+- Clean: a wood-safe cleaner lifts greying, mildew and grime, then a low-pressure rinse follows the grain, including stairs, railings and pergola posts.
+- Check: furniture goes back, and you get before and after photos and a note on when the wood should be dry enough to stain or seal.
+## Choosing a deck cleaning company in Toronto
+A deck is easy to damage with the wrong equipment, so ask any deck cleaning company how it controls pressure on wood, whether it carries liability insurance and WSIB coverage, and whether the price is fixed in writing. Living Water has worked since 1998, carries $5M liability insurance and WSIB coverage, and gives free fixed written quotes. Our guides on choosing a pressure washing company and whether pressure washing can damage surfaces explain what to look for.
 ## Deck cleaning near you in the GTA
 We clean decks and fences across Toronto and the GTA, including North York, Etobicoke, Vaughan, Richmond Hill, Markham, Mississauga and Oakville. Patios and interlock around the deck can be done on the same visit: see driveway and interlock cleaning and paver sealing.
 ## 
@@ -7529,6 +7545,10 @@ Do you clean decks and fences across the GTA?
 Yes: Toronto, Vaughan, Markham, Richmond Hill, Mississauga, Brampton, Oakville and nearby areas. Request a free quote and we will confirm timing.
 Do you also stain decks?
 No. We clean and prepare decks and fences so they are ready for you or your painter to stain or seal, and we tell you when the wood should be dry enough.
+Do you refinish decks after cleaning?
+We do the cleaning and preparation that refinishing starts with, not the staining or sealing itself. The deck is left clean and ready for you or your painter to refinish once the wood is dry.
+How much does deck cleaning cost in Toronto?
+It depends on the deck size, the material, how heavy the mildew or greying is, and extras such as stairs, railings and fences. We price each job after seeing photos or the site and put it in a free fixed written quote; see our pressure washing prices page for how pricing works.
 Who does deck cleaning in Toronto?
 Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, cleans wood, composite and PVC decks and fences across Toronto and the GTA at low pressure. It carries $5M liability insurance and WSIB coverage and gives a free fixed written quote.
 Do you clean boat decks, pool decks and rooftop terraces?
@@ -20365,6 +20385,10 @@ How much does residential pressure washing cost in Toronto?
 It depends on the area, the surface, how heavy the staining is and access. Interlock wash, sand and seal starts at $3.50 per square foot before HST; other residential work gets a free fixed written quote, usually by phone or from photos.
 Is pressure washing safe for my house siding and brick?
 Yes, when the method matches the surface. Siding, stucco and older brick are soft washed at low pressure so water is not forced behind the cladding or into mortar; high pressure and hot water are kept for concrete and interlock.
+Can I power wash my house myself?
+You can clean small areas of concrete with a rented machine, but siding, stucco, brick, wood and roofs are easy to damage with too much pressure, and upper walls need ladder work. Soft washing at low pressure with suitable cleaners is safer for most house surfaces, which is why many homeowners hire an insured contractor.
+What is the difference between power washing and pressure washing a house?
+Pressure washing uses high-pressure water, usually cold; power washing adds heated water, which cuts oil and grime on driveways and concrete better. House walls, siding and roofs are usually soft washed at low pressure instead of either.
 Should I pressure wash my house before selling it?
 Often, yes. Clean driveways, walkways, steps and siding improve first impressions in listing photos and showings. Book the cleaning before listing photos are taken so surfaces are clean and dry.
 Is pressure washing safe for my lawn and plants?
@@ -20727,6 +20751,10 @@ Do you clean decks and fences across the GTA?
 Yes: Toronto, Vaughan, Markham, Richmond Hill, Mississauga, Brampton, Oakville and nearby areas. Request a free quote and we will confirm timing.
 Do you also stain decks?
 No. We clean and prepare decks and fences so they are ready for you or your painter to stain or seal, and we tell you when the wood should be dry enough.
+Do you refinish decks after cleaning?
+We do the cleaning and preparation that refinishing starts with, not the staining or sealing itself. The deck is left clean and ready for you or your painter to refinish once the wood is dry.
+How much does deck cleaning cost in Toronto?
+It depends on the deck size, the material, how heavy the mildew or greying is, and extras such as stairs, railings and fences. We price each job after seeing photos or the site and put it in a free fixed written quote; see our pressure washing prices page for how pricing works.
 Who does deck cleaning in Toronto?
 Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, cleans wood, composite and PVC decks and fences across Toronto and the GTA at low pressure. It carries $5M liability insurance and WSIB coverage and gives a free fixed written quote.
 Do you clean boat decks, pool decks and rooftop terraces?

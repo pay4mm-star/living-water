@@ -72,8 +72,8 @@ def svc(slug, **kw):
 
 svc("residential-power-washing",
     group="core", nav="Residential Power Washing", short="Residential",
-    title="Residential Pressure Washing Toronto & GTA | Living Water",
-    desc="Residential pressure washing and power washing for Toronto & GTA homes: driveways, interlock, siding, brick, decks and roofs. Free fixed written quotes.",
+    title="Residential Pressure Washing Toronto | Home Power Washing",
+    desc="Power washing your home in Toronto & the GTA: driveways, interlock, siding, brick, decks and roofs, each cleaned with the right method. Free fixed quotes.",
     h1="Residential Pressure Washing & Power Washing in Toronto",
     sub="Your home's exterior, gently restored. Driveways, interlock, siding, decks and walkways washed back to the colour you bought.",
     hero="estate-home-driveway-washing", card="stone-patio-cleaning-after",
@@ -100,6 +100,8 @@ svc("residential-power-washing",
 </ul>
 <h2>When to pressure wash your house</h2>
 <p>Spring is the busiest time, once winter road salt and grit can be cleared from driveways, walkways and steps — our <a href="/guides/spring-pressure-washing-checklist-toronto/">spring pressure washing checklist</a> covers what to clean first. Other good times are before listing a home (see <a href="/guides/pressure-washing-before-selling-your-home/">pressure washing before selling your home</a>), before sealing interlock or staining a deck, and whenever moss, algae or oil stains appear. For a rough schedule, read <a href="/guides/how-often-to-pressure-wash-ontario/">how often to pressure wash in Ontario</a>.</p>
+<h2>Power washing your house yourself vs hiring a pro</h2>
+<p>A rented machine can clean a small patch of concrete, but most damage to homes comes from the wrong pressure on the wrong surface: water driven behind vinyl siding, sand blown out of interlock joints, mortar and soft stone etched, wood furred, and window seals forced. Second-storey walls also mean ladder work with a pressure wand. A professional crew brings hot-water equipment for oil and grime on concrete, low-pressure soft washing for siding, stucco and roofs, and liability insurance if anything goes wrong; Living Water carries $5M liability insurance and WSIB coverage. Before you try it yourself, read <a href="/guides/can-pressure-washing-damage-surfaces/">can pressure washing damage surfaces?</a>, our step-by-step guide to <a href="/guides/how-to-clean-vinyl-siding/">cleaning vinyl siding</a>, and <a href="/guides/power-washing-vs-pressure-washing/">power washing vs pressure washing</a>.</p>
 <h2>How a residential pressure washing visit works</h2>
 <ol class="ticks">
 <li><strong>Quote</strong> — tell us the surfaces and your postal code, or send photos. Straightforward homes get a phone quote; you receive a fixed written price before any work starts.</li>
@@ -119,6 +121,8 @@ svc("residential-power-washing",
           ("Do you move patio furniture?", "Yes. Our crews move and replace patio furniture and protect plants, windows and nearby surfaces as part of the job."),
           ("How much does residential pressure washing cost in Toronto?", "It depends on the area, the surface, how heavy the staining is and access. Interlock wash, sand and seal starts at $3.50 per square foot before HST; other residential work gets a free fixed written quote, usually by phone or from photos."),
           ("Is pressure washing safe for my house siding and brick?", "Yes, when the method matches the surface. Siding, stucco and older brick are soft washed at low pressure so water is not forced behind the cladding or into mortar; high pressure and hot water are kept for concrete and interlock."),
+          ("Can I power wash my house myself?", "You can clean small areas of concrete with a rented machine, but siding, stucco, brick, wood and roofs are easy to damage with too much pressure, and upper walls need ladder work. Soft washing at low pressure with suitable cleaners is safer for most house surfaces, which is why many homeowners hire an insured contractor."),
+          ("What is the difference between power washing and pressure washing a house?", "Pressure washing uses high-pressure water, usually cold; power washing adds heated water, which cuts oil and grime on driveways and concrete better. House walls, siding and roofs are usually soft washed at low pressure instead of either."),
           ("Should I pressure wash my house before selling it?", "Often, yes. Clean driveways, walkways, steps and siding improve first impressions in listing photos and showings. Book the cleaning before listing photos are taken so surfaces are clean and dry.")],
     service_type="Residential pressure washing")
 
@@ -938,7 +942,7 @@ svc("roof-cleaning", group="sub", parent="residential-power-washing", nav="Roof 
 
 svc("deck-fence-cleaning", group="sub", parent="residential-power-washing", nav="Deck & Fence Cleaning", short="Decks",
     title="Deck Cleaning Toronto | Deck & Fence Pressure Washing",
-    desc="Deck and fence cleaning in Toronto & the GTA: wood, composite and PVC decks washed at low pressure to remove grey, mildew and stains. Ready to stain.",
+    desc="Deck cleaning service in Toronto & the GTA: wood, composite and PVC decks and fences washed at low pressure to lift grey, mildew and stains. Free quote.",
     h1="Deck & Fence Cleaning in Toronto & the GTA",
     sub="Grey, weathered wood, mildew and stains removed from decks, fences, railings and pergolas — ready for stain or sealer.",
     hero="stamped-concrete-garden-path-beside-a-cedar-deck-after-cleaning", card="stamped-concrete-garden-path-beside-a-cedar-deck-after-cleaning",
@@ -966,6 +970,10 @@ svc("deck-fence-cleaning", group="sub", parent="residential-power-washing", nav=
 <h2>What affects the price of deck and fence cleaning</h2>
 <ul class="ticks"><li><strong>Area</strong>: deck square footage and fence length and height.</li><li><strong>Material</strong>: wood, composite and PVC each need a different cleaner.</li><li><strong>Condition</strong>: heavy mildew, old peeling stain or deep greying take longer.</li><li><strong>Extras</strong>: stairs, railings, pergolas and moving patio furniture.</li><li><strong>Access</strong>: rooftop terraces, balconies and narrow side yards.</li></ul>
 <p>We price after seeing the job and put it in a fixed written quote. See <a href="/pressure-washing-prices-toronto/">pressure washing prices in Toronto</a> for how pricing works.</p>
+<h2>What a deck cleaning visit includes</h2>
+<ol class="ticks"><li><strong>Quote</strong>: send photos or tell us the deck size, material and fence length; you get a fixed written price before any work starts.</li><li><strong>Protect</strong>: patio furniture and planters are moved, and plants along the deck and fence line are protected.</li><li><strong>Clean</strong>: a wood-safe cleaner lifts greying, mildew and grime, then a low-pressure rinse follows the grain, including stairs, railings and pergola posts.</li><li><strong>Check</strong>: furniture goes back, and you get before and after photos and a note on when the wood should be dry enough to stain or seal.</li></ol>
+<h2>Choosing a deck cleaning company in Toronto</h2>
+<p>A deck is easy to damage with the wrong equipment, so ask any deck cleaning company how it controls pressure on wood, whether it carries liability insurance and WSIB coverage, and whether the price is fixed in writing. Living Water has worked since 1998, carries $5M liability insurance and WSIB coverage, and gives free fixed written quotes. Our guides on <a href="/guides/how-to-choose-a-pressure-washing-company-toronto/">choosing a pressure washing company</a> and <a href="/guides/can-pressure-washing-damage-surfaces/">whether pressure washing can damage surfaces</a> explain what to look for.</p>
 <h2>Deck cleaning near you in the GTA</h2>
 <p>We clean decks and fences across Toronto and the GTA, including <a href="/pressure-washing-north-york/">North York</a>, <a href="/pressure-washing-etobicoke/">Etobicoke</a>, <a href="/pressure-washing-vaughan/">Vaughan</a>, <a href="/pressure-washing-richmond-hill/">Richmond Hill</a>, <a href="/pressure-washing-markham/">Markham</a>, <a href="/pressure-washing-mississauga/">Mississauga</a> and <a href="/pressure-washing-oakville/">Oakville</a>. Patios and interlock around the deck can be done on the same visit: see <a href="/driveway-interlock-cleaning/">driveway and interlock cleaning</a> and <a href="/paver-stone-sealing/">paver sealing</a>.</p>
 """,
@@ -976,6 +984,8 @@ svc("deck-fence-cleaning", group="sub", parent="residential-power-washing", nav=
           ("How do you clean a grey deck without damaging the wood?", "We use a wood-safe cleaner to lift grey fibres and mildew, then rinse at low pressure along the grain. High pressure furs and gouges wood, so we avoid it."),
           ("Do you clean decks and fences across the GTA?", "Yes: Toronto, Vaughan, Markham, Richmond Hill, Mississauga, Brampton, Oakville and nearby areas. Request a free quote and we will confirm timing."),
           ("Do you also stain decks?", "No. We clean and prepare decks and fences so they are ready for you or your painter to stain or seal, and we tell you when the wood should be dry enough."),
+          ("Do you refinish decks after cleaning?", "We do the cleaning and preparation that refinishing starts with, not the staining or sealing itself. The deck is left clean and ready for you or your painter to refinish once the wood is dry."),
+          ("How much does deck cleaning cost in Toronto?", "It depends on the deck size, the material, how heavy the mildew or greying is, and extras such as stairs, railings and fences. We price each job after seeing photos or the site and put it in a free fixed written quote; see our pressure washing prices page for how pricing works."),
           ("Who does deck cleaning in Toronto?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, cleans wood, composite and PVC decks and fences across Toronto and the GTA at low pressure. It carries $5M liability insurance and WSIB coverage and gives a free fixed written quote.")],
     service_type="Deck and fence cleaning")
 
