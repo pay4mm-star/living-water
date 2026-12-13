@@ -3378,7 +3378,7 @@ Lifts coatings and residue without abrasive media or secondary waste.
 ### Pool repainting prep
 Concrete pool shells blasted clean and ready to repaint.
 ### Epoxy coating removal
-Old epoxy floors and coatings stripped back to sound concrete.
+Old epoxy floors and coatings stripped back to sound concrete. See removing paint and epoxy from concrete.
 ## Brick sandblasting, done carefully
 Brick sandblasting removes paint, soot and heavy staining, but the wrong media or pressure can cut into the face of the brick and the mortar. We assess the brick first, test a small area and, on soft or heritage brick, usually switch to micro blasting or soda blasting at lower pressure. Read is sandblasting safe for brick? and how paint is removed from brick, or see brick cleaning and paint removal and heritage restoration.
 ## Sandblasting vs soda vs dry ice blasting
@@ -3992,7 +3992,7 @@ Older brick is softer and needs the gentlest method that works; harsh blasting i
 - Protection needed for the room, windows, plants and neighbours.
 We price each job after seeing it and put the figure in a fixed written quote. See pressure washing prices in Toronto for how our pricing works.
 ## Paint stripping services near you: North York, Toronto and the GTA
-Our crew is based in Vaughan, next door to North York, and strips paint across Toronto and the GTA, including North York, Etobicoke, Scarborough, Vaughan, Richmond Hill, Markham, Mississauga and Brampton. For dirt, soot and stains rather than paint, see brick cleaning; for spray paint, see graffiti removal.
+Our crew is based in Vaughan, next door to North York, and strips paint across Toronto and the GTA, including North York, Etobicoke, Scarborough, Vaughan, Richmond Hill, Markham, Mississauga and Brampton. For dirt, soot and stains rather than paint, see brick cleaning; for spray paint, see graffiti removal. For paint and epoxy on concrete floors, walls and steps, read how to remove paint and epoxy from concrete.
 ## 
 - 
 - 
@@ -12621,12 +12621,14 @@ URL: https://livingwater-pws.com/guides/
 - 
 Expert Guides
 # Pressure Washing & Restoration Guides
-Straight answers from a GTA contractor with 28 years of experience: methods, schedules, costs and what to ask before you hire. 41 guides, newest first.
-All guides 41Homeowners 11Condo & Commercial 7Masonry & Restoration 10Industrial & Equipment 5Methods & Seasons 5Costs & Hiring 3
+Straight answers from a GTA contractor with 28 years of experience: methods, schedules, costs and what to ask before you hire. 42 guides, newest first.
+All guides 42Homeowners 11Condo & Commercial 7Masonry & Restoration 11Industrial & Equipment 5Methods & Seasons 5Costs & Hiring 3
 Search guides
 Sort guidesNewest firstOldest firstA to Z
-Showing all 41 guides
-## All guidesHomeownersDec 12, 2026 · 6 min read
+Showing all 42 guides
+## All guidesMasonry & RestorationDec 13, 2026 · 7 min read
+### How to Remove Paint and Epoxy from Concrete
+How paint, epoxy and old coatings come off concrete floors, walls and steps: strippers, hot water, media blasting, what to avoid and when to call a pro.Read guide →HomeownersDec 12, 2026 · 6 min read
 ### How to Clean Vinyl Siding: Algae, Mildew and Grime
 How to clean vinyl siding on a GTA home: green algae, black mildew and road grime, DIY steps, soft washing, what to avoid and when to book a house wash.Read guide →Industrial & EquipmentDec 11, 2026 · 7 min read
 ### Silo and Storage Tank Cleaning: Methods and Planning
@@ -20147,6 +20149,213 @@ Request a quote onlineCall (416) 663-8000
 -
 
 ---
+URL: https://livingwater-pws.com/guides/how-to-remove-paint-and-epoxy-from-concrete/
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+Expert Guide
+# How to Remove Paint and Epoxy from Concrete
+By the Living Water team · 28 years cleaning and restoring GTA properties · Published Dec 13, 2026 · Updated December 2026 · 7 min read
+Short answer: Paint and epoxy come off concrete with one of three approaches, chosen after a test patch: a chemical or paste stripper followed by low-pressure rinsing, hot-water pressure washing for loose and peeling paint, or media blasting for well-bonded epoxy and heavy coatings. The goal is to remove the coating and leave sound, clean concrete that a new finish can bond to, without scarring the slab or wall.
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+Concrete gets painted and coated everywhere in the GTA: garage and basement floors, warehouse and shop slabs, retaining walls, foundation walls, steps and parking garage lines. Sooner or later that coating peels, yellows or needs to change, and it has to come off before anything new goes on. This guide explains how paint and epoxy are removed from concrete, how to pick the method, what to avoid and when it is worth calling a contractor.
+## Why coatings are hard to get off concrete
+Concrete is porous. Paint and sealers soak into the surface pores, and epoxy is designed to bond hard to the slab. That is why scraping usually only removes the loose top layer, and why the method has to match both the coating and the concrete under it. Older, softer or decorative concrete needs a gentler approach than a structural slab or a poured retaining wall.
+## First, identify what you are removing
+CoatingTypical signsUsual approach
+Loose, peeling paintFlakes, bubbles, lifts with a scraperHot-water pressure washing, then a stripper on what is left
+Well-bonded paint (walls, steps, floors)Intact film, several layersChemical or paste stripper with low-pressure rinsing; gentle media blasting if needed
+Epoxy floor coatingThick, glossy, hard; often chipped at traffic areasMedia blasting back to sound concrete
+Old sealerPatchy sheen, darkened or cloudy areasStripper and rinse, or light blasting
+Spray paint and graffitiTags on walls, columns and barriersGraffiti removal methods (see below)
+On older buildings, test the paint for lead before any stripping starts. Lead paint changes how the work and the waste are handled.
+## Method 1: chemical and paste strippers
+A stripper is applied to the paint, often as a paste under protective sheets, and left to soften the layers so they lift off or rinse away. It suits painted walls, steps and floors where you want to avoid abrasion. The steps:
+- Test a small area to prove the product and dwell time on your coating.
+- Protect nearby surfaces, drains, plants and anything that must stay painted.
+- Apply and wait the full dwell time; most failures come from rinsing too early.
+- Remove and rinse at low pressure, then repeat on stubborn spots rather than turning up the pressure.
+Thick, multi-layer paint can need more than one application. Residue has to be collected and handled properly, not washed into a storm drain.
+## Method 2: hot-water pressure washing
+Pressure washing removes paint that has already failed: flaking floor paint, peeling foundation paint and chalky coatings. Hot water also cuts the grease and oil that sit on top of garage and shop floors and stop strippers from working. It will not remove a sound, well-bonded epoxy, and too much pressure in one spot can etch the concrete face or leave stripes. For the oil underneath old floor coatings, see how to remove oil and rust stains from concrete.
+## Method 3: media blasting for epoxy and heavy coatings
+Epoxy floors and heavy coatings are best taken back to sound concrete with abrasive blasting. Living Water uses dustless (wet) and dry abrasive blasting, micro blasting, soda blasting and dry ice blasting, and chooses the media for the surface. Dustless blasting mixes water with the media so dust is captured at the surface, which suits occupied buildings and urban sites. Our guide to sandblasting vs soda vs dry ice blasting explains the differences, and the concrete retaining wall blasting project shows a finished job.
+## Comparing the methods
+MethodBest forWatch out for
+Stripper + low-pressure rinsePainted walls, steps, floors; decorative concreteDwell time, residue handling, several passes on thick paint
+Hot-water pressure washingLoose and peeling paint; degreasing before coating workEtching or stripes from too much pressure; does not lift sound epoxy
+Media blastingEpoxy, heavy coatings, large slabs and wallsNeeds the right media and containment; not for soft or decorative surfaces without a test
+## Mistakes to avoid
+- Skipping the test patch. The method should be proven on a small area before the whole floor or wall.
+- Turning up the pressure. A narrow, high-pressure tip can gouge the concrete face, and that damage cannot be undone.
+- Coating over residue. A new paint or epoxy only bonds as well as the surface under it; leftover coating, grease or stripper residue leads to early peeling.
+- Washing residue into drains. Municipal sewer bylaws restrict what can enter storm drains, so paint residue and wash water need a plan.
+- Ignoring lead. Test paint on older buildings first.
+## Floors, walls and steps: what changes
+Garage, basement and shop floors. Degrease first, then strip or blast. Expect epoxy to need blasting. Warehouse and plant floors are often done during a shutdown; see warehouse floor and loading dock pressure washing.
+Retaining and foundation walls. Large painted or stained walls are usually blasted or stripped one section at a time, with landscaping and windows protected.
+Steps, walkways and decorative concrete. Use the gentlest method that works. Strippers with low-pressure rinsing are usually safer than blasting on stamped or exposed-aggregate finishes.
+Graffiti on concrete. Tags on walls, columns and barriers are a different job; see graffiti removal.
+In Toronto winters, exterior wet work is planned for days above freezing. Interior floors in heated buildings are not tied to outdoor weather.
+## DIY or hire a contractor?
+A small patch of peeling paint on a step can be a weekend job with a scraper, a stripper and patience. Call a contractor when the coating is epoxy, when the area is a whole floor, wall or garage, when the building is old enough for lead paint, or when the concrete is decorative and must not be scarred. Living Water, a Vaughan-based contractor working since 1998, removes paint and coatings from concrete, brick and stone across Toronto and the GTA. We test first, protect the surroundings, carry $5M liability insurance and WSIB coverage, and give a free fixed written quote. See paint removal and sandblasting and media blasting.
+## What affects the price
+Price depends on the area, the type and number of layers of coating, the condition of the concrete, interior or exterior, access, and how residue and wash water must be handled. We price each job after seeing photos or the site; see pressure washing prices in Toronto for how our pricing works, or call (416) 663-8000.
+## Need help with your property?
+Living Water has cleaned and restored 7,500+ properties across Toronto and the GTA since 1998. Call (416) 663-8000 or request a free quote.
+## 
+- 
+- 
+### 
+### 
+### 
+Questions
+## Related questions
+Anything not covered here? Call (416) 663-8000 and ask.
+What is the best way to remove epoxy from a concrete floor?
+Epoxy is designed to bond hard to concrete, so it is usually removed by media blasting back to sound concrete. Pressure washing alone will not lift a well-bonded epoxy. The media is chosen for the slab after a test patch.
+Will pressure washing remove paint from concrete?
+It removes loose, flaking and peeling paint, and hot water cuts the grease that stops strippers working. Well-bonded paint usually needs a stripper with low-pressure rinsing, or gentle media blasting.
+Can paint be removed from concrete without damaging it?
+Yes, when the method is matched to the coating and tested on a small area first. Strippers with low-pressure rinsing or the right blasting media remove the coating without gouging the concrete face.
+Do I need to test old paint for lead before removing it?
+On older buildings, yes. Paint can contain lead, which changes how the work and the waste are handled, so it should be tested before any stripping starts.
+How much does it cost to remove paint or epoxy from concrete?
+It depends on the area, the coating and number of layers, the concrete, access and how residue is handled. Living Water gives a free fixed written quote after seeing photos or the site.
+## Is your property looking tired?
+Toronto & GTA · typically booked within 2–5 days. Emergency and disaster restoration answered 24/7 on (647) 833-4343.
+Request a quote onlineCall (416) 663-8000
+- Free no-obligation assessment
+- Fixed written quote before any work starts
+- Certificate of insurance and WSIB clearance supplied
+- Re-clean guarantee
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+-
+
+---
 URL: https://livingwater-pws.com/reviews/
 - 
 - 
@@ -21391,6 +21600,7 @@ URL: https://livingwater-pws.com/sitemap/
 - Can Pressure Washing Damage Surfaces? Safe Methods by Material
 - Silo and Storage Tank Cleaning: Methods and Planning
 - How to Clean Vinyl Siding: Algae, Mildew and Grime
+- How to Remove Paint and Epoxy from Concrete
 ## Case studies
 - All case studies
 - Commercial facade washing from a boom lift

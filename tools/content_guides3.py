@@ -1160,4 +1160,86 @@ dict(slug="remove-mortar-smears-from-brick",
             ("Do you wash brick and stone on the same house?", "Yes. Brick, stone and stucco are washed with methods suited to each material, usually in the same visit as the siding."),
         ],
     ),
+    dict(
+        slug="how-to-remove-paint-and-epoxy-from-concrete",
+        title="How to Remove Paint and Epoxy from Concrete",
+        meta="How paint, epoxy and old coatings come off concrete floors, walls and steps: strippers, hot water, media blasting, what to avoid and when to call a pro.",
+        hero="dustless-sandblasting-concrete",
+        related=["paint-removal", "sandblasting-services", "industrial-power-washing"],
+        answer="Paint and epoxy come off concrete with one of three approaches, chosen after a test patch: a chemical or paste stripper followed by low-pressure rinsing, hot-water pressure washing for loose and peeling paint, or media blasting for well-bonded epoxy and heavy coatings. The goal is to remove the coating and leave sound, clean concrete that a new finish can bond to, without scarring the slab or wall.",
+        body="""
+<p>Concrete gets painted and coated everywhere in the GTA: garage and basement floors, warehouse and shop slabs, retaining walls, foundation walls, steps and parking garage lines. Sooner or later that coating peels, yellows or needs to change, and it has to come off before anything new goes on. This guide explains how paint and epoxy are removed from concrete, how to pick the method, what to avoid and when it is worth calling a contractor.</p>
+
+<h2>Why coatings are hard to get off concrete</h2>
+<p>Concrete is porous. Paint and sealers soak into the surface pores, and epoxy is designed to bond hard to the slab. That is why scraping usually only removes the loose top layer, and why the method has to match both the coating and the concrete under it. Older, softer or decorative concrete needs a gentler approach than a structural slab or a poured retaining wall.</p>
+
+<h2>First, identify what you are removing</h2>
+<table>
+<thead><tr><th>Coating</th><th>Typical signs</th><th>Usual approach</th></tr></thead>
+<tbody>
+<tr><td>Loose, peeling paint</td><td>Flakes, bubbles, lifts with a scraper</td><td>Hot-water pressure washing, then a stripper on what is left</td></tr>
+<tr><td>Well-bonded paint (walls, steps, floors)</td><td>Intact film, several layers</td><td>Chemical or paste stripper with low-pressure rinsing; gentle media blasting if needed</td></tr>
+<tr><td>Epoxy floor coating</td><td>Thick, glossy, hard; often chipped at traffic areas</td><td>Media blasting back to sound concrete</td></tr>
+<tr><td>Old sealer</td><td>Patchy sheen, darkened or cloudy areas</td><td>Stripper and rinse, or light blasting</td></tr>
+<tr><td>Spray paint and graffiti</td><td>Tags on walls, columns and barriers</td><td>Graffiti removal methods (see below)</td></tr>
+</tbody>
+</table>
+<p>On older buildings, test the paint for lead before any stripping starts. Lead paint changes how the work and the waste are handled.</p>
+
+<h2>Method 1: chemical and paste strippers</h2>
+<p>A stripper is applied to the paint, often as a paste under protective sheets, and left to soften the layers so they lift off or rinse away. It suits painted walls, steps and floors where you want to avoid abrasion. The steps:</p>
+<ol>
+<li><strong>Test a small area</strong> to prove the product and dwell time on your coating.</li>
+<li><strong>Protect</strong> nearby surfaces, drains, plants and anything that must stay painted.</li>
+<li><strong>Apply and wait</strong> the full dwell time; most failures come from rinsing too early.</li>
+<li><strong>Remove and rinse at low pressure</strong>, then repeat on stubborn spots rather than turning up the pressure.</li>
+</ol>
+<p>Thick, multi-layer paint can need more than one application. Residue has to be collected and handled properly, not washed into a storm drain.</p>
+
+<h2>Method 2: hot-water pressure washing</h2>
+<p>Pressure washing removes paint that has already failed: flaking floor paint, peeling foundation paint and chalky coatings. Hot water also cuts the grease and oil that sit on top of garage and shop floors and stop strippers from working. It will not remove a sound, well-bonded epoxy, and too much pressure in one spot can etch the concrete face or leave stripes. For the oil underneath old floor coatings, see <a href="/guides/remove-oil-and-rust-stains-from-concrete/">how to remove oil and rust stains from concrete</a>.</p>
+
+<h2>Method 3: media blasting for epoxy and heavy coatings</h2>
+<p>Epoxy floors and heavy coatings are best taken back to sound concrete with abrasive blasting. Living Water uses dustless (wet) and dry abrasive blasting, micro blasting, soda blasting and dry ice blasting, and chooses the media for the surface. Dustless blasting mixes water with the media so dust is captured at the surface, which suits occupied buildings and urban sites. Our guide to <a href="/guides/sandblasting-vs-soda-vs-dry-ice-blasting/">sandblasting vs soda vs dry ice blasting</a> explains the differences, and the <a href="/projects/concrete-retaining-wall-blasting/">concrete retaining wall blasting project</a> shows a finished job.</p>
+
+<h2>Comparing the methods</h2>
+<table>
+<thead><tr><th>Method</th><th>Best for</th><th>Watch out for</th></tr></thead>
+<tbody>
+<tr><td>Stripper + low-pressure rinse</td><td>Painted walls, steps, floors; decorative concrete</td><td>Dwell time, residue handling, several passes on thick paint</td></tr>
+<tr><td>Hot-water pressure washing</td><td>Loose and peeling paint; degreasing before coating work</td><td>Etching or stripes from too much pressure; does not lift sound epoxy</td></tr>
+<tr><td>Media blasting</td><td>Epoxy, heavy coatings, large slabs and walls</td><td>Needs the right media and containment; not for soft or decorative surfaces without a test</td></tr>
+</tbody>
+</table>
+
+<h2>Mistakes to avoid</h2>
+<ul>
+<li><strong>Skipping the test patch.</strong> The method should be proven on a small area before the whole floor or wall.</li>
+<li><strong>Turning up the pressure.</strong> A narrow, high-pressure tip can gouge the concrete face, and that damage cannot be undone.</li>
+<li><strong>Coating over residue.</strong> A new paint or epoxy only bonds as well as the surface under it; leftover coating, grease or stripper residue leads to early peeling.</li>
+<li><strong>Washing residue into drains.</strong> Municipal sewer bylaws restrict what can enter storm drains, so paint residue and wash water need a plan.</li>
+<li><strong>Ignoring lead.</strong> Test paint on older buildings first.</li>
+</ul>
+
+<h2>Floors, walls and steps: what changes</h2>
+<p><strong>Garage, basement and shop floors.</strong> Degrease first, then strip or blast. Expect epoxy to need blasting. Warehouse and plant floors are often done during a shutdown; see <a href="/guides/warehouse-floor-loading-dock-pressure-washing/">warehouse floor and loading dock pressure washing</a>.</p>
+<p><strong>Retaining and foundation walls.</strong> Large painted or stained walls are usually blasted or stripped one section at a time, with landscaping and windows protected.</p>
+<p><strong>Steps, walkways and decorative concrete.</strong> Use the gentlest method that works. Strippers with low-pressure rinsing are usually safer than blasting on stamped or exposed-aggregate finishes.</p>
+<p><strong>Graffiti on concrete.</strong> Tags on walls, columns and barriers are a different job; see <a href="/graffiti-removal/">graffiti removal</a>.</p>
+<p>In Toronto winters, exterior wet work is planned for days above freezing. Interior floors in heated buildings are not tied to outdoor weather.</p>
+
+<h2>DIY or hire a contractor?</h2>
+<p>A small patch of peeling paint on a step can be a weekend job with a scraper, a stripper and patience. Call a contractor when the coating is epoxy, when the area is a whole floor, wall or garage, when the building is old enough for lead paint, or when the concrete is decorative and must not be scarred. Living Water, a Vaughan-based contractor working since 1998, removes paint and coatings from concrete, brick and stone across Toronto and the GTA. We test first, protect the surroundings, carry $5M liability insurance and WSIB coverage, and give a free fixed written quote. See <a href="/paint-removal/">paint removal</a> and <a href="/sandblasting-services/">sandblasting and media blasting</a>.</p>
+
+<h2>What affects the price</h2>
+<p>Price depends on the area, the type and number of layers of coating, the condition of the concrete, interior or exterior, access, and how residue and wash water must be handled. We price each job after seeing photos or the site; see <a href="/pressure-washing-prices-toronto/">pressure washing prices in Toronto</a> for how our pricing works, or call (416) 663-8000.</p>
+""",
+        faqs=[
+            ("What is the best way to remove epoxy from a concrete floor?", "Epoxy is designed to bond hard to concrete, so it is usually removed by media blasting back to sound concrete. Pressure washing alone will not lift a well-bonded epoxy. The media is chosen for the slab after a test patch."),
+            ("Will pressure washing remove paint from concrete?", "It removes loose, flaking and peeling paint, and hot water cuts the grease that stops strippers working. Well-bonded paint usually needs a stripper with low-pressure rinsing, or gentle media blasting."),
+            ("Can paint be removed from concrete without damaging it?", "Yes, when the method is matched to the coating and tested on a small area first. Strippers with low-pressure rinsing or the right blasting media remove the coating without gouging the concrete face."),
+            ("Do I need to test old paint for lead before removing it?", "On older buildings, yes. Paint can contain lead, which changes how the work and the waste are handled, so it should be tested before any stripping starts."),
+            ("How much does it cost to remove paint or epoxy from concrete?", "It depends on the area, the coating and number of layers, the concrete, access and how residue is handled. Living Water gives a free fixed written quote after seeing photos or the site."),
+        ],
+    ),
 ]
