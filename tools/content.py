@@ -494,7 +494,7 @@ svc("disaster-restoration",
 <h2>Water damage restoration</h2>
 <p>Floods, leaks, burst pipes and failed appliances escalate quickly into mould and structural damage. We find and stop the source, extract standing water with industrial pumps and vacuums, dry walls, floors and ceilings with commercial dehumidifiers, then repair drywall, flooring and structural elements. If a pipe has burst, read <a href="/guides/burst-pipe-water-damage-first-steps/">burst pipe water damage: what to do first</a>.</p>
 <h2>Storm and wind damage restoration in Toronto</h2>
-<p>We inspect for torn roofing, broken windows, stripped siding and hidden structural damage; tarp roofs and board openings to stop water getting in; complete permanent repairs; and recommend upgrades that make the property more resilient to the next storm.</p>
+<p>We inspect for torn roofing, broken windows, stripped siding and hidden structural damage; tarp roofs and board openings to stop water getting in; complete permanent repairs; and recommend upgrades that make the property more resilient to the next storm. Our guide to <a href="/guides/storm-wind-damage-first-steps/">what to do after storm damage</a> covers the first hours step by step.</p>
 <h2>Fire and flood restoration: one contractor from emergency to rebuild</h2>
 <p>Fire and water damage often arrive together: the water used to put out a fire soaks floors, walls and ceilings that are already smoke-damaged. Because we handle both, the same crew can secure the property, extract water and dry the structure, remove smoke and soot, then complete the repairs, so you deal with one contractor and one written scope instead of several trades.</p>
 <h2>Mould removal & remediation</h2>

@@ -1242,4 +1242,70 @@ dict(slug="remove-mortar-smears-from-brick",
             ("How much does it cost to remove paint or epoxy from concrete?", "It depends on the area, the coating and number of layers, the concrete, access and how residue is handled. Living Water gives a free fixed written quote after seeing photos or the site."),
         ],
     ),
+    dict(
+        slug="storm-wind-damage-first-steps",
+        title="Storm Damage to Your Home: What to Do First",
+        meta="Storm or wind damage to a GTA home or building? What to do first: stay safe, document for insurance, tarp and board up, stop water getting in, then repair.",
+        hero="wind-damage-deck-tree",
+        related=["disaster-restoration", "house-washing", "deck-fence-cleaning"],
+        answer="After a storm, stay clear of downed power lines and anything a fallen tree is resting on, and only walk the property once the wind has dropped. Photograph the damage, call your insurer, then have open roofs tarped and broken windows and doors boarded so rain and snow cannot get in. Living Water's 24/7 emergency line for storm and wind damage in Toronto and the GTA is (647) 833-4343.",
+        body="""
+<p>Wind storms, heavy wet snow and summer thunderstorms all cause damage across Toronto and the GTA: shingles torn off, siding stripped from a wall, windows broken by flying debris and trees or large branches landing on decks, fences and roofs. The storm itself is usually short. Most of the cost comes afterwards, when rain or melting snow gets in through an opening that was left uncovered. This guide covers what to do in the first hours, what not to do, and how securing, inspection and repairs work.</p>
+<h2>What to do first: a checklist</h2>
+<ol class="ticks">
+<li><strong>Wait for the storm to pass.</strong> Do not go outside or onto a roof while the wind is still strong; loose branches and debris can still fall.</li>
+<li><strong>Look for hazards before you walk the property.</strong> Treat every downed wire as live. Stay well back, keep others away and report it to your local hydro utility, or call 911 if anyone is in danger.</li>
+<li><strong>Keep people out of damaged areas.</strong> Stay off decks, balconies and rooms under a tree or a sagging ceiling.</li>
+<li><strong>Photograph everything</strong> before anything is moved: the roof, walls, windows, fallen trees, fences, vehicles and any water inside.</li>
+<li><strong>Call your insurer</strong> and ask how they want the claim documented and whether emergency securing is covered.</li>
+<li><strong>Get openings covered.</strong> Have the roof tarped and broken windows and doors boarded as soon as possible, so the next rain or snowfall does not add water damage.</li>
+</ol>
+<h2>What not to do</h2>
+<ul class="ticks">
+<li>Do not climb onto a wet, icy or damaged roof yourself.</li>
+<li>Do not try to cut or move a tree that is resting on a building or tangled in wires. Its weight may be holding parts of the structure in place.</li>
+<li>Do not walk under a sagging ceiling or across a deck that a tree has landed on.</li>
+<li>Do not throw away damaged materials before they are photographed; your insurer may want to see them.</li>
+<li>Do not leave a small opening uncovered because it "only lets in a little". Water spreads through insulation, drywall and framing out of sight.</li>
+</ul>
+<h2>Common storm damage and what it leads to</h2>
+<p>Some damage is obvious from the ground. Some only shows up later as a leak or a stain. This table shows what to look for and why it should be dealt with quickly.</p>
+<table>
+<thead><tr><th>Damage</th><th>What to look for</th><th>Why it matters</th><th>First step</th></tr></thead>
+<tbody>
+<tr><td>Torn or missing roofing</td><td>Shingles in the yard, exposed underlay, wet attic insulation</td><td>Rain and melting snow get into the attic and ceilings</td><td>Tarp the roof</td></tr>
+<tr><td>Broken windows and doors</td><td>Cracked or missing glass, frames pulled out of square</td><td>Water entry and an unsecured building</td><td>Board the opening</td></tr>
+<tr><td>Stripped siding</td><td>Missing panels, exposed sheathing or wrap</td><td>Water gets behind the wall and into the framing</td><td>Cover the exposed area</td></tr>
+<tr><td>Tree on a deck or roof</td><td>Broken joists or railings, cracked rafters, a dented roofline</td><td>Hidden structural damage under the debris</td><td>Keep people off; inspect once it is safe</td></tr>
+<tr><td>Water inside</td><td>Wet ceilings, stained drywall, water in the basement</td><td>Mould can begin growing within 24 to 48 hours</td><td>Extract the water and start drying</td></tr>
+</tbody>
+</table>
+<h2>Securing the property: tarping and boarding</h2>
+<p>Emergency securing is the step that stops a storm loss from growing. A tarp over a damaged roof and plywood over broken windows and doors keep weather out and stop people getting in until permanent repairs can be made. It is usually the first thing an insurer expects you to arrange, and it is much easier to do before the next rain or snowfall than after. Living Water tarps roofs and boards openings as part of its <a href="/disaster-restoration/">storm and wind damage restoration</a> service, and the emergency line is answered 24/7.</p>
+<h2>If water got in</h2>
+<p>A storm that opens a roof or breaks a window often becomes a water damage job too. Water soaks into attic insulation, wicks up drywall and collects under flooring, and it keeps causing damage after the surface looks dry. Mould can begin growing within 24 to 48 hours, which is why extraction and drying should start immediately, not after the claim is settled. The steps are the same as for any indoor flood; our guide to <a href="/guides/burst-pipe-water-damage-first-steps/">burst pipe water damage</a> explains extraction, drying and the difference between mitigation and restoration. In multi-residential and commercial buildings, storm water can also reach lower levels and elevator pits; see <a href="/elevator-pit-water-removal/">emergency elevator pit water removal</a>.</p>
+<h2>Inspection: finding the hidden damage</h2>
+<p>Once the property is secured, a proper inspection looks beyond what is visible from the driveway:</p>
+<ul class="ticks">
+<li>Roofing, flashing and the attic underneath, for torn shingles and wet insulation</li>
+<li>Windows, doors and frames, for broken glass and frames pulled out of position</li>
+<li>Siding and the wall behind it, for stripped panels and exposed sheathing</li>
+<li>Decks, railings and fences, especially where a tree or large branch landed</li>
+<li>Framing, rafters and joists, for hidden structural damage</li>
+</ul>
+<p>The result should be a written scope with photos that you can send to your insurer, listing what was damaged and what has to be repaired.</p>
+<h2>Repairs, clean-up and being ready for the next storm</h2>
+<p>Permanent repairs follow the inspection: roofing, windows, siding, decks and any structural elements that were damaged. Using one contractor for securing, drying and repairs avoids gaps between trades and keeps everything under one written scope. A good contractor will also point out upgrades that make the property more resilient to the next storm.</p>
+<p>When repairs are done, there is often mud, leaf debris and staining left on siding, decks and hard surfaces. Low-pressure <a href="/house-washing/">house washing</a> and <a href="/deck-fence-cleaning/">deck and fence cleaning</a> can bring the exterior back once the structure is sound.</p>
+<h2>Homes, condos and commercial buildings</h2>
+<p>For homeowners, the priority is a safe, weather-tight house and clear documentation for the claim. For property managers and commercial owners there is more to coordinate: residents or tenants, access to the roof, building security and sometimes flooded lower levels. Living Water works on houses, commercial units and multi-residential buildings across Toronto, North York, Vaughan, Richmond Hill, Markham, Mississauga, Brampton and the rest of the GTA. The company has worked in the GTA since 1998, carries $5M liability insurance and is WSIB covered. Restoration is priced after an inspection, because every loss is different; see <a href="/pressure-washing-prices-toronto/">how our quotes work</a>.</p>
+""",
+        faqs=[
+            ("What should I do first after storm damage to my house?", "Wait until the storm has passed, stay away from downed wires and anything a tree is resting on, and keep people out of damaged areas. Photograph the damage, call your insurer, then have the roof tarped and broken windows and doors boarded so water cannot get in."),
+            ("Should I remove a fallen tree from my roof or deck myself?", "No. A tree resting on a building can be holding parts of the structure in place, and it may be tangled in wires. Keep people away, photograph it and have the property secured and inspected for hidden structural damage."),
+            ("Why is tarping a damaged roof so urgent?", "Because the next rain or snowfall can do more damage than the storm itself. Water through an open roof soaks insulation, drywall and framing, and mould can begin growing within 24 to 48 hours."),
+            ("Do you repair wind and storm damage, such as a tree on a deck or roof?", "Yes. We secure the property first by tarping roofs and boarding openings, then inspect for hidden structural damage and complete permanent repairs."),
+            ("Will you document storm damage for my insurance claim?", "Yes. We document damage with photos and written scopes that you can provide to your insurer. Contact your insurance company as soon as possible after a loss. Our emergency line, (647) 833-4343, is answered 24/7."),
+        ],
+    ),
 ]
