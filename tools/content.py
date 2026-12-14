@@ -1095,6 +1095,20 @@ svc("heavy-equipment-washing", group="sub", parent="industrial-power-washing", n
 <ol class="ticks"><li><strong>Assessment:</strong> we confirm the machine, access, water and drainage on site.</li><li><strong>Degrease:</strong> industrial degreasers soften oil and build-up.</li><li><strong>Hot-water wash:</strong> pressure and heat remove the residue from tracks, frames and engine bays.</li><li><strong>Inspection:</strong> before-and-after photos for your records.</li></ol>
 <h2>Construction equipment and excavator washing</h2>
 <p>Excavators, loaders and other construction machines come off site caked in mud and clay, packed into tracks, rollers and buckets, with grease and hydraulic oil underneath. We soften and degrease that build-up, then wash tracks, undercarriages, booms, buckets and frames with hot water, so the machine is ready for service, inspection, transport or storage.</p>
+<h2>What gets cleaned on each type of machine</h2>
+<table><thead><tr><th>Machine</th><th>Where the build-up collects</th></tr></thead><tbody>
+<tr><td>Excavators</td><td>Track frames, rollers, idlers and sprockets; bucket and linkage; boom and stick; around the swing bearing and engine bay</td></tr>
+<tr><td>Wheel loaders and backhoes</td><td>Bucket and lift arms, articulation joint, wheel wells, axles and belly pans</td></tr>
+<tr><td>Dozers and skid steers</td><td>Blade, push arms, track undercarriage and cooling packs that clog with dust and mud</td></tr>
+<tr><td>Cranes and crawler cranes</td><td>Tracks and carbody, counterweights, boom sections, outriggers and hydraulic components</td></tr>
+<tr><td>Dump trucks and trailers</td><td>Box, tailgate, frame rails, wheel wells and undercarriage</td></tr>
+</tbody></table>
+<h2>Getting a machine ready for washing</h2>
+<ul class="ticks"><li><strong>Park it on firm, level ground</strong> with room to walk around it, away from storm drains where possible</li>
+<li><strong>Shut it down and let the engine cool</strong> before the engine bay is washed, and lock out the machine</li>
+<li><strong>Close the cab</strong> and remove loose items, tools and paperwork</li>
+<li><strong>Point out sensitive parts</strong> such as exposed wiring, sensors or fresh repairs, so pressure is kept off them</li>
+<li><strong>Tell us about leaks</strong> you already know of, so they can be checked once the machine is clean</li></ul>
 <h2>Heavy equipment power washing: why hot water matters</h2>
 <p>Pressure washing usually means cold or ambient water; power washing adds heated water. Cold water pushes grease around, while heat breaks it down. That is the same reason we use hot water on garage slabs and loading docks. See our guide to <a href="/guides/power-washing-vs-pressure-washing/">power washing vs pressure washing</a>.</p>
 <h2>When to book heavy equipment washing</h2>

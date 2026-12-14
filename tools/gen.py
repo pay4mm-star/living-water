@@ -259,12 +259,27 @@ def service_cards(slugs, tag_attr="short"):
 <div class="body"><span class="tag">{esc(d[tag_attr])}</span><h3><a href="/{s}/">{esc(d["nav"])}</a></h3><p>{esc(d["card_text"])}</p><span class="more">Learn more →</span></div></article>''')
     return '<div class="grid g3 swipe">' + "".join(out) + '</div><p class="swipe-hint" aria-hidden="true">Swipe for more →</p>'
 
-def reviews_block():
-    items = "".join(f'<figure class="review"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“{esc(t)}”</blockquote><figcaption><cite>{esc(n)}</cite><small>Google review</small></figcaption></figure>' for n, t in REVIEWS)
+# Service pages show only 2 relevant reviews (Dec 14 2026): the full 6-review block (~560 identical words)
+# on every service page was the largest shared boilerplate across service pages.
+_REV_COMMERCIAL = {"commercial-power-washing", "industrial-power-washing", "heavy-equipment-washing", "graffiti-removal",
+                   "elevator-pit-cleaning", "elevator-pit-water-removal", "parking-garage-cleaning", "sandblasting-services",
+                   "disaster-restoration", "historical-remediation", "metal-restoration", "dry-ice-blasting", "soda-blasting"}
+_REV_HOME = {"driveway-interlock-cleaning", "paver-stone-sealing", "deck-fence-cleaning", "residential-power-washing"}
+
+def _review_pick(slug):
+    if slug is None: return list(range(len(REVIEWS)))
+    if slug in _REV_COMMERCIAL: return [3, 5]
+    if slug in _REV_HOME: return [2, 0]
+    h = sum(map(ord, slug))
+    return [[1, 4], [4, 5], [0, 1], [2, 5]][h % 4]
+
+def reviews_block(slug=None):
+    picks = _review_pick(slug)
+    items = "".join(f'<figure class="review"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“{esc(REVIEWS[i][1])}”</blockquote><figcaption><cite>{esc(REVIEWS[i][0])}</cite><small>Google review</small></figcaption></figure>' for i in picks)
     return f'''<section class="soft"><div class="wrap">
 <div class="section-head"><span class="pill light">Verified Feedback</span><h2>What Our Clients Say</h2><p>Rated 4.9 / 5 on Google by homeowners, property management firms, condominium boards and facility managers across the GTA.</p></div>
 <div class="reviews">{items}</div><p class="swipe-hint" aria-hidden="true">Swipe for more reviews →</p>
-<p class="center" style="margin-top:30px"><a class="btn line" href="/reviews/">Read all reviews</a></p>
+<p class="center" style="margin-top:30px"><a class="btn line" href="/reviews/">Read all {GBP_COUNT} reviews</a></p>
 </div></section>'''
 
 def area_url(a):
@@ -546,7 +561,7 @@ def service_page(s):
 {projects_section(service=s)}
 {pm_form_block(s) if s.startswith("elevator-pit") else ""}
 {faq_block(d["faqs"], esc(d["nav"]) + " FAQ")}
-{reviews_block()}
+{reviews_block(s)}
 {areas_block()}
 {cta_block()}'''
     service_ld = {"@context": "https://schema.org", "@type": "Service", "@id": f"{SITE}/{s}/#service",
