@@ -3871,9 +3871,11 @@ QuoteFree assessment, fixed written price
 - 
 - 
 - 
+- 
+- 
 Brick collects years of dirt, staining, paint, efflorescence and other build-up. Removing it is not simply a matter of more pressure — the wrong method can scar brick faces, wash out mortar, etch glass and kill landscaping. Once that damage is done, there is no going back.
 That is why we assess the brick and the material to be removed before selecting a cleaning, chemical or blasting method — and always neutralise acid washes properly.
-## Brick cleaning services
+## Brick cleaning and brick wash services
 - Exterior brick cleaning
 - Interior brick cleaning
 - Brick washing
@@ -3886,6 +3888,15 @@ That is why we assess the brick and the material to be removed before selecting 
 Need paint or an old coating taken off brick? That is its own service: see paint removal.
 ## Brick pressure washing, done safely
 Brick pressure washing is about control, not force. Too much pressure erodes the face of the brick and blows out mortar, so we test first, use the lowest pressure that works and combine it with masonry-safe cleaners. For older brick, read is sandblasting safe for brick and cleaning heritage brick and stone. For mortar smears and cement haze on new brick, see how to remove mortar smears from brick.
+## Brick wash or acid wash? Choosing the right method
+A "brick wash" can mean anything from a gentle detergent clean to a full acid wash. The right one depends on what is on the wall and how hard the brick is, which is why every job starts with a test patch.
+What is on the brickUsual methodWhat to watch
+Dirt, traffic grime, algaeMasonry-safe detergent, dwell time, low-pressure rinsePressure kept low so the brick face and mortar joints are not eroded
+Mortar smears and cement haze on new brickDry scraping first, then a correctly diluted acid washWall pre-wet, acid neutralised and rinsed; glass, metal and plants protected
+Soot and smoke stainingChemical cleaner suited to soot, then rinseTested first, since some brick stains if the wrong product is used
+Efflorescence (white salt bloom)Dry brushing, then a cleaner made for efflorescenceMoisture source checked first; see how to remove efflorescence
+Paint and old coatingsStrippers or gentle media blastingHandled as paint removal; see removing paint from brick
+Soft, old or heritage brickGentlest method that works, low pressure onlySee heritage restoration
 ## What we remove from brick
 - Dirt, soot and traffic grime on street-facing walls, chimneys and storefronts.
 - Paint and old coatings are handled by our paint removal service, which takes painted brick back to natural brick.
@@ -3899,6 +3910,14 @@ Brick pressure washing is about control, not force. Too much pressure erodes the
 - Protection. Windows, doors, trim and plants are masked or pre-wet, and the work area is set up.
 - Cleaning. The cleaner or stripper is applied and given time to work, then rinsed at low pressure. Acid washes are diluted correctly and neutralised.
 - Rinse and walkthrough. We rinse down, clean up and check the wall with you.
+## Hiring brick cleaners in Toronto: what to ask
+- Will you do a test patch? A good brick cleaner tries the method on a small area before doing the whole wall.
+- What pressure and which cleaners will you use? The answer should depend on the brick, not one setting for every job.
+- How are acid washes neutralised? Acid left in the wall can burn the brick and stain it.
+- How will windows, trim and plants be protected?
+- Are you insured and WSIB-covered? Living Water carries $5M liability insurance and WSIB coverage.
+- Is the quote fixed and in writing? Ours is free, fixed and written before work starts.
+More questions are in our guide to hiring a pressure washing contractor, and can pressure washing damage surfaces? explains what too much pressure does to masonry.
 ## Homes, condos and commercial buildings
 We clean brick on houses, townhomes, condo buildings, plazas, storefronts and new developments. For new homes and subdivisions, see masonry cleaning for home builders; for condo lobbies and facades, our condo and property manager page. Older and heritage brick is softer and needs gentler methods, which we cover on our heritage restoration page. Commercial work can be scheduled after hours.
 ## What affects the price of brick cleaning
@@ -3953,6 +3972,10 @@ Brick Cleaning · 2026-11View project →
 Questions
 ## Brick Cleaning FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
+What is a brick wash?
+A brick wash is a clean of a brick wall to remove dirt, staining, mortar haze or efflorescence. Depending on the problem it uses a masonry-safe detergent, a chemical cleaner or a diluted acid wash, rinsed at low pressure. We test a small area first to choose the method.
+How often should brick be cleaned?
+There is no fixed schedule. Brick usually needs cleaning when dirt, soot, efflorescence or growth becomes visible, after construction leaves mortar haze, or before repointing, sealing or selling a property.
 Do you also remove paint from brick?
 Yes. Paint and old coatings are handled by our separate paint removal service, which uses chemical strippers, low-pressure rinsing or gentle media blasting after a test patch.
 What is a brick acid wash?
@@ -7397,6 +7420,7 @@ QuoteFree assessment, fixed written price
 - 
 - 
 - 
+- 
 Roof moss removal, also called roof demossing, treats moss, algae and lichen at the root instead of scraping or blasting it off. Black streaks on shingles are algae; green cushions are moss. Both hold moisture against the roof, lift shingle edges and speed up wear — especially on north-facing and tree-shaded slopes common across the GTA.
 ## Roofs we clean
 - Asphalt shingle roofs
@@ -7409,6 +7433,13 @@ Roof moss removal, also called roof demossing, treats moss, algae and lichen at 
 - High pressure blasts off protective granules, shortening roof life.
 - It can lift and break shingles and force water under them.
 - Cedar shakes split and fur when hit with high pressure.
+## Roof moss removal methods compared
+There are three common ways to get moss off a roof. Only one kills it at the root without wearing the roof down.
+MethodHow it worksDownside
+Scraping or brushingMoss is pulled or brushed off by handRoots stay behind so moss grows back, scraping can loosen granules, and it means walking on the roof
+Pressure washingA high-pressure wand blasts the growth offStrips granules, can lift shingles, splits cedar and forces water under the roof covering
+Soft washing (our method)A roof-safe cleaner is applied at low pressure, left to dwell and rinsed gentlyNeeds above-freezing weather and time to work, so it is booked in spring and fall
+The same reasoning applies to siding and stucco; see soft washing vs pressure washing and can pressure washing damage surfaces?
 ## Soft wash roof cleaning: our process
 Treatment is applied at low pressure, dwells to kill moss and algae, and the dead growth is gently rinsed or left to weather away. Landscaping is pre-wet and protected, and gutters are cleared of debris.
 ## Cedar shake roof moss removal
@@ -7482,6 +7513,8 @@ Will roof cleaning harm my plants or garden?
 No. Landscaping around the house is pre-wet and protected before treatment, and the roof is rinsed at low pressure, so gardens and shrubs are not harmed.
 How much does roof moss removal cost in Toronto?
 Roofs are priced per job, not by the square foot, because size, pitch, height, roof material and how heavy the growth is all change the work. We look at the roof and give a free fixed written quote; call (416) 663-8000 or see our pressure washing prices page for how jobs are priced.
+Can I remove roof moss myself?
+Small patches on a low roof can be brushed off gently from a ladder, but working on a roof is dangerous, scraping leaves the roots behind and a pressure washer damages shingles. For whole slopes, steep or high roofs and cedar shakes, a professional low-pressure soft wash is safer.
 Is roof demossing the same as roof cleaning?
 Roof demossing is the part of roof cleaning that kills and removes moss. A full roof cleaning also treats algae streaks and lichen and clears debris from the gutters.
 How much does roof cleaning cost?
@@ -20935,6 +20968,10 @@ Steel, aluminium, concrete, brick, stone, wood and swimming pool shells, dependi
 How messy is mobile sandblasting?
 We contain the work area, protect landscaping and windows, and collect the debris. Dustless blasting uses water to cut dust dramatically compared with dry blasting.
 ## Brick Cleaning
+What is a brick wash?
+A brick wash is a clean of a brick wall to remove dirt, staining, mortar haze or efflorescence. Depending on the problem it uses a masonry-safe detergent, a chemical cleaner or a diluted acid wash, rinsed at low pressure. We test a small area first to choose the method.
+How often should brick be cleaned?
+There is no fixed schedule. Brick usually needs cleaning when dirt, soot, efflorescence or growth becomes visible, after construction leaves mortar haze, or before repointing, sealing or selling a property.
 Do you also remove paint from brick?
 Yes. Paint and old coatings are handled by our separate paint removal service, which uses chemical strippers, low-pressure rinsing or gentle media blasting after a test patch.
 What is a brick acid wash?
@@ -21194,6 +21231,8 @@ Will roof cleaning harm my plants or garden?
 No. Landscaping around the house is pre-wet and protected before treatment, and the roof is rinsed at low pressure, so gardens and shrubs are not harmed.
 How much does roof moss removal cost in Toronto?
 Roofs are priced per job, not by the square foot, because size, pitch, height, roof material and how heavy the growth is all change the work. We look at the roof and give a free fixed written quote; call (416) 663-8000 or see our pressure washing prices page for how jobs are priced.
+Can I remove roof moss myself?
+Small patches on a low roof can be brushed off gently from a ladder, but working on a roof is dangerous, scraping leaves the roots behind and a pressure washer damages shingles. For whole slopes, steep or high roofs and cedar shakes, a professional low-pressure soft wash is safer.
 Is roof demossing the same as roof cleaning?
 Roof demossing is the part of roof cleaning that kills and removes moss. A full roof cleaning also treats algae streaks and lichen and clears debris from the gutters.
 How much does roof cleaning cost?
@@ -23253,12 +23292,12 @@ Typical clientsHomeowners, builders, commercial owners
 AvailabilityTest patch before full work
 Have a similar surface? Read more about our brick cleaning service or request a free, fixed written quote.
 ## Common questions about brick cleaning
+What is a brick wash?
+A brick wash is a clean of a brick wall to remove dirt, staining, mortar haze or efflorescence. Depending on the problem it uses a masonry-safe detergent, a chemical cleaner or a diluted acid wash, rinsed at low pressure. We test a small area first to choose the method.
+How often should brick be cleaned?
+There is no fixed schedule. Brick usually needs cleaning when dirt, soot, efflorescence or growth becomes visible, after construction leaves mortar haze, or before repointing, sealing or selling a property.
 Do you also remove paint from brick?
 Yes. Paint and old coatings are handled by our separate paint removal service, which uses chemical strippers, low-pressure rinsing or gentle media blasting after a test patch.
-What is a brick acid wash?
-An acid wash dissolves mortar smears and mineral stains from new or old brick. It must be correctly diluted, tested and neutralised to avoid burning the brick.
-Do you clean interior brick?
-Yes — interior brick walls and fireplaces can be cleaned with low-moisture methods and full protection of the room.
 ## 
 - 
 - 
@@ -23573,12 +23612,12 @@ Typical clientsHomeowners, builders, commercial owners
 AvailabilityTest patch before full work
 Have a similar surface? Read more about our brick cleaning service or request a free, fixed written quote.
 ## Common questions about brick cleaning
+What is a brick wash?
+A brick wash is a clean of a brick wall to remove dirt, staining, mortar haze or efflorescence. Depending on the problem it uses a masonry-safe detergent, a chemical cleaner or a diluted acid wash, rinsed at low pressure. We test a small area first to choose the method.
+How often should brick be cleaned?
+There is no fixed schedule. Brick usually needs cleaning when dirt, soot, efflorescence or growth becomes visible, after construction leaves mortar haze, or before repointing, sealing or selling a property.
 Do you also remove paint from brick?
 Yes. Paint and old coatings are handled by our separate paint removal service, which uses chemical strippers, low-pressure rinsing or gentle media blasting after a test patch.
-What is a brick acid wash?
-An acid wash dissolves mortar smears and mineral stains from new or old brick. It must be correctly diluted, tested and neutralised to avoid burning the brick.
-Do you clean interior brick?
-Yes — interior brick walls and fireplaces can be cleaned with low-moisture methods and full protection of the room.
 ## 
 - 
 - 
@@ -23736,12 +23775,12 @@ Typical clientsHomeowners, builders, commercial owners
 AvailabilityTest patch before full work
 Have a similar surface? Read more about our brick cleaning service or request a free, fixed written quote.
 ## Common questions about brick cleaning
+What is a brick wash?
+A brick wash is a clean of a brick wall to remove dirt, staining, mortar haze or efflorescence. Depending on the problem it uses a masonry-safe detergent, a chemical cleaner or a diluted acid wash, rinsed at low pressure. We test a small area first to choose the method.
+How often should brick be cleaned?
+There is no fixed schedule. Brick usually needs cleaning when dirt, soot, efflorescence or growth becomes visible, after construction leaves mortar haze, or before repointing, sealing or selling a property.
 Do you also remove paint from brick?
 Yes. Paint and old coatings are handled by our separate paint removal service, which uses chemical strippers, low-pressure rinsing or gentle media blasting after a test patch.
-What is a brick acid wash?
-An acid wash dissolves mortar smears and mineral stains from new or old brick. It must be correctly diluted, tested and neutralised to avoid burning the brick.
-Do you clean interior brick?
-Yes — interior brick walls and fireplaces can be cleaned with low-moisture methods and full protection of the room.
 ## 
 - 
 - 
@@ -23896,12 +23935,12 @@ Typical clientsHomeowners, builders, commercial owners
 AvailabilityTest patch before full work
 Have a similar surface? Read more about our brick cleaning service or request a free, fixed written quote.
 ## Common questions about brick cleaning
+What is a brick wash?
+A brick wash is a clean of a brick wall to remove dirt, staining, mortar haze or efflorescence. Depending on the problem it uses a masonry-safe detergent, a chemical cleaner or a diluted acid wash, rinsed at low pressure. We test a small area first to choose the method.
+How often should brick be cleaned?
+There is no fixed schedule. Brick usually needs cleaning when dirt, soot, efflorescence or growth becomes visible, after construction leaves mortar haze, or before repointing, sealing or selling a property.
 Do you also remove paint from brick?
 Yes. Paint and old coatings are handled by our separate paint removal service, which uses chemical strippers, low-pressure rinsing or gentle media blasting after a test patch.
-What is a brick acid wash?
-An acid wash dissolves mortar smears and mineral stains from new or old brick. It must be correctly diluted, tested and neutralised to avoid burning the brick.
-Do you clean interior brick?
-Yes — interior brick walls and fireplaces can be cleaned with low-moisture methods and full protection of the room.
 ## 
 - 
 - 
@@ -24699,12 +24738,12 @@ Typical clientsHomeowners, builders, commercial owners
 AvailabilityTest patch before full work
 Have a similar surface? Read more about our brick cleaning service or request a free, fixed written quote.
 ## Common questions about brick cleaning
+What is a brick wash?
+A brick wash is a clean of a brick wall to remove dirt, staining, mortar haze or efflorescence. Depending on the problem it uses a masonry-safe detergent, a chemical cleaner or a diluted acid wash, rinsed at low pressure. We test a small area first to choose the method.
+How often should brick be cleaned?
+There is no fixed schedule. Brick usually needs cleaning when dirt, soot, efflorescence or growth becomes visible, after construction leaves mortar haze, or before repointing, sealing or selling a property.
 Do you also remove paint from brick?
 Yes. Paint and old coatings are handled by our separate paint removal service, which uses chemical strippers, low-pressure rinsing or gentle media blasting after a test patch.
-What is a brick acid wash?
-An acid wash dissolves mortar smears and mineral stains from new or old brick. It must be correctly diluted, tested and neutralised to avoid burning the brick.
-Do you clean interior brick?
-Yes — interior brick walls and fireplaces can be cleaned with low-moisture methods and full protection of the room.
 ## 
 - 
 - 
@@ -26149,12 +26188,12 @@ Typical clientsHomeowners, builders, commercial owners
 AvailabilityTest patch before full work
 Have a similar surface? Read more about our brick cleaning service or request a free, fixed written quote.
 ## Common questions about brick cleaning
+What is a brick wash?
+A brick wash is a clean of a brick wall to remove dirt, staining, mortar haze or efflorescence. Depending on the problem it uses a masonry-safe detergent, a chemical cleaner or a diluted acid wash, rinsed at low pressure. We test a small area first to choose the method.
+How often should brick be cleaned?
+There is no fixed schedule. Brick usually needs cleaning when dirt, soot, efflorescence or growth becomes visible, after construction leaves mortar haze, or before repointing, sealing or selling a property.
 Do you also remove paint from brick?
 Yes. Paint and old coatings are handled by our separate paint removal service, which uses chemical strippers, low-pressure rinsing or gentle media blasting after a test patch.
-What is a brick acid wash?
-An acid wash dissolves mortar smears and mineral stains from new or old brick. It must be correctly diluted, tested and neutralised to avoid burning the brick.
-Do you clean interior brick?
-Yes — interior brick walls and fireplaces can be cleaned with low-moisture methods and full protection of the room.
 ## 
 - 
 - 

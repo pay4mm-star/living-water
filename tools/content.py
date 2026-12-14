@@ -317,8 +317,8 @@ svc("sandblasting-services",
 
 svc("brick-cleaning-paint-removal",
     group="core", nav="Brick Cleaning", short="Brick",
-    title="Brick Cleaning Toronto | Brick Washing & Acid Washing",
-    desc="Brick cleaning in Toronto & the GTA: brick washing, acid washing and stain, soot and mortar-haze removal for homes and buildings, without harming the mortar.",
+    title="Brick Cleaning Toronto | Brick Wash & Acid Wash Cleaners",
+    desc="Brick cleaning and brick wash services in Toronto & the GTA: test-first washing, acid washing and soot, stain and mortar-haze removal by insured brick cleaners.",
     h1="Brick Cleaning in Toronto & the GTA",
     sub="Professional brick washing and acid washing without unnecessary damage to brick, mortar, windows or landscaping.",
     hero="brick-wall-paint-removal-pressure-washing", card="brick-masonry-house-cleaning-after",
@@ -327,17 +327,30 @@ svc("brick-cleaning-paint-removal",
     body="""
 <p>Brick collects years of dirt, staining, paint, efflorescence and other build-up. Removing it is not simply a matter of more pressure — the wrong method can scar brick faces, wash out mortar, etch glass and kill landscaping. Once that damage is done, there is no going back.</p>
 <p>That is why we assess the brick and the material to be removed before selecting a cleaning, chemical or blasting method — and always neutralise acid washes properly.</p>
-<h2>Brick cleaning services</h2>
+<h2>Brick cleaning and brick wash services</h2>
 <ul class="ticks cols">
 <li>Exterior brick cleaning</li><li>Interior brick cleaning</li><li>Brick washing</li><li>Dirt, soot and grime removal</li><li>Mortar smear and cement haze removal</li><li>Efflorescence removal</li><li>Brick stain removal</li><li>Chemical brick cleaning and acid washing</li><li>Brick restoration and surface preparation</li>
 </ul>
 <p>Need paint or an old coating taken off brick? That is its own service: see <a href="/paint-removal/">paint removal</a>.</p>
 <h2>Brick pressure washing, done safely</h2>
 <p>Brick pressure washing is about control, not force. Too much pressure erodes the face of the brick and blows out mortar, so we test first, use the lowest pressure that works and combine it with masonry-safe cleaners. For older brick, read <a href="/guides/is-sandblasting-safe-for-brick/">is sandblasting safe for brick</a> and <a href="/guides/cleaning-heritage-brick-and-stone-toronto/">cleaning heritage brick and stone</a>. For mortar smears and cement haze on new brick, see <a href="/guides/remove-mortar-smears-from-brick/">how to remove mortar smears from brick</a>.</p>
+<h2>Brick wash or acid wash? Choosing the right method</h2>
+<p>A "brick wash" can mean anything from a gentle detergent clean to a full acid wash. The right one depends on what is on the wall and how hard the brick is, which is why every job starts with a test patch.</p>
+<table><thead><tr><th>What is on the brick</th><th>Usual method</th><th>What to watch</th></tr></thead><tbody>
+<tr><td>Dirt, traffic grime, algae</td><td>Masonry-safe detergent, dwell time, low-pressure rinse</td><td>Pressure kept low so the brick face and mortar joints are not eroded</td></tr>
+<tr><td>Mortar smears and cement haze on new brick</td><td>Dry scraping first, then a correctly diluted acid wash</td><td>Wall pre-wet, acid neutralised and rinsed; glass, metal and plants protected</td></tr>
+<tr><td>Soot and smoke staining</td><td>Chemical cleaner suited to soot, then rinse</td><td>Tested first, since some brick stains if the wrong product is used</td></tr>
+<tr><td>Efflorescence (white salt bloom)</td><td>Dry brushing, then a cleaner made for efflorescence</td><td>Moisture source checked first; see <a href="/guides/how-to-remove-efflorescence/">how to remove efflorescence</a></td></tr>
+<tr><td>Paint and old coatings</td><td>Strippers or gentle media blasting</td><td>Handled as <a href="/paint-removal/">paint removal</a>; see <a href="/guides/remove-paint-from-brick/">removing paint from brick</a></td></tr>
+<tr><td>Soft, old or heritage brick</td><td>Gentlest method that works, low pressure only</td><td>See <a href="/historical-remediation/">heritage restoration</a></td></tr>
+</tbody></table>
 <h2>What we remove from brick</h2>
 <ul class="ticks"><li><strong>Dirt, soot and traffic grime</strong> on street-facing walls, chimneys and storefronts.</li><li><strong>Paint and old coatings</strong> are handled by our <a href="/paint-removal/">paint removal</a> service, which takes painted brick back to natural brick.</li><li><strong>Mortar smears and cement haze</strong> left on new brick by construction.</li><li><strong>Efflorescence</strong>, the white salt bloom on brick; for larger or recurring problems see <a href="/efflorescence-removal/">efflorescence removal</a>.</li><li><strong>Graffiti</strong> on brick walls; see <a href="/graffiti-removal/">graffiti removal</a>.</li><li><strong>Algae, moss and rust or metal staining</strong> on shaded or wet walls.</li></ul>
 <h2>How a brick cleaning job works</h2>
 <ol><li><strong>Assessment and quote.</strong> We look at the brick type, its age and condition, the mortar and what needs removing, from photos or a site visit, and give you a free fixed written quote.</li><li><strong>Test patch.</strong> The cleaner or stripper is tried on a small, out-of-the-way area so you can see the result before we do the wall.</li><li><strong>Protection.</strong> Windows, doors, trim and plants are masked or pre-wet, and the work area is set up.</li><li><strong>Cleaning.</strong> The cleaner or stripper is applied and given time to work, then rinsed at low pressure. Acid washes are diluted correctly and neutralised.</li><li><strong>Rinse and walkthrough.</strong> We rinse down, clean up and check the wall with you.</li></ol>
+<h2>Hiring brick cleaners in Toronto: what to ask</h2>
+<ul class="ticks"><li><strong>Will you do a test patch?</strong> A good brick cleaner tries the method on a small area before doing the whole wall.</li><li><strong>What pressure and which cleaners will you use?</strong> The answer should depend on the brick, not one setting for every job.</li><li><strong>How are acid washes neutralised?</strong> Acid left in the wall can burn the brick and stain it.</li><li><strong>How will windows, trim and plants be protected?</strong></li><li><strong>Are you insured and WSIB-covered?</strong> Living Water carries $5M liability insurance and WSIB coverage.</li><li><strong>Is the quote fixed and in writing?</strong> Ours is free, fixed and written before work starts.</li></ul>
+<p>More questions are in our guide to <a href="/guides/hiring-a-pressure-washing-contractor/">hiring a pressure washing contractor</a>, and <a href="/guides/can-pressure-washing-damage-surfaces/">can pressure washing damage surfaces?</a> explains what too much pressure does to masonry.</p>
 <h2>Homes, condos and commercial buildings</h2>
 <p>We clean brick on houses, townhomes, condo buildings, plazas, storefronts and new developments. For new homes and subdivisions, see <a href="/masonry-cleaning-for-home-builders/">masonry cleaning for home builders</a>; for condo lobbies and facades, our <a href="/condo-property-manager-pressure-washing-toronto/">condo and property manager page</a>. Older and heritage brick is softer and needs gentler methods, which we cover on our <a href="/historical-remediation/">heritage restoration</a> page. Commercial work can be scheduled after hours.</p>
 <h2>What affects the price of brick cleaning</h2>
@@ -347,7 +360,9 @@ svc("brick-cleaning-paint-removal",
 <p>We clean brick across Toronto and the GTA, including <a href="/pressure-washing-north-york/">North York</a>, <a href="/pressure-washing-etobicoke/">Etobicoke</a>, <a href="/pressure-washing-scarborough/">Scarborough</a>, <a href="/pressure-washing-vaughan/">Vaughan</a>, <a href="/pressure-washing-richmond-hill/">Richmond Hill</a>, <a href="/pressure-washing-markham/">Markham</a>, <a href="/pressure-washing-mississauga/">Mississauga</a> and <a href="/pressure-washing-brampton/">Brampton</a>. For heavy coatings on durable masonry, see <a href="/sandblasting-services/">sandblasting</a>.</p>
 """,
     photos=["new-condo-lobby-brick-cleaning-before|new-condo-lobby-brick-cleaning-after", "downtown-toronto-masonry-restoration-before|downtown-toronto-masonry-restoration-after", "new-building-brick-exterior-cleaning-before|new-building-brick-exterior-cleaning-after", "new-condo-lobby-brick-cleaning-before|new-condo-lobby-brick-cleaning-after", "brick-masonry-house-cleaning-before|brick-masonry-house-cleaning-after", "brick-arch-window-cleaning", "yellow-brick-wall-cleaning", "brick-wall-cleaning-technician", "red-brick-wall-cleaning-before-1|red-brick-wall-cleaning-after-1", "interior-brick-paint-removal-before|interior-brick-paint-removal-after"],
-    faqs=[("Do you also remove paint from brick?", "Yes. Paint and old coatings are handled by our separate paint removal service, which uses chemical strippers, low-pressure rinsing or gentle media blasting after a test patch."),
+    faqs=[("What is a brick wash?", "A brick wash is a clean of a brick wall to remove dirt, staining, mortar haze or efflorescence. Depending on the problem it uses a masonry-safe detergent, a chemical cleaner or a diluted acid wash, rinsed at low pressure. We test a small area first to choose the method."),
+          ("How often should brick be cleaned?", "There is no fixed schedule. Brick usually needs cleaning when dirt, soot, efflorescence or growth becomes visible, after construction leaves mortar haze, or before repointing, sealing or selling a property."),
+          ("Do you also remove paint from brick?", "Yes. Paint and old coatings are handled by our separate paint removal service, which uses chemical strippers, low-pressure rinsing or gentle media blasting after a test patch."),
           ("What is a brick acid wash?", "An acid wash dissolves mortar smears and mineral stains from new or old brick. It must be correctly diluted, tested and neutralised to avoid burning the brick."),
           ("Do you clean interior brick?", "Yes — interior brick walls and fireplaces can be cleaned with low-moisture methods and full protection of the room."),
           ("Can you pressure wash brick?", "Yes, but with control. High pressure can erode the brick face and blow out mortar, so we use the lowest pressure that works together with a masonry-safe cleaner, after a test patch."),
@@ -900,8 +915,8 @@ svc("house-washing", group="sub", parent="residential-power-washing", nav="House
     service_type="House washing")
 
 svc("roof-cleaning", group="sub", parent="residential-power-washing", nav="Roof Cleaning & Moss Removal", short="Roofs",
-    title="Roof Moss Removal Toronto | Soft Wash Roof Cleaning",
-    desc="Roof moss removal and soft wash roof cleaning in Toronto & the GTA. Moss, algae and lichen killed at the root, no high pressure. Free written quote.",
+    title="Roof Moss Removal Services Toronto | Soft Wash Roof Cleaning",
+    desc="Roof moss removal and roof demossing services in Toronto & the GTA: moss, algae and lichen killed at the root by low-pressure soft washing. Free fixed quote.",
     h1="Roof Moss Removal & Roof Cleaning in Toronto & the GTA",
     sub="Moss, algae streaks and lichen removed from asphalt, cedar, ceramic and metal roofs — with low-pressure soft washing, never a high-pressure wand.",
     hero="roof-moss-removal-soft-wash", card="roof-moss-washing-ladder",
@@ -913,6 +928,14 @@ svc("roof-cleaning", group="sub", parent="residential-power-washing", nav="Roof 
 <ul class="ticks cols"><li>Asphalt shingle roofs</li><li>Cedar shake and shingle roofs</li><li>Ceramic and clay tile</li><li>Metal roofs</li><li>Flat roofs and rooftop terraces</li><li>Gutters and downspouts</li></ul>
 <h2>Why we never pressure wash shingles</h2>
 <ul class="ticks"><li>High pressure blasts off protective granules, shortening roof life.</li><li>It can lift and break shingles and force water under them.</li><li>Cedar shakes split and fur when hit with high pressure.</li></ul>
+<h2>Roof moss removal methods compared</h2>
+<p>There are three common ways to get moss off a roof. Only one kills it at the root without wearing the roof down.</p>
+<table><thead><tr><th>Method</th><th>How it works</th><th>Downside</th></tr></thead><tbody>
+<tr><td>Scraping or brushing</td><td>Moss is pulled or brushed off by hand</td><td>Roots stay behind so moss grows back, scraping can loosen granules, and it means walking on the roof</td></tr>
+<tr><td>Pressure washing</td><td>A high-pressure wand blasts the growth off</td><td>Strips granules, can lift shingles, splits cedar and forces water under the roof covering</td></tr>
+<tr><td>Soft washing (our method)</td><td>A roof-safe cleaner is applied at low pressure, left to dwell and rinsed gently</td><td>Needs above-freezing weather and time to work, so it is booked in spring and fall</td></tr>
+</tbody></table>
+<p>The same reasoning applies to siding and stucco; see <a href="/guides/soft-washing-vs-pressure-washing/">soft washing vs pressure washing</a> and <a href="/guides/can-pressure-washing-damage-surfaces/">can pressure washing damage surfaces?</a></p>
 <h2>Soft wash roof cleaning: our process</h2>
 <p>Treatment is applied at low pressure, dwells to kill moss and algae, and the dead growth is gently rinsed or left to weather away. Landscaping is pre-wet and protected, and gutters are cleared of debris.</p>
 <h2>Cedar shake roof moss removal</h2>
@@ -946,6 +969,7 @@ svc("roof-cleaning", group="sub", parent="residential-power-washing", nav="Roof 
           ("Can roof moss be removed in winter?", "Roof soft washing is done in spring and fall, when moss is actively growing and temperatures are above freezing. Roofs are not cleaned in icy conditions for safety, so winter enquiries can still get a free written quote, with the work scheduled for suitable weather."),
           ("Will roof cleaning harm my plants or garden?", "No. Landscaping around the house is pre-wet and protected before treatment, and the roof is rinsed at low pressure, so gardens and shrubs are not harmed."),
           ("How much does roof moss removal cost in Toronto?", "Roofs are priced per job, not by the square foot, because size, pitch, height, roof material and how heavy the growth is all change the work. We look at the roof and give a free fixed written quote; call (416) 663-8000 or see our pressure washing prices page for how jobs are priced."),
+          ("Can I remove roof moss myself?", "Small patches on a low roof can be brushed off gently from a ladder, but working on a roof is dangerous, scraping leaves the roots behind and a pressure washer damages shingles. For whole slopes, steep or high roofs and cedar shakes, a professional low-pressure soft wash is safer."),
           ("Is roof demossing the same as roof cleaning?", "Roof demossing is the part of roof cleaning that kills and removes moss. A full roof cleaning also treats algae streaks and lichen and clears debris from the gutters.")],
     service_type="Roof cleaning")
 
