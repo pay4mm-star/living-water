@@ -428,7 +428,7 @@ def home():
 <section class="soft"><div class="wrap split">
 <div><span class="pill light">For Property Managers</span><h2>Commercial pressure washing in Toronto</h2>
 <p>We clean plazas, storefronts, office and condo buildings, parking garages, loading docks, warehouses and plants across Toronto and the GTA. We can schedule around your tenants, including early mornings, after hours and weekends, and send a Certificate of Insurance and WSIB clearance before we start.</p>
-<ul class="ticks"><li><a href="/commercial-power-washing/">Commercial pressure washing</a> for storefronts, sidewalks, plazas and building exteriors</li><li><a href="/condo-property-manager-pressure-washing-toronto/">Condo and property management</a>: facades, garages, <a href="/elevator-pit-cleaning/">elevator pits</a> and <a href="/graffiti-removal/">graffiti</a></li><li><a href="/industrial-power-washing/">Industrial pressure washing</a> and hydro jetting for plants, floors and equipment</li><li>One fixed written quote per property, with before-and-after photos for your records</li></ul>
+<ul class="ticks"><li><a href="/commercial-power-washing/">Commercial pressure washing</a> for storefronts, sidewalks, plazas and building exteriors</li><li><a href="/condo-property-manager-pressure-washing-toronto/">Condo and property management</a>: facades, garages, <a href="/elevator-pit-cleaning/">elevator pits</a> and <a href="/graffiti-removal/">graffiti</a></li><li><a href="/industrial-power-washing/">Industrial pressure washing</a> and hydro jetting for plants, floors and equipment</li><li><a href="/outdoor-event-venue-cleanup/">Outdoor event and venue clean-up</a>: plazas, patios and seating washed before and after concerts, festivals and events</li><li>One fixed written quote per property, with before-and-after photos for your records</li></ul>
 <a class="btn" href="/contact/#quote">Get a commercial quote</a></div>
 <div>{img("crew-washing-a-plaza", "(max-width:1000px) 100vw, 45vw")}</div>
 </div></section>
@@ -925,6 +925,7 @@ Sitemap: {SITE}/sitemap.xml
 - [Condo and property manager services]({SITE}/condo-property-manager-pressure-washing-toronto/)
 - [Masonry cleaning for home builders]({SITE}/masonry-cleaning-for-home-builders/)
 - [Heritage masonry cleaning and historical restoration in Vaughan and King City]({SITE}/heritage-restoration-vaughan/)
+- [Outdoor event and venue clean-up pressure washing (concerts, festivals, plazas, patios)]({SITE}/outdoor-event-venue-cleanup/)
 - [Pressure washing guides]({SITE}/guides/)
 - [Customer reviews]({SITE}/reviews/)
 - [FAQ]({SITE}/faq/)

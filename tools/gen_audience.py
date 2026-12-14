@@ -146,3 +146,64 @@ def heritage_vaughan_page():
 
 
 heritage_vaughan_page()
+
+# ---- Outdoor venue & event clean-up landing page (owner request Dec 14 2026: large outdoor venue event clean-ups,
+# concerts, festivals). Framed as a service; no claims of specific past events. Scheduling (overnight/weekends),
+# hot water, gum/grease removal, COI + WSIB, drainage planning are existing stated facts on the site.
+EV_URL = "/outdoor-event-venue-cleanup/"
+EV_FAQS = [
+    ("Who does pressure washing for outdoor event clean-up in Toronto?",
+     "Living Water Pressure Wash Services pressure washes outdoor venues and event sites across Toronto and the GTA, before events and after them: plazas, patios, walkways, concourses, seating areas and parking lots. Based in Vaughan, working since 1998, $5M insured and WSIB covered. Call (416) 663-8000 for a free fixed written quote."),
+    ("Can you clean between days of a multi-day festival or concert series?",
+     "Yes, that can be planned. Work can be scheduled overnight, early in the morning or on weekends, so paved areas can be washed down between event days. Tell us the event dates and the access windows when you ask for a quote."),
+    ("What do you remove after an event?",
+     "Spilled food and drink, grease around food vendor and barbecue areas, gum, sticky residue and ground-in dirt from foot traffic on concrete, pavers, interlock, stone and asphalt. Hot water is used for grease, and the pressure is matched to each surface."),
+    ("Where does the wash water go?",
+     "Grease and cleaning residue must not run into storm drains. We plan how wash water will be directed or recovered during the site walk, based on the site's drainage and the local rules."),
+    ("Do you provide insurance and WSIB paperwork for event sites?",
+     "Yes. We carry $5 million in commercial general liability insurance and WSIB coverage, and supply a Certificate of Insurance and WSIB clearance with the quote."),
+    ("How is event clean-up pressure washing priced?",
+     "Each site is quoted individually: the area and surfaces, how heavily they are soiled, the access windows, water supply, drainage and time on site. You get a fixed written price before work starts."),
+]
+
+
+def event_cleanup_page():
+    sections = '''<h2>Outdoor venues and event sites we clean</h2>
+<ul class="ticks cols"><li>Outdoor concert venues and amphitheatres</li><li>Festival and fair grounds</li><li>Stadium, arena and civic plazas</li><li>Public squares and street-event areas</li><li>Wedding and banquet venues with outdoor space</li><li>Golf and country clubs</li><li>Wineries and estate venues</li><li>Restaurant and hotel patios</li></ul>
+<h2>Before the event: get the site guest-ready</h2>
+<ul class="ticks"><li><strong>Plazas, patios and walkways</strong> washed of dirt, algae and staining</li>
+<li><strong>Entrances, steps and building fronts</strong> in brick, stone or concrete</li>
+<li><strong>Concrete seating, stairs and concourses</strong></li>
+<li><strong>Parking lots and drop-off areas</strong></li>
+<li><strong>Interlock and pavers</strong> cleaned, and re-sanded and sealed where needed (see <a href="/paver-stone-sealing/">paver sealing</a>)</li>
+<li><strong>Graffiti</strong> removed from walls and hard surfaces (see <a href="/graffiti-removal/">graffiti removal</a>)</li></ul>
+<h2>After the event: wash-down and clean-up</h2>
+<p>Once the crowd has gone and the litter has been picked up, what is left on the ground is the hard part: spilled drinks and food, grease around food vendors and barbecues, gum, sticky residue and a film of dirt from thousands of feet. Left in place it stains, smells and becomes a slip hazard.</p>
+<ul class="ticks"><li><strong>Hot-water pressure washing</strong> to cut grease and sugary residue</li>
+<li><strong>Gum removal</strong> from high-traffic paving</li>
+<li><strong>Surface-matched pressure</strong> for concrete, pavers, natural stone and asphalt, so joints and soft stone are not damaged</li>
+<li><strong>Wash-downs between event days</strong>, scheduled overnight or early in the morning</li></ul>
+<h2>Planned around your event calendar</h2>
+<p>Work can be scheduled overnight, early in the morning or on weekends, so it does not clash with set-up, performances or guests. When you ask for a quote, tell us:</p>
+<ul class="ticks"><li>The event dates and the time windows when the site is free</li><li>The areas and surfaces to be cleaned, with a site plan or photos if you have them</li><li>Where water can be drawn from, and where the drains are</li><li>Any access limits, such as stages, fencing or vendor set-ups that stay in place</li></ul>
+<h2>Wash water, drainage and paperwork</h2>
+<p>Grease and cleaning residue must not run into storm drains, so we plan how wash water will be directed or recovered during the site walk. Every job comes with a fixed written quote, a Certificate of Insurance ($5 million commercial general liability) and WSIB clearance.</p>
+<h2>Across Toronto and the GTA</h2>
+<p>Living Water is based in Vaughan and works across <a href="/pressure-washing-toronto/">Toronto</a> and the GTA, including <a href="/pressure-washing-mississauga/">Mississauga</a>, <a href="/pressure-washing-brampton/">Brampton</a>, <a href="/pressure-washing-markham/">Markham</a>, <a href="/pressure-washing-vaughan/">Vaughan</a>, <a href="/pressure-washing-oakville/">Oakville</a> and <a href="/pressure-washing-hamilton/">Hamilton</a>. For year-round property work, see <a href="/commercial-power-washing/">commercial pressure washing</a> and <a href="/parking-garage-cleaning/">parking garage cleaning</a>.</p>'''
+    figs = ["crew-washing-a-plaza", "paver-plaza-during-washing", "paver-plaza-after-pressure-washing",
+            "sidewalk-and-bench-steam-cleaning", "storefront-sidewalk-hot-water-cleaning-1", "large-patterned-paver-patio-with-raised-steps-after-cleaning"]
+    _aud_page(EV_URL,
+              [("Home", "/"), ("Services", "/power-washing-services/"), ("Commercial Pressure Washing", "/commercial-power-washing/"), ("Outdoor Event & Venue Clean-Up", EV_URL)],
+              "Outdoor Venues · Events",
+              "Outdoor Event &amp; Venue Clean-Up Pressure Washing in Toronto",
+              "Plazas, patios, walkways and seating areas washed before guests arrive and after the crowd leaves, for concerts, festivals and outdoor events.",
+              "hot-water-washing-of-a-plaza",
+              "Living Water Pressure Wash Services, based in Vaughan and working since 1998, pressure washes outdoor venues and event sites across Toronto and the GTA, before events and after them. Crews clean plazas, patios, walkways, concourses, concrete seating and parking lots, and wash down spilled food and drink, grease and gum with hot-water equipment, scheduled overnight, early in the morning or on weekends around the event calendar. $5M insured, WSIB covered, free fixed written quotes.",
+              sections, figs, EV_FAQS,
+              "Event Clean-Up Pressure Washing Toronto | Outdoor Venues",
+              "Pressure washing for outdoor venues and events in Toronto and the GTA: plazas, patios and seating washed before guests arrive and after the crowd leaves.",
+              [("/commercial-power-washing/", "Commercial pressure washing"), ("/graffiti-removal/", "Graffiti removal"), ("/paver-stone-sealing/", "Paver sealing"),
+               ("/parking-garage-cleaning/", "Parking garage cleaning"), ("/contact/", "Get a free quote")])
+
+
+event_cleanup_page()
