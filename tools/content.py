@@ -14,7 +14,7 @@ GEO = (43.847417, -79.4671317)
 HOURS_TXT = "Mon–Fri 7:00 am – 6:00 pm · Emergency line 24/7"
 GBP_MAPS = "https://maps.google.com/?cid=3293989718493407238"
 GBP_REVIEW = "https://g.page/r/CQaollgymrYtEBM/review"
-GBP_RATING, GBP_COUNT = "5.0", 40
+GBP_RATING, GBP_COUNT = "4.9", 39
 SAME_AS = [GBP_MAPS, "https://www.instagram.com/livingwaterpws/", "https://www.linkedin.com/company/109673491", "https://www.facebook.com/profile.php?id=61591422574209"]
 GA_ID = "G-38Z601679N"
 

@@ -36,7 +36,7 @@ CITIES = [
          hero="heritage-red-brick-building-cleaning", nearby=["north-york", "scarborough", "etobicoke", "vaughan"]),
     dict(slug="north-york", name="North York", region="City of Toronto",
          title="Pressure Washing Services North York | Condos & Graffiti",
-         desc="Pressure washing services in North York for homes, condos, garages and storefronts, plus graffiti removal. Since 1998, $5M insured, 5.0★ Google. Free quotes.",
+         desc="Pressure washing services in North York for homes, condos, garages and storefronts, plus graffiti removal. Since 1998, $5M insured, 4.9★ Google. Free quotes.",
          hoods=["Willowdale", "York Mills", "Bayview Village", "Don Mills", "Hoggs Hollow", "Bathurst Manor", "Downsview", "Newtonbrook", "Armour Heights"],
          intro=["North York mixes 1950s bungalows in Don Mills and Bathurst Manor with large custom homes in York Mills, Bayview Village and Hoggs Hollow — many finished in natural stone, precast and wide interlock driveways that stain, green over and bloom with efflorescence.",
                 "Along Yonge Street, condo towers, parking garages and retail podiums need regular commercial washing and elevator pit maintenance. Living Water serves North York homes, condominium corporations and commercial properties every week."],
