@@ -259,8 +259,8 @@ svc("industrial-power-washing",
 
 svc("sandblasting-services",
     group="core", nav="Sandblasting & Media Blasting", short="Sandblasting",
-    title="Sandblasting Toronto & GTA | Dustless & Media Blasting",
-    desc="Mobile sandblasting in Toronto & the GTA: dustless, soda, micro and dry ice blasting for brick, concrete, steel and pools. Free fixed written quotes.",
+    title="Sandblasting Toronto | Mobile Dustless & Media Blasting",
+    desc="Mobile sandblasting company in Toronto & the GTA: dustless, soda, media and dry ice blasting for brick, concrete, steel and pools. Free fixed written quotes.",
     h1="Sandblasting & Dustless Media Blasting in Toronto & the GTA",
     sub="The efficient way to strip rust, scale, stains and old coatings and prepare surfaces for painting.",
     hero="dustless-sandblasting-concrete", card="media-blasting-stone-technician",
@@ -269,7 +269,8 @@ svc("sandblasting-services",
     body="""
 <p>Sandblasting — also called abrasive blasting — drives a high-pressure stream of media against a surface to remove rust, scale, stains and old paint. It is the fastest way to prepare <a href="/metal-restoration/">metal</a>, masonry and concrete for painting, coating or other treatments.</p>
 <p>We work for general contractors, pool painting companies, fire restoration firms, renovation and maintenance companies, and residential, commercial and industrial property owners. Our team can explain why a particular blasting method will — or will not — suit your project.</p>
-<h2>Why choose dustless blasting</h2>
+<h2>Mobile dustless sandblasting in Toronto and the GTA</h2>
+<p>Our blasting units are mobile: the equipment comes to your building, pool, yard or plant, so nothing has to be taken apart and hauled to a shop. Dustless (wet) blasting mixes water with the media so dust is captured at the surface, which is why it is our usual choice on occupied, urban and residential sites.</p>
 <ul class="ticks">
 <li><strong>Efficient and effective</strong> — removes rust, scale, stains and old coatings quickly, leaving a clean profile ready for treatment.</li>
 <li><strong>Versatile</strong> — steel and aluminium, brick facades, concrete pool shells, machinery, bridges, tanks, and water and sewage plants.</li>
@@ -284,9 +285,11 @@ svc("sandblasting-services",
 <div><h3>Pool repainting prep</h3><p>Concrete pool shells blasted clean and ready to repaint.</p></div>
 <div><h3>Epoxy coating removal</h3><p>Old epoxy floors and coatings stripped back to sound concrete. See <a href="/guides/how-to-remove-paint-and-epoxy-from-concrete/">removing paint and epoxy from concrete</a>.</p></div>
 </div>
+<h2>Metal and commercial sandblasting</h2>
+<p>On steel and aluminium, blasting removes rust, mill scale and failing paint and leaves a clean profile so the new coating can bond. We blast railings, gates, structural steel, machinery and tanks, and work on commercial and industrial sites including bridges and water and sewage plants. For rust and coating work on metal see <a href="/metal-restoration/">metal restoration</a> and our guide to <a href="/guides/rusty-metal-railings-rust-removal/">removing rust from metal railings</a>; for grease and grime that does not need blasting, <a href="/industrial-power-washing/">industrial pressure washing</a> is often enough.</p>
 <h2>Brick sandblasting, done carefully</h2>
 <p>Brick sandblasting removes paint, soot and heavy staining, but the wrong media or pressure can cut into the face of the brick and the mortar. We assess the brick first, test a small area and, on soft or heritage brick, usually switch to micro blasting or soda blasting at lower pressure. Read <a href="/guides/is-sandblasting-safe-for-brick/">is sandblasting safe for brick?</a> and <a href="/guides/remove-paint-from-brick/">how paint is removed from brick</a>, or see <a href="/brick-cleaning-paint-removal/">brick cleaning and paint removal</a> and <a href="/historical-remediation/">heritage restoration</a>.</p>
-<h2>Sandblasting vs soda vs dry ice blasting</h2>
+<h2>Sandblasting vs soda, media and dry ice blasting</h2>
 <ul class="ticks">
 <li><strong>Sandblasting (abrasive blasting)</strong> — for hard surfaces and heavy rust, scale or coatings on steel and concrete.</li>
 <li><strong>Soda and micro blasting</strong> — gentler media for brick, stone and surfaces that must keep their face.</li>
@@ -312,6 +315,9 @@ svc("sandblasting-services",
           ("Do you blast swimming pools?", "Yes. We blast concrete pool shells to remove failing paint so they can be repainted."),
           ("Do you offer sandblasting in Hamilton, Mississauga, Oakville and Milton?", "Yes. Our sandblasting units are mobile and work across Toronto and the GTA, including Hamilton, Mississauga, Oakville, Milton, Burlington, Vaughan and Scarborough."),
           ("How much does sandblasting cost?", "It depends on the area, the surface, what is being removed, the media, access and containment. Every job gets a free fixed written quote after we see photos or the site."),
+          ("Do you offer mobile sandblasting in Toronto?", "Yes. Our sandblasting and dustless blasting units are mobile and come to your site anywhere in Toronto and the GTA, from our base in Vaughan. Call (416) 663-8000 or email info@livingwater-pws.com with photos for a free fixed written quote."),
+          ("Can you sandblast metal railings, gates and machinery?", "Yes. We blast steel and aluminium to remove rust, scale and old paint so the metal is ready for a new coating, including railings, gates, structural steel, machinery and tanks. Media and pressure are matched to the metal so the substrate is not damaged."),
+          ("Are you a soda blasting and media blasting contractor?", "Yes. Besides sandblasting we offer soda, micro and dry ice blasting, and choose the media for each surface: gentler media for brick, stone and surfaces that must keep their face, and abrasive blasting for heavy rust and coatings on steel and concrete."),
           ("Which is better, dry ice blasting or sandblasting?", "It depends on the job. Sandblasting suits hard surfaces and heavy rust or coatings; dry ice blasting leaves no abrasive waste and suits equipment and sensitive areas. We recommend the method after assessing the surface.")],
     service_type="Sandblasting")
 
@@ -1059,13 +1065,13 @@ svc("paver-stone-sealing", group="sub", parent="stone-restoration", nav="Paver &
     service_type="Paver and stone sealing")
 
 svc("parking-garage-cleaning", group="sub", parent="commercial-power-washing", nav="Parking Garage Cleaning", short="Garages",
-    title="Parking Garage Pressure Washing Toronto | Condo Garages",
-    desc="Parking garage pressure washing in Toronto and the GTA for condos and commercial buildings: hot water removes salt and oil, drains flushed, after hours.",
+    title="Parking Garage Pressure Washing & Cleaning Toronto",
+    desc="Parking garage pressure washing & cleaning in Toronto & the GTA: hot water lifts salt and oil in underground garages and parkades, drains flushed, after hours.",
     h1="Parking Garage Pressure Washing & Cleaning in Toronto",
     sub="Winter salt, sand, oil and grime washed out of underground and above-ground garages — scheduled with your residents and tenants in mind.",
     hero="parking-lot-pressure-washing-crew", card="pressure-washer-set-up-in-a-parking-garage",
     card_text="Spring salt clean-up, oil and grime removal, drains flushed — for condos and commercial garages.",
-    answer="Living Water Pressure Wash Services, based in Vaughan and working across Toronto and the GTA since 1998, pressure washes underground and above-ground parking garages for condominium corporations, property managers and commercial buildings. Hot water removes winter road salt, sand, oil and tire grime from slabs, ramps, curbs and walls, drains are flushed, and the work is done level by level after hours so the garage stays usable. We carry $5M liability insurance and WSIB coverage; call (416) 663-8000 for a free fixed written quote.",
+    answer="Living Water Pressure Wash Services, based in Vaughan and working across Toronto and the GTA since 1998, pressure washes (power washes) underground and above-ground parking garages for condominium corporations, property managers and commercial buildings. Hot water removes winter road salt, sand, oil and tire grime from slabs, ramps, curbs and walls, drains are flushed, and the work is done level by level after hours so the garage stays usable. We carry $5M liability insurance and WSIB coverage; call (416) 663-8000 for a free fixed written quote.",
     body="""
 <p>Road salt carried in on tires and slush sits on garage slabs all winter. Left in place, chlorides soak into concrete and attack the reinforcing steel — one of the main causes of costly garage repairs. A thorough spring wash removes salt before it does more damage.</p>
 <p>Condominium boards and property managers can book garages on a recurring schedule with elevator pits and dumpster areas on the same visit. See <a href="/condo-property-manager-pressure-washing-toronto/">pressure washing for condo and property managers in Toronto</a>.</p>
@@ -1075,8 +1081,10 @@ svc("parking-garage-cleaning", group="sub", parent="commercial-power-washing", n
 <ul class="ticks"><li>Certificate of Insurance ($5M CGL) and WSIB clearance with every quote</li><li>Overnight and weekend scheduling, one level or zone at a time</li><li>Before-and-after photos for the board and reserve-fund records</li><li>One contractor for garages and <a href="/elevator-pit-cleaning/">elevator pits</a></li></ul>
 <h2>When to wash a garage</h2>
 <p>Most buildings book a full wash in spring after salt season. High-traffic garages often add a fall wash or a mid-winter flush of entrances and ramps.</p>
-<h2>Underground parking garage cleaning</h2>
+<h2>Underground parking garage cleaning in Toronto</h2>
 <p>Underground and multi-level garages collect salt, oil and silt that drains and trench grates can't handle on their own. We wash ramps, drive aisles, stalls, curbs and walls with hot water, clear trench drains, and work level by level so residents can keep parking.</p>
+<h2>Above-ground parking structures and parkades</h2>
+<p>Open-air parking structures and rooftop decks take road salt in winter and are also exposed to rain and freeze-thaw, so salt and grime on the deck, ramps, curbs and stair cores are worth removing every spring. We wash them with the same hot-water process as underground garages, zone by zone, with drains flushed as we go. Washing in cold months is possible with hot water when conditions allow; see <a href="/guides/winter-pressure-washing-ontario/">pressure washing in an Ontario winter</a>.</p>
 <h2>How a condo parking garage clean works</h2>
 <ol class="ticks"><li><strong>Site visit and fixed quote:</strong> we walk the garage with the property manager, note levels, drains, oil spots and access, and send a free fixed written quote with our Certificate of Insurance and WSIB clearance.</li><li><strong>Resident notice:</strong> we agree the dates and zones, and provide notice templates so residents know when to move vehicles.</li><li><strong>Zone-by-zone washing:</strong> one level or section at a time, usually overnight or on weekends, so the rest of the garage stays open.</li><li><strong>Salt, oil and drains:</strong> hot water lifts road salt, sand and oil; trench and floor drains are flushed as we go.</li><li><strong>Photos for the board:</strong> before-and-after photos for your records and reserve-fund planning.</li></ol>
 <h2>Choosing a parking garage cleaning company in Toronto</h2>
@@ -1095,6 +1103,8 @@ svc("parking-garage-cleaning", group="sub", parent="commercial-power-washing", n
           ("Why is salt bad for parking garages?", "Chlorides from road salt soak into concrete and corrode the reinforcing steel, leading to spalling and expensive repairs."),
           ("Can residents keep using the garage during cleaning?", "Yes. We work level by level or zone by zone, usually overnight or on weekends, with signage and notice templates for residents."),
           ("Who cleans condo parking garages and parkades in Toronto?", "Living Water Pressure Wash Services cleans underground and above-ground condo parking garages and parkades in Toronto and across the GTA: hot-water washing of slabs and ramps, salt and oil removal and drain flushing, done zone by zone overnight or on weekends. Call (416) 663-8000 or email info@livingwater-pws.com for a free fixed written quote."),
+          ("Do you clean above-ground parking structures and parkades?", "Yes. We pressure wash open-air parking structures, parkades and rooftop parking decks as well as underground garages: decks, ramps, curbs and stair cores are washed with hot water zone by zone, and drains are flushed as we go."),
+          ("Can a parking garage be pressure washed in winter?", "Yes, in many cases. Busy garages often book a mid-winter hot-water flush of entrances, ramps and drive aisles to remove salt, and open-air decks are washed when the weather allows. The full wash is usually booked in spring after salt season."),
           ("Do you also clean elevator pits?", "Yes — many buildings book garage washing and elevator pit cleaning together."),
           ("What should a condo board ask a parking garage cleaning contractor?", "Ask for a Certificate of Insurance and WSIB clearance before the contractor is given access, whether they wash with hot water, how they will split the garage into levels or zones and when (overnight or weekends), how drains will be handled, and for a fixed written price. Living Water sends its $5M CGL certificate and WSIB clearance with every quote, provides resident notice templates and before-and-after photos for the board."),
           ("Will washing the garage clog our floor drains or sump pits?", "Salt, sand and grit are removed as part of the wash, and trench and floor drains are flushed as each zone is cleaned so silt does not stay behind. How wash water is directed or recovered is planned with the property manager during the site walk, based on the garage's drainage."),
