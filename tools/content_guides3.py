@@ -1308,4 +1308,57 @@ dict(slug="remove-mortar-smears-from-brick",
             ("Will you document storm damage for my insurance claim?", "Yes. We document damage with photos and written scopes that you can provide to your insurer. Contact your insurance company as soon as possible after a loss. Our emergency line, (647) 833-4343, is answered 24/7."),
         ],
     ),
+    dict(
+        slug="graffiti-removal-in-winter",
+        title="Graffiti Removal in Winter: What Works in the Cold",
+        meta="Can graffiti be removed in winter in Toronto? How cold affects removers and rinsing, what hot water changes, bylaw deadlines and what to do until it's gone.",
+        hero="graffiti-removal-on-a-brick-wall",
+        related=["graffiti-removal", "commercial-power-washing", "brick-cleaning-paint-removal"],
+        answer="Yes, graffiti can usually be removed in winter, but cold changes how it is done. Chemical removers work more slowly on a cold wall, and rinse water can freeze on walkways, so winter removal relies on hot-water equipment, careful water control and picking milder days for porous brick and stone. Leaving a tag until spring lets the paint soak deeper and attracts more tags, and in Toronto it does not pause a bylaw deadline.",
+        body="""
+<p>Tags do not stop in December. Storefronts, plaza walls, condo garage doors, rail fences and laneway garages across Toronto and the GTA get hit all winter, and owners often assume nothing can be done until spring. In most cases that is not true. This guide explains what cold weather changes, which surfaces can be cleaned in winter, what is better left for a milder day, and how to handle a bylaw notice that arrives in January.</p>
+
+<h2>Can you remove graffiti in winter?</h2>
+<p>Usually, yes. Most graffiti is spray paint or marker, and the method is the same year-round: identify the surface and the paint, test a small area, apply a remover that suits both, let it work, then rinse with controlled pressure. What winter changes is the conditions around that method:</p>
+<ul class="ticks"><li><strong>Removers slow down.</strong> Chemical graffiti removers work best on a surface that is not frozen. On a cold wall they need longer to soften the paint, and the product label sets the temperatures it is meant to be used in.</li><li><strong>Water can freeze.</strong> Rinse water that runs onto a sidewalk, ramp or entrance can turn to ice, which is a slip hazard for the public and for staff.</li><li><strong>Wet masonry stays wet.</strong> Porous brick and stone dry slowly in cold, damp weather, and water left in the surface is exposed to freeze-thaw.</li><li><strong>Short days.</strong> Less daylight means less working time, so jobs are planned more tightly.</li></ul>
+<p>None of these is a reason to leave graffiti up for months. They are reasons to plan the job properly and to use the right equipment.</p>
+
+<h2>Why hot water matters in winter</h2>
+<p>Living Water uses hot-water pressure washing equipment. Hot water helps rinse softened paint and remover residue off the surface in cold weather, and it is the same equipment we use for salt, grease and grime on commercial entrances in winter. It does not replace the remover: on porous brick and concrete, pressure alone tends to push paint deeper and leave a ghost outline of the tag. The remover does the work, and the hot rinse finishes it. For more on methods by surface, see our <a href="/guides/graffiti-removal-guide/">graffiti removal guide</a>.</p>
+
+<h2>What can be cleaned in winter, and what may need to wait</h2>
+<table><thead><tr><th>Surface or situation</th><th>Winter approach</th></tr></thead><tbody>
+<tr><td>Metal doors, shutters, utility boxes and railings</td><td>Usually fine in winter: non-porous, quick to dry, cleaned with a mild remover that protects the finish</td></tr>
+<tr><td>Glass and storefront windows</td><td>Usually fine; solvent and careful hand work, little water</td></tr>
+<tr><td>Concrete walls and barriers</td><td>Often fine with remover and a hot-water rinse, where runoff can be controlled</td></tr>
+<tr><td>Brick and natural stone</td><td>Possible on milder days; porous masonry is tested first and kept from staying saturated before a hard freeze</td></tr>
+<tr><td>Walls above public sidewalks or entrances</td><td>Water managed so it does not freeze where people walk; can be done early or after hours</td></tr>
+<tr><td>Anti-graffiti coatings</td><td>Applied only when the product's temperature and dry-surface requirements are met, which in Ontario often means waiting for spring</td></tr>
+</tbody></table>
+<p>Whether a particular wall can be done now depends on the surface, the paint, where the water will go and the forecast. That is a judgment made on the site or from photos, not a fixed rule.</p>
+
+<h2>Why waiting until spring usually costs more</h2>
+<ul class="ticks"><li><strong>Paint keeps curing.</strong> Fresh paint sits near the surface. The longer it stays, the deeper it can soak into porous brick, stone and concrete, which makes ghosting more likely.</li><li><strong>Tags attract tags.</strong> A wall left marked through the winter tends to collect more graffiti, so the job grows.</li><li><strong>Bylaw deadlines still apply.</strong> In Toronto, Chapter 485 of the Municipal Code requires owners and occupants to keep property free of graffiti. A bylaw officer can issue a notice with a removal deadline, which the City says is usually 20 days, and hate graffiti is treated as a priority. The season does not change that.</li><li><strong>Tenants and customers notice.</strong> A tagged entrance makes a storefront or condo look neglected all season.</li></ul>
+
+<h2>If you have received a graffiti notice in winter</h2>
+<ol class="ticks"><li>Note the deadline on the notice.</li><li>Photograph the graffiti, the surface and the area around it, including the sidewalk or entrance below.</li><li>Send the photos and the deadline to a contractor and ask whether the surface can be done in current conditions.</li><li>If the wall needs a milder day, keep the dates and photos on file so you can show the work was planned.</li></ol>
+<p>Living Water schedules removal around bylaw deadlines whenever possible. Send photos to info@livingwater-pws.com or call (416) 663-8000. Our <a href="/graffiti-removal/">graffiti removal service</a> page explains the City's process in more detail.</p>
+
+<h2>What not to do in the cold</h2>
+<ul class="ticks"><li><strong>Do not blast it with a rented pressure washer.</strong> High pressure on cold, porous brick drives paint in, leaves a ghost and can damage the face of the brick and the mortar. It also leaves water to freeze on the ground.</li><li><strong>Do not paint over tagged brick or stone.</strong> Paint on masonry traps moisture and becomes its own removal job later. See <a href="/guides/remove-paint-from-brick/">removing paint from brick</a> for why.</li><li><strong>Do not mix household chemicals or use strong solvents on unknown surfaces.</strong> Some products stain stone or strip factory finishes on metal.</li><li><strong>Do not leave runoff on walkways.</strong> Ice from a cleaning job is a real slip hazard.</li></ul>
+
+<h2>Commercial and condo properties</h2>
+<p>Storefronts, plazas, condo garages and industrial sites are tagged again and again, and winter is no exception. Living Water removes graffiti as one-off jobs or on a recurring basis for properties that are hit repeatedly, and can work early in the morning or after hours so entrances stay open and runoff is dealt with before foot traffic arrives. Property managers can see how we work on the <a href="/condo-property-manager-pressure-washing-toronto/">condo and property manager page</a>, and winter building and entrance washing is covered by <a href="/commercial-power-washing/">commercial pressure washing</a>. For what is and is not practical to wash in the cold more generally, read <a href="/guides/winter-pressure-washing-ontario/">can you pressure wash in winter in Ontario?</a></p>
+
+<h2>What affects the cost in winter</h2>
+<p>The same things that set the price the rest of the year: the surface, the type and age of the paint, the area and number of tags, height and access, and timing such as after-hours work or a deadline. Winter conditions can add time for water control. Every job gets a free fixed written quote, usually from photos; see <a href="/pressure-washing-prices-toronto/">pressure washing prices</a> for how our quotes work.</p>
+""",
+        faqs=[
+            ("Can graffiti be removed in winter?", "Usually, yes. Metal, glass and concrete can often be cleaned in winter with a suitable remover and a hot-water rinse, as long as runoff is controlled. Porous brick and stone may need a milder day so the masonry is not left saturated before a hard freeze."),
+            ("Is it better to wait until spring to remove graffiti?", "Usually not. The longer paint stays on porous brick, stone and concrete, the deeper it can soak in and the more likely a ghost outline becomes. Tags left up also tend to attract more, and in Toronto a bylaw removal deadline still applies in winter."),
+            ("Does cold weather affect graffiti removers?", "Yes. Chemical removers work more slowly on a cold surface, and each product's label sets the temperatures it is meant to be used in. That is why winter jobs are tested first and timed for the conditions."),
+            ("Can anti-graffiti coatings be applied in winter?", "Only when the coating's temperature and dry-surface requirements are met. In Ontario that often means removing the graffiti now and applying the coating in spring."),
+            ("Do you remove graffiti in Toronto during the winter?", "Yes. Living Water removes graffiti year-round across Toronto and the GTA using hot-water equipment, and can work early or after hours. Send photos to info@livingwater-pws.com or call (416) 663-8000 for a free fixed written quote."),
+        ],
+    ),
 ]
