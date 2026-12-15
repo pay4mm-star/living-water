@@ -138,13 +138,13 @@ svc("commercial-power-washing",
     body="""
 <p>A clean property builds trust before a customer walks in. Living Water serves small businesses and large commercial organizations across Ontario, and many of our clients are property managers, condominium boards and facility managers who need dependable, insured contractors.</p>
 <p>We specialise in removing stains, gum, graffiti and hazardous grease build-up, and in restoring brick and concrete. For concerts, festivals and other outdoor events, see <a href="/outdoor-event-venue-cleanup/">outdoor event and venue clean-up</a>. Work can be scheduled overnight or on weekends to avoid disrupting tenants and customers.</p>
-<h2>Benefits of commercial power washing</h2>
+<h2>Why regular cleaning pays off</h2>
 <ul class="ticks">
 <li><strong>Improved appearance</strong> — clean facades, walkways and entrances help attract customers and protect your reputation.</li>
 <li><strong>Enhanced safety</strong> — removing grime, algae and grease helps prevent slips and falls.</li>
 <li><strong>Longer surface life</strong> — regular cleaning slows deterioration and avoids costly repairs and replacement.</li>
 </ul>
-<h2>Commercial building pressure washing: how a job runs</h2>
+<h2>How a job runs</h2>
 <ol>
 <li><strong>Site walk or photos.</strong> We look at the surfaces, the staining, access, drainage and where tenants and customers move.</li>
 <li><strong>Fixed written quote.</strong> One scope and one price, with the Certificate of Insurance and WSIB clearance attached.</li>
@@ -155,7 +155,7 @@ svc("commercial-power-washing",
 <p>Salt is the main winter problem on commercial entrances and lots; see <a href="/guides/remove-road-salt-stains-concrete-interlock/">how to remove road salt stains</a> and <a href="/guides/how-often-to-pressure-wash-ontario/">how often to pressure wash in Ontario</a> for timing.</p>
 <h2>Choosing a commercial pressure washing company in Toronto</h2>
 <p>When you hire a commercial pressure washing company, ask for a certificate of insurance and WSIB clearance, confirm after-hours scheduling, and get the scope in writing. Our <a href="/guides/how-to-choose-a-pressure-washing-company-toronto/">checklist for choosing a pressure washing company</a> lists the questions to ask, and we send the COI and WSIB clearance with every commercial quote.</p>
-<h2>Commercial properties we clean</h2>
+<h2>Properties we clean</h2>
 <div class="grid g2">
 <div><h3>Construction sites & equipment</h3><p>Mud, dirt and debris removed from sites, hoarding and heavy machinery.</p></div>
 <div><h3>Warehouses & factories</h3><p>Indoor and outdoor washing of floors, walls and loading areas.</p></div>
@@ -164,7 +164,7 @@ svc("commercial-power-washing",
 <div><h3>Restaurants</h3><p>Patios, sidewalks, dumpster pads and grease-stained areas.</p></div>
 <div><h3>Plazas & shared buildings</h3><p>Sidewalks, walls, storefronts and common areas.</p></div>
 </div>
-<h2>Hot water vs cold water for commercial surfaces</h2>
+<h2>Hot water vs cold water</h2>
 <p>Cold water pushes grease and oil around; heat breaks them down. That is why we use hot-water equipment on parking garages, dumpster pads, loading docks, restaurant patios and gum-stained sidewalks, and lower pressure or soft washing on facades, signage and painted surfaces. Our guide on <a href="/guides/how-to-clean-a-dumpster-pad/">how to clean a dumpster pad</a> covers grease, odour and wash water in more detail.</p>
 <h2>Wash water and runoff</h2>
 <p>Municipal sewer bylaws restrict what can enter storm drains. We plan how wash water will be directed or recovered during the site walk, based on the property's drainage and the local rules, and confirm the approach with the property manager before work starts.</p>
@@ -183,9 +183,9 @@ svc("commercial-power-washing",
 <p>Plants, silos, tanks and process equipment are covered by our <a href="/industrial-power-washing/">industrial pressure washing</a> service, and fleets and machinery by <a href="/heavy-equipment-washing/">heavy equipment washing</a>.</p>
 <h2>Maintenance schedules for property managers</h2>
 <p>Many property managers and condominium boards book commercial pressure washing on a schedule rather than one job at a time: entrances, walkways, garages and dumpster areas on a seasonal or monthly cycle, with a spring wash after salt season and a fall clean before winter. We can schedule several properties across the GTA together and send a Certificate of Insurance and WSIB clearance for each site. See <a href="/condo-property-manager-pressure-washing-toronto/">pressure washing for condo and property managers</a>.</p>
-<h2>What affects the price of commercial pressure washing</h2>
+<h2>What affects the price</h2>
 <p>Every commercial job gets a free, fixed written quote after a site walk or photos. The price depends on the area to be cleaned, the type and depth of staining (gum, oil, grease, salt, graffiti), access and work at height, hot water and wash-water handling, after-hours or weekend scheduling, and how often the property is cleaned. See our <a href="/pressure-washing-prices-toronto/">pressure washing prices</a> for published rates.</p>
-<h2>Commercial pressure washing across the GTA</h2>
+<h2>Across Toronto and the GTA</h2>
 <p>From our base in Vaughan we clean commercial properties across <a href="/pressure-washing-toronto/">Toronto</a>, <a href="/pressure-washing-north-york/">North York</a>, <a href="/pressure-washing-etobicoke/">Etobicoke</a>, <a href="/pressure-washing-scarborough/">Scarborough</a>, <a href="/pressure-washing-mississauga/">Mississauga</a>, <a href="/pressure-washing-vaughan/">Vaughan</a>, <a href="/pressure-washing-markham/">Markham</a> and <a href="/pressure-washing-richmond-hill/">Richmond Hill</a>, and throughout the GTA.</p>
 """,
     photos=["commercial-building-exterior-washing", "parking-lot-pressure-washing-crew", "brick-storefront-boom-lift-washing", "condo-column-pressure-washing", "storefront-sidewalk-hot-water-cleaning-1", "office-building-facade-washing", "hospital-facade-washing-at-sunnybrook-health-sciences-centre-toronto-1", "hot-water-washing-of-a-plaza", "commercial-column-restoration"],
