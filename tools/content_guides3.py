@@ -1361,4 +1361,89 @@ dict(slug="remove-mortar-smears-from-brick",
             ("Do you remove graffiti in Toronto during the winter?", "Yes. Living Water removes graffiti year-round across Toronto and the GTA using hot-water equipment, and can work early or after hours. Send photos to info@livingwater-pws.com or call (416) 663-8000 for a free fixed written quote."),
         ],
     ),
+    dict(
+        slug="school-pressure-washing-planning-guide",
+        title="School Pressure Washing: Planning Around the School Year",
+        meta="School pressure washing in Toronto and the GTA: what to clean, which methods suit each surface, and how to schedule around breaks, students and winter salt.",
+        hero="school-building-exterior",
+        related=["commercial-power-washing", "graffiti-removal", "brick-cleaning-paint-removal"],
+        answer="School pressure washing works best when it is planned around the calendar: heavy work such as facade washing, graffiti removal and yard concrete goes into winter break, March break or summer, while entrances get lighter, regular cleaning after hours. Each surface needs its own method, from hot water on gum and grease to low-pressure washing on brick and painted surfaces, and wash water has to be planned before the crew starts.",
+        body="""
+<p>A school's exterior takes more wear than most commercial buildings. Hundreds of students cross the same entrances twice a day, buses idle in the same loop, gum and spilled drinks collect at doors and benches, and winter brings months of road salt tracked over concrete steps. Graffiti tends to show up on the walls that face lanes and parks. Facilities staff and school boards across Toronto and the GTA also work with a fixed problem: the building is full of children for most of the year. This guide covers what usually needs cleaning, which methods suit each surface, and how to fit the work into the school year.</p>
+
+<h2>What needs cleaning on a school property</h2>
+<p>Most school jobs combine several areas, and it is easier and usually better value to scope them together on one written quote:</p>
+<ul class="ticks">
+<li><strong>Main entrances and steps</strong> — gum, ground-in dirt, salt residue and spilled drinks.</li>
+<li><strong>Walkways, yards and play areas</strong> — concrete and pavers with gum, chalk build-up, algae in shaded spots and general grime.</li>
+<li><strong>Bus loops, drop-off lanes and parking lots</strong> — oil drips, tire marks and winter salt.</li>
+<li><strong>Brick and block walls</strong> — dirt lines, efflorescence, staining under downspouts and graffiti.</li>
+<li><strong>Dumpster and loading areas</strong> — grease, food waste and odour near kitchens and cafeterias.</li>
+<li><strong>Benches, bike racks, railings and signage</strong> — gum, grime and tags on metal and painted surfaces.</li>
+</ul>
+
+<h2>Matching the method to the surface</h2>
+<p>A school has almost every surface type in one place, so one pressure setting for everything is a mistake. The right pressure, water temperature and cleaner matter more than the machine. As a general guide:</p>
+<table>
+<thead><tr><th>Area</th><th>Typical build-up</th><th>Usual method</th></tr></thead>
+<tbody>
+<tr><td>Entrance concrete and steps</td><td>Gum, salt residue, dirt</td><td>Hot-water pressure washing with a surface cleaner</td></tr>
+<tr><td>Bus loops and lots</td><td>Oil, tire marks, salt</td><td>Degreaser and hot water</td></tr>
+<tr><td>Brick and block walls</td><td>Dirt, efflorescence, staining</td><td>Lower pressure and a masonry-safe cleaner</td></tr>
+<tr><td>Graffiti on walls and doors</td><td>Spray paint, marker</td><td>Remover matched to the paint and surface, controlled rinse</td></tr>
+<tr><td>Painted doors, signage, metal</td><td>Grime, tags</td><td>Low pressure or soft washing</td></tr>
+<tr><td>Dumpster pads</td><td>Grease, food residue</td><td>Degreaser and hot water, wash water managed</td></tr>
+</tbody>
+</table>
+<p>Hot water matters on entrances because cold water tends to smear gum and grease rather than lift them. Brick is the opposite case: high pressure can etch the face and wash out mortar joints, which is why masonry gets lower pressure and the right cleaner. Our guide on <a href="/guides/can-pressure-washing-damage-surfaces/">whether pressure washing can damage surfaces</a> explains the limits for each material.</p>
+
+<h2>Scheduling around the school year</h2>
+<p>The biggest planning question is not how to clean, but when. A practical pattern for Ontario schools looks like this:</p>
+<ul class="ticks">
+<li><strong>Summer</strong> — the main window for facade and wall washing, efflorescence removal, yard concrete and anything that needs lifts, larger set-ups or several days on site.</li>
+<li><strong>Winter break and March break</strong> — good for graffiti removal, entrance deep cleans and dumpster areas, using hot-water equipment. Porous masonry is better left for a milder stretch so walls are not saturated before a hard freeze.</li>
+<li><strong>During term</strong> — lighter entrance and walkway cleaning, graffiti call-outs and spot work, scheduled after hours, overnight or on weekends so no students are near the equipment.</li>
+</ul>
+<p>Spring is also when a lot of winter damage becomes visible. Salt residue on steps and walkways is worth cleaning as soon as the weather allows; see <a href="/guides/remove-road-salt-stains-concrete-interlock/">how to remove road salt stains</a> for what works on concrete and interlock.</p>
+
+<h2>Graffiti and gum: the recurring jobs</h2>
+<p>Graffiti and gum are the two problems that come back fastest on school grounds. Removing tags quickly, before they attract more, is the usual approach, and many sites set up a standing arrangement so a call-out does not need a new quote each time. On masonry that is hit repeatedly, an anti-graffiti coating can make later removal faster; coatings need suitable temperatures and a dry surface, so in Ontario they are often applied in late spring or summer. Our <a href="/guides/graffiti-removal-guide/">graffiti removal guide</a> covers methods by surface, and <a href="/guides/gum-removal-sidewalks-storefronts/">gum removal from sidewalks</a> explains why hot water is used at entrances.</p>
+
+<h2>Safety and site rules to agree in advance</h2>
+<p>Working on school property means agreeing the ground rules before anyone arrives. A clear plan covers:</p>
+<ul class="ticks">
+<li>Working hours, and which areas must stay open for staff, caretakers or community use.</li>
+<li>How work zones are taped off and signed, especially at doors and walkways.</li>
+<li>Sign-in and any on-site requirements set by the school or board.</li>
+<li>Water and power points, and where trucks and equipment can park.</li>
+<li>Lift access and who operates lifts, if upper walls are included.</li>
+<li>How wash water is directed or recovered, since sewer bylaws restrict what can enter storm drains.</li>
+</ul>
+<p>Living Water plans wash water during the site walk, uses certified boom and scissor lift operators for upper walls, and confirms the plan with the facilities contact before work starts.</p>
+
+<h2>Questions to ask a contractor</h2>
+<p>Before approving a school job, ask for:</p>
+<ol>
+<li>A Certificate of Insurance and WSIB clearance before the crew is on site. Living Water carries $5 million commercial general liability and full WSIB coverage and sends both with every quote.</li>
+<li>A fixed written price with a clear scope, area by area.</li>
+<li>The method for each surface, especially brick and painted areas.</li>
+<li>Confirmation they can work after hours, overnight or on weekends.</li>
+<li>How they will handle wash water and protect landscaping, windows and doors.</li>
+</ol>
+<p>Our guide on <a href="/guides/hiring-a-pressure-washing-contractor/">questions to ask a pressure washing contractor</a> covers these in more detail.</p>
+
+<h2>What affects the cost</h2>
+<p>School jobs vary a lot, so there is no single price. Cost depends on the area to be cleaned, the type and depth of staining (gum, oil, salt, graffiti), access and lift work, wash-water handling, and whether the work is overnight or on weekends. Combining several areas into one visit usually works out better than separate call-outs. See <a href="/pressure-washing-prices-toronto/">pressure washing prices in Toronto</a> for how quotes are built.</p>
+
+<h2>School pressure washing in Toronto and the GTA</h2>
+<p>Living Water has washed school buildings, hospital entrances, office campuses and condo podiums, working around operating hours and safety rules on site. From our base in Vaughan we serve schools and institutional properties across Toronto and the GTA as part of our <a href="/commercial-power-washing/">commercial pressure washing</a> service, with <a href="/graffiti-removal/">graffiti removal</a> and <a href="/brick-cleaning-paint-removal/">brick cleaning</a> quoted on the same scope. For a free fixed written quote, send photos to info@livingwater-pws.com or call (416) 663-8000.</p>
+""",
+        faqs=[
+            ("When is the best time to pressure wash a school?", "Large jobs such as facade washing, yard concrete and anything needing lifts usually fit best in summer. Winter break and March break suit graffiti removal and entrance deep cleans, and lighter entrance cleaning can be done after hours during term."),
+            ("Can school pressure washing be done while classes are running?", "It is best done when students are not on site: after hours, overnight or on weekends, with work zones taped off. That keeps equipment and wash water away from students and keeps entrances usable during the school day."),
+            ("How do you remove gum from school entrances?", "Hot water softens the gum so it releases, and a surface cleaner with controlled pressure lifts gum, grease and grime evenly across the entrance. Cold water tends to smear it instead."),
+            ("Is pressure washing safe for school brick walls?", "Yes, when the method suits the brick. Masonry is washed at lower pressure with a masonry-safe cleaner, because high pressure can etch the brick face and wash out mortar joints."),
+            ("Do you clean schools in Toronto and the GTA?", "Yes. Living Water cleans school buildings, entrances, walkways and yards across Toronto and the GTA, after hours if needed, with $5 million liability insurance and WSIB coverage. Send photos to info@livingwater-pws.com or call (416) 663-8000 for a free fixed written quote."),
+        ],
+    ),
 ]
