@@ -1,6 +1,6 @@
 # Living Water Pressure Wash Services — full site content
 
-Source: https://livingwater-pws.com/ · Updated 2026-12-15
+Source: https://livingwater-pws.com/ · Updated 2026-12-16
 
 
 ---
@@ -4812,18 +4812,28 @@ QuoteFree assessment, fixed written price
 - 
 - 
 - 
+- 
+- 
 When disaster strikes, every hour counts. Our team moves quickly to assess the damage, secure the property and start recovery — from a small kitchen fire to major storm damage.
 ## Fire damage restoration
 - Inspection and evaluation — a full walkthrough to assess structure, electrical and smoke- or soot-affected zones.
 - Securing the property — boarding windows and entryways to stop weather exposure and unauthorized access.
 - Smoke and soot remediation — removing particles that degrade air quality and keep damaging surfaces.
 - Rebuilding and restoration — structural repairs, drywall and finishing once the property is safe.
-## Water damage restoration
+## Water and flood damage restoration
 Floods, leaks, burst pipes and failed appliances escalate quickly into mould and structural damage. We find and stop the source, extract standing water with industrial pumps and vacuums, dry walls, floors and ceilings with commercial dehumidifiers, then repair drywall, flooring and structural elements. If a pipe has burst, read burst pipe water damage: what to do first.
 ## Storm and wind damage restoration in Toronto
 We inspect for torn roofing, broken windows, stripped siding and hidden structural damage; tarp roofs and board openings to stop water getting in; complete permanent repairs; and recommend upgrades that make the property more resilient to the next storm. Our guide to what to do after storm damage covers the first hours step by step.
 ## Fire and flood restoration: one contractor from emergency to rebuild
 Fire and water damage often arrive together: the water used to put out a fire soaks floors, walls and ceilings that are already smoke-damaged. Because we handle both, the same crew can secure the property, extract water and dry the structure, remove smoke and soot, then complete the repairs, so you deal with one contractor and one written scope instead of several trades.
+## Disaster clean-up for condominiums and large commercial losses
+When a fire, flood or storm hits a condominium or commercial building, the damage rarely stays in one unit. Water travels down through floors to lower levels, underground parking and elevator pits, and smoke and soot spread through corridors and common areas. For condo boards, property managers and building owners we:
+- Secure and stabilize the building: boarding, tarping and water extraction start from the 24/7 line, including after hours.
+- Clean up common areas and lower levels: corridors, stairwells, underground parking garages and flooded elevator pits.
+- Coordinate with the building: work is scheduled with management, the elevator contractor and other trades to keep residents and tenants moving.
+- Document everything: photos and a written scope for the board, the building's insurer and unit owners' claims.
+## Fire and flood restoration in Vaughan, North York and Richmond Hill
+Our office and crews are at 130 Cook's Mill Crescent in Vaughan, so fire, flood and water remediation calls in Vaughan (Woodbridge, Maple, Concord, Thornhill), North York (including Willowdale) and Richmond Hill are close to home. The process is the same everywhere: secure the property, stop and extract the water, dry and remove smoke and soot, then repair under one written scope.
 ## Mould removal & remediation
 Our technicians locate visible and hidden mould and the moisture behind it, contain the area with negative air pressure and barriers, remove affected materials, treat surfaces with EPA-approved antimicrobials, and restore the space.
 ## What to do in the first hours after a fire, flood or storm
@@ -4891,6 +4901,12 @@ Do you handle storm damage restoration in Toronto?
 Yes. After wind and storm damage we tarp roofs and board openings to stop water getting in, inspect for torn roofing, broken windows, stripped siding and hidden structural damage, then complete permanent repairs.
 Can you restore a property that has both fire and water damage?
 Yes. Water from firefighting often adds water damage to a fire loss. We extract water and dry the structure, remove smoke and soot, then repair, under one written scope.
+Do you do fire and flood restoration in Vaughan?
+Yes. Living Water is based at 130 Cook's Mill Crescent in Vaughan and provides 24/7 fire, flood and water damage restoration in Vaughan, Woodbridge, Maple, Concord and Thornhill, as well as North York, Richmond Hill and the rest of the GTA. Emergency line: (647) 833-4343.
+Do you handle disaster clean-up for condominium buildings?
+Yes. For condominiums and commercial buildings we secure the building, extract water from units, lower levels, parking garages and elevator pits, remove smoke and soot from common areas, and provide photos and a written scope for the board and its insurer.
+Is flood damage restoration different from water damage restoration?
+The steps are the same: stop the source, extract the water, dry the structure and repair. Flood water from outside or a sewer backup is treated as contaminated, so affected porous materials are more likely to be removed rather than dried in place.
 How are smoke and soot removed after a fire?
 Soot and smoke particles are removed from affected surfaces and zones as part of fire damage restoration, before rebuilding starts. Exterior soot staining on brick or stone is cleaned with masonry-safe methods.
 What types of damage do you handle?
@@ -6858,7 +6874,7 @@ URL: https://livingwater-pws.com/driveway-interlock-cleaning/
 - 
 BeforeAfter
 Popular Service
-# Driveway Pressure Washing & Interlock Cleaning in Toronto
+# Interlock Cleaning & Driveway Pressure Washing in Toronto
 Moss, oil stains, tire marks and winter salt lifted from driveways, walkways and patios — then re-sanded so weeds stay out.
 - Residential & Commercial
 - Safe & Eco-Friendly Methods
@@ -6870,7 +6886,7 @@ Get a Free QuoteCall (416) 663-8000
 - $5Mliability insured
 - WSIBcovered & ISSA-GBAC
 - 4.9 / 5rated on Google
-Living Water Pressure Wash Services, based in Vaughan and working across Toronto and the GTA since 1998, cleans concrete driveways, interlock, pavers and stone walkways with rotary surface cleaners and hot water for an even, stripe-free finish. We pre-treat oil and rust stains, flush out weedy joints, re-sand with polymeric sand and can seal the surface once dry. Interlock wash, sand and seal starts at $3.50 per square foot before HST; other work gets a free fixed written quote — call (416) 663-8000.
+For interlock cleaning in Toronto and the GTA, Living Water Pressure Wash Services, based in Vaughan and working since 1998, cleans interlock and paver driveways, concrete driveways, interlock, pavers and stone walkways with rotary surface cleaners and hot water for an even, stripe-free finish. We pre-treat oil and rust stains, flush out weedy joints, re-sand with polymeric sand and can seal the surface once dry. Interlock wash, sand and seal starts at $3.50 per square foot before HST; other work gets a free fixed written quote — call (416) 663-8000.
 Reviewed by the Living Water team · December 2026 · 28 years of field experience
 ## At a glance
 Best forConcrete and interlock driveways, walkways, patios, stone paths
@@ -6879,6 +6895,8 @@ Who we serveHomeowners, HOAs
 AvailabilitySpring and fall most popular; booked within 2–5 days
 CoverageToronto & the GTA, Hamilton, Niagara, Barrie
 QuoteFree assessment, fixed written price
+- 
+- 
 - 
 - 
 - 
@@ -6911,6 +6929,15 @@ A bare pressure-washer wand leaves stripes and can erode the paver face. We use 
 Cleaning flushes out old joint sand along with the dirt. Re-sanding with polymeric sand locks pavers in place and resists weeds and ants. Sealing is optional — it enriches colour and makes stains easier to clean — and is applied only to clean, dry pavers with no efflorescence.
 ## Best time to book
 Spring is the most popular time, right after salt season. Late summer and early fall are ideal for sealing because pavers dry quickly.
+## Interlocking paver cleaning: what comes off
+- Moss, algae and black organic staining: common on shaded walkways and north-facing patios; treated and washed out of the paver surface and joints.
+- Weeds and ant hills in the joints: flushed out with the old sand, then the joints are refilled with polymeric sand.
+- Oil, grease and tire marks: pre-treated with degreaser and lifted with hot water.
+- Rust stains from furniture, planters and fertilizer: spot-treated before washing.
+- White salt and efflorescence residue: removed with the right cleaner rather than pressure alone; see efflorescence removal.
+- Old, peeling or cloudy sealer: stripped before a fresh seal is applied.
+## Cleaning interlock yourself vs hiring an interlock cleaning service
+A rented pressure washer and a wand can brighten pavers, but held too close it etches the paver face, leaves stripes and blows out joint sand that then has to be replaced. A professional interlock cleaning service brings a hot-water rotary surface cleaner, stain pre-treatments and polymeric sand, and finishes the job with re-sanding and, if you want it, sealing. If you prefer to do it yourself, our guide on how to clean and re-sand interlock pavers walks through the steps.
 ## Patio and paver pressure washing
 The same careful process works on patios, walkways, pool decks and paver steps. We match the pressure to the stone, protect the joints, and can re-sand and seal afterwards so the pavers stay cleaner for longer.
 ## Interlock cleaning: how the job works
@@ -6959,6 +6986,12 @@ Can oil stains be removed from interlock?
 Fresh and moderate oil stains usually come out with degreaser and hot water. Old, deep stains can lighten significantly but may not disappear completely on porous pavers.
 Will pressure washing damage my interlock?
 Not with a surface cleaner at the right pressure. We then replace the joint sand that washing removes.
+Is there an interlock cleaning service near me?
+Living Water cleans interlock driveways, walkways and patios across Toronto and the GTA, including North York, Etobicoke, Vaughan, Richmond Hill, Markham, Mississauga and Oakville. Our crews are based at 130 Cook's Mill Crescent in Vaughan and travel to you; call (416) 663-8000 or send photos for a free fixed written quote.
+Can I clean interlock myself?
+Yes, with care: use a surface cleaner or keep the wand moving at a distance, treat stains first, and re-sand the joints with polymeric sand once the pavers are dry. Too much pressure up close can etch the pavers and leave stripes.
+What is the difference between interlock cleaning and interlock sealing?
+Cleaning removes moss, oil, salt and dirt and refills the joints with sand. Sealing is an optional coat applied afterwards to clean, dry pavers to enrich the colour and make future stains easier to clean.
 Should I seal my interlock driveway?
 Sealing is optional. It protects colour and resists stains, but needs clean, dry pavers and periodic re-application.
 How long does it take to clean and seal an interlock driveway?
@@ -21512,6 +21545,12 @@ Do you handle storm damage restoration in Toronto?
 Yes. After wind and storm damage we tarp roofs and board openings to stop water getting in, inspect for torn roofing, broken windows, stripped siding and hidden structural damage, then complete permanent repairs.
 Can you restore a property that has both fire and water damage?
 Yes. Water from firefighting often adds water damage to a fire loss. We extract water and dry the structure, remove smoke and soot, then repair, under one written scope.
+Do you do fire and flood restoration in Vaughan?
+Yes. Living Water is based at 130 Cook's Mill Crescent in Vaughan and provides 24/7 fire, flood and water damage restoration in Vaughan, Woodbridge, Maple, Concord and Thornhill, as well as North York, Richmond Hill and the rest of the GTA. Emergency line: (647) 833-4343.
+Do you handle disaster clean-up for condominium buildings?
+Yes. For condominiums and commercial buildings we secure the building, extract water from units, lower levels, parking garages and elevator pits, remove smoke and soot from common areas, and provide photos and a written scope for the board and its insurer.
+Is flood damage restoration different from water damage restoration?
+The steps are the same: stop the source, extract the water, dry the structure and repair. Flood water from outside or a sewer backup is treated as contaminated, so affected porous materials are more likely to be removed rather than dried in place.
 How are smoke and soot removed after a fire?
 Soot and smoke particles are removed from affected surfaces and zones as part of fire damage restoration, before rebuilding starts. Exterior soot staining on brick or stone is cleaned with masonry-safe methods.
 What types of damage do you handle?
@@ -21652,6 +21691,12 @@ Can oil stains be removed from interlock?
 Fresh and moderate oil stains usually come out with degreaser and hot water. Old, deep stains can lighten significantly but may not disappear completely on porous pavers.
 Will pressure washing damage my interlock?
 Not with a surface cleaner at the right pressure. We then replace the joint sand that washing removes.
+Is there an interlock cleaning service near me?
+Living Water cleans interlock driveways, walkways and patios across Toronto and the GTA, including North York, Etobicoke, Vaughan, Richmond Hill, Markham, Mississauga and Oakville. Our crews are based at 130 Cook's Mill Crescent in Vaughan and travel to you; call (416) 663-8000 or send photos for a free fixed written quote.
+Can I clean interlock myself?
+Yes, with care: use a surface cleaner or keep the wand moving at a distance, treat stains first, and re-sand the joints with polymeric sand once the pavers are dry. Too much pressure up close can etch the pavers and leave stripes.
+What is the difference between interlock cleaning and interlock sealing?
+Cleaning removes moss, oil, salt and dirt and refills the joints with sand. Sealing is an optional coat applied afterwards to clean, dry pavers to enrich the colour and make future stains easier to clean.
 Should I seal my interlock driveway?
 Sealing is optional. It protects colour and resists stains, but needs clean, dry pavers and periodic re-application.
 How long does it take to clean and seal an interlock driveway?
