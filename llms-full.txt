@@ -1,6 +1,6 @@
 # Living Water Pressure Wash Services — full site content
 
-Source: https://livingwater-pws.com/ · Updated 2026-12-16
+Source: https://livingwater-pws.com/ · Updated 2026-12-17
 
 
 ---
@@ -5452,7 +5452,7 @@ URL: https://livingwater-pws.com/elevator-pit-water-removal/
 - 
 - 
 Specialised Cleaning
-# Emergency Elevator Pit Water Removal — 24/7
+# Emergency Elevator and Lift Pit Water Removal, 24/7
 Flooded pit, sewage backup or oil spill? We pump it out, clean it up and document it so your elevator contractor can get the car back in service.
 Get an Elevator Pit QuoteCall (416) 663-8000
 - Since 199828 years in business
@@ -5460,7 +5460,7 @@ Get an Elevator Pit QuoteCall (416) 663-8000
 - $5Mliability insured
 - WSIBcovered & ISSA-GBAC
 - 4.9 / 5rated on Google
-If an elevator pit has standing water, take the elevator out of service, call your elevator contractor, and call Living Water's 24/7 line at (647) 833-4343. We pump out the water, remove sludge, oil and debris, sanitize after sewage backups, and provide before-and-after photos for your records and insurance.
+If an elevator pit (also called a lift pit) has standing water, take the elevator out of service, call your elevator contractor, and call Living Water's 24/7 line at (647) 833-4343. Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, pumps out flooded elevator pits for condominiums, commercial buildings and elevator contractors across Toronto and the GTA: we remove the water, sludge, oil and debris, sanitize after sewage backups, pressure wash the pit and provide before-and-after photos for your records and insurance. We carry $5M liability insurance and WSIB coverage.
 Reviewed by the Living Water team · December 2026 · 28 years of field experience
 ## At a glance
 Best forFlooded pits, sewage backups, oil and hydraulic spills
@@ -5469,6 +5469,7 @@ Who we serveCondo boards, property managers, elevator contractors
 Availability24/7 emergency: (647) 833-4343
 CoverageToronto & the GTA, Hamilton, Niagara, Barrie
 QuoteFree assessment, fixed written price
+- 
 - 
 - 
 - 
@@ -5499,6 +5500,12 @@ For buildings that want one provider for garages, pits and exterior cleaning, se
 - Hand back. Your elevator contractor inspects and returns the car to service.
 ## Water removal in Toronto, Vaughan and the GTA
 Living Water responds to flooded elevator pits in Toronto, Vaughan, North York, Mississauga, Markham, Brampton and across the GTA, for condominiums, commercial buildings and elevator contractors. Planned cleaning of a dry or lightly wet pit is covered by elevator pit cleaning (see the winter elevator pit checklist), and the burst pipe first-steps guide covers the building side. Larger floods and fire or storm damage are handled by disaster restoration.
+## What affects the cost of elevator pit water removal
+- How much water is in the pit, and how many pits are affected.
+- What is in it: clean water, oil or hydraulic fluid, or sewage, which needs containment, proper disposal and sanitizing.
+- Sludge, silt and debris left on the pit floor once the water is out.
+- Access and timing: how the crew reaches the pit, and night or weekend calls.
+We tell you the scope and price before work starts. Planned cleaning of a pit with up to 4 inches of water has a published starting price on the elevator pit cleaning page; see also pressure washing prices in Toronto.
 ## Common causes of a flooded pit
 - Groundwater seepage during thaws and heavy rain
 - Failed or undersized sump pumps
@@ -5566,6 +5573,10 @@ What causes water in an elevator pit?
 Groundwater seepage in thaws and heavy rain, failed sump pumps, burst or frozen pipes, sprinkler discharge, floor-washing water and sewer backups. We note leaks and cracks we find so the source can be fixed.
 Will you give me photos for my insurance?
 Yes. We take before-and-after photos and record what we find, so your insurer, condo board or property manager has documentation.
+Is a lift pit the same as an elevator pit?
+Yes. The lift pit is the space at the bottom of the hoistway below the lowest floor; elevator pit and lift pit mean the same thing. Living Water handles lift pit water removal across Toronto and the GTA on (647) 833-4343, 24/7.
+How is water removed from an elevator pit?
+The car is taken out of service by the elevator contractor, then the water is pumped out, sludge and debris are removed, any oil is contained, and the pit is washed and sanitized as needed. Contaminated water and waste are disposed of properly, and you get before-and-after photos.
 Is elevator pit water removal the same as elevator pit cleaning?
 Water removal is the emergency pump-out and clean-up of a flooded pit. Elevator pit cleaning is the planned clean of sludge, salt and oil from a pit, and has its own page with published starting prices.
 How much does elevator pit water removal cost?
@@ -6052,6 +6063,7 @@ QuoteFree assessment, fixed written price
 - 
 - 
 - 
+- 
 Graffiti changes how people see your building — and removing it is not just a matter of pressure. The wrong method leaves ghosting or damages brick, stone and concrete. We look at the surface, the type of paint or marker and the condition of the material before choosing a method.
 ## Graffiti removal services in Toronto and North York
 - Brick graffiti removal
@@ -6093,14 +6105,20 @@ For walls that get tagged again and again, a clear anti-graffiti coating makes t
 Pressure alone is rarely the right tool. High pressure can drive paint deeper into porous brick and concrete, leave a clean "outline" of the tag (ghosting) and erode the surface or the mortar joints. We apply a remover matched to the paint and the surface first, let it work, and then rinse with controlled pressure. Our graffiti removal guide explains the methods in more detail, and graffiti removal in winter covers what changes in the cold.
 ## Commercial graffiti removal for property managers
 Storefronts, plazas, condo buildings, offices and industrial sites are often tagged repeatedly. We remove graffiti as a one-off job or on a recurring basis for properties that are hit again and again, and can work early in the morning or after hours so the business stays open. Condo boards and managers can see how we work on the condo and property manager page, and building washing is covered by commercial pressure washing. Paint on masonry that is not a tag, such as an old painted wall, is handled by paint removal.
-## What affects the cost of graffiti removal
+## How much does graffiti removal cost?
+Graffiti removal is priced per job, not from a fixed rate card: we give a free, fixed written price before work starts, after seeing photos or testing a small area. What moves the price most is the surface, the paint and how long it has been there:
 - The surface: porous brick and stone take more work than glass, metal or sealed surfaces.
 - The paint and its age: fresh spray paint and marker come off more easily than old tags that have soaked in.
 - The area and the number of tags, and whether a lift or ladder is needed to reach them.
 - Access and timing: after-hours work or a bylaw deadline.
 - Protection afterwards: whether you want an anti-graffiti coating applied.
-Every job gets a free, fixed written quote, usually from photos. See our pressure washing prices page for how quotes work.
-## Graffiti removal across the GTA
+The cheapest graffiti is graffiti removed early: fresh tags come off faster, and an anti-graffiti coating on a wall that keeps getting hit makes each later removal quicker. Properties tagged repeatedly can also book removal on a recurring basis instead of one call at a time. Every job gets a free, fixed written quote, usually from photos; see our pressure washing prices page for how quotes work.
+## Choosing a graffiti removal company in Toronto
+- Ask how they will remove it. A company that only brings a pressure washer risks ghosting and damage on brick and concrete; removers matched to the paint and a test patch come first.
+- Check insurance and WSIB. Living Water carries $5M liability insurance and WSIB coverage, and has worked on GTA properties since 1998.
+- Get a fixed written price before work starts, and before-and-after photos when it is done, which also help if you are answering a bylaw notice.
+- Ask about timing: we usually remove graffiti within the same week and can work early or after hours.
+## Graffiti removal in Toronto, North York and across the GTA
 From our base in Vaughan we remove graffiti across Toronto and the GTA, including North York, Scarborough, Etobicoke, Mississauga, Brampton, Vaughan, Markham and Richmond Hill. Graffiti on brick that also needs a full clean can be combined with brick cleaning.
 ## 
 - 
@@ -6140,6 +6158,10 @@ Should hate graffiti be reported before it is removed?
 Yes. The City of Toronto asks that hate or gang-related graffiti be reported to the Toronto Police Service online or at 416-808-2222, and treats its removal as a priority. Take photos, report it, then call us at (416) 663-8000 and we will schedule removal as quickly as we can.
 Can graffiti be removed in winter in Toronto?
 Often, yes. Removers work more slowly in the cold, so we test a small area first and use hot-water equipment for the rinse; on very cold days some porous surfaces are better done in a milder window. Our guide to graffiti removal in winter explains what changes in the cold.
+How much does graffiti removal cost in Toronto?
+It depends on the surface, the type and age of the paint, the area and access, so Living Water gives a free fixed written quote per job, usually from photos or after a small test. Fresh tags on smooth surfaces cost less to remove than old tags soaked into porous brick. Call (416) 663-8000 or send photos to info@livingwater-pws.com.
+How can I keep graffiti removal costs down?
+Have tags removed quickly, before the paint soaks in and before more tags appear; consider an anti-graffiti coating on walls that are hit repeatedly; and book recurring removal for sites tagged often. The City of Toronto also suggests better lighting, cameras and plantings against large blank walls.
 Do you handle graffiti removal for property managers with several sites?
 Yes. We remove graffiti as a one-off job or on a recurring basis for storefronts, plazas, condos and offices that are tagged repeatedly, can work early in the morning or after hours, and document each job with before-and-after photos.
 How much does graffiti removal cost?
@@ -21849,6 +21871,10 @@ Should hate graffiti be reported before it is removed?
 Yes. The City of Toronto asks that hate or gang-related graffiti be reported to the Toronto Police Service online or at 416-808-2222, and treats its removal as a priority. Take photos, report it, then call us at (416) 663-8000 and we will schedule removal as quickly as we can.
 Can graffiti be removed in winter in Toronto?
 Often, yes. Removers work more slowly in the cold, so we test a small area first and use hot-water equipment for the rinse; on very cold days some porous surfaces are better done in a milder window. Our guide to graffiti removal in winter explains what changes in the cold.
+How much does graffiti removal cost in Toronto?
+It depends on the surface, the type and age of the paint, the area and access, so Living Water gives a free fixed written quote per job, usually from photos or after a small test. Fresh tags on smooth surfaces cost less to remove than old tags soaked into porous brick. Call (416) 663-8000 or send photos to info@livingwater-pws.com.
+How can I keep graffiti removal costs down?
+Have tags removed quickly, before the paint soaks in and before more tags appear; consider an anti-graffiti coating on walls that are hit repeatedly; and book recurring removal for sites tagged often. The City of Toronto also suggests better lighting, cameras and plantings against large blank walls.
 Do you handle graffiti removal for property managers with several sites?
 Yes. We remove graffiti as a one-off job or on a recurring basis for storefronts, plazas, condos and offices that are tagged repeatedly, can work early in the morning or after hours, and document each job with before-and-after photos.
 How much does graffiti removal cost?
