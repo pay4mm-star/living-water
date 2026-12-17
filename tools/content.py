@@ -159,7 +159,7 @@ svc("commercial-power-washing",
 <div class="grid g2">
 <div><h3>Construction sites & equipment</h3><p>Mud, dirt and debris removed from sites, hoarding and heavy machinery.</p></div>
 <div><h3>Warehouses & factories</h3><p>Indoor and outdoor washing of floors, walls and loading areas.</p></div>
-<div><h3>Parking lots & garages</h3><p>Oil, salt and grime lifted from stalls, ramps, curbs and walls.</p></div>
+<div><h3>Parking lots & garages</h3><p>Oil, salt and grime lifted from stalls, ramps, curbs and walls. Our <a href="/guides/parking-lot-pressure-washing-guide/">parking lot pressure washing guide</a> covers methods and timing.</p></div>
 <div><h3>Schools</h3><p>Exterior surfaces, entrances and playgrounds cleaned safely. See our <a href="/guides/school-pressure-washing-planning-guide/">school pressure washing guide</a> for scheduling around the school year.</p></div>
 <div><h3>Restaurants</h3><p>Patios, sidewalks, dumpster pads and grease-stained areas.</p></div>
 <div><h3>Plazas & shared buildings</h3><p>Sidewalks, walls, storefronts and common areas.</p></div>

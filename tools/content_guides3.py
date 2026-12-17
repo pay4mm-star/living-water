@@ -1446,4 +1446,83 @@ dict(slug="remove-mortar-smears-from-brick",
             ("Do you clean schools in Toronto and the GTA?", "Yes. Living Water cleans school buildings, entrances, walkways and yards across Toronto and the GTA, after hours if needed, with $5 million liability insurance and WSIB coverage. Send photos to info@livingwater-pws.com or call (416) 663-8000 for a free fixed written quote."),
         ],
     ),
+    dict(
+        slug="parking-lot-pressure-washing-guide",
+        title="Parking Lot Pressure Washing: A Guide for Plazas",
+        meta="Parking lot pressure washing in Toronto and the GTA: what comes off, hot water vs cold, when to schedule after winter salt, and how to plan around tenants.",
+        hero="parking-lot-pressure-washing-crew",
+        related=["commercial-power-washing", "parking-garage-cleaning", "driveway-interlock-cleaning"],
+        answer="Parking lot pressure washing removes oil drips, tire marks, gum, salt residue and grime from surface lots, curbs, sidewalks and drive lanes using hot water, a degreaser where needed and a flat surface cleaner for even results. In Toronto and the GTA most lots are best done once winter salt season ends, with extra cleans at entrances and dumpster areas, and the work is scheduled overnight or early so the lot stays open.",
+        body="""
+<p>A surface parking lot is the first thing customers and tenants see at a plaza, office building, restaurant or condo. It also takes a beating: cars drip oil and coolant in the same stalls every day, gum and spilled drinks build up near entrances, and from November to April the whole lot is covered in road salt, sand and slush tracked in from the street. This guide explains what parking lot pressure washing actually removes, how the job is done, and how property managers in Toronto, <a href="/pressure-washing-mississauga/">Mississauga</a> and the rest of the GTA usually plan it.</p>
+
+<h2>What parking lot pressure washing removes</h2>
+<p>Most lots have the same handful of problems, concentrated in predictable places:</p>
+<ul class="ticks">
+<li><strong>Oil and fluid drips</strong> — dark patches in the middle of each stall, worst in busy and long-term spaces.</li>
+<li><strong>Tire marks and ground-in grime</strong> — along drive lanes, entrances, speed bumps and turning areas.</li>
+<li><strong>Road salt residue and winter sand</strong> — white crust on concrete curbs, islands and sidewalks, and grit along edges and drains.</li>
+<li><strong>Gum, spills and food grease</strong> — at storefront sidewalks, cart corrals, restaurant entrances and drive-thru lanes.</li>
+<li><strong>Dumpster and loading areas</strong> — grease, food waste and odour around bins and enclosures.</li>
+<li><strong>Algae and dirt in shaded corners</strong> — slippery patches on concrete walkways, ramps and stairs next to the lot.</li>
+</ul>
+
+<h2>How a parking lot is pressure washed</h2>
+<p>A lot is not cleaned with a wand alone. Large flat areas are washed with a rotary surface cleaner, which gives an even finish without stripes, and the wand is kept for curbs, corners, bollards and stair edges. The basic sequence is:</p>
+<ol>
+<li><strong>Sweep or blow off loose debris</strong> so sand and litter are not pushed into drains.</li>
+<li><strong>Pre-treat oil stains and grease</strong> with a degreaser and give it time to work.</li>
+<li><strong>Wash with hot water</strong> in sections, starting at the high side of the lot and working toward the drains.</li>
+<li><strong>Detail the edges</strong> — curbs, islands, sidewalks, cart corrals and entrances.</li>
+<li><strong>Rinse and manage wash water</strong> so it goes where the site plan says it should.</li>
+</ol>
+<p>Hot water matters on a lot. Cold water tends to push oil and grease around; heat breaks them down, which is why Living Water uses hot-water equipment on parking areas, dumpster pads and gum-stained sidewalks. For more on individual stains, see <a href="/guides/remove-oil-and-rust-stains-from-concrete/">how to remove oil and rust stains from concrete</a> and <a href="/guides/gum-removal-sidewalks-storefronts/">gum removal from sidewalks and storefronts</a>.</p>
+
+<h2>Asphalt, concrete and pavers need different handling</h2>
+<p>Most lots mix several surfaces, and each one reacts differently to pressure and heat:</p>
+<table>
+<thead><tr><th>Surface</th><th>Typical problem</th><th>Approach</th></tr></thead>
+<tbody>
+<tr><td>Asphalt stalls and lanes</td><td>Oil drips, grime</td><td>Moderate pressure with a surface cleaner; degreaser on stains; avoid digging into worn or loose asphalt</td></tr>
+<tr><td>Concrete curbs, islands, sidewalks</td><td>Salt residue, gum, tire marks</td><td>Hot water and a surface cleaner; spot treatment for gum</td></tr>
+<tr><td>Interlock walkways and plaza paving</td><td>Weeds, moss, stains, joint sand loss</td><td>Controlled pressure so joint sand is not blasted out; re-sanding where needed</td></tr>
+<tr><td>Painted lines and curbs</td><td>Dirt, tire marks</td><td>Lower pressure so paint is cleaned rather than lifted</td></tr>
+<tr><td>Dumpster pads</td><td>Grease, food residue, odour</td><td>Degreaser and hot water, wash water managed</td></tr>
+</tbody>
+</table>
+<p>Too much pressure on old asphalt can loosen surface aggregate, and too much on interlock washes out the joint sand. The aim is to clean the surface, not wear it down. Our guide on <a href="/guides/can-pressure-washing-damage-surfaces/">whether pressure washing can damage surfaces</a> covers the limits for each material.</p>
+
+<h2>When to pressure wash a parking lot in the GTA</h2>
+<p>Timing in Ontario is mostly about salt. A full wash in January is usually wasted, because the next storm brings fresh salt and slush. Most property managers plan around three points in the year:</p>
+<ul class="ticks">
+<li><strong>Spring, after the last salt</strong> — the main annual clean: salt residue off curbs and sidewalks, winter sand out of corners and drains, oil stains treated. This is the clean that matters most for concrete, because salt left sitting through warm spring rain keeps working into the surface.</li>
+<li><strong>Summer or early fall</strong> — a lighter wash of entrances, sidewalks, cart corrals and restaurant or dumpster areas, or before a re-opening, a sale or line painting.</li>
+<li><strong>Winter spot work</strong> — entrances, gum and grease areas on milder days, using hot water and with care for freezing runoff.</li>
+</ul>
+<p>Busy plazas and restaurants often add monthly or seasonal entrance and dumpster-area cleans to the annual lot wash. Our guides on <a href="/guides/remove-road-salt-stains-concrete-interlock/">removing road salt stains</a> and <a href="/guides/winter-pressure-washing-ontario/">pressure washing in an Ontario winter</a> go into more detail.</p>
+
+<h2>Planning the job around tenants and customers</h2>
+<p>A parking lot can rarely close for a day. The usual approach is to work overnight, early in the morning or on a weekend, and to wash in zones so part of the lot and every entrance stays usable. A few things make the job run smoothly:</p>
+<ul class="ticks">
+<li><strong>Tell tenants in advance</strong> which zones close and when, and ask that cars be moved from those stalls.</li>
+<li><strong>Mark the worst areas</strong> — oil-stained stalls, gum at entrances, the dumpster pad — so they get the most time.</li>
+<li><strong>Agree on wash water.</strong> Municipal sewer bylaws restrict what can enter storm drains, so Living Water plans how wash water is directed or recovered during the site walk, based on the property's drainage and the local rules.</li>
+<li><strong>Combine services</strong> on one scope: lot, sidewalks, storefronts, signage and dumpster pad, and in a plaza with underground parking, the <a href="/parking-garage-cleaning/">parking garage</a> too.</li>
+<li><strong>Several properties?</strong> Managers with more than one site can put them on one schedule rather than booking each separately.</li>
+</ul>
+
+<h2>What affects the cost of parking lot pressure washing</h2>
+<p>Lots are quoted per job after measuring the area and looking at the staining. The main factors are the size of the lot, how much oil, gum and salt build-up there is, whether stains need pre-treatment, how wash water must be handled, the number of zones and the time of day the work has to happen. Living Water gives a free fixed written quote, with a Certificate of Insurance and WSIB clearance attached for commercial work. See <a href="/pressure-washing-prices-toronto/">pressure washing prices in Toronto</a> for how jobs are priced.</p>
+
+<h2>Parking lot pressure washing in Toronto and the GTA</h2>
+<p>Living Water Pressure Wash Services has worked across Toronto and the GTA since 1998 from its base in Vaughan. Our <a href="/commercial-power-washing/">commercial pressure washing</a> crews clean surface lots, plazas, storefront sidewalks, drive lanes and dumpster pads with hot-water equipment, after hours when needed, and we carry $5 million liability insurance and WSIB coverage. Send photos and the address through our <a href="/contact/#quote">quote form</a>, email info@livingwater-pws.com or call (416) 663-8000.</p>
+""",
+        faqs=[
+            ("How often should a parking lot be pressure washed?", "Most lots in Toronto and the GTA need one full clean a year, best done in spring once salt season is over. Busy plazas, restaurants and retail sites often add seasonal or monthly cleaning of entrances, sidewalks and dumpster areas."),
+            ("Can pressure washing remove oil stains from a parking lot?", "Fresh and moderate oil stains usually come out well with a degreaser and hot water. Old stains that have soaked deep into concrete or asphalt may lighten rather than disappear completely, which is why stains are assessed before the job is quoted."),
+            ("Will pressure washing damage asphalt or line painting?", "Not when the pressure suits the surface. Asphalt is washed with moderate pressure and a surface cleaner, and painted lines get lower pressure so the paint is cleaned rather than lifted. Worn or loose asphalt is handled more gently."),
+            ("Can a parking lot be pressure washed without closing it?", "Usually, yes. The work is done overnight, early in the morning or on a weekend, in zones, so entrances and part of the lot stay open while each section is washed."),
+            ("Do you pressure wash parking lots in Toronto and Mississauga?", "Yes. Living Water pressure washes surface parking lots, plazas and sidewalks across Toronto, Mississauga and the GTA with hot-water equipment, $5 million liability insurance and WSIB coverage. Call (416) 663-8000 or email info@livingwater-pws.com for a free fixed written quote."),
+        ],
+    ),
 ]
