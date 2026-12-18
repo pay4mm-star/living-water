@@ -4879,5 +4879,80 @@
    1280,
    1600
   ]
+ },
+ "victorian-red-brick-house-exterior-cleaning-1": {
+  "alt": "Large Victorian red brick house with corner bays and gables after exterior brick cleaning",
+  "w": 1536,
+  "h": 2048,
+  "sizes": [
+   320,
+   480,
+   640,
+   800,
+   960,
+   1280,
+   1536
+  ]
+ },
+ "victorian-red-brick-house-exterior-cleaning-2": {
+  "alt": "Living Water crew cleaning the brick of a Victorian red brick house, with the company van parked out front",
+  "w": 1536,
+  "h": 2048,
+  "sizes": [
+   320,
+   480,
+   640,
+   800,
+   960,
+   1280,
+   1536
+  ]
+ },
+ "victorian-red-brick-house-exterior-cleaning-video-1-poster": {
+  "alt": "Video walk-around of a Victorian red brick house after exterior cleaning",
+  "w": 576,
+  "h": 1024,
+  "sizes": [
+   320,
+   480,
+   576
+  ]
+ },
+ "interior-brick-stairwell-wall-cleaning-before-1": {
+  "alt": "Interior brick stairwell wall covered in old paint, parging residue and construction dust before cleaning",
+  "w": 1536,
+  "h": 2048,
+  "sizes": [
+   320,
+   480,
+   640,
+   800,
+   960,
+   1280,
+   1536
+  ]
+ },
+ "interior-brick-stairwell-wall-cleaning-after-1": {
+  "alt": "The same interior brick stairwell wall after cleaning, with the natural red brick face restored",
+  "w": 1536,
+  "h": 2048,
+  "sizes": [
+   320,
+   480,
+   640,
+   800,
+   960,
+   1280,
+   1536
+  ]
+ },
+ "interior-brick-stairwell-wall-cleaning-video-1-poster": {
+  "alt": "Video of a cleaned interior brick stairwell wall",
+  "w": 464,
+  "h": 832,
+  "sizes": [
+   320,
+   464
+  ]
  }
 }

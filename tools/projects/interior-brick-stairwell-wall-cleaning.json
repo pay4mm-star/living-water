@@ -1,0 +1,25 @@
+{
+ "slug": "interior-brick-stairwell-wall-cleaning",
+ "title": "Interior brick stairwell wall cleaning",
+ "service": "brick-cleaning-paint-removal",
+ "location": "",
+ "date": "2026-12",
+ "description": "An interior brick stairwell wall during a renovation, covered in old paint, parging residue and construction dust. The brick was cleaned back to its natural red face, ready to be left exposed.",
+ "pairs": [
+  [
+   "interior-brick-stairwell-wall-cleaning-before-1",
+   "interior-brick-stairwell-wall-cleaning-after-1"
+  ]
+ ],
+ "photos": [],
+ "videos": [
+  {
+   "src": "/assets/video/interior-brick-stairwell-wall-cleaning-video-1.mp4",
+   "poster": "interior-brick-stairwell-wall-cleaning-video-1-poster",
+   "duration": 12,
+   "w": 464,
+   "h": 832,
+   "audio": false
+  }
+ ]
+}

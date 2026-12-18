@@ -1,6 +1,6 @@
 # Living Water Pressure Wash Services — full site content
 
-Source: https://livingwater-pws.com/ · Updated 2026-12-17
+Source: https://livingwater-pws.com/ · Updated 2026-12-18
 
 
 ---
@@ -2070,11 +2070,11 @@ The Work
 ## Quality Work. Proven Results.
 Drag the slider to compare real Living Water projects, before and after.
 BeforeAfter
+Interior brick stairwell wall cleaning View case study →
+BeforeAfter
 Efflorescence removal on black granite stairs View case study →
 BeforeAfter
 Front entrance brick and flagstone porch cleaning View case study →
-BeforeAfter
-Paint stripping on a painted brick home View case study →
 See the full gallery
 Featured project
 ## Hospital facade washing at Sunnybrook Health Sciences Centre
@@ -2753,10 +2753,10 @@ Case studies
 ## Recent projectsCase study
 ### Front entrance brick and flagstone porch cleaning
 Residential Power Washing · 2026-11View project →Case study
-### Block wall steam cleaning
-Commercial Pressure WashingView project →Case study
-### Grey paint removal from a brick home
-Brick CleaningView project →
+### Red brick wall cleaning
+Brick Cleaning · 2026-11View project →Case study
+### Red brick wall pressure washing
+Brick Cleaning · 2026-11View project →
 Questions
 ## Residential Power Washing FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -3652,8 +3652,8 @@ Case studies
 Sandblasting & Media BlastingView project →Case study
 ### Sandblasting on a modern home
 Sandblasting & Media BlastingView project →Case study
-### Red brick wall pressure washing
-Brick Cleaning · 2026-11View project →
+### Rust stain removal on stone cladding
+Stone Restoration · 2026-11View project →
 Questions
 ## Sandblasting & Media Blasting FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -3950,6 +3950,8 @@ Real photos from Living Water jobs across Toronto and the GTA.
 BeforeAfter
 Before & after — Same lobby brick wall after efflorescence removal, with the intercom masked off
 BeforeAfter
+Before & after — The same interior brick stairwell wall after cleaning, with the natural red brick face restored
+BeforeAfter
 Before & after — Downtown Toronto masonry building with a clean, uniform facade after restoration
 BeforeAfter
 Before & after — Same building brick exterior after efflorescence removal, even dark colour restored
@@ -3973,11 +3975,11 @@ Method, scope, timing and price in writing — with our Certificate of Insurance
 Before and after photos on every job. Not happy? We come back and re-clean it for free.
 Case studies
 ## Recent projectsCase study
+### Interior brick stairwell wall cleaning
+Brick Cleaning · 2026-12View project →Case study
 ### Paint stripping on a painted brick home
 Brick Cleaning · 2026-11View project →Case study
 ### Red brick house washing with windows masked
-Brick Cleaning · 2026-11View project →Case study
-### Red brick wall cleaning
 Brick Cleaning · 2026-11View project →
 Questions
 ## Brick Cleaning FAQ
@@ -4275,12 +4277,12 @@ Method, scope, timing and price in writing — with our Certificate of Insurance
 Before and after photos on every job. Not happy? We come back and re-clean it for free.
 Case studies
 ## Recent projectsCase study
-### Roof moss removal
-Roof Cleaning & Moss RemovalView project →Case study
-### Rooftop deck rust stain removal
-Commercial Pressure WashingView project →Case study
-### Stone cladding wall cleaning
-Stone RestorationView project →
+### Flagstone garden path cleaning
+Stone RestorationView project →Case study
+### Industrial plant cleaning at night
+Industrial Pressure WashingView project →Case study
+### Limestone mansion facade restoration
+Historical RemediationView project →
 Questions
 ## Paint Removal FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -4567,7 +4569,7 @@ Our Work
 ## Historical Remediation Projects
 Real photos from Living Water jobs across Toronto and the GTA.
 BeforeAfter
-Before & after — Heritage building entrance after gentle facade cleaning and restorationLiving Water technician pressure washing a heritage stone church wall in TorontoHistoric red brick building with clock tower after exterior remediationHeritage building wrapped and contained for restoration with a boom liftYellow brick heritage building being cleaned with boom liftsRed brick heritage building partly cleaned, showing the difference professional brick cleaning makesContained stone balcony and wrought iron railing during restoration
+Before & after — Heritage building entrance after gentle facade cleaning and restorationLarge Victorian red brick house with corner bays and gables after exterior brick cleaningLiving Water crew cleaning the brick of a Victorian red brick house, with the company van parked out frontLiving Water technician pressure washing a heritage stone church wall in TorontoHistoric red brick building with clock tower after exterior remediationHeritage building wrapped and contained for restoration with a boom liftYellow brick heritage building being cleaned with boom liftsRed brick heritage building partly cleaned, showing the difference professional brick cleaning makesContained stone balcony and wrought iron railing during restoration
 BeforeAfter
 Before & after — Limestone mansion facade restoration — afterBoom lifts at a yellow brick heritage building
 How it works
@@ -4582,12 +4584,12 @@ Method, scope, timing and price in writing — with our Certificate of Insurance
 Before and after photos on every job. Not happy? We come back and re-clean it for free.
 Case studies
 ## Recent projectsCase study
+### Victorian red brick house exterior cleaning
+Historical Remediation · 2026-12View project →Case study
 ### Limestone mansion facade restoration
 Historical RemediationView project →Case study
-### Efflorescence removal on black granite stairs
-Efflorescence Removal · 2026-11View project →Case study
-### Front entrance brick and flagstone porch cleaning
-Residential Power Washing · 2026-11View project →
+### Red brick wall cleaning
+Brick Cleaning · 2026-11View project →
 Questions
 ## Historical Remediation FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -4879,12 +4881,12 @@ Method, scope, timing and price in writing — with our Certificate of Insurance
 Before and after photos on every job. Not happy? We come back and re-clean it for free.
 Case studies
 ## Recent projectsCase study
-### Rooftop deck rust stain removal
-Commercial Pressure WashingView project →Case study
-### Stone cladding wall cleaning
-Stone RestorationView project →Case study
-### Stone pool wall cleaning
-Stone RestorationView project →
+### Paint stripping on a painted brick home
+Brick Cleaning · 2026-11View project →Case study
+### Red brick facade washing from a boom lift
+Commercial Pressure Washing · 2026-11View project →Case study
+### Red brick house washing with windows masked
+Brick Cleaning · 2026-11View project →
 Questions
 ## Disaster Restoration FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -5218,10 +5220,10 @@ Case studies
 ## Recent projectsCase study
 ### Condo elevator pit clean-out
 Elevator Pit CleaningView project →Case study
-### Concrete retaining wall blasting
-Sandblasting & Media BlastingView project →Case study
-### Condo podium column cleaning
-Commercial Pressure WashingView project →
+### Hospital facade washing at Sunnybrook Health Sciences Centre
+Commercial Pressure Washing · TorontoView project →Case study
+### Graffiti removal on a yellow brick building
+Graffiti RemovalView project →
 For condo & property managers
 ## Request an elevator pit quote
 Tell us about your building and we'll send a fixed written quote with our COI and WSIB clearance, usually within one business day.
@@ -5530,12 +5532,12 @@ Real photos from Living Water jobs across Toronto and the GTA.
 Flooded elevator pit with pumpElevator pit water pump-outTechnician pressure washing inside an elevator pitElevator pit cleaning and sludge removal in a Toronto buildingElevator pit springs and equipment after decontamination
 Case studies
 ## Recent projectsCase study
-### Commercial facade washing from a boom lift
+### Storefront sidewalk hot-water cleaning
 Commercial Pressure Washing · 2026-11View project →Case study
-### Efflorescence cleaning on a black brick wall
-Efflorescence Removal · 2026-11View project →Case study
-### Efflorescence removal on black granite stairs
-Efflorescence Removal · 2026-11View project →
+### Block wall steam cleaning
+Commercial Pressure WashingView project →Case study
+### Grey paint removal from a brick home
+Brick CleaningView project →
 For condo & property managers
 ## Emergency pump-out request
 For active flooding call (647) 833-4343 now — then send details here.
@@ -6138,10 +6140,10 @@ Case studies
 ## Recent projectsCase study
 ### Graffiti removal on a yellow brick building
 Graffiti RemovalView project →Case study
-### Sandblasting on a modern home
-Sandblasting & Media BlastingView project →Case study
-### Paint stripping on a painted brick house
-Brick CleaningView project →
+### Commercial facade washing from a boom lift
+Commercial Pressure Washing · 2026-11View project →Case study
+### Efflorescence cleaning on a black brick wall
+Efflorescence Removal · 2026-11View project →
 Questions
 ## Graffiti Removal FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -6698,12 +6700,12 @@ BeforeAfter
 Before & after — Rooftop deck rust stain removal — afterTechnician washing a tank roof
 Case studies
 ## Recent projectsCase study
-### Efflorescence removal on black granite stairs
-Efflorescence Removal · 2026-11View project →Case study
-### Front entrance brick and flagstone porch cleaning
-Residential Power Washing · 2026-11View project →Case study
-### Ghost sign cleaning on a concrete facade
-Commercial Pressure Washing · 2026-11View project →
+### Red brick wall pressure washing
+Brick Cleaning · 2026-11View project →Case study
+### Rust stain removal on stone cladding
+Stone Restoration · 2026-11View project →Case study
+### Storage tank roof and wall washing
+Industrial Pressure Washing · 2026-11View project →
 Questions
 ## Metal Restoration FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -6990,12 +6992,12 @@ BeforeAfter
 Before & after — Stone patio and loggia after residential pressure washing
 Case studies
 ## Recent projectsCase study
-### Paint stripping on a painted brick house
-Brick CleaningView project →Case study
-### Precast panel wall cleaning
+### Commercial building sign cleaning
 Commercial Pressure WashingView project →Case study
-### Efflorescence removal on precast steps
-Efflorescence RemovalView project →
+### Concrete retaining wall blasting
+Sandblasting & Media BlastingView project →Case study
+### Condo podium column cleaning
+Commercial Pressure WashingView project →
 Questions
 ## Driveway & Interlock Cleaning FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -7262,19 +7264,19 @@ We wash homes across Toronto and the GTA, including North York, Scarborough, Eto
 Our Work
 ## House Washing (Siding, Brick & Stucco) Projects
 Real photos from Living Water jobs across Toronto and the GTA.
-Century brick home with Living Water van parked out frontCustom home exterior with Living Water vans on siteModern stone home exterior after professional cleaning
+Living Water crew cleaning the brick of a Victorian red brick house, with the company van parked out frontCentury brick home with Living Water van parked out frontCustom home exterior with Living Water vans on siteModern stone home exterior after professional cleaning
 BeforeAfter
 Before & after — Brick house rear facade after professional masonry cleaningStone house exterior after professional washingTechnician soft washing dark siding
 BeforeAfter
 Before & after — Black home after cleaningCrew washing a semi-detached homeRed brick house exterior wash
 Case studies
 ## Recent projectsCase study
-### Red brick wall pressure washing
-Brick Cleaning · 2026-11View project →Case study
-### Rust stain removal on stone cladding
-Stone Restoration · 2026-11View project →Case study
-### Storage tank roof and wall washing
-Industrial Pressure Washing · 2026-11View project →
+### Limestone mansion facade restoration
+Historical RemediationView project →Case study
+### Sandblasting on a modern home
+Sandblasting & Media BlastingView project →Case study
+### Paint stripping on a painted brick house
+Brick CleaningView project →
 Questions
 ## House Washing (Siding, Brick & Stucco) FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -7560,10 +7562,10 @@ Case studies
 ## Recent projectsCase study
 ### Roof moss removal
 Roof Cleaning & Moss RemovalView project →Case study
-### Commercial building sign cleaning
-Commercial Pressure WashingView project →Case study
-### Concrete retaining wall blasting
-Sandblasting & Media BlastingView project →
+### Efflorescence removal on a stone wall
+Efflorescence RemovalView project →Case study
+### Storage tank exterior cleaning
+Industrial Pressure WashingView project →
 Questions
 ## Roof Cleaning & Moss Removal FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -8141,12 +8143,12 @@ BeforeAfter
 Before & after — Stone patio and loggia after residential pressure washingLarge patterned paver patio with raised steps after cleaningInterlock walkway pattern after cleaningPale paver walkway through a landscaped garden after cleaningInterlock steps and garden bedsGarden stone pathway after pressure washingPrecast stone copings side by side showing cleaned versus uncleanedClean paver rooftop plaza
 Case studies
 ## Recent projectsCase study
-### Commercial building sign cleaning
-Commercial Pressure WashingView project →Case study
-### Concrete retaining wall blasting
-Sandblasting & Media BlastingView project →Case study
-### Condo podium column cleaning
-Commercial Pressure WashingView project →
+### Paint stripping on a painted brick home
+Brick Cleaning · 2026-11View project →Case study
+### Red brick facade washing from a boom lift
+Commercial Pressure Washing · 2026-11View project →Case study
+### Red brick house washing with windows masked
+Brick Cleaning · 2026-11View project →
 Questions
 ## Paver & Stone Sealing FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -8418,12 +8420,12 @@ Real photos from Living Water jobs across Toronto and the GTA.
 Pressure washer set up in a parking garageTwo technicians pressure washing a parking lotPressure washing the entrance and walkway of a commercial buildingWarehouse concrete floor during hot water floor washingCondo building column being pressure washed from a ladderWinter cleaning of an entrance ramp
 Case studies
 ## Recent projectsCase study
-### Limestone mansion facade restoration
-Historical RemediationView project →Case study
-### Sandblasting on a modern home
-Sandblasting & Media BlastingView project →Case study
-### Paint stripping on a painted brick house
-Brick CleaningView project →
+### Roof moss removal
+Roof Cleaning & Moss RemovalView project →Case study
+### Rooftop deck rust stain removal
+Commercial Pressure WashingView project →Case study
+### Stone cladding wall cleaning
+Stone RestorationView project →
 Questions
 ## Parking Garage Cleaning FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -8704,12 +8706,12 @@ Real photos from Living Water jobs across Toronto and the GTA.
 Crawler crane being pressure washed on a construction siteTechnician degreasing crane tracksCrawler crane washing
 Case studies
 ## Recent projectsCase study
-### Industrial plant cleaning at night
-Industrial Pressure WashingView project →Case study
-### Limestone mansion facade restoration
-Historical RemediationView project →Case study
-### Sandblasting on a modern home
-Sandblasting & Media BlastingView project →
+### Commercial facade washing from a boom lift
+Commercial Pressure Washing · 2026-11View project →Case study
+### Efflorescence cleaning on a black brick wall
+Efflorescence Removal · 2026-11View project →Case study
+### Efflorescence removal on black granite stairs
+Efflorescence Removal · 2026-11View project →
 Questions
 ## Heavy Equipment Washing FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -8980,10 +8982,10 @@ Case studies
 ## Recent projectsCase study
 ### Hospital facade washing at Sunnybrook Health Sciences Centre
 Commercial Pressure Washing · TorontoView project →Case study
-### Rust stain removal on stone cladding
-Stone Restoration · 2026-11View project →Case study
-### Storage tank roof and wall washing
-Industrial Pressure Washing · 2026-11View project →
+### Limestone mansion facade restoration
+Historical RemediationView project →Case study
+### Sandblasting on a modern home
+Sandblasting & Media BlastingView project →
 Questions
 ## Pressure washing in Toronto: FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -9196,12 +9198,12 @@ Our Work
 Real photos from Living Water jobs across Toronto and the GTA.Estate home driveway and front steps being pressure washedStone patio and loggia after residential pressure washingEfflorescence removal on black granite stairs — afterStone house exterior after professional washingCondo elevator pit clean-out — afterCommercial building exterior and entrance washing in Toronto
 Case studies
 ## Recent projectsCase study
-### Natural stone steps cleaning
-Stone RestorationView project →Case study
-### Efflorescence removal on a stone wall
-Efflorescence RemovalView project →Case study
-### Storage tank exterior cleaning
-Industrial Pressure WashingView project →
+### Concrete retaining wall blasting
+Sandblasting & Media BlastingView project →Case study
+### Condo podium column cleaning
+Commercial Pressure WashingView project →Case study
+### Condo elevator pit clean-out
+Elevator Pit CleaningView project →
 Questions
 ## Pressure washing in North York: FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -9413,12 +9415,12 @@ Our Work
 Real photos from Living Water jobs across Toronto and the GTA.Two technicians pressure washing a parking lotStone patio and loggia after residential pressure washingCommercial building exterior and entrance washing in TorontoGraffiti removal on a yellow brick building — afterSilo tank exterior being cleaned from a boom liftTechnician degreasing crane tracks
 Case studies
 ## Recent projectsCase study
-### Red brick house washing with windows masked
-Brick Cleaning · 2026-11View project →Case study
-### Red brick wall cleaning
-Brick Cleaning · 2026-11View project →Case study
-### Red brick wall pressure washing
-Brick Cleaning · 2026-11View project →
+### Condo elevator pit clean-out
+Elevator Pit CleaningView project →Case study
+### Flagstone garden path cleaning
+Stone RestorationView project →Case study
+### Industrial plant cleaning at night
+Industrial Pressure WashingView project →
 Questions
 ## Pressure washing in Scarborough: FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -9630,12 +9632,12 @@ Our Work
 Real photos from Living Water jobs across Toronto and the GTA.Stone house exterior after professional washingStone patio and loggia after residential pressure washingSilo tank exterior being cleaned from a boom liftTechnician degreasing crane tracksCommercial building exterior and entrance washing in TorontoBrick house rear facade after professional masonry cleaning
 Case studies
 ## Recent projectsCase study
-### Natural stone steps cleaning
-Stone RestorationView project →Case study
-### Efflorescence removal on a stone wall
-Efflorescence RemovalView project →Case study
-### Storage tank exterior cleaning
-Industrial Pressure WashingView project →
+### Graffiti removal on a yellow brick building
+Graffiti RemovalView project →Case study
+### Interior brick stairwell wall cleaning
+Brick Cleaning · 2026-12View project →Case study
+### Victorian red brick house exterior cleaning
+Historical Remediation · 2026-12View project →
 Questions
 ## Pressure washing in Etobicoke: FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -9846,12 +9848,12 @@ Our Work
 Real photos from Living Water jobs across Toronto and the GTA.Living Water industrial pressure washing van and equipment on siteSilo tank exterior being cleaned from a boom liftTechnician degreasing crane tracksCommercial building exterior and entrance washing in TorontoStone patio and loggia after residential pressure washingTechnician in protective suit media blasting a stone surface
 Case studies
 ## Recent projectsCase study
-### Red brick wall cleaning
-Brick Cleaning · 2026-11View project →Case study
-### Red brick wall pressure washing
-Brick Cleaning · 2026-11View project →Case study
-### Rust stain removal on stone cladding
-Stone Restoration · 2026-11View project →
+### Condo elevator pit clean-out
+Elevator Pit CleaningView project →Case study
+### Flagstone garden path cleaning
+Stone RestorationView project →Case study
+### Industrial plant cleaning at night
+Industrial Pressure WashingView project →
 Questions
 ## Pressure washing in Mississauga: FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -10063,12 +10065,12 @@ Our Work
 Real photos from Living Water jobs across Toronto and the GTA.Post-construction exterior cleanup at a new modern homeEfflorescence removal on black granite stairs — afterStone patio and loggia after residential pressure washingSilo tank exterior being cleaned from a boom liftTechnician degreasing crane tracksCommercial building exterior and entrance washing in Toronto
 Case studies
 ## Recent projectsCase study
-### Condo elevator pit clean-out
-Elevator Pit CleaningView project →Case study
-### Flagstone garden path cleaning
-Stone RestorationView project →Case study
-### Industrial plant cleaning at night
-Industrial Pressure WashingView project →
+### Red brick wall cleaning
+Brick Cleaning · 2026-11View project →Case study
+### Red brick wall pressure washing
+Brick Cleaning · 2026-11View project →Case study
+### Rust stain removal on stone cladding
+Stone Restoration · 2026-11View project →
 Questions
 ## Pressure washing in Brampton: FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -10283,12 +10285,12 @@ Our Work
 Real photos from Living Water jobs across Toronto and the GTA.Modern stone home exterior after professional cleaningStone patio and loggia after residential pressure washingStone house exterior after professional washingEfflorescence removal on black granite stairs — afterSilo tank exterior being cleaned from a boom liftTechnician degreasing crane tracks
 Case studies
 ## Recent projectsCase study
-### Hospital facade washing at Sunnybrook Health Sciences Centre
-Commercial Pressure Washing · TorontoView project →Case study
-### Graffiti removal on a yellow brick building
-Graffiti RemovalView project →Case study
-### Commercial facade washing from a boom lift
-Commercial Pressure Washing · 2026-11View project →
+### Block wall steam cleaning
+Commercial Pressure WashingView project →Case study
+### Grey paint removal from a brick home
+Brick CleaningView project →Case study
+### Commercial building sign cleaning
+Commercial Pressure WashingView project →
 Questions
 ## Pressure washing in Vaughan: FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -10500,12 +10502,12 @@ Our Work
 Real photos from Living Water jobs across Toronto and the GTA.Custom home exterior with Living Water vans on siteStone patio and loggia after residential pressure washingCommercial building exterior and entrance washing in TorontoHeritage building entrance after gentle facade cleaning and restorationEfflorescence removal on black granite stairs — afterCondo elevator pit clean-out — after
 Case studies
 ## Recent projectsCase study
-### Flagstone garden path cleaning
-Stone RestorationView project →Case study
-### Industrial plant cleaning at night
-Industrial Pressure WashingView project →Case study
-### Limestone mansion facade restoration
-Historical RemediationView project →
+### Front entrance brick and flagstone porch cleaning
+Residential Power Washing · 2026-11View project →Case study
+### Ghost sign cleaning on a concrete facade
+Commercial Pressure Washing · 2026-11View project →Case study
+### Paint stripping on a painted brick home
+Brick Cleaning · 2026-11View project →
 Questions
 ## Pressure washing in Markham: FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -10714,12 +10716,12 @@ Our Work
 Real photos from Living Water jobs across Toronto and the GTA.Estate home with contained work area during exterior restorationStone patio and loggia after residential pressure washingStone house exterior after professional washingEfflorescence removal on black granite stairs — afterCommercial building exterior and entrance washing in TorontoBrick house rear facade after professional masonry cleaning
 Case studies
 ## Recent projectsCase study
-### Paint stripping on a painted brick house
-Brick CleaningView project →Case study
-### Precast panel wall cleaning
-Commercial Pressure WashingView project →Case study
-### Efflorescence removal on precast steps
-Efflorescence RemovalView project →
+### Rust stain removal on stone cladding
+Stone Restoration · 2026-11View project →Case study
+### Storage tank roof and wall washing
+Industrial Pressure Washing · 2026-11View project →Case study
+### Storefront sidewalk hot-water cleaning
+Commercial Pressure Washing · 2026-11View project →
 Questions
 ## Pressure washing in Richmond Hill: FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -10930,12 +10932,12 @@ Our Work
 Real photos from Living Water jobs across Toronto and the GTA.Stone patio and loggia after residential pressure washingStone house exterior after professional washingEfflorescence removal on black granite stairs — afterBrick house rear facade after professional masonry cleaningThe same interior brick wall after paint removal, original red brick exposedCommercial building exterior and entrance washing in Toronto
 Case studies
 ## Recent projectsCase study
-### Ghost sign cleaning on a concrete facade
-Commercial Pressure Washing · 2026-11View project →Case study
-### Paint stripping on a painted brick home
-Brick Cleaning · 2026-11View project →Case study
-### Red brick facade washing from a boom lift
-Commercial Pressure Washing · 2026-11View project →
+### Condo elevator pit clean-out
+Elevator Pit CleaningView project →Case study
+### Flagstone garden path cleaning
+Stone RestorationView project →Case study
+### Industrial plant cleaning at night
+Industrial Pressure WashingView project →
 Questions
 ## Pressure washing in Oakville: FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -11144,12 +11146,12 @@ Our Work
 Real photos from Living Water jobs across Toronto and the GTA.Technician removing moss from a shingle roof with low-pressure soft washingStone patio and loggia after residential pressure washingStone house exterior after professional washingCommercial building exterior and entrance washing in TorontoSilo tank exterior being cleaned from a boom liftTechnician degreasing crane tracks
 Case studies
 ## Recent projectsCase study
-### Storage tank exterior cleaning
-Industrial Pressure WashingView project →Case study
-### Hospital facade washing at Sunnybrook Health Sciences Centre
-Commercial Pressure Washing · TorontoView project →Case study
-### Graffiti removal on a yellow brick building
-Graffiti RemovalView project →
+### Front entrance brick and flagstone porch cleaning
+Residential Power Washing · 2026-11View project →Case study
+### Ghost sign cleaning on a concrete facade
+Commercial Pressure Washing · 2026-11View project →Case study
+### Paint stripping on a painted brick home
+Brick Cleaning · 2026-11View project →
 Questions
 ## Pressure washing in Burlington: FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -11363,12 +11365,12 @@ Our Work
 Real photos from Living Water jobs across Toronto and the GTA.Yellow brick heritage building being cleaned with boom liftsSilo tank exterior being cleaned from a boom liftTechnician degreasing crane tracksBrick house rear facade after professional masonry cleaningThe same interior brick wall after paint removal, original red brick exposedHeritage building entrance after gentle facade cleaning and restoration
 Case studies
 ## Recent projectsCase study
-### Flagstone garden path cleaning
-Stone RestorationView project →Case study
-### Industrial plant cleaning at night
-Industrial Pressure WashingView project →Case study
-### Limestone mansion facade restoration
-Historical RemediationView project →
+### Concrete retaining wall blasting
+Sandblasting & Media BlastingView project →Case study
+### Condo podium column cleaning
+Commercial Pressure WashingView project →Case study
+### Condo elevator pit clean-out
+Elevator Pit CleaningView project →
 Questions
 ## Pressure washing in Oshawa: FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -11583,12 +11585,12 @@ Our Work
 Real photos from Living Water jobs across Toronto and the GTA.Garden stone pathway after pressure washingStone patio and loggia after residential pressure washingEfflorescence removal on black granite stairs — afterCommercial building exterior and entrance washing in TorontoSilo tank exterior being cleaned from a boom liftTechnician degreasing crane tracks
 Case studies
 ## Recent projectsCase study
-### Rust stain removal on stone cladding
-Stone Restoration · 2026-11View project →Case study
-### Storage tank roof and wall washing
-Industrial Pressure Washing · 2026-11View project →Case study
-### Storefront sidewalk hot-water cleaning
-Commercial Pressure Washing · 2026-11View project →
+### Commercial building sign cleaning
+Commercial Pressure WashingView project →Case study
+### Concrete retaining wall blasting
+Sandblasting & Media BlastingView project →Case study
+### Condo podium column cleaning
+Commercial Pressure WashingView project →
 Questions
 ## Pressure washing in Pickering & Ajax: FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -11800,12 +11802,12 @@ Our Work
 Real photos from Living Water jobs across Toronto and the GTA.Historic red brick building with clock tower after exterior remediationHeritage building entrance after gentle facade cleaning and restorationBrick house rear facade after professional masonry cleaningThe same interior brick wall after paint removal, original red brick exposedSilo tank exterior being cleaned from a boom liftTechnician degreasing crane tracks
 Case studies
 ## Recent projectsCase study
+### Limestone mansion facade restoration
+Historical RemediationView project →Case study
 ### Sandblasting on a modern home
 Sandblasting & Media BlastingView project →Case study
 ### Paint stripping on a painted brick house
-Brick CleaningView project →Case study
-### Precast panel wall cleaning
-Commercial Pressure WashingView project →
+Brick CleaningView project →
 Questions
 ## Pressure washing in Hamilton: FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -12020,12 +12022,12 @@ Our Work
 Real photos from Living Water jobs across Toronto and the GTA.Century brick home with Living Water van parked out frontStone patio and loggia after residential pressure washingBrick house rear facade after professional masonry cleaningThe same interior brick wall after paint removal, original red brick exposedEfflorescence removal on black granite stairs — afterStone house exterior after professional washing
 Case studies
 ## Recent projectsCase study
-### Block wall steam cleaning
-Commercial Pressure WashingView project →Case study
-### Grey paint removal from a brick home
-Brick CleaningView project →Case study
-### Commercial building sign cleaning
-Commercial Pressure WashingView project →
+### Rust stain removal on stone cladding
+Stone Restoration · 2026-11View project →Case study
+### Storage tank roof and wall washing
+Industrial Pressure Washing · 2026-11View project →Case study
+### Storefront sidewalk hot-water cleaning
+Commercial Pressure Washing · 2026-11View project →
 Questions
 ## Pressure washing in Newmarket & Aurora: FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -12243,12 +12245,12 @@ Our Work
 Real photos from Living Water jobs across Toronto and the GTA.Brick house rear facade after professional masonry cleaningStone patio and loggia after residential pressure washingEfflorescence removal on black granite stairs — afterCommercial building exterior and entrance washing in TorontoSilo tank exterior being cleaned from a boom liftTechnician degreasing crane tracks
 Case studies
 ## Recent projectsCase study
-### Condo elevator pit clean-out
-Elevator Pit CleaningView project →Case study
-### Flagstone garden path cleaning
-Stone RestorationView project →Case study
-### Industrial plant cleaning at night
-Industrial Pressure WashingView project →
+### Rust stain removal on stone cladding
+Stone Restoration · 2026-11View project →Case study
+### Storage tank roof and wall washing
+Industrial Pressure Washing · 2026-11View project →Case study
+### Storefront sidewalk hot-water cleaning
+Commercial Pressure Washing · 2026-11View project →
 Questions
 ## Pressure washing in Whitby: FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -12456,12 +12458,12 @@ Our Work
 Real photos from Living Water jobs across Toronto and the GTA.Front porch steps after professional efflorescence removalStone patio and loggia after residential pressure washingEfflorescence removal on black granite stairs — afterSilo tank exterior being cleaned from a boom liftTechnician degreasing crane tracksCommercial building exterior and entrance washing in Toronto
 Case studies
 ## Recent projectsCase study
-### Stone cladding wall cleaning
-Stone RestorationView project →Case study
-### Stone pool wall cleaning
-Stone RestorationView project →Case study
-### Natural stone steps cleaning
-Stone RestorationView project →
+### Red brick wall pressure washing
+Brick Cleaning · 2026-11View project →Case study
+### Rust stain removal on stone cladding
+Stone Restoration · 2026-11View project →Case study
+### Storage tank roof and wall washing
+Industrial Pressure Washing · 2026-11View project →
 Questions
 ## Pressure washing in Milton: FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -12878,12 +12880,12 @@ Our Work
 Real photos from Living Water jobs across Toronto and the GTA.Heritage building entrance after gentle facade cleaning and restorationCommercial building exterior and entrance washing in TorontoBrick house rear facade after professional masonry cleaningThe same interior brick wall after paint removal, original red brick exposedGraffiti removal on a yellow brick building — afterTechnician in protective suit media blasting a stone surface
 Case studies
 ## Recent projectsCase study
-### Red brick facade washing from a boom lift
-Commercial Pressure Washing · 2026-11View project →Case study
-### Red brick house washing with windows masked
-Brick Cleaning · 2026-11View project →Case study
-### Red brick wall cleaning
-Brick Cleaning · 2026-11View project →
+### Rooftop deck rust stain removal
+Commercial Pressure WashingView project →Case study
+### Stone cladding wall cleaning
+Stone RestorationView project →Case study
+### Stone pool wall cleaning
+Stone RestorationView project →
 Questions
 ## Pressure washing in St. Catharines & Niagara Falls: FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -21652,11 +21654,11 @@ Living Water Pressure Wash Services is rated 4.9 / 5 on Google. Customers most o
 Read all 39 reviews on Google ★ Leave us a review
 ## See the results for yourself
 BeforeAfter
+Interior brick stairwell cleaning — Old paint, parging residue and construction dust cleaned off an interior brick stairwell wall during a renovation.
+BeforeAfter
 Interior brick paint removal — White paint stripped from an interior brick wall, bringing back the original red brick.
 BeforeAfter
 Efflorescence removal, new brick building — White efflorescence removed from the dark brick of a new mid-rise building.
-BeforeAfter
-Efflorescence removal, lobby brick wall — White efflorescence removed from a condo lobby brick wall, with the intercom masked off.
 ## Is your property looking tired?
 Toronto & GTA · typically booked within 2–5 days. Emergency and disaster restoration answered 24/7 on (647) 833-4343.
 Request a quote onlineCall (416) 663-8000
@@ -22886,6 +22888,8 @@ URL: https://livingwater-pws.com/sitemap/
 - Parking Lot Pressure Washing: A Guide for Plazas
 ## Case studies
 - All case studies
+- Interior brick stairwell wall cleaning
+- Victorian red brick house exterior cleaning
 - Commercial facade washing from a boom lift
 - Efflorescence cleaning on a black brick wall
 - Efflorescence removal on black granite stairs
@@ -23257,6 +23261,10 @@ Case studies
 # Recent Projects & Case Studies
 Real Living Water jobs across Toronto and the GTA — before and after.
 ## All case studiesAll workBrick & Paint RemovalEfflorescenceStone & Rust StainsResidentialCommercial & IndustrialHeritageElevator PitsCase study
+### Interior brick stairwell wall cleaning
+Brick Cleaning · 2026-12View project →Case study
+### Victorian red brick house exterior cleaning
+Historical Remediation · 2026-12View project →Case study
 ### Commercial facade washing from a boom lift
 Commercial Pressure Washing · 2026-11View project →Case study
 ### Efflorescence cleaning on a black brick wall
@@ -23327,6 +23335,330 @@ Industrial Pressure WashingView project →Case study
 Commercial Pressure Washing · TorontoView project →Case study
 ### Graffiti removal on a yellow brick building
 Graffiti RemovalView project →
+## Is your property looking tired?
+Toronto & GTA · typically booked within 2–5 days. Emergency and disaster restoration answered 24/7 on (647) 833-4343.
+Request a quote onlineCall (416) 663-8000
+- Free no-obligation assessment
+- Fixed written quote before any work starts
+- Certificate of insurance and WSIB clearance supplied
+- Re-clean guarantee
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+-
+
+---
+URL: https://livingwater-pws.com/projects/interior-brick-stairwell-wall-cleaning/
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+Case study
+# Interior brick stairwell wall cleaning
+An interior brick stairwell wall during a renovation, covered in old paint, parging residue and construction dust. The brick was cleaned back to its natural red face, ready to be left exposed.
+ServiceBrick Cleaning
+Completed2026-12
+## Before & after
+BeforeAfter
+Before & after
+## VideoInterior brick stairwell wall cleaning — video (12s)
+## How we approach brick cleaning jobs like this
+Every brick cleaning job starts with an on-site assessment of the surface and the soiling, followed by a test patch in an inconspicuous spot so the method and pressure are proven before the full clean. Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, cleans interior and exterior brick on homes, condos and commercial buildings across Toronto and the GTA, removing dirt, soot, stains, mortar haze and efflorescence. We test a small area first, then choose chemical cleaning, a neutralised acid wash or controlled low-pressure washing to suit the brick, so mortar, windows and plants are protected. We carry $5M liability insurance and WSIB coverage, and every job gets a free fixed written quote: call (416) 663-8000.
+SurfacesInterior and exterior brick, soot, stains, mortar smears
+MethodsChemical cleaning, neutralised acid washing, controlled low-pressure rinsing
+Typical clientsHomeowners, builders, commercial owners
+AvailabilityTest patch before full work
+Have a similar surface? Read more about our brick cleaning service or request a free, fixed written quote.
+## Common questions about brick cleaning
+What is a brick wash?
+A brick wash is a clean of a brick wall to remove dirt, staining, mortar haze or efflorescence. Depending on the problem it uses a masonry-safe detergent, a chemical cleaner or a diluted acid wash, rinsed at low pressure. We test a small area first to choose the method.
+How often should brick be cleaned?
+There is no fixed schedule. Brick usually needs cleaning when dirt, soot, efflorescence or growth becomes visible, after construction leaves mortar haze, or before repointing, sealing or selling a property.
+Do you also remove paint from brick?
+Yes. Paint and old coatings are handled by our separate paint removal service, which uses chemical strippers, low-pressure rinsing or gentle media blasting after a test patch.
+## 
+- 
+- 
+### 
+## Related projectsCase study
+### Paint stripping on a painted brick home
+Brick Cleaning · 2026-11View project →Case study
+### Red brick house washing with windows masked
+Brick Cleaning · 2026-11View project →Case study
+### Red brick wall cleaning
+Brick Cleaning · 2026-11View project →
+## Is your property looking tired?
+Toronto & GTA · typically booked within 2–5 days. Emergency and disaster restoration answered 24/7 on (647) 833-4343.
+Request a quote onlineCall (416) 663-8000
+- Free no-obligation assessment
+- Fixed written quote before any work starts
+- Certificate of insurance and WSIB clearance supplied
+- Re-clean guarantee
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+-
+
+---
+URL: https://livingwater-pws.com/projects/victorian-red-brick-house-exterior-cleaning/
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+Case study
+# Victorian red brick house exterior cleaning
+Exterior cleaning of a large Victorian-era red brick house with corner bays, gables and a covered porch, using methods suited to older brick.
+ServiceHistorical Remediation
+Completed2026-12
+## On the jobLarge Victorian red brick house with corner bays and gables after exterior brick cleaningLiving Water crew cleaning the brick of a Victorian red brick house, with the company van parked out front
+## VideoVictorian red brick house exterior cleaning — video (22s)
+## How we approach historical remediation jobs like this
+Every historical remediation job starts with an on-site assessment of the surface and the soiling, followed by a test patch in an inconspicuous spot so the method and pressure are proven before the full clean. For heritage brick cleaning in Toronto, Living Water Pressure Wash Services, based in Vaughan and working since 1998, cleans and restores heritage brick, stone, statues and landmarks in Toronto and Ontario using heritage-appropriate methods — low-pressure steam cleaning, poultices, soda and micro blasting, tested chemical cleaners and lead paint removal — choosing the gentlest method that works and testing a small area first. High-pressure washing and coarse sandblasting are avoided on soft historic brick. It carries $5M liability insurance, is WSIB covered and gives free fixed written quotes: call (416) 663-8000.
+SurfacesHeritage brick, stone, statues, monuments, copper and aluminium
+MethodsSteam, soda and micro blasting, poultices, lead paint removal
+Typical clientsConservators, architects, municipalities, owners
+AvailabilityTest panels for approval
+Have a similar surface? Read more about our historical remediation service or request a free, fixed written quote.
+## Common questions about historical remediation
+What is historical restoration?
+Historical restoration is the careful cleaning and repair of older buildings, monuments and features so they keep their original materials and character. For masonry it usually means removing soot, old paint, salts and organic growth with the gentlest method that works, after a test patch, rather than high-pressure washing or coarse sandblasting.
+Do you do historical restoration in Markham and outside Toronto?
+Yes. We are based in Vaughan and work on heritage brick and stone across Toronto, York Region including Markham, Richmond Hill and King City, and the wider GTA. Call (416) 663-8000 for a free fixed written quote.
+Which cleaning methods are safe for heritage masonry?
+Usually the gentlest effective method: low-pressure steam, poultices, soda or micro blasting at low pressure, and carefully tested chemical cleaners. High-pressure water and coarse sand are avoided on soft historic brick and stone.
+## 
+- 
+- 
+### 
+## Related projectsCase study
+### Limestone mansion facade restoration
+Historical RemediationView project →Case study
+### Interior brick stairwell wall cleaning
+Brick Cleaning · 2026-12View project →Case study
+### Commercial facade washing from a boom lift
+Commercial Pressure Washing · 2026-11View project →
 ## Is your property looking tired?
 Toronto & GTA · typically booked within 2–5 days. Emergency and disaster restoration answered 24/7 on (647) 833-4343.
 Request a quote onlineCall (416) 663-8000
@@ -23971,10 +24303,10 @@ Not usually. We need access to an outdoor water tap and the areas being cleaned.
 ## Related projectsCase study
 ### Roof moss removal
 Roof Cleaning & Moss RemovalView project →Case study
-### Commercial facade washing from a boom lift
-Commercial Pressure Washing · 2026-11View project →Case study
-### Efflorescence cleaning on a black brick wall
-Efflorescence Removal · 2026-11View project →
+### Interior brick stairwell wall cleaning
+Brick Cleaning · 2026-12View project →Case study
+### Victorian red brick house exterior cleaning
+Historical Remediation · 2026-12View project →
 ## Is your property looking tired?
 Toronto & GTA · typically booked within 2–5 days. Emergency and disaster restoration answered 24/7 on (647) 833-4343.
 Request a quote onlineCall (416) 663-8000
@@ -24292,11 +24624,11 @@ Yes. Paint and old coatings are handled by our separate paint removal service, w
 - 
 ### 
 ## Related projectsCase study
+### Interior brick stairwell wall cleaning
+Brick Cleaning · 2026-12View project →Case study
 ### Red brick house washing with windows masked
 Brick Cleaning · 2026-11View project →Case study
 ### Red brick wall cleaning
-Brick Cleaning · 2026-11View project →Case study
-### Red brick wall pressure washing
 Brick Cleaning · 2026-11View project →
 ## Is your property looking tired?
 Toronto & GTA · typically booked within 2–5 days. Emergency and disaster restoration answered 24/7 on (647) 833-4343.
@@ -24612,11 +24944,11 @@ Yes. Paint and old coatings are handled by our separate paint removal service, w
 - 
 ### 
 ## Related projectsCase study
+### Interior brick stairwell wall cleaning
+Brick Cleaning · 2026-12View project →Case study
 ### Paint stripping on a painted brick home
 Brick Cleaning · 2026-11View project →Case study
 ### Red brick wall cleaning
-Brick Cleaning · 2026-11View project →Case study
-### Red brick wall pressure washing
 Brick Cleaning · 2026-11View project →
 ## Is your property looking tired?
 Toronto & GTA · typically booked within 2–5 days. Emergency and disaster restoration answered 24/7 on (647) 833-4343.
@@ -24775,11 +25107,11 @@ Yes. Paint and old coatings are handled by our separate paint removal service, w
 - 
 ### 
 ## Related projectsCase study
+### Interior brick stairwell wall cleaning
+Brick Cleaning · 2026-12View project →Case study
 ### Paint stripping on a painted brick home
 Brick Cleaning · 2026-11View project →Case study
 ### Red brick house washing with windows masked
-Brick Cleaning · 2026-11View project →Case study
-### Red brick wall pressure washing
 Brick Cleaning · 2026-11View project →
 ## Is your property looking tired?
 Toronto & GTA · typically booked within 2–5 days. Emergency and disaster restoration answered 24/7 on (647) 833-4343.
@@ -24935,11 +25267,11 @@ Yes. Paint and old coatings are handled by our separate paint removal service, w
 - 
 ### 
 ## Related projectsCase study
+### Interior brick stairwell wall cleaning
+Brick Cleaning · 2026-12View project →Case study
 ### Paint stripping on a painted brick home
 Brick Cleaning · 2026-11View project →Case study
 ### Red brick house washing with windows masked
-Brick Cleaning · 2026-11View project →Case study
-### Red brick wall cleaning
 Brick Cleaning · 2026-11View project →
 ## Is your property looking tired?
 Toronto & GTA · typically booked within 2–5 days. Emergency and disaster restoration answered 24/7 on (647) 833-4343.
@@ -25738,11 +26070,11 @@ Yes. Paint and old coatings are handled by our separate paint removal service, w
 - 
 ### 
 ## Related projectsCase study
+### Interior brick stairwell wall cleaning
+Brick Cleaning · 2026-12View project →Case study
 ### Paint stripping on a painted brick home
 Brick Cleaning · 2026-11View project →Case study
 ### Red brick house washing with windows masked
-Brick Cleaning · 2026-11View project →Case study
-### Red brick wall cleaning
 Brick Cleaning · 2026-11View project →
 ## Is your property looking tired?
 Toronto & GTA · typically booked within 2–5 days. Emergency and disaster restoration answered 24/7 on (647) 833-4343.
@@ -26384,12 +26716,12 @@ Our cleaning and sanitizing leaves the pit ready for paint, and elevator pit pai
 - 
 ### 
 ## Related projectsCase study
+### Interior brick stairwell wall cleaning
+Brick Cleaning · 2026-12View project →Case study
+### Victorian red brick house exterior cleaning
+Historical Remediation · 2026-12View project →Case study
 ### Commercial facade washing from a boom lift
-Commercial Pressure Washing · 2026-11View project →Case study
-### Efflorescence cleaning on a black brick wall
-Efflorescence Removal · 2026-11View project →Case study
-### Efflorescence removal on black granite stairs
-Efflorescence Removal · 2026-11View project →
+Commercial Pressure Washing · 2026-11View project →
 ## Is your property looking tired?
 Toronto & GTA · typically booked within 2–5 days. Emergency and disaster restoration answered 24/7 on (647) 833-4343.
 Request a quote onlineCall (416) 663-8000
@@ -26867,12 +27199,12 @@ Usually the gentlest effective method: low-pressure steam, poultices, soda or mi
 - 
 ### 
 ## Related projectsCase study
+### Victorian red brick house exterior cleaning
+Historical Remediation · 2026-12View project →Case study
+### Interior brick stairwell wall cleaning
+Brick Cleaning · 2026-12View project →Case study
 ### Commercial facade washing from a boom lift
-Commercial Pressure Washing · 2026-11View project →Case study
-### Efflorescence cleaning on a black brick wall
-Efflorescence Removal · 2026-11View project →Case study
-### Efflorescence removal on black granite stairs
-Efflorescence Removal · 2026-11View project →
+Commercial Pressure Washing · 2026-11View project →
 ## Is your property looking tired?
 Toronto & GTA · typically booked within 2–5 days. Emergency and disaster restoration answered 24/7 on (647) 833-4343.
 Request a quote onlineCall (416) 663-8000
@@ -27188,11 +27520,11 @@ Yes. Paint and old coatings are handled by our separate paint removal service, w
 - 
 ### 
 ## Related projectsCase study
+### Interior brick stairwell wall cleaning
+Brick Cleaning · 2026-12View project →Case study
 ### Paint stripping on a painted brick home
 Brick Cleaning · 2026-11View project →Case study
 ### Red brick house washing with windows masked
-Brick Cleaning · 2026-11View project →Case study
-### Red brick wall cleaning
 Brick Cleaning · 2026-11View project →
 ## Is your property looking tired?
 Toronto & GTA · typically booked within 2–5 days. Emergency and disaster restoration answered 24/7 on (647) 833-4343.
@@ -27674,10 +28006,10 @@ Spring and fall, when moss is actively growing and temperatures are above freezi
 ## Related projectsCase study
 ### Front entrance brick and flagstone porch cleaning
 Residential Power Washing · 2026-11View project →Case study
-### Commercial facade washing from a boom lift
-Commercial Pressure Washing · 2026-11View project →Case study
-### Efflorescence cleaning on a black brick wall
-Efflorescence Removal · 2026-11View project →
+### Interior brick stairwell wall cleaning
+Brick Cleaning · 2026-12View project →Case study
+### Victorian red brick house exterior cleaning
+Historical Remediation · 2026-12View project →
 ## Is your property looking tired?
 Toronto & GTA · typically booked within 2–5 days. Emergency and disaster restoration answered 24/7 on (647) 833-4343.
 Request a quote onlineCall (416) 663-8000
@@ -29093,12 +29425,12 @@ URL: https://livingwater-pws.com/gallery/
 Project Gallery
 # Our Work: Before & After Gallery
 Real Living Water jobs across Toronto and the GTA — drag the sliders, play the videos and filter by type of work.
-27 before & afters31 videos290 photos35 case studies
-Browse 27 before-and-after comparisons, 31 job videos and 290 photos of Living Water's brick cleaning, paint stripping, efflorescence removal, stone restoration, commercial, industrial, heritage and elevator pit work in the Greater Toronto Area.
+29 before & afters33 videos292 photos37 case studies
+Browse 29 before-and-after comparisons, 33 job videos and 292 photos of Living Water's brick cleaning, paint stripping, efflorescence removal, stone restoration, commercial, industrial, heritage and elevator pit work in the Greater Toronto Area.
 All workBefore & AfterVideosPhotosBrick & Paint RemovalEfflorescenceStone & Rust StainsResidentialCommercial & IndustrialHeritageElevator Pits
-BeforeAfterBrick & PaintBefore & AfterInterior brick paint removalBeforeAfterBrick & PaintBefore & AfterEfflorescence removal, new brick buildingBeforeAfterBrick & PaintBefore & AfterEfflorescence removal, lobby brick wallBeforeAfterHeritageBefore & AfterHeritage facade, soda blastBeforeAfterEfflorescenceBefore & AfterEfflorescence removalBeforeAfterBrick & PaintBefore & AfterBrick masonry cleaningBeforeAfterBrick & PaintBefore & AfterCommercial paint removalBeforeAfterStone & RustBefore & AfterStone patio & loggiaBeforeAfterResidentialBefore & AfterMobile power wash, boat deckBeforeAfterBrick & PaintBefore & AfterMasonry restoration, downtown TorontoBeforeAfterEfflorescenceBefore & AfterEfflorescence removal on black granite stairsView case study →BeforeAfterResidentialBefore & AfterFront entrance brick and flagstone porch cleaningView case study →BeforeAfterBrick & PaintBefore & AfterPaint stripping on a painted brick homeView case study →BeforeAfterBrick & PaintBefore & AfterRed brick wall cleaningView case study →BeforeAfterStone & RustBefore & AfterRust stain removal on stone claddingView case study →BeforeAfterStone & RustBefore & AfterRust stain removal on stone claddingView case study →BeforeAfterCommercialBefore & AfterConcrete retaining wall blastingView case study →BeforeAfterElevator PitsBefore & AfterCondo elevator pit clean-outView case study →BeforeAfterElevator PitsBefore & AfterCondo elevator pit clean-outView case study →BeforeAfterStone & RustBefore & AfterFlagstone garden path cleaningView case study →BeforeAfterHeritageBefore & AfterLimestone mansion facade restorationView case study →BeforeAfterBrick & PaintBefore & AfterPaint stripping on a painted brick houseView case study →BeforeAfterEfflorescenceBefore & AfterEfflorescence removal on precast stepsView case study →BeforeAfterResidentialBefore & AfterRoof moss removalView case study →
+BeforeAfterBrick & PaintBefore & AfterInterior brick stairwell cleaningBeforeAfterBrick & PaintBefore & AfterInterior brick paint removalBeforeAfterBrick & PaintBefore & AfterEfflorescence removal, new brick buildingBeforeAfterBrick & PaintBefore & AfterEfflorescence removal, lobby brick wallBeforeAfterHeritageBefore & AfterHeritage facade, soda blastBeforeAfterEfflorescenceBefore & AfterEfflorescence removalBeforeAfterBrick & PaintBefore & AfterBrick masonry cleaningBeforeAfterBrick & PaintBefore & AfterCommercial paint removalBeforeAfterStone & RustBefore & AfterStone patio & loggiaBeforeAfterResidentialBefore & AfterMobile power wash, boat deckBeforeAfterBrick & PaintBefore & AfterMasonry restoration, downtown TorontoBeforeAfterBrick & PaintBefore & AfterInterior brick stairwell wall cleaningView case study →BeforeAfterEfflorescenceBefore & AfterEfflorescence removal on black granite stairsView case study →BeforeAfterResidentialBefore & AfterFront entrance brick and flagstone porch cleaningView case study →BeforeAfterBrick & PaintBefore & AfterPaint stripping on a painted brick homeView case study →BeforeAfterBrick & PaintBefore & AfterRed brick wall cleaningView case study →BeforeAfterStone & RustBefore & AfterRust stain removal on stone claddingView case study →BeforeAfterStone & RustBefore & AfterRust stain removal on stone claddingView case study →BeforeAfterCommercialBefore & AfterConcrete retaining wall blastingView case study →BeforeAfterElevator PitsBefore & AfterCondo elevator pit clean-outView case study →BeforeAfterElevator PitsBefore & AfterCondo elevator pit clean-outView case study →BeforeAfterStone & RustBefore & AfterFlagstone garden path cleaningView case study →BeforeAfterHeritageBefore & AfterLimestone mansion facade restorationView case study →BeforeAfterBrick & PaintBefore & AfterPaint stripping on a painted brick houseView case study →
 Show more work
-Browse all 35 case studies →
+Browse all 37 case studies →
 ×
 ‹
 ›

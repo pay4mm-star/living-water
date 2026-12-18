@@ -1,0 +1,23 @@
+{
+ "slug": "victorian-red-brick-house-exterior-cleaning",
+ "title": "Victorian red brick house exterior cleaning",
+ "service": "historical-remediation",
+ "location": "",
+ "date": "2026-12",
+ "description": "Exterior cleaning of a large Victorian-era red brick house with corner bays, gables and a covered porch, using methods suited to older brick.",
+ "pairs": [],
+ "photos": [
+  "victorian-red-brick-house-exterior-cleaning-1",
+  "victorian-red-brick-house-exterior-cleaning-2"
+ ],
+ "videos": [
+  {
+   "src": "/assets/video/victorian-red-brick-house-exterior-cleaning-video-1.mp4",
+   "poster": "victorian-red-brick-house-exterior-cleaning-video-1-poster",
+   "duration": 22,
+   "w": 576,
+   "h": 1024,
+   "audio": false
+  }
+ ]
+}
