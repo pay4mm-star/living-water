@@ -89,7 +89,7 @@ GUIDE_CAT = {
     "how-often-to-pressure-wash-ontario": "methods", "can-pressure-washing-damage-surfaces": "methods",
     "pressure-washing-cost-factors": "costs",
     "hydro-jetting-vs-pressure-washing": "industrial", "heavy-equipment-degreasing-guide": "industrial", "warehouse-floor-loading-dock-pressure-washing": "industrial", "plant-shutdown-cleaning-checklist": "industrial", "silo-and-storage-tank-cleaning": "industrial", "how-to-clean-a-dumpster-pad": "condo-commercial", "how-to-clean-vinyl-siding": "homeowners",
-    "commercial-pressure-washing-guide-property-managers": "condo-commercial", "school-pressure-washing-planning-guide": "condo-commercial", "parking-lot-pressure-washing-guide": "condo-commercial", "gum-removal-sidewalks-storefronts": "condo-commercial",
+    "commercial-pressure-washing-guide-property-managers": "condo-commercial", "school-pressure-washing-planning-guide": "condo-commercial", "parking-lot-pressure-washing-guide": "condo-commercial", "building-facade-cleaning-planning-guide": "condo-commercial", "gum-removal-sidewalks-storefronts": "condo-commercial",
     "deck-cleaning-before-staining-ontario": "homeowners", "patio-paver-pressure-washing-guide": "homeowners", "hiring-a-pressure-washing-contractor": "costs", "how-to-choose-a-pressure-washing-company-toronto": "costs",
 }
 

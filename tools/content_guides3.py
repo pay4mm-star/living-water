@@ -1525,4 +1525,79 @@ dict(slug="remove-mortar-smears-from-brick",
             ("Do you pressure wash parking lots in Toronto and Mississauga?", "Yes. Living Water pressure washes surface parking lots, plazas and sidewalks across Toronto, Mississauga and the GTA with hot-water equipment, $5 million liability insurance and WSIB coverage. Call (416) 663-8000 or email info@livingwater-pws.com for a free fixed written quote."),
         ],
     ),
+    dict(
+        slug="building-facade-cleaning-planning-guide",
+        title="Building Facade Cleaning in Toronto: A Planning Guide",
+        meta="How to plan building facade cleaning in Toronto: methods for brick, stone and precast, lift access, tenants, runoff, winter timing and quote factors.",
+        hero="commercial-facade-washing-from-a-boom-lift-1",
+        related=["commercial-power-washing", "brick-cleaning-paint-removal", "stone-restoration"],
+        answer="Building facade cleaning works best when it is planned around the materials, the access and the people using the building. Each material (brick, natural stone, precast or painted surfaces) gets its own pressure, water temperature and cleaner after a test area, the upper floors are reached by boom lift, ladders or pole systems, and the work is phased around tenants. In Toronto, exterior wet cleaning needs above-freezing weather, so winter is the time to assess, test and budget for a spring clean.",
+        body="""
+<p>A building's facade is the first thing tenants, customers and buyers see. Over a few years it collects traffic grime, soot, algae, bird droppings, efflorescence and sometimes graffiti or paint. This guide is for property managers, condo boards and building owners in Toronto and the GTA who are planning a facade clean and want to know what is involved before asking for quotes.</p>
+
+<h2>What comes off a facade, and what needs a different approach</h2>
+<p>Most facade dirt is surface soiling that comes off with the right cleaner and a controlled rinse. Some stains need a specific treatment:</p>
+<ul>
+<li><strong>Traffic grime and soot</strong> on brick, stone and precast, common on buildings near busy Toronto roads.</li>
+<li><strong>Algae, mildew and organic staining</strong> on shaded and north-facing walls, usually treated with a cleaner and low-pressure soft washing rather than force.</li>
+<li><strong>Efflorescence</strong>, the white salt bloom on brick and precast, which needs the moisture source understood and a matched cleaner. See our <a href="/efflorescence-removal/">efflorescence removal</a> service.</li>
+<li><strong>Paint, graffiti and old coatings</strong>, which need paint removal or <a href="/graffiti-removal/">graffiti removal</a> methods rather than general washing.</li>
+<li><strong>Rust and run-off stains</strong> below railings and metal details, often handled with <a href="/metal-restoration/">metal restoration</a> at the same time.</li>
+</ul>
+
+<h2>Matching the method to the facade material</h2>
+<p>A facade is rarely one material. A typical condo or office building may combine brick, a limestone or precast base, metal panels, glass and painted trim, and each needs its own settings.</p>
+<table>
+<thead><tr><th>Material</th><th>Usual approach</th><th>Watch out for</th></tr></thead>
+<tbody>
+<tr><td>Modern brick</td><td>Matched masonry cleaner, controlled rinse from the top down</td><td>Too much pressure on mortar joints</td></tr>
+<tr><td>Older and heritage brick</td><td>Test first; low pressure, steam or gentle media such as soda or micro blasting</td><td>Soft brick and lime mortar damage easily</td></tr>
+<tr><td>Limestone and natural stone</td><td>Stone-safe cleaner, low pressure, test area first</td><td>Acid cleaners can etch limestone and marble</td></tr>
+<tr><td>Precast concrete panels</td><td>Cleaner plus controlled pressure; efflorescence treated separately</td><td>Sealant joints around panels</td></tr>
+<tr><td>Painted surfaces, signs, metal panels</td><td>Lower pressure or soft washing</td><td>Lifting paint or forcing water behind panels</td></tr>
+</tbody>
+</table>
+<p>Our guides on <a href="/guides/can-pressure-washing-damage-surfaces/">whether pressure washing can damage surfaces</a> and <a href="/guides/how-to-clean-limestone-and-natural-stone/">cleaning limestone and natural stone</a> go into more detail. For brick elevations, see our <a href="/brick-cleaning-paint-removal/">brick cleaning</a> service, and for stone and precast, <a href="/stone-restoration/">stone cleaning and restoration</a>.</p>
+
+<h2>Access: lifts, ladders and pole systems</h2>
+<p>Access is often the biggest planning item. Low-rise walls and podiums can be cleaned from ladders and pole systems. Taller elevations, townhome blocks and condo podiums usually need a boom lift or lift basket, which means confirming where the lift can stand, whether a lane, driveway or part of the parking area must be closed, and whether the ground can take the weight. Living Water's technicians are certified boom and scissor lift operators, so facades can be cleaned without waiting for scaffolding.</p>
+
+<h2>Planning around tenants, customers and the public</h2>
+<ul>
+<li><strong>Phasing.</strong> Large buildings are cleaned elevation by elevation or block by block, so only one area is affected at a time.</li>
+<li><strong>Notices.</strong> Tell residents and tenants which days each side will be cleaned, so windows are closed and balconies and patios cleared.</li>
+<li><strong>Protection.</strong> Windows are masked where needed, plants and nearby surfaces protected, and the work zone coned off below the lift.</li>
+<li><strong>Timing.</strong> Entrances and storefronts can be done early in the morning, after hours or on weekends so the building stays open.</li>
+</ul>
+
+<h2>Wash water and runoff</h2>
+<p>Municipal sewer bylaws restrict what can enter storm drains, and facade cleaning uses cleaners on large areas. How the wash water will be directed or recovered should be planned during the site walk, based on the property's drainage and the local rules, and agreed with the property manager before work starts.</p>
+
+<h2>When to schedule facade cleaning in Toronto</h2>
+<p>Exterior wet cleaning needs above-freezing temperatures, so in Toronto and the GTA facade washing is normally scheduled from spring to fall. Winter is still useful time:</p>
+<ol>
+<li>Walk the building and photograph problem areas such as efflorescence, rust streaks and graffiti.</li>
+<li>Get the scope and a fixed written quote, so the cost can go into next year's budget or reserve plan.</li>
+<li>Arrange test areas on each material once conditions allow, and any approvals a heritage building needs.</li>
+<li>Book a spring slot early, ideally after salt season so entrances and walkways can be cleaned in the same visit.</li>
+</ol>
+<p>Heritage buildings follow the approach on our <a href="/historical-remediation/">heritage restoration</a> page, and our guide to <a href="/guides/winter-pressure-washing-ontario/">pressure washing in winter in Ontario</a> explains what can and cannot be done in the cold.</p>
+
+<h2>What affects the cost of facade cleaning</h2>
+<p>Facade cleaning is quoted per building rather than from a price list. The main factors are the wall area and height, the type of lift or access needed, the number of materials and stains (efflorescence, paint or graffiti add steps), how much protection and masking is required, wash-water handling, and whether the work has to happen after hours or in phases. Our <a href="/pressure-washing-prices-toronto/">pressure washing prices</a> page explains how jobs are priced.</p>
+
+<h2>Choosing a facade cleaning contractor</h2>
+<p>Ask for a site visit, a written scope by elevation and material, a test area before full cleaning, a Certificate of Insurance and WSIB clearance, and before-and-after photos when the work is done. Our <a href="/guides/how-to-choose-a-pressure-washing-company-toronto/">checklist for choosing a pressure washing company</a> lists the questions to ask.</p>
+
+<h2>Facade cleaning in Toronto and the GTA</h2>
+<p>Living Water Pressure Wash Services has cleaned commercial buildings, condos, townhome blocks and heritage facades across Toronto and the GTA since 1998 from its base in Vaughan. Our <a href="/commercial-power-washing/">commercial pressure washing</a> crews work from boom lifts, ladders and pole systems, test each material first, and carry $5 million liability insurance and WSIB coverage. Quotes are free and fixed in writing. Send photos and the address through our <a href="/contact/#quote">quote form</a>, email info@livingwater-pws.com or call (416) 663-8000.</p>
+""",
+        faqs=[
+            ("How is a building facade cleaned without damaging it?", "By matching the method to each material: a test area first, then the right cleaner, pressure and water temperature for brick, stone, precast or painted surfaces, rinsed from the top down. Older brick and soft stone get low pressure, steam or gentle media rather than high pressure."),
+            ("Can a facade be cleaned in winter in Toronto?", "Exterior wet cleaning needs above-freezing temperatures, so facade washing is normally scheduled from spring to fall. Winter is a good time for the site walk, a fixed written quote, budgeting and booking a spring slot."),
+            ("How do you clean the upper floors of a building?", "Upper floors and tall elevations are reached with boom lifts or lift baskets; lower walls and podiums with ladders and pole systems. Living Water's technicians are certified boom and scissor lift operators, so scaffolding is usually not needed."),
+            ("Do tenants have to leave while the facade is cleaned?", "No. The work is phased by elevation or block, residents are asked to close windows and clear balconies on their side's day, and entrances can be done early, after hours or on weekends."),
+            ("Who does building facade cleaning in Toronto?", "Living Water Pressure Wash Services, based in Vaughan and working since 1998, cleans brick, stone and precast facades on commercial buildings, condos and heritage properties across Toronto and the GTA. It is $5M insured and WSIB covered; call (416) 663-8000 or email info@livingwater-pws.com for a free fixed written quote."),
+        ],
+    ),
 ]

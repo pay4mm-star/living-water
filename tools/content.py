@@ -162,7 +162,7 @@ svc("commercial-power-washing",
 <div><h3>Parking lots & garages</h3><p>Oil, salt and grime lifted from stalls, ramps, curbs and walls. Our <a href="/guides/parking-lot-pressure-washing-guide/">parking lot pressure washing guide</a> covers methods and timing.</p></div>
 <div><h3>Schools</h3><p>Exterior surfaces, entrances and playgrounds cleaned safely. See our <a href="/guides/school-pressure-washing-planning-guide/">school pressure washing guide</a> for scheduling around the school year.</p></div>
 <div><h3>Restaurants</h3><p>Patios, sidewalks, dumpster pads and grease-stained areas.</p></div>
-<div><h3>Plazas & shared buildings</h3><p>Sidewalks, walls, storefronts and common areas.</p></div>
+<div><h3>Plazas & shared buildings</h3><p>Sidewalks, walls, storefronts and common areas. For brick, stone and precast exteriors, see our <a href="/guides/building-facade-cleaning-planning-guide/">building facade cleaning planning guide</a>.</p></div>
 </div>
 <h2>Hot water vs cold water</h2>
 <p>Cold water pushes grease and oil around; heat breaks them down. That is why we use hot-water equipment on parking garages, dumpster pads, loading docks, restaurant patios and gum-stained sidewalks, and lower pressure or soft washing on facades, signage and painted surfaces. Our guide on <a href="/guides/how-to-clean-a-dumpster-pad/">how to clean a dumpster pad</a> covers grease, odour and wash water in more detail.</p>
