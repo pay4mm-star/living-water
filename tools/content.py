@@ -1148,19 +1148,21 @@ svc("parking-garage-cleaning", group="sub", parent="commercial-power-washing", n
     service_type="Parking garage cleaning")
 
 svc("heavy-equipment-washing", group="sub", parent="industrial-power-washing", nav="Heavy Equipment Washing", short="Equipment",
-    title="Heavy Equipment Pressure Washing Toronto | Degreasing",
-    desc="Heavy equipment pressure washing and power washing in Toronto & the GTA: cranes, excavators and construction machinery degreased on site. Free fixed quote.",
+    title="Heavy Equipment Pressure Washing & Cleaning | Toronto",
+    desc="On-site heavy equipment cleaning and pressure washing in Toronto & the GTA: excavators, cranes and construction equipment degreased with hot water. Free quote.",
     h1="Heavy Equipment Pressure Washing & Degreasing in Toronto",
     sub="Cranes, excavators and machinery cleaned of oil, mud and build-up with hot water and industrial degreasers.",
     hero="crane-heavy-equipment-washing", card="crane-track-degreasing",
     card_text="Hot-water washing and degreasing for cranes, tracks, undercarriages and engine bays.",
-    answer="Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, pressure washes and degreases heavy equipment across Toronto and the GTA, using hot water and industrial degreasers to remove oil, mud and build-up from tracks, undercarriages and engine bays on cranes, excavators, loaders and other construction machinery. We wash where the machine is, after checking access, water and drainage, for contractors, fleet owners and equipment yards. We carry $5M liability insurance and WSIB coverage, and every job gets a free fixed written quote: call (416) 663-8000.",
+    answer="Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, pressure washes, cleans and degreases heavy equipment on site across Toronto and the GTA, using hot water and industrial degreasers to remove oil, mud and build-up from tracks, undercarriages and engine bays on cranes, excavators, loaders and other construction machinery. We wash where the machine is, after checking access, water and drainage, for contractors, fleet owners and equipment yards. We carry $5M liability insurance and WSIB coverage, and every job gets a free fixed written quote: call (416) 663-8000.",
     body="""
 <p>Oil, hydraulic fluid, caked mud and road grime hide leaks, wear and cracks, and they make machines unsafe to climb and slow to service. Hot-water washing with the right degreaser lifts that build-up so operators and mechanics can see what they are working on.</p>
 <h2>What we clean</h2>
 <ul class="ticks cols"><li>Cranes and crawler cranes</li><li>Tracks and undercarriages</li><li>Engine bays and hydraulic components</li><li>Excavators, loaders and other machinery</li><li>Booms, counterweights and frames</li><li>Equipment before inspection, repair or resale</li></ul>
 <h2>How it works</h2>
 <ol class="ticks"><li><strong>Assessment:</strong> we confirm the machine, access, water and drainage on site.</li><li><strong>Degrease:</strong> industrial degreasers soften oil and build-up.</li><li><strong>Hot-water wash:</strong> pressure and heat remove the residue from tracks, frames and engine bays.</li><li><strong>Inspection:</strong> before-and-after photos for your records.</li></ol>
+<h2>On-site heavy equipment cleaning services</h2>
+<p>We bring the equipment to you: hot-water pressure washers and industrial degreasers come to your yard, job site or shop, so machines do not have to be moved to a wash bay. That suits contractors, equipment rental and fleet companies, and yards with several machines to turn around at once. Work can be booked after hours or on weekends so machines are clean before the next shift, and every job starts with a free fixed written quote.</p>
 <h2>Construction equipment and excavator washing</h2>
 <p>Excavators, loaders and other construction machines come off site caked in mud and clay, packed into tracks, rollers and buckets, with grease and hydraulic oil underneath. We soften and degrease that build-up, then wash tracks, undercarriages, booms, buckets and frames with hot water, so the machine is ready for service, inspection, transport or storage.</p>
 <h2>What gets cleaned on each type of machine</h2>
@@ -1195,6 +1197,8 @@ svc("heavy-equipment-washing", group="sub", parent="industrial-power-washing", n
           ("Can you degrease cranes and heavy machinery?", "Yes. Hot water and industrial degreasers remove oil, mud and build-up from tracks, undercarriages and engine bays on cranes and other heavy equipment."),
           ("Do you wash excavators and construction equipment?", "Yes. We degrease and hot-water wash excavators, loaders and other construction machinery, including tracks, undercarriages, booms, buckets and frames caked in mud, clay and grease."),
           ("Is heavy equipment power washing different from pressure washing?", "Power washing adds heated water to the pressure, which cuts grease and oil better than cold-water pressure washing. That is why we use hot water and industrial degreasers on heavy equipment."),
+          ("Do you offer heavy equipment cleaning near me, at my yard or job site?", "Yes. We come to your yard, job site or shop anywhere in Toronto and the GTA, including Mississauga, Brampton, Vaughan and North York, with hot-water pressure washers and degreasers. Call (416) 663-8000 with the machine type and location."),
+          ("Can you wash equipment after hours or on weekends?", "Yes. We can work after hours and on weekends so machines are cleaned between shifts or before inspections without taking them out of service during the day."),
           ("Where is the equipment washed?", "Tell us where the machine is and we will assess access, water and drainage first. We quote every job in writing before work starts."),
           ("How is heavy equipment washing priced?", "By the size and condition of the equipment, access and time on site. Every job gets a fixed written quote."),
           ("Do you serve the whole GTA?", "Yes. We work across Toronto and the Greater Toronto Area. Call (416) 663-8000 or request a free quote online.")],
