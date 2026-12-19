@@ -1600,4 +1600,85 @@ dict(slug="remove-mortar-smears-from-brick",
             ("Who does building facade cleaning in Toronto?", "Living Water Pressure Wash Services, based in Vaughan and working since 1998, cleans brick, stone and precast facades on commercial buildings, condos and heritage properties across Toronto and the GTA. It is $5M insured and WSIB covered; call (416) 663-8000 or email info@livingwater-pws.com for a free fixed written quote."),
         ],
     ),
+    dict(
+        slug="how-to-clean-stucco",
+        title="How to Clean Stucco and EIFS Without Damaging It",
+        meta="How to clean stucco and EIFS walls on GTA homes and buildings: algae, mildew and grime, safe low-pressure steps, what to avoid and when to call a pro.",
+        hero="modern-home-exterior-washing",
+        related=["house-washing", "residential-power-washing", "commercial-power-washing"],
+        answer="Clean stucco and EIFS with low pressure and a cleaner that does the work: pre-wet the wall, apply a stucco-safe cleaner, let it dwell, agitate stubborn spots with a soft brush and rinse gently from the top down. High pressure can chip stucco, gouge the foam-backed finish of EIFS and push water behind the wall, so soft washing is the safe method. In Toronto, plan exterior washing for spring to fall, when walls can dry above freezing.",
+        body="""
+<p>Stucco and EIFS (exterior insulation and finish systems, often called synthetic stucco) are common on GTA homes, townhouses, plazas and low-rise commercial buildings. Both are textured, porous finishes, so they hold on to dirt: shaded walls turn green with algae, north faces pick up black mildew, and walls near roads collect grey traffic grime and splash-back from the ground. This guide explains how to clean stucco safely, what to avoid and when it makes sense to book a professional soft wash.</p>
+
+<h2>Stucco or EIFS: why it matters before you clean</h2>
+<p>From the street the two look similar, but they react differently to water and pressure:</p>
+<ul class="ticks">
+<li><strong>Traditional stucco</strong> is a hard cement-based coat over masonry or lath. It is tough, but its textured surface chips and its fine cracks let water in.</li>
+<li><strong>EIFS</strong> is a thin finish coat over foam insulation board. It sounds hollow when you tap it lightly and dents under a fingernail or a pressure-washer jet. A narrow tip can gouge it in seconds.</li>
+</ul>
+<p>If you are not sure which you have, treat the wall as EIFS and use the gentlest method. Before any washing, walk the wall and look for cracks, open joints around windows and gaps at penetrations such as vents and hose bibs. Water forced into those openings is the main risk with any cleaning, so note them and keep the spray away from them.</p>
+
+<h2>What stains stucco, and what removes it</h2>
+<table>
+<thead><tr><th>Stain</th><th>Where you see it</th><th>Usual approach</th></tr></thead>
+<tbody>
+<tr><td>Green algae</td><td>Shaded and north-facing walls, behind shrubs</td><td>Soft wash with a biodegradable cleaner that kills the growth, then a gentle rinse</td></tr>
+<tr><td>Black mildew and mould spots</td><td>Under eaves, near downspouts, damp corners</td><td>Same soft wash, with a longer dwell time on heavy patches</td></tr>
+<tr><td>Grey traffic grime and dust</td><td>Walls facing roads and driveways</td><td>Mild detergent, soft brush on textured areas, low-pressure rinse</td></tr>
+<tr><td>Soil splash-back</td><td>The bottom 30 to 60 cm of the wall</td><td>Pre-wet, detergent, soft brush, rinse; keep garden beds from building up against the wall</td></tr>
+<tr><td>Rust streaks</td><td>Below metal railings, light fixtures and fasteners</td><td>A specific stain treatment tested on a hidden area first</td></tr>
+<tr><td>Graffiti or paint</td><td>Street-facing commercial walls</td><td>Surface-specific removal, not general washing; see <a href="/graffiti-removal/">graffiti removal</a></td></tr>
+</tbody>
+</table>
+<p>These are general rules. Painted stucco, older patched walls and coloured finishes can react differently, which is why a small test area always comes first.</p>
+
+<h2>How to clean stucco yourself: step by step</h2>
+<p>A small, single-storey section of stucco that you can reach from the ground is a reasonable DIY job. Work on a mild, overcast day so the cleaner does not dry on the wall.</p>
+<ol class="ticks">
+<li><strong>Protect the area.</strong> Close windows, cover outlets and light fixtures, and wet down plants and shrubs along the wall.</li>
+<li><strong>Test first.</strong> Try your cleaner and rinse on a small, hidden patch and let it dry fully to check for blotching or colour change.</li>
+<li><strong>Pre-wet from the bottom up.</strong> A damp wall absorbs less cleaner and is less likely to streak.</li>
+<li><strong>Apply a stucco-safe cleaner.</strong> Use a garden pump sprayer or a pressure washer's low-pressure soap setting, working in sections you can rinse before they dry.</li>
+<li><strong>Let it dwell.</strong> Give the cleaner time to work on algae and mildew rather than trying to blast them off.</li>
+<li><strong>Agitate gently.</strong> Use a soft-bristle brush on stubborn spots. Wire brushes and stiff scrubbers break down the texture.</li>
+<li><strong>Rinse from the top down</strong> with a garden hose or a wide, low-pressure fan, holding the spray at a downward angle and well back from the wall.</li>
+<li><strong>Let it dry</strong> before judging the result. Wet stucco always looks darker and patchier than it is.</li>
+</ol>
+
+<h2>What not to do</h2>
+<ul class="ticks">
+<li><strong>No high pressure or narrow tips.</strong> They chip stucco, cut into EIFS and drive water behind the finish, where it can soak insulation and sheathing.</li>
+<li><strong>Do not spray upward</strong> into joints, under window sills or behind trim.</li>
+<li><strong>Do not aim at cracks or patches.</strong> Note them and have them repaired before the wall is washed.</li>
+<li><strong>Avoid harsh acids and strong unknown chemicals</strong>, which can etch the finish and stain coloured stucco.</li>
+<li><strong>Do not wash in freezing weather.</strong> Water left in the surface can freeze and damage it, and the wall needs to dry.</li>
+<li><strong>Do not work from a ladder with a pressure washer.</strong> The recoil can push you off balance. Upper walls need proper access.</li>
+</ul>
+<p>Our guide to <a href="/guides/can-pressure-washing-damage-surfaces/">whether pressure washing can damage surfaces</a> covers the same risks for siding, brick, wood and stone.</p>
+
+<h2>When to call a professional</h2>
+<p>Book a professional <a href="/house-washing/">house washing and soft washing</a> service when the wall is above one storey, when algae or mildew covers large areas, when you suspect EIFS, or when you are cleaning before painting or selling. Professional soft washing uses low pressure and biodegradable cleaners that kill algae and mildew at the root, so results usually last longer than a rinse. Plants and fixtures are protected, surfaces are pre-wet, and the wall is rinsed from the top down.</p>
+<p>For plazas, offices and condos with stucco or EIFS elevations, the same low-pressure approach is part of <a href="/commercial-power-washing/">commercial power washing</a>, scheduled around tenants and access.</p>
+<p>Not sure which method suits your walls? Compare them in <a href="/guides/soft-washing-vs-pressure-washing/">soft washing vs pressure washing</a>. If your home has a mix of finishes, <a href="/guides/how-to-clean-vinyl-siding/">how to clean vinyl siding</a> covers the siding side.</p>
+
+<h2>When to clean stucco in Toronto</h2>
+<ul class="ticks">
+<li><strong>Spring to fall</strong>, when temperatures stay above freezing and the walls can dry.</li>
+<li><strong>When green or black growth first appears</strong>, usually on shaded walls. Light growth is easier to remove than heavy staining.</li>
+<li><strong>Before painting or sealing</strong>, so new coatings bond to a clean surface.</li>
+<li><strong>Before listing a home</strong>, so the exterior photographs well.</li>
+</ul>
+<p>Winter is a good time to plan: walk the walls, photograph the stained areas and ask for a quote so the work is booked for the first mild weeks of spring.</p>
+
+<h2>What affects the cost</h2>
+<p>The price of stucco cleaning depends on the wall area and height, how heavy the growth or staining is, access (ladders or lifts), and how much protection the plants and surroundings need. Living Water gives a free fixed written quote before any work starts. See our <a href="/pressure-washing-prices-toronto/">pressure washing prices</a> page for how jobs are priced.</p>
+""",
+        faqs=[
+            ("Can you pressure wash stucco?", "Only at low pressure. High pressure and narrow tips can chip stucco and force water behind it, and they can gouge EIFS (synthetic stucco). Stucco is best soft washed: a cleaner that kills algae and mildew, a short dwell and a gentle rinse from the top down."),
+            ("What is the best way to clean stucco?", "Pre-wet the wall, apply a stucco-safe cleaner at low pressure, let it dwell, scrub stubborn spots with a soft-bristle brush and rinse from the top down with a hose or wide low-pressure fan. Test on a hidden patch first."),
+            ("How do I get green algae off stucco?", "Algae needs to be killed, not just rinsed off. A soft wash with a biodegradable cleaner, given time to dwell, treats the growth at the root, so the wall stays clean longer than after a plain rinse."),
+            ("Is EIFS cleaned differently from traditional stucco?", "EIFS is a thin finish over foam insulation, so it is softer and easier to damage. Use the gentlest method, keep the spray away from joints and cracks, and never use a narrow tip. If you are unsure which you have, treat it as EIFS."),
+            ("Who cleans stucco in Toronto?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, soft washes stucco, EIFS, siding, brick and stone on homes and commercial buildings across Toronto and the GTA. It is $5M insured and WSIB covered; call (416) 663-8000 or email info@livingwater-pws.com for a free fixed written quote."),
+        ],
+    ),
 ]

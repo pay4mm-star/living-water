@@ -7279,7 +7279,7 @@ Shaded walls turn green with algae, north faces collect black mildew, and every 
 - Surfaces are gently rinsed top to bottom.
 Because the growth is killed rather than knocked off, results typically last much longer than a pressure-only wash.
 ## Soft washing or pressure washing a house?
-Most siding, stucco and older brick is soft washed: low pressure plus a cleaner that does the work. Concrete steps, walkways and the driveway in front of the house can take more pressure and hot water, so they are cleaned separately as driveway and interlock cleaning. The full comparison is in our soft washing vs pressure washing guide, step-by-step DIY advice is in how to clean vinyl siding, and moss on the roof is covered by roof moss removal.
+Most siding, stucco and older brick is soft washed: low pressure plus a cleaner that does the work. Concrete steps, walkways and the driveway in front of the house can take more pressure and hot water, so they are cleaned separately as driveway and interlock cleaning. The full comparison is in our soft washing vs pressure washing guide, step-by-step DIY advice is in how to clean vinyl siding and how to clean stucco and EIFS, and moss on the roof is covered by roof moss removal.
 ## When to wash your house
 - Spring to fall, when temperatures stay above freezing and the walls can dry.
 - When green algae or black mildew appears, usually first on shaded and north-facing walls.
@@ -13080,12 +13080,14 @@ URL: https://livingwater-pws.com/guides/
 - 
 Expert Guides
 # Pressure Washing & Restoration Guides
-Straight answers from a GTA contractor with 28 years of experience: methods, schedules, costs and what to ask before you hire. 47 guides, newest first.
-All guides 47Homeowners 11Condo & Commercial 11Masonry & Restoration 12Industrial & Equipment 5Methods & Seasons 5Costs & Hiring 3
+Straight answers from a GTA contractor with 28 years of experience: methods, schedules, costs and what to ask before you hire. 48 guides, newest first.
+All guides 48Homeowners 12Condo & Commercial 11Masonry & Restoration 12Industrial & Equipment 5Methods & Seasons 5Costs & Hiring 3
 Search guides
 Sort guidesNewest firstOldest firstA to Z
-Showing all 47 guides
-## All guidesCondo & CommercialDec 18, 2026 · 6 min read
+Showing all 48 guides
+## All guidesHomeownersDec 19, 2026 · 7 min read
+### How to Clean Stucco and EIFS Without Damaging It
+How to clean stucco and EIFS walls on GTA homes and buildings: algae, mildew and grime, safe low-pressure steps, what to avoid and when to call a pro.Read guide →Condo & CommercialDec 18, 2026 · 6 min read
 ### Building Facade Cleaning in Toronto: A Planning Guide
 How to plan building facade cleaning in Toronto: methods for brick, stone and precast, lift access, tenants, runoff, winter timing and quote factors.Read guide →Condo & CommercialDec 17, 2026 · 7 min read
 ### Parking Lot Pressure Washing: A Guide for Plazas
@@ -21843,6 +21845,212 @@ Request a quote onlineCall (416) 663-8000
 -
 
 ---
+URL: https://livingwater-pws.com/guides/how-to-clean-stucco/
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+Expert Guide
+# How to Clean Stucco and EIFS Without Damaging It
+By the Living Water team · 28 years cleaning and restoring GTA properties · Published Dec 19, 2026 · Updated December 2026 · 7 min read
+Short answer: Clean stucco and EIFS with low pressure and a cleaner that does the work: pre-wet the wall, apply a stucco-safe cleaner, let it dwell, agitate stubborn spots with a soft brush and rinse gently from the top down. High pressure can chip stucco, gouge the foam-backed finish of EIFS and push water behind the wall, so soft washing is the safe method. In Toronto, plan exterior washing for spring to fall, when walls can dry above freezing.
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+Stucco and EIFS (exterior insulation and finish systems, often called synthetic stucco) are common on GTA homes, townhouses, plazas and low-rise commercial buildings. Both are textured, porous finishes, so they hold on to dirt: shaded walls turn green with algae, north faces pick up black mildew, and walls near roads collect grey traffic grime and splash-back from the ground. This guide explains how to clean stucco safely, what to avoid and when it makes sense to book a professional soft wash.
+## Stucco or EIFS: why it matters before you clean
+From the street the two look similar, but they react differently to water and pressure:
+- Traditional stucco is a hard cement-based coat over masonry or lath. It is tough, but its textured surface chips and its fine cracks let water in.
+- EIFS is a thin finish coat over foam insulation board. It sounds hollow when you tap it lightly and dents under a fingernail or a pressure-washer jet. A narrow tip can gouge it in seconds.
+If you are not sure which you have, treat the wall as EIFS and use the gentlest method. Before any washing, walk the wall and look for cracks, open joints around windows and gaps at penetrations such as vents and hose bibs. Water forced into those openings is the main risk with any cleaning, so note them and keep the spray away from them.
+## What stains stucco, and what removes it
+StainWhere you see itUsual approach
+Green algaeShaded and north-facing walls, behind shrubsSoft wash with a biodegradable cleaner that kills the growth, then a gentle rinse
+Black mildew and mould spotsUnder eaves, near downspouts, damp cornersSame soft wash, with a longer dwell time on heavy patches
+Grey traffic grime and dustWalls facing roads and drivewaysMild detergent, soft brush on textured areas, low-pressure rinse
+Soil splash-backThe bottom 30 to 60 cm of the wallPre-wet, detergent, soft brush, rinse; keep garden beds from building up against the wall
+Rust streaksBelow metal railings, light fixtures and fastenersA specific stain treatment tested on a hidden area first
+Graffiti or paintStreet-facing commercial wallsSurface-specific removal, not general washing; see graffiti removal
+These are general rules. Painted stucco, older patched walls and coloured finishes can react differently, which is why a small test area always comes first.
+## How to clean stucco yourself: step by step
+A small, single-storey section of stucco that you can reach from the ground is a reasonable DIY job. Work on a mild, overcast day so the cleaner does not dry on the wall.
+- Protect the area. Close windows, cover outlets and light fixtures, and wet down plants and shrubs along the wall.
+- Test first. Try your cleaner and rinse on a small, hidden patch and let it dry fully to check for blotching or colour change.
+- Pre-wet from the bottom up. A damp wall absorbs less cleaner and is less likely to streak.
+- Apply a stucco-safe cleaner. Use a garden pump sprayer or a pressure washer's low-pressure soap setting, working in sections you can rinse before they dry.
+- Let it dwell. Give the cleaner time to work on algae and mildew rather than trying to blast them off.
+- Agitate gently. Use a soft-bristle brush on stubborn spots. Wire brushes and stiff scrubbers break down the texture.
+- Rinse from the top down with a garden hose or a wide, low-pressure fan, holding the spray at a downward angle and well back from the wall.
+- Let it dry before judging the result. Wet stucco always looks darker and patchier than it is.
+## What not to do
+- No high pressure or narrow tips. They chip stucco, cut into EIFS and drive water behind the finish, where it can soak insulation and sheathing.
+- Do not spray upward into joints, under window sills or behind trim.
+- Do not aim at cracks or patches. Note them and have them repaired before the wall is washed.
+- Avoid harsh acids and strong unknown chemicals, which can etch the finish and stain coloured stucco.
+- Do not wash in freezing weather. Water left in the surface can freeze and damage it, and the wall needs to dry.
+- Do not work from a ladder with a pressure washer. The recoil can push you off balance. Upper walls need proper access.
+Our guide to whether pressure washing can damage surfaces covers the same risks for siding, brick, wood and stone.
+## When to call a professional
+Book a professional house washing and soft washing service when the wall is above one storey, when algae or mildew covers large areas, when you suspect EIFS, or when you are cleaning before painting or selling. Professional soft washing uses low pressure and biodegradable cleaners that kill algae and mildew at the root, so results usually last longer than a rinse. Plants and fixtures are protected, surfaces are pre-wet, and the wall is rinsed from the top down.
+For plazas, offices and condos with stucco or EIFS elevations, the same low-pressure approach is part of commercial power washing, scheduled around tenants and access.
+Not sure which method suits your walls? Compare them in soft washing vs pressure washing. If your home has a mix of finishes, how to clean vinyl siding covers the siding side.
+## When to clean stucco in Toronto
+- Spring to fall, when temperatures stay above freezing and the walls can dry.
+- When green or black growth first appears, usually on shaded walls. Light growth is easier to remove than heavy staining.
+- Before painting or sealing, so new coatings bond to a clean surface.
+- Before listing a home, so the exterior photographs well.
+Winter is a good time to plan: walk the walls, photograph the stained areas and ask for a quote so the work is booked for the first mild weeks of spring.
+## What affects the cost
+The price of stucco cleaning depends on the wall area and height, how heavy the growth or staining is, access (ladders or lifts), and how much protection the plants and surroundings need. Living Water gives a free fixed written quote before any work starts. See our pressure washing prices page for how jobs are priced.
+## Need help with your property?
+Living Water has cleaned and restored 7,500+ properties across Toronto and the GTA since 1998. Call (416) 663-8000 or request a free quote.
+## 
+- 
+- 
+### 
+### 
+### 
+Questions
+## Related questions
+Anything not covered here? Call (416) 663-8000 and ask.
+Can you pressure wash stucco?
+Only at low pressure. High pressure and narrow tips can chip stucco and force water behind it, and they can gouge EIFS (synthetic stucco). Stucco is best soft washed: a cleaner that kills algae and mildew, a short dwell and a gentle rinse from the top down.
+What is the best way to clean stucco?
+Pre-wet the wall, apply a stucco-safe cleaner at low pressure, let it dwell, scrub stubborn spots with a soft-bristle brush and rinse from the top down with a hose or wide low-pressure fan. Test on a hidden patch first.
+How do I get green algae off stucco?
+Algae needs to be killed, not just rinsed off. A soft wash with a biodegradable cleaner, given time to dwell, treats the growth at the root, so the wall stays clean longer than after a plain rinse.
+Is EIFS cleaned differently from traditional stucco?
+EIFS is a thin finish over foam insulation, so it is softer and easier to damage. Use the gentlest method, keep the spray away from joints and cracks, and never use a narrow tip. If you are unsure which you have, treat it as EIFS.
+Who cleans stucco in Toronto?
+Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, soft washes stucco, EIFS, siding, brick and stone on homes and commercial buildings across Toronto and the GTA. It is $5M insured and WSIB covered; call (416) 663-8000 or email info@livingwater-pws.com for a free fixed written quote.
+## Is your property looking tired?
+Toronto & GTA · typically booked within 2–5 days. Emergency and disaster restoration answered 24/7 on (647) 833-4343.
+Request a quote onlineCall (416) 663-8000
+- Free no-obligation assessment
+- Fixed written quote before any work starts
+- Certificate of insurance and WSIB clearance supplied
+- Re-clean guarantee
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+-
+
+---
 URL: https://livingwater-pws.com/reviews/
 - 
 - 
@@ -23153,6 +23361,7 @@ URL: https://livingwater-pws.com/sitemap/
 - School Pressure Washing: Planning Around the School Year
 - Parking Lot Pressure Washing: A Guide for Plazas
 - Building Facade Cleaning in Toronto: A Planning Guide
+- How to Clean Stucco and EIFS Without Damaging It
 ## Case studies
 - All case studies
 - Interior brick stairwell wall cleaning
