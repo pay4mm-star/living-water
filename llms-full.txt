@@ -1,6 +1,6 @@
 # Living Water Pressure Wash Services — full site content
 
-Source: https://livingwater-pws.com/ · Updated 2026-12-18
+Source: https://livingwater-pws.com/ · Updated 2026-12-19
 
 
 ---
@@ -3307,10 +3307,12 @@ QuoteFree assessment, fixed written price
 - 
 - 
 - 
+- 
+- 
 Industrial cleaning demands more than horsepower. It needs a plan that protects your people, your equipment and your production schedule. The Living Water team has extensive experience with the unique requirements of industrial cleaning and remediation, and health and safety come first on every site.
 Keeping equipment and machinery clean keeps it running smoothly and extends its working life. We work with you to build a cleaning schedule that is safe for your business, your employees and your workplace.
 Mixed-use and commercial property portfolios, including condominium sites, are covered on our property manager page.
-## Our industrial services
+## Industrial power washing services
 - Silo and tank cleaning, exterior and interior
 - Industrial plant pressure washing and sanitation
 - Food plant sanitation and disinfection
@@ -3326,6 +3328,15 @@ Mixed-use and commercial property portfolios, including condominium sites, are c
 - Wash water and runoff. We plan where water goes before work starts, based on your drainage and local bylaws.
 - Schedule. Work is set around your shifts, a shutdown or after hours, with a 24/7 emergency line.
 - Fixed written quote. Price depends on area, type of build-up, access, hot water and scheduling. See hydro jetting vs pressure washing to choose the method.
+## High-pressure industrial cleaning: what we clean and how
+Surface or equipmentTypical build-upUsual method
+Warehouse and factory floors, loading docksOil, grease, tire marks, dustHot-water pressure washing
+Silos and storage tanksProduct residue, dirt, stainingPressure washing from boom lifts; interior cleaning as scoped
+Condenser pipes, lines and heavy scaleScale, sludge, hardened depositsHydro jetting (high-pressure water jetting)
+Machinery, cranes and crane tracksGrease and oilHot-water degreasing; see heavy equipment washing
+Steel with rust or failing coatingsRust, mill scale, old paintMedia blasting or metal restoration
+## When to schedule industrial pressure washing
+Most sites book industrial cleaning around a planned shutdown, a slower season or an inspection or audit, so the work does not interrupt production. Build-up that affects safety (slippery floors and docks), equipment that is running hot or harder to inspect, and visible residue on tanks or food-contact areas are common reasons to schedule sooner. Exterior washing of tanks, silos and yards is weather dependent in an Ontario winter, while indoor floors, docks and equipment can be cleaned year-round; see pressure washing in an Ontario winter.
 ## Certified for work at height
 Our technicians are certified boom and scissor lift operators, so tall tanks, silos and facades can be cleaned without scaffolding delays.
 ## High-pressure water jetting in Toronto and the GTA
@@ -3380,6 +3391,10 @@ Questions
 Anything not covered here? Call (416) 663-8000 and ask.
 What is hydro jetting?
 Hydro jetting uses very high-pressure water streams to scour build-up from the inside of pipes, condensers and lines without abrasive media.
+What is industrial pressure washing?
+Industrial pressure washing is high-pressure, usually hot-water, cleaning of plants, warehouses, tanks, silos, floors, docks and equipment to remove oil, grease, residue and scale. It is planned around safety, wash-water handling and the site's production schedule, and is often combined with hydro jetting or blasting for heavier build-up.
+How often should a warehouse or plant be pressure washed?
+It depends on traffic, forklifts, the product handled and any food-safety or audit requirements. Many sites schedule floors and docks regularly and do tanks, silos and equipment during planned shutdowns. We can suggest a schedule after a site walk.
 Do you offer emergency industrial cleaning?
 Yes. Industrial and commercial clients can reach our 24/7 emergency line at (647) 833-4343.
 Can you clean food processing plants?
@@ -4520,6 +4535,7 @@ QuoteFree assessment, fixed written price
 - 
 - 
 - 
+- 
 Historic buildings and landmarks are part of our shared heritage. Over time they suffer from pollution, failed coatings, efflorescence and deterioration, and restoring them is far more involved than a repaint. It requires a firm grasp of the construction and artistic materials used in Canada over the last hundred years.
 Our technicians approach every heritage project with respect and care, choosing the gentlest method that will work and testing before scaling up.
 ## Historical remediation services
@@ -4533,7 +4549,7 @@ Our technicians approach every heritage project with respect and care, choosing 
 - Steam cleaning
 - Wet and dry sandblasting
 - Aluminium and copper restoration
-## Heritage brick cleaning in Toronto
+## Historical brick restoration and heritage brick cleaning in Toronto
 Much of Toronto's older brick is softer and more porous than modern brick. Its hard fired outer face protects it; once that face is stripped by high-pressure water, coarse sand or harsh acid, water gets in and freeze-thaw cycles start to break the brick down. That is why heritage brick cleaning is about method, not force.
 Timing matters for the same reason. Exterior wet cleaning of heritage brick stops once temperatures stay below freezing, because water left in soft brick can freeze and damage it. Interior brick, such as exposed walls and fireplaces, can be cleaned year-round, and the winter months are a good time for the free assessment, test panels and any heritage approvals, so exterior work can start as soon as the weather allows.
 - Low-pressure steam lifts soot, grime and organic growth without abrasion
@@ -4571,6 +4587,8 @@ Every heritage job gets a free fixed written quote after we see photos or the si
 If a building is designated or sits in a heritage conservation district, check with the municipality's heritage planning staff whether exterior cleaning or paint removal needs approval before work starts. We prepare test patches on a hidden area so the owner, architect, heritage consultant or city staff can approve the method and the result before the full wall is done, and we regularly work alongside architects, heritage conservators and general contractors.
 ## Heritage restoration in Vaughan, King City and York Region
 See our dedicated page on heritage restoration in Vaughan and King City. Living Water is based in Vaughan, so heritage masonry in Vaughan (including Woodbridge and Kleinburg), King City, Markham Village and Unionville, Richmond Hill and Newmarket and Aurora is close to home. The approach is the same: identify the brick or stone, test a small area, and use the gentlest effective method. Historic stone, statues and monuments are covered by stone restoration, and old paint on masonry by paint removal.
+## Historical restoration in Barrie, Newmarket and Simcoe County
+Historic farmhouses, churches, stone walls and main-street buildings north of the city get the same approach as heritage work in Toronto. From Vaughan we travel to Newmarket and Aurora, King City, Barrie and communities across Simcoe County such as Springwater. We start from photos for a free assessment, test a small hidden area of the brick or stone, and give a fixed written quote; larger jobs are scheduled for the warmer months, when exterior wet cleaning of soft historic masonry is safe.
 ## Heritage brick cleaning across Toronto and the GTA
 We are based in Vaughan, but heritage work is not limited to York Region: we clean century-old brick and stone on homes, commercial buildings and institutional buildings across the City of Toronto, including downtown (see the U.S. Consulate project below). Our crew cleans heritage brick and stone in Toronto, North York, Etobicoke, Markham, Richmond Hill, Oakville, Hamilton, Barrie and Vaughan. For stone on its own, see stone restoration; to compare gentle blasting methods, read sandblasting vs soda vs dry ice blasting and how to clean limestone and natural stone.
 For a finished example, see our limestone mansion restoration project.
@@ -4613,6 +4631,8 @@ What is historical restoration?
 Historical restoration is the careful cleaning and repair of older buildings, monuments and features so they keep their original materials and character. For masonry it usually means removing soot, old paint, salts and organic growth with the gentlest method that works, after a test patch, rather than high-pressure washing or coarse sandblasting.
 Do you do historical restoration in Markham and outside Toronto?
 Yes. We are based in Vaughan and work on heritage brick and stone across Toronto, York Region including Markham, Richmond Hill and King City, and the wider GTA. Call (416) 663-8000 for a free fixed written quote.
+Do you do historical restoration in Barrie, Newmarket and Simcoe County?
+Yes. Living Water Pressure Wash Services is based in Vaughan and cleans and restores heritage brick and stone in Newmarket, Aurora, King City, Barrie and Simcoe County, as well as Toronto and the GTA. Send photos or call (416) 663-8000 for a free fixed written quote.
 Which cleaning methods are safe for heritage masonry?
 Usually the gentlest effective method: low-pressure steam, poultices, soda or micro blasting at low pressure, and carefully tested chemical cleaners. High-pressure water and coarse sand are avoided on soft historic brick and stone.
 Can you remove lead paint?
@@ -22105,6 +22125,10 @@ Yes. We have washed school buildings, hospital entrances, office campuses and co
 ## Industrial Pressure Washing
 What is hydro jetting?
 Hydro jetting uses very high-pressure water streams to scour build-up from the inside of pipes, condensers and lines without abrasive media.
+What is industrial pressure washing?
+Industrial pressure washing is high-pressure, usually hot-water, cleaning of plants, warehouses, tanks, silos, floors, docks and equipment to remove oil, grease, residue and scale. It is planned around safety, wash-water handling and the site's production schedule, and is often combined with hydro jetting or blasting for heavier build-up.
+How often should a warehouse or plant be pressure washed?
+It depends on traffic, forklifts, the product handled and any food-safety or audit requirements. Many sites schedule floors and docks regularly and do tanks, silos and equipment during planned shutdowns. We can suggest a schedule after a site walk.
 Do you offer emergency industrial cleaning?
 Yes. Industrial and commercial clients can reach our 24/7 emergency line at (647) 833-4343.
 Can you clean food processing plants?
@@ -22203,6 +22227,8 @@ What is historical restoration?
 Historical restoration is the careful cleaning and repair of older buildings, monuments and features so they keep their original materials and character. For masonry it usually means removing soot, old paint, salts and organic growth with the gentlest method that works, after a test patch, rather than high-pressure washing or coarse sandblasting.
 Do you do historical restoration in Markham and outside Toronto?
 Yes. We are based in Vaughan and work on heritage brick and stone across Toronto, York Region including Markham, Richmond Hill and King City, and the wider GTA. Call (416) 663-8000 for a free fixed written quote.
+Do you do historical restoration in Barrie, Newmarket and Simcoe County?
+Yes. Living Water Pressure Wash Services is based in Vaughan and cleans and restores heritage brick and stone in Newmarket, Aurora, King City, Barrie and Simcoe County, as well as Toronto and the GTA. Send photos or call (416) 663-8000 for a free fixed written quote.
 Which cleaning methods are safe for heritage masonry?
 Usually the gentlest effective method: low-pressure steam, poultices, soda or micro blasting at low pressure, and carefully tested chemical cleaners. High-pressure water and coarse sand are avoided on soft historic brick and stone.
 Can you remove lead paint?
@@ -23887,8 +23913,8 @@ What is historical restoration?
 Historical restoration is the careful cleaning and repair of older buildings, monuments and features so they keep their original materials and character. For masonry it usually means removing soot, old paint, salts and organic growth with the gentlest method that works, after a test patch, rather than high-pressure washing or coarse sandblasting.
 Do you do historical restoration in Markham and outside Toronto?
 Yes. We are based in Vaughan and work on heritage brick and stone across Toronto, York Region including Markham, Richmond Hill and King City, and the wider GTA. Call (416) 663-8000 for a free fixed written quote.
-Which cleaning methods are safe for heritage masonry?
-Usually the gentlest effective method: low-pressure steam, poultices, soda or micro blasting at low pressure, and carefully tested chemical cleaners. High-pressure water and coarse sand are avoided on soft historic brick and stone.
+Do you do historical restoration in Barrie, Newmarket and Simcoe County?
+Yes. Living Water Pressure Wash Services is based in Vaughan and cleans and restores heritage brick and stone in Newmarket, Aurora, King City, Barrie and Simcoe County, as well as Toronto and the GTA. Send photos or call (416) 663-8000 for a free fixed written quote.
 ## 
 - 
 - 
@@ -25823,10 +25849,10 @@ Have a similar surface? Read more about our industrial pressure washing service 
 ## Common questions about industrial pressure washing
 What is hydro jetting?
 Hydro jetting uses very high-pressure water streams to scour build-up from the inside of pipes, condensers and lines without abrasive media.
-Do you offer emergency industrial cleaning?
-Yes. Industrial and commercial clients can reach our 24/7 emergency line at (647) 833-4343.
-Can you clean food processing plants?
-Yes. We provide pressure washing, sanitation and disinfection for food plants, scheduled around production.
+What is industrial pressure washing?
+Industrial pressure washing is high-pressure, usually hot-water, cleaning of plants, warehouses, tanks, silos, floors, docks and equipment to remove oil, grease, residue and scale. It is planned around safety, wash-water handling and the site's production schedule, and is often combined with hydro jetting or blasting for heavier build-up.
+How often should a warehouse or plant be pressure washed?
+It depends on traffic, forklifts, the product handled and any food-safety or audit requirements. Many sites schedule floors and docks regularly and do tanks, silos and equipment during planned shutdowns. We can suggest a schedule after a site walk.
 ## 
 - 
 - 
@@ -27269,10 +27295,10 @@ Have a similar surface? Read more about our industrial pressure washing service 
 ## Common questions about industrial pressure washing
 What is hydro jetting?
 Hydro jetting uses very high-pressure water streams to scour build-up from the inside of pipes, condensers and lines without abrasive media.
-Do you offer emergency industrial cleaning?
-Yes. Industrial and commercial clients can reach our 24/7 emergency line at (647) 833-4343.
-Can you clean food processing plants?
-Yes. We provide pressure washing, sanitation and disinfection for food plants, scheduled around production.
+What is industrial pressure washing?
+Industrial pressure washing is high-pressure, usually hot-water, cleaning of plants, warehouses, tanks, silos, floors, docks and equipment to remove oil, grease, residue and scale. It is planned around safety, wash-water handling and the site's production schedule, and is often combined with hydro jetting or blasting for heavier build-up.
+How often should a warehouse or plant be pressure washed?
+It depends on traffic, forklifts, the product handled and any food-safety or audit requirements. Many sites schedule floors and docks regularly and do tanks, silos and equipment during planned shutdowns. We can suggest a schedule after a site walk.
 ## 
 - 
 - 
@@ -27433,8 +27459,8 @@ What is historical restoration?
 Historical restoration is the careful cleaning and repair of older buildings, monuments and features so they keep their original materials and character. For masonry it usually means removing soot, old paint, salts and organic growth with the gentlest method that works, after a test patch, rather than high-pressure washing or coarse sandblasting.
 Do you do historical restoration in Markham and outside Toronto?
 Yes. We are based in Vaughan and work on heritage brick and stone across Toronto, York Region including Markham, Richmond Hill and King City, and the wider GTA. Call (416) 663-8000 for a free fixed written quote.
-Which cleaning methods are safe for heritage masonry?
-Usually the gentlest effective method: low-pressure steam, poultices, soda or micro blasting at low pressure, and carefully tested chemical cleaners. High-pressure water and coarse sand are avoided on soft historic brick and stone.
+Do you do historical restoration in Barrie, Newmarket and Simcoe County?
+Yes. Living Water Pressure Wash Services is based in Vaughan and cleans and restores heritage brick and stone in Newmarket, Aurora, King City, Barrie and Simcoe County, as well as Toronto and the GTA. Send photos or call (416) 663-8000 for a free fixed written quote.
 ## 
 - 
 - 
@@ -29197,10 +29223,10 @@ Have a similar surface? Read more about our industrial pressure washing service 
 ## Common questions about industrial pressure washing
 What is hydro jetting?
 Hydro jetting uses very high-pressure water streams to scour build-up from the inside of pipes, condensers and lines without abrasive media.
-Do you offer emergency industrial cleaning?
-Yes. Industrial and commercial clients can reach our 24/7 emergency line at (647) 833-4343.
-Can you clean food processing plants?
-Yes. We provide pressure washing, sanitation and disinfection for food plants, scheduled around production.
+What is industrial pressure washing?
+Industrial pressure washing is high-pressure, usually hot-water, cleaning of plants, warehouses, tanks, silos, floors, docks and equipment to remove oil, grease, residue and scale. It is planned around safety, wash-water handling and the site's production schedule, and is often combined with hydro jetting or blasting for heavier build-up.
+How often should a warehouse or plant be pressure washed?
+It depends on traffic, forklifts, the product handled and any food-safety or audit requirements. Many sites schedule floors and docks regularly and do tanks, silos and equipment during planned shutdowns. We can suggest a schedule after a site walk.
 ## 
 - 
 - 

@@ -203,8 +203,8 @@ svc("commercial-power-washing",
 
 svc("industrial-power-washing",
     group="core", nav="Industrial Pressure Washing", short="Industrial",
-    title="Industrial Pressure & Power Washing, Hydro Jetting Toronto",
-    desc="Industrial pressure washing, hydro jetting and degreasing for plants, silos, tanks and food facilities in Toronto & the GTA. 24/7 emergency. Free quotes.",
+    title="Industrial Pressure Washing Services Toronto | Hydro Jetting",
+    desc="Industrial pressure washing services in Toronto & the GTA: hot-water washing, hydro jetting and degreasing for plants, warehouses, silos and tanks. Free quotes.",
     h1="Industrial Pressure Washing & Hydro Jetting in Toronto & the GTA",
     sub="Plants, silos, tanks, food facilities and heavy equipment cleaned safely — from blasting condenser pipes to restoring a whole facility.",
     hero="industrial-pressure-washing-crew-gta", card="silo-tank-exterior-cleaning-boom-lift",
@@ -214,7 +214,7 @@ svc("industrial-power-washing",
 <p>Industrial cleaning demands more than horsepower. It needs a plan that protects your people, your equipment and your production schedule. The Living Water team has extensive experience with the unique requirements of industrial cleaning and remediation, and health and safety come first on every site.</p>
 <p>Keeping equipment and machinery clean keeps it running smoothly and extends its working life. We work with you to build a cleaning schedule that is safe for your business, your employees and your workplace.</p>
 <p>Mixed-use and commercial property portfolios, including condominium sites, are covered on our <a href="/condo-property-manager-pressure-washing-toronto/">property manager page</a>.</p>
-<h2>Our industrial services</h2>
+<h2>Industrial power washing services</h2>
 <ul class="ticks cols">
 <li>Silo and tank cleaning, exterior and interior</li><li>Industrial plant pressure washing and sanitation</li><li>Food plant sanitation and disinfection</li><li>Manufacturing facility cleaning</li><li>Hydro jetting of condenser pipes and lines</li><li>Heavy equipment and crane degreasing</li><li>Bridges and dams — sandblasting or pressure washing</li><li>Mould remediation on equipment and facilities</li><li>Professional paint and coating removal</li>
 </ul>
@@ -226,6 +226,16 @@ svc("industrial-power-washing",
 <li><strong>Schedule.</strong> Work is set around your shifts, a shutdown or after hours, with a 24/7 emergency line.</li>
 <li><strong>Fixed written quote.</strong> Price depends on area, type of build-up, access, hot water and scheduling. See <a href="/guides/hydro-jetting-vs-pressure-washing/">hydro jetting vs pressure washing</a> to choose the method.</li>
 </ol>
+<h2>High-pressure industrial cleaning: what we clean and how</h2>
+<table><thead><tr><th>Surface or equipment</th><th>Typical build-up</th><th>Usual method</th></tr></thead><tbody>
+<tr><td>Warehouse and factory floors, loading docks</td><td>Oil, grease, tire marks, dust</td><td>Hot-water pressure washing</td></tr>
+<tr><td>Silos and storage tanks</td><td>Product residue, dirt, staining</td><td>Pressure washing from boom lifts; interior cleaning as scoped</td></tr>
+<tr><td>Condenser pipes, lines and heavy scale</td><td>Scale, sludge, hardened deposits</td><td>Hydro jetting (high-pressure water jetting)</td></tr>
+<tr><td>Machinery, cranes and crane tracks</td><td>Grease and oil</td><td>Hot-water degreasing; see <a href="/heavy-equipment-washing/">heavy equipment washing</a></td></tr>
+<tr><td>Steel with rust or failing coatings</td><td>Rust, mill scale, old paint</td><td><a href="/sandblasting-services/">Media blasting</a> or <a href="/metal-restoration/">metal restoration</a></td></tr>
+</tbody></table>
+<h2>When to schedule industrial pressure washing</h2>
+<p>Most sites book industrial cleaning around a planned shutdown, a slower season or an inspection or audit, so the work does not interrupt production. Build-up that affects safety (slippery floors and docks), equipment that is running hot or harder to inspect, and visible residue on tanks or food-contact areas are common reasons to schedule sooner. Exterior washing of tanks, silos and yards is weather dependent in an Ontario winter, while indoor floors, docks and equipment can be cleaned year-round; see <a href="/guides/winter-pressure-washing-ontario/">pressure washing in an Ontario winter</a>.</p>
 <h2>Certified for work at height</h2>
 <p>Our technicians are certified boom and scissor lift operators, so tall tanks, silos and facades can be cleaned without scaffolding delays.</p>
 <h2>High-pressure water jetting in Toronto and the GTA</h2>
@@ -247,6 +257,8 @@ svc("industrial-power-washing",
 """,
     photos=["silo-tank-exterior-cleaning-boom-lift", "industrial-tank-pressure-washing", "crane-heavy-equipment-washing", "crane-track-degreasing", "industrial-pressure-washing-crew-gta", "storage-tank-exterior-cleaning-1", "industrial-plant-cleaning-at-night-1", "warehouse-concrete-floor-during-hot-water-floor-washing", "industrial-bay-floor-wet-from-pressure-washing"],
     faqs=[("What is hydro jetting?", "Hydro jetting uses very high-pressure water streams to scour build-up from the inside of pipes, condensers and lines without abrasive media."),
+          ("What is industrial pressure washing?", "Industrial pressure washing is high-pressure, usually hot-water, cleaning of plants, warehouses, tanks, silos, floors, docks and equipment to remove oil, grease, residue and scale. It is planned around safety, wash-water handling and the site's production schedule, and is often combined with hydro jetting or blasting for heavier build-up."),
+          ("How often should a warehouse or plant be pressure washed?", "It depends on traffic, forklifts, the product handled and any food-safety or audit requirements. Many sites schedule floors and docks regularly and do tanks, silos and equipment during planned shutdowns. We can suggest a schedule after a site walk."),
           ("Do you offer emergency industrial cleaning?", "Yes. Industrial and commercial clients can reach our 24/7 emergency line at (647) 833-4343."),
           ("Can you clean food processing plants?", "Yes. We provide pressure washing, sanitation and disinfection for food plants, scheduled around production."),
           ('Is hydro jetting the same as pressure washing?', 'Both use water under pressure, but hydro jetting runs at much higher pressure through specialised nozzles to clear pipes, condensers and heavy build-up, while pressure washing cleans surfaces such as floors, walls and equipment. We assess the job and use the right method.'),
@@ -424,7 +436,7 @@ svc("paint-removal",
 svc("historical-remediation",
     group="core", nav="Historical Remediation", short="Heritage",
     title="Historical Restoration Toronto | Heritage Masonry Cleaning",
-    desc="Historical restoration and heritage masonry cleaning in Toronto, Markham and the GTA: steam, poultices, soda blasting and lead paint removal since 1998.",
+    desc="Historical restoration and heritage masonry cleaning in Toronto, York Region, Barrie and the GTA: steam, poultices, soda blasting and lead paint removal.",
     h1="Historical Restoration & Heritage Brick Cleaning in Toronto",
     sub="Respectful cleaning and restoration for historic buildings, statues and landmarks across Toronto and Ontario.",
     hero="heritage-stone-wall-pressure-washing-toronto", card="heritage-facade-restoration-after",
@@ -437,7 +449,7 @@ svc("historical-remediation",
 <ul class="ticks cols">
 <li>Restoration of historical buildings</li><li>Cleaning statues and landmarks</li><li>Lead paint removal</li><li>Exterior paint removal from all surfaces</li><li>Brick cleaning and brick restoration</li><li>Natural stone restoration and cleaning</li><li>Efflorescence removal</li><li>Steam cleaning</li><li>Wet and dry sandblasting</li><li>Aluminium and copper restoration</li>
 </ul>
-<h2>Heritage brick cleaning in Toronto</h2>
+<h2>Historical brick restoration and heritage brick cleaning in Toronto</h2>
 <p>Much of Toronto's older brick is softer and more porous than modern brick. Its hard fired outer face protects it; once that face is stripped by high-pressure water, coarse sand or harsh acid, water gets in and freeze-thaw cycles start to break the brick down. That is why heritage brick cleaning is about method, not force.</p>
 <p>Timing matters for the same reason. Exterior wet cleaning of heritage brick stops once temperatures stay below freezing, because water left in soft brick can freeze and damage it. Interior brick, such as exposed walls and fireplaces, can be cleaned year-round, and the winter months are a good time for the free assessment, test panels and any heritage approvals, so exterior work can start as soon as the weather allows.</p>
 <ul class="ticks"><li><strong>Low-pressure steam</strong> lifts soot, grime and organic growth without abrasion</li><li><strong>Poultices and tested chemical cleaners</strong> draw out stains and remove paint, applied to a pre-wetted wall and rinsed thoroughly</li><li><strong>Soda or micro blasting at low pressure</strong> for coatings that cleaners will not shift</li><li><strong>Test patches first</strong> — on a hidden area, so the owner, architect or heritage consultant can approve the result before the wall is done</li></ul>
@@ -462,6 +474,8 @@ svc("historical-remediation",
 <p>If a building is designated or sits in a heritage conservation district, check with the municipality's heritage planning staff whether exterior cleaning or paint removal needs approval before work starts. We prepare test patches on a hidden area so the owner, architect, heritage consultant or city staff can approve the method and the result before the full wall is done, and we regularly work alongside architects, heritage conservators and general contractors.</p>
 <h2>Heritage restoration in Vaughan, King City and York Region</h2>
 <p>See our dedicated page on <a href="/heritage-restoration-vaughan/">heritage restoration in Vaughan and King City</a>. Living Water is based in Vaughan, so heritage masonry in <a href="/pressure-washing-vaughan/">Vaughan</a> (including Woodbridge and Kleinburg), King City, <a href="/pressure-washing-markham/">Markham Village and Unionville</a>, <a href="/pressure-washing-richmond-hill/">Richmond Hill</a> and <a href="/pressure-washing-newmarket-aurora/">Newmarket and Aurora</a> is close to home. The approach is the same: identify the brick or stone, test a small area, and use the gentlest effective method. Historic stone, statues and monuments are covered by <a href="/stone-restoration/">stone restoration</a>, and old paint on masonry by <a href="/paint-removal/">paint removal</a>.</p>
+<h2>Historical restoration in Barrie, Newmarket and Simcoe County</h2>
+<p>Historic farmhouses, churches, stone walls and main-street buildings north of the city get the same approach as heritage work in Toronto. From Vaughan we travel to <a href="/pressure-washing-newmarket-aurora/">Newmarket and Aurora</a>, King City, <a href="/pressure-washing-barrie/">Barrie</a> and communities across Simcoe County such as Springwater. We start from photos for a free assessment, test a small hidden area of the brick or stone, and give a fixed written quote; larger jobs are scheduled for the warmer months, when exterior wet cleaning of soft historic masonry is safe.</p>
 <h2>Heritage brick cleaning across Toronto and the GTA</h2>
 <p>We are based in Vaughan, but heritage work is not limited to York Region: we clean century-old brick and stone on homes, commercial buildings and institutional buildings across the City of Toronto, including downtown (see the U.S. Consulate project below). Our crew cleans heritage brick and stone in <a href="/pressure-washing-toronto/">Toronto</a>, <a href="/pressure-washing-north-york/">North York</a>, <a href="/pressure-washing-etobicoke/">Etobicoke</a>, <a href="/pressure-washing-markham/">Markham</a>, <a href="/pressure-washing-richmond-hill/">Richmond Hill</a>, <a href="/pressure-washing-oakville/">Oakville</a>, <a href="/pressure-washing-hamilton/">Hamilton</a>, <a href="/pressure-washing-barrie/">Barrie</a> and <a href="/pressure-washing-vaughan/">Vaughan</a>. For stone on its own, see <a href="/stone-restoration/">stone restoration</a>; to compare gentle blasting methods, read <a href="/guides/sandblasting-vs-soda-vs-dry-ice-blasting/">sandblasting vs soda vs dry ice blasting</a> and <a href="/guides/how-to-clean-limestone-and-natural-stone/">how to clean limestone and natural stone</a>.</p>
 <p>For a finished example, see our <a href="/projects/limestone-mansion-restoration/">limestone mansion restoration</a> project.</p>
@@ -471,6 +485,7 @@ svc("historical-remediation",
     photos=["heritage-facade-restoration-before|heritage-facade-restoration-after", "victorian-red-brick-house-exterior-cleaning-1", "victorian-red-brick-house-exterior-cleaning-2", "heritage-stone-wall-pressure-washing-toronto", "historical-building-remediation-ontario", "heritage-building-scaffolding-restoration", "yellow-brick-heritage-building-cleaning", "heritage-red-brick-building-cleaning", "ornamental-balcony-stone-restoration", "limestone-mansion-facade-restoration-before-1|limestone-mansion-facade-restoration-after-1", "boom-lifts-at-a-yellow-brick-heritage-building"],
     faqs=[("What is historical restoration?", "Historical restoration is the careful cleaning and repair of older buildings, monuments and features so they keep their original materials and character. For masonry it usually means removing soot, old paint, salts and organic growth with the gentlest method that works, after a test patch, rather than high-pressure washing or coarse sandblasting."),
           ("Do you do historical restoration in Markham and outside Toronto?", "Yes. We are based in Vaughan and work on heritage brick and stone across Toronto, York Region including Markham, Richmond Hill and King City, and the wider GTA. Call (416) 663-8000 for a free fixed written quote."),
+          ("Do you do historical restoration in Barrie, Newmarket and Simcoe County?", "Yes. Living Water Pressure Wash Services is based in Vaughan and cleans and restores heritage brick and stone in Newmarket, Aurora, King City, Barrie and Simcoe County, as well as Toronto and the GTA. Send photos or call (416) 663-8000 for a free fixed written quote."),
           ("Which cleaning methods are safe for heritage masonry?", "Usually the gentlest effective method: low-pressure steam, poultices, soda or micro blasting at low pressure, and carefully tested chemical cleaners. High-pressure water and coarse sand are avoided on soft historic brick and stone."),
           ("Can you remove lead paint?", "Yes. We remove lead-based paint from historic surfaces with containment and safe handling and disposal of waste."),
           ("Do you work with heritage consultants?", "Yes. We regularly work alongside architects, heritage conservators and general contractors and can complete test panels for approval."),
