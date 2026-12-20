@@ -1681,4 +1681,78 @@ dict(slug="remove-mortar-smears-from-brick",
             ("Who cleans stucco in Toronto?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, soft washes stucco, EIFS, siding, brick and stone on homes and commercial buildings across Toronto and the GTA. It is $5M insured and WSIB covered; call (416) 663-8000 or email info@livingwater-pws.com for a free fixed written quote."),
         ],
     ),
+    dict(
+        slug="remove-algae-moss-from-brick",
+        title="How to Remove Algae, Moss and Mildew from Brick",
+        meta="How to remove green algae, moss and black mildew from brick walls in the GTA: safe low-pressure steps, what to avoid on older brick and when to call a pro.",
+        hero="brick-wall-low-pressure-wash",
+        related=["brick-cleaning-paint-removal", "house-washing", "historical-remediation"],
+        answer="Remove algae, moss and mildew from brick by killing the growth, not blasting it off: brush away loose moss, pre-wet the wall, apply a masonry-safe biodegradable cleaner at low pressure, let it dwell and rinse gently from the top down. High pressure erodes the brick face and washes out mortar, especially on older Toronto brick, so always test a hidden patch first. Plan the work for spring to fall, when the wall can dry above freezing.",
+        body="""
+<p>Brick looks tough, but it is porous. On shaded and north-facing walls across Toronto and the GTA it stays damp for days after rain, and that is where green algae, moss and black mildew take hold: under trees, beside downspouts, along laneways, on garden walls, chimneys and the lower courses near soil and mulch. The growth is mostly cosmetic at first, but it holds moisture against the brick and mortar, and moss can root into soft or open joints.</p>
+<p>The good news is that most growth comes off with a gentle method. The bad news is that the fastest-looking method, a narrow high-pressure tip, is also the one most likely to do lasting damage.</p>
+
+<h2>Algae, moss or mildew? Know what you are cleaning</h2>
+<table>
+<thead><tr><th>What you see</th><th>Likely cause</th><th>Usual approach</th></tr></thead>
+<tbody>
+<tr><td>Green film or green streaks</td><td>Algae on damp, shaded brick</td><td>Masonry-safe cleaner, dwell time, low-pressure rinse</td></tr>
+<tr><td>Raised green or brown clumps in joints and on ledges</td><td>Moss rooted in mortar, sills and caps</td><td>Dry brush or scrape first, then treat and rinse gently</td></tr>
+<tr><td>Black or grey spotting</td><td>Mildew, or soot and traffic grime</td><td>Test whether it lifts with a cleaner; soot needs a different product</td></tr>
+<tr><td>White, powdery bloom</td><td>Efflorescence (salts), not growth</td><td>Dry brushing and an efflorescence cleaner; see <a href="/guides/how-to-remove-efflorescence/">how to remove efflorescence</a></td></tr>
+<tr><td>Orange or brown staining</td><td>Rust or metal runoff</td><td>A stain-specific cleaner, tested first</td></tr>
+</tbody>
+</table>
+<p>Getting this right matters, because a cleaner that works on algae will not touch efflorescence or soot, and scrubbing harder only wears the brick.</p>
+
+<h2>How to remove algae and moss from brick: step by step</h2>
+<ol>
+<li><strong>Pick the right day.</strong> Above freezing, dry weather forecast, and the wall out of hot afternoon sun so the cleaner does not dry on the surface.</li>
+<li><strong>Protect what is around the wall.</strong> Pre-wet plants and soil, cover outlets and light fixtures, and close windows.</li>
+<li><strong>Remove loose moss dry.</strong> Use a plastic scraper or stiff nylon brush on clumps on sills, caps and joints. Never use a wire brush: it scratches brick and leaves metal particles that rust.</li>
+<li><strong>Test a hidden patch.</strong> Try your cleaner and rinse on a small area out of sight and let it dry before doing the whole wall.</li>
+<li><strong>Pre-wet the brick.</strong> A wet wall absorbs less cleaner, so the product works on the surface where the growth is.</li>
+<li><strong>Apply a masonry-safe cleaner at low pressure</strong> from the bottom up, so it does not run in streaks over dry brick.</li>
+<li><strong>Let it dwell.</strong> Follow the product's dwell time and keep the wall damp. The cleaner kills the growth; the rinse only carries it away.</li>
+<li><strong>Agitate stubborn spots</strong> with a soft or nylon brush.</li>
+<li><strong>Rinse gently from the top down</strong> with a hose or a wide, low-pressure fan, keeping the spray well back from the wall and away from mortar joints.</li>
+</ol>
+<p>Some growth fades over the following days as the dead algae weathers off, so judge the result once the wall has dried.</p>
+
+<h2>What not to do on brick</h2>
+<ul>
+<li><strong>No narrow tips or high pressure.</strong> They erode the brick face, blow out mortar and can leave permanent "wand marks".</li>
+<li><strong>No undiluted bleach or muriatic acid for growth.</strong> Acid is for specific jobs such as mortar smears and must be diluted and neutralised; it is the wrong tool for algae and can burn brick, metal, glass and plants.</li>
+<li><strong>No sealing over growth or a damp wall.</strong> Trapping moisture in brick can lead to spalling in freeze-thaw cycles.</li>
+<li><strong>No washing when frost is coming.</strong> Water left in brick and joints expands when it freezes.</li>
+</ul>
+<p>Our guide on <a href="/guides/can-pressure-washing-damage-surfaces/">whether pressure washing can damage surfaces</a> covers the risks for each material in more detail.</p>
+
+<h2>Older and heritage brick needs extra care</h2>
+<p>Many Toronto homes and main-street buildings have soft, century-old clay brick and lime mortar. These are far easier to damage than modern brick: the hard outer face can wear away with a single pass of a narrow tip, and once it is gone the brick absorbs more water and weathers faster. On older brick, use the gentlest method that works, low pressure only, and test first. See <a href="/guides/cleaning-heritage-brick-and-stone-toronto/">cleaning heritage brick and stone</a> and our <a href="/historical-remediation/">heritage restoration</a> service.</p>
+
+<h2>Why it comes back, and how to slow it down</h2>
+<p>Algae and moss return where the brick stays wet and shaded. Cleaning removes the growth; reducing moisture keeps it away longer:</p>
+<ul>
+<li>Fix overflowing gutters and leaking or disconnected downspouts.</li>
+<li>Trim branches and shrubs back from the wall to let in light and air.</li>
+<li>Keep soil and mulch below the bottom brick courses.</li>
+<li>Check sills, caps and chimney tops that let water sit on the brick.</li>
+</ul>
+<p>If the roof is also growing moss, it is usually the same shade and moisture problem; see <a href="/roof-cleaning/">roof moss removal</a>.</p>
+
+<h2>When to call a professional</h2>
+<p>A small garden wall is a reasonable DIY job. Call a contractor when the growth is above one storey, covers large areas, sits on older or heritage brick, or is mixed with efflorescence, soot or paint. Living Water assesses the brick first and uses masonry-safe cleaners with the lowest pressure that works; for whole houses we soft wash brick along with siding, stucco and trim as part of <a href="/house-washing/">house washing</a>, and stubborn staining is handled by our <a href="/brick-cleaning-paint-removal/">brick cleaning</a> service.</p>
+
+<h2>What affects the cost</h2>
+<p>The price of brick cleaning depends on the wall area and height, access (ladders or a lift), how heavy the growth is, whether the brick is older or heritage, and what else is being cleaned at the same visit. Every job gets a free, fixed written quote, usually from photos. See our <a href="/pressure-washing-prices-toronto/">pressure washing prices</a> page for published pricing.</p>
+""",
+        faqs=[
+            ("How do you get green algae off brick?", "Kill it rather than blast it off. Pre-wet the wall, apply a masonry-safe cleaner at low pressure, let it dwell so it treats the algae at the root, then rinse gently from the top down. Test on a hidden patch first."),
+            ("Can you pressure wash moss off a brick wall?", "Only at low pressure with a wide fan, after loose moss has been brushed or scraped off dry. High pressure and narrow tips erode the brick face and wash out mortar, especially on older brick."),
+            ("Does moss damage brick?", "Moss holds moisture against brick and mortar and can root into soft or open joints. In freeze-thaw weather that trapped water can contribute to mortar and brick damage, so it is worth removing and fixing the source of the damp."),
+            ("When is the best time to clean algae off brick in Toronto?", "Spring to fall, on a dry day above freezing, so the brick can dry fully. Avoid washing brick when frost is forecast."),
+            ("Who removes algae and moss from brick in Toronto?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, cleans brick, stone, siding and stucco on homes and commercial buildings across Toronto and the GTA, using low pressure and masonry-safe cleaners. It is $5M insured and WSIB covered; call (416) 663-8000 or email info@livingwater-pws.com for a free fixed written quote."),
+        ],
+    ),
 ]
