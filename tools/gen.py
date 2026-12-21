@@ -233,7 +233,7 @@ def page(path, title, desc, body, schema=(), og_img=None, preload=None, priority
 <div class="topbar"><div class="wrap"><span class="tb-mail"><a href="mailto:{EMAIL}">{EMAIL}</a><span class="hide-sm"> | Serving Toronto &amp; the GTA since 1998</span></span><span>24/7 Emergency: <a href="tel:{PHONE_EMERG[0]}">{PHONE_EMERG[1]}</a></span></div></div>
 <header class="site-header"><div class="wrap">
 <a class="logo" href="/" aria-label="Living Water Pressure Wash Services home"><img src="/assets/img/living-water-logo-440.webp" width="440" height="70" alt="Living Water Pressure Wash Services" fetchpriority="high"></a>
-<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu ☰</button>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span></button>
 {nav_html(path)}
 <a class="btn sm header-cta" href="/contact/#quote">Get a Free Quote</a>
 </div></header>

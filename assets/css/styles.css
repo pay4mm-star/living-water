@@ -576,3 +576,9 @@ h2[id],h3[id]{scroll-margin-top:90px}
 }
 @media (max-height:700px) and (max-width:1000px){.nav>ul>li>a,.nav>ul>li>button{min-height:50px}.nav>ul>li::before{top:11px}.nav-foot{gap:12px;padding-bottom:calc(56px + env(safe-area-inset-bottom));background-size:100% 50px}}
 @media (prefers-reduced-motion:reduce){.nav{transition:none!important}}
+
+@media (max-width:1000px){
+  .menu-toggle{width:48px;height:48px;min-height:48px;padding:0;border:0;border-radius:12px;background:#eef6f7;position:relative;flex:none}
+  .menu-toggle span,.menu-toggle span::before,.menu-toggle span::after{position:absolute;left:13px;width:22px;height:2.5px;border-radius:2px;background:var(--navy);content:""}
+  .menu-toggle span{top:50%;margin-top:-1.25px}.menu-toggle span::before{left:0;top:-7px}.menu-toggle span::after{left:0;top:7px}
+}
