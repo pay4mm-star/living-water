@@ -118,20 +118,20 @@ def nav_html(current):
     core = "".join(f"<li>{a('/'+s+'/', SERVICES[s]['nav'])}</li>" for s in SERVICE_ORDER_CORE if s not in _moved)
     spec = "".join(f"<li>{a('/'+s+'/', SERVICES[s]['nav'])}</li>" for s in _moved + SERVICE_ORDER_SPECIAL)
     return f'''<nav class="nav" id="nav" aria-label="Main">
-<div class="nav-head"><span>Menu</span><button class="nav-close" type="button" aria-label="Close menu">✕</button></div>
+<div class="nav-head"><img src="/assets/img/living-water-logo-440.webp" width="440" height="70" alt="" loading="lazy"><button class="nav-close" type="button" aria-label="Close menu"></button></div>
 <ul>
-<li>{a("/", "Home")}</li>
-<li class="has-sub"><button type="button" aria-expanded="false" aria-controls="sub-services">Services ▾</button>
+<li class="ni-home">{a("/", "Home")}</li>
+<li class="has-sub ni-svc"><button type="button" aria-expanded="false" aria-controls="sub-services">Services ▾</button>
 <ul class="sub" id="sub-services"><li>{a("/power-washing-services/", "<strong>All Services</strong>")}</li>{core}<li class="sub-label">Specialised &amp; Restoration</li>{spec}<li class="sub-label">Popular</li>{"".join(f"<li>{a('/'+s+'/', SERVICES[s]['nav'])}</li>" for s in SERVICE_ORDER_SUB)}</ul></li>
-<li class="has-sub"><button type="button" aria-expanded="false" aria-controls="sub-areas">Areas ▾</button>
+<li class="has-sub ni-area"><button type="button" aria-expanded="false" aria-controls="sub-areas">Areas ▾</button>
 <ul class="sub" id="sub-areas"><li>{a("/service-areas/", "<strong>All Service Areas</strong>")}</li>{"".join(f"<li>{a('/pressure-washing-'+c['slug']+'/', c['name'])}</li>" for c in CITIES)}</ul></li>
-<li>{a("/pressure-washing-prices-toronto/", "Pricing")}</li>
-<li>{a("/guides/", "Guides")}</li>
-<li class="has-sub"><button type="button" aria-expanded="false" aria-controls="sub-about">About ▾</button>
+<li class="ni-price">{a("/pressure-washing-prices-toronto/", "Pricing")}</li>
+<li class="ni-guide">{a("/guides/", "Guides")}</li>
+<li class="has-sub ni-info"><button type="button" aria-expanded="false" aria-controls="sub-about">About ▾</button>
 <ul class="sub" id="sub-about"><li>{a("/about-us/", "About Living Water")}</li><li>{a("/reviews/", "Customer Reviews")}</li><li>{a("/industries/", "Industries We Serve")}</li><li>{a("/gallery/", "Project Gallery")}</li>{("<li>" + a("/projects/", "Case Studies") + "</li>") if PROJECTS else ""}<li>{a("/faq/", "FAQ")}</li></ul></li>
-<li>{a("/contact/", "Contact")}</li>
+<li class="ni-mail">{a("/contact/", "Contact")}</li>
 </ul>
-<div class="nav-foot"><a class="btn" href="/contact/#quote">Get a Free Quote</a><a class="nav-call" href="tel:{PHONE_MAIN[0]}">📞 Call {PHONE_MAIN[1]}</a><a class="nav-call em" href="tel:{PHONE_EMERG[0]}">🚨 24/7 Emergency {PHONE_EMERG[1]}</a></div>
+<div class="nav-foot"><a class="nav-quote" href="/contact/#quote">Get a Free Quote</a><div class="nav-calls"><a class="nav-call" href="tel:{PHONE_MAIN[0]}"><small>Call</small>{PHONE_MAIN[1]}</a><a class="nav-call em" href="tel:{PHONE_EMERG[0]}"><small>24/7 Emergency</small>{PHONE_EMERG[1]}</a></div></div>
 </nav><div class="nav-scrim" hidden></div>'''
 
 def footer_html():
