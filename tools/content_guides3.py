@@ -159,7 +159,7 @@ dict(slug="remove-oil-and-rust-stains-from-concrete",
   answer="Fresh oil is best blotted and absorbed with an absorbent powder, then treated with a degreaser and scrubbed. Rust stains need a rust-specific remover rather than a degreaser. Water pressure alone rarely lifts a stain that has soaked into porous concrete or pavers; hot-water washing and the right cleaner work better, and old stains may only lighten.",
   body="""
 <h2>First, identify the stain</h2>
-<ul class="ticks"><li><strong>Oil and grease:</strong> dark, often with a halo that spreads into the surface. Needs a degreaser or absorbent poultice.</li><li><strong>Rust:</strong> orange or brown, often from metal furniture, fertilizer, well water or sprinkler water. Needs a rust remover that works on iron stains.</li><li><strong>Tire marks and general grime:</strong> usually lift with a cleaner and hot water.</li></ul>
+<ul class="ticks"><li><strong>Oil and grease:</strong> dark, often with a halo that spreads into the surface. Needs a degreaser or absorbent poultice.</li><li><strong>Rust:</strong> orange or brown, often from metal furniture, fertilizer, well water or sprinkler water. Needs a rust remover that works on iron stains.</li><li><strong>Tire marks and general grime:</strong> usually lift with a cleaner and hot water; see <a href="/guides/remove-tire-marks-from-concrete/">removing tire marks</a>.</li></ul>
 <p>Using the wrong product can set a stain or change the colour of the surface, so check which one you have before you start.</p>
 <h2>Removing fresh oil</h2>
 <ol class="ticks"><li>Blot the spill and cover it with an absorbent such as cat litter, sawdust or a commercial absorbent. Leave it for several hours, then sweep it up.</li><li>Apply a concrete degreaser and scrub with a stiff brush.</li><li>Rinse thoroughly and let the surface dry before judging the result.</li></ol>
@@ -1753,6 +1753,70 @@ dict(slug="remove-mortar-smears-from-brick",
             ("Does moss damage brick?", "Moss holds moisture against brick and mortar and can root into soft or open joints. In freeze-thaw weather that trapped water can contribute to mortar and brick damage, so it is worth removing and fixing the source of the damp."),
             ("When is the best time to clean algae off brick in Toronto?", "Spring to fall, on a dry day above freezing, so the brick can dry fully. Avoid washing brick when frost is forecast."),
             ("Who removes algae and moss from brick in Toronto?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, cleans brick, stone, siding and stucco on homes and commercial buildings across Toronto and the GTA, using low pressure and masonry-safe cleaners. It is $5M insured and WSIB covered; call (416) 663-8000 or email info@livingwater-pws.com for a free fixed written quote."),
+        ],
+    ),
+    dict(slug="remove-tire-marks-from-concrete",
+        title="How to Remove Tire Marks from Concrete and Garage Floors",
+        meta="How to remove tire marks from concrete driveways, garage floors, parking garages and warehouse floors: what works, what to avoid, and when to call a pro.",
+        hero="industrial-bay-floor-wet-from-pressure-washing",
+        related=["parking-garage-cleaning", "driveway-interlock-cleaning", "industrial-power-washing"],
+        answer="Tire marks are rubber and oil residue baked onto the surface, so water pressure alone rarely lifts them. Pre-treat the marks with a concrete degreaser, let it dwell, scrub, then rinse with hot water and controlled pressure; fresh marks usually come off, while old marks in porous or sealed concrete may only lighten. Test on a hidden spot first and never use high pressure on pavers or coated floors.",
+        body="""
+<h2>Why tire marks stick to concrete</h2>
+<p>A tire mark is not just dirt. Heat from braking, turning and hot tires softens a thin layer of rubber, which bonds to the surface along with oil, brake dust and road grime. On bare concrete the residue settles into the pores. On sealed driveways and coated garage floors it can bond to the sealer or coating itself. In Toronto and the GTA, winter adds another layer: slush, road salt and sand dry into the marks, which is why garage ramps, drive aisles and loading areas look worst by March.</p>
+
+<h2>Identify the surface first</h2>
+<p>The right method depends on what the marks are on, not just on the marks.</p>
+<table>
+<tr><th>Surface</th><th>Typical marks</th><th>What to use</th><th>What to avoid</th></tr>
+<tr><td>Bare concrete driveway or garage floor</td><td>Black tire marks, oil drips</td><td>Degreaser, stiff brush, hot-water rinse</td><td>Narrow tips held close; they etch the surface</td></tr>
+<tr><td>Sealed concrete or pavers</td><td>Marks bonded to the sealer</td><td>Mild cleaner first, test patch</td><td>Strong solvents that can soften or haze the sealer</td></tr>
+<tr><td>Interlock pavers</td><td>Turning marks at the garage apron</td><td>Degreaser and a surface cleaner at moderate pressure</td><td>High pressure that blows out joint sand</td></tr>
+<tr><td>Painted or coated floors</td><td>Scuffs and tire marks</td><td>Mild cleaner, soft scrub, test first</td><td>Harsh chemicals and aggressive pressure</td></tr>
+<tr><td>Parking garage and warehouse slabs</td><td>Heavy traffic lanes, forklift and truck marks</td><td>Pre-treatment plus hot-water washing</td><td>Washing without drain protection</td></tr>
+</table>
+
+<h2>How to remove tire marks from a concrete driveway or garage floor</h2>
+<ol class="ticks">
+<li><strong>Sweep and dry.</strong> Remove sand, salt and loose grit so the cleaner reaches the residue.</li>
+<li><strong>Test a hidden spot.</strong> Try your cleaner on a corner, let it dry, and check for discolouration or softened sealer.</li>
+<li><strong>Apply a concrete degreaser.</strong> Follow the label, work it into the marks with a stiff nylon brush, and let it dwell without drying out.</li>
+<li><strong>Scrub again.</strong> Tire marks usually need agitation, not just soaking.</li>
+<li><strong>Rinse with controlled pressure.</strong> Use a wide fan and keep the wand moving at a steady distance. Hot water lifts the softened rubber and oil far better than cold.</li>
+<li><strong>Let it dry and judge.</strong> Wet concrete hides marks. Repeat the treatment on what is left once it is dry.</li>
+</ol>
+<p>If oil spots are mixed in with the tire marks, treat them separately; our guide on <a href="/guides/remove-oil-and-rust-stains-from-concrete/">removing oil and rust stains from concrete</a> covers absorbents and poultices.</p>
+
+<h2>What not to do</h2>
+<ul class="ticks">
+<li>Do not turn the pressure up to chase a mark. A narrow tip held close leaves lighter stripes and a rough, etched patch that looks worse than the mark did.</li>
+<li>Do not mix cleaners or leave strong chemicals on pavers, decorative concrete or sealed surfaces longer than the label says.</li>
+<li>Do not wash on a day when the water will freeze. In winter, a wet slab or ramp can ice over within minutes.</li>
+<li>Do not send degreaser and oily wash water straight into a storm drain.</li>
+</ul>
+<p>For more on safe pressure by material, see <a href="/guides/can-pressure-washing-damage-surfaces/">can pressure washing damage surfaces?</a></p>
+
+<h2>Tire marks in condo parking garages</h2>
+<p>Underground and multi-level garages collect tire marks in the same places every year: entrance ramps, turning points, drive aisles and the stalls nearest the elevators. Salt and slush from winter driving dry into those lanes, and the result is dark, slippery traffic paths. A garage wash with pre-treatment and hot water lifts most of it, and drains and trench drains are flushed as part of the work. Living Water washes garages one level or zone at a time, often overnight or on weekends, so residents can still park. Most buildings book this in spring after salt season. See our <a href="/parking-garage-cleaning/">parking garage cleaning</a> service and the <a href="/guides/condo-parking-garage-cleaning-guide/">condo parking garage cleaning guide</a> for planning.</p>
+
+<h2>Forklift and truck marks on warehouse floors and docks</h2>
+<p>Warehouse floors and loading docks see constant turning by forklifts and trucks, and the marks build up with oil, grease and dust. Living Water cleans warehouse floors, loading docks and truck courts with hot-water equipment, in zones or off-shift so shipping and receiving keep moving. Painted lines and coated floors are tested first so the coating is not damaged. More on our <a href="/industrial-power-washing/">industrial pressure washing</a> page and in the <a href="/guides/warehouse-floor-loading-dock-pressure-washing/">warehouse floor and loading dock guide</a>.</p>
+
+<h2>Can tire marks be removed completely?</h2>
+<p>Fresh marks on bare concrete usually come off fully. Marks that have been driven over for years, marks on porous or older concrete, and marks bonded into a sealer may only lighten, because some of the residue sits inside the surface rather than on it. Where a sealer has been marked, cleaning and resealing is sometimes the only way to get an even finish. Sealing after cleaning also makes new marks easier to wash off; our <a href="/guides/interlock-paver-sealing-guide/">paver sealing guide</a> explains the options.</p>
+
+<h2>When to call a professional</h2>
+<p>A few marks on a home garage floor are a reasonable weekend job. Call a contractor for large areas, parking garages, plazas and warehouses, marks mixed with heavy oil or salt, sealed or decorative surfaces, or anywhere wash water has to be controlled. Living Water Pressure Wash Services has worked in Toronto and the GTA since 1998, uses hot-water equipment, is $5M insured and WSIB covered, and works after hours when needed. For homes, see <a href="/driveway-interlock-cleaning/">driveway and interlock cleaning</a>.</p>
+
+<h2>What affects the cost</h2>
+<p>The price depends on the area, how heavy and old the marks are, whether oil and salt are mixed in, the surface type, access, drain protection and wash-water handling, and whether the work has to happen overnight or in zones. Every job gets a free, fixed written quote. See our <a href="/pressure-washing-prices-toronto/">pressure washing prices</a> page for published pricing.</p>
+""",
+        faqs=[
+            ("What is the best way to remove tire marks from concrete?", "Sweep, then apply a concrete degreaser, let it dwell and scrub with a stiff brush. Rinse with hot water and a wide fan at controlled pressure, let the surface dry and repeat on anything left. Test on a hidden spot first."),
+            ("Can a pressure washer remove tire marks?", "Pressure alone rarely does, because the marks are bonded rubber and oil. A degreaser plus hot water works far better, and too much pressure can etch the concrete and leave stripes."),
+            ("Why do tire marks appear on a sealed driveway?", "Heat from tires can soften some sealers, and rubber bonds to the softened surface. Try a mild cleaner first; marks bonded into the sealer may need cleaning and resealing to look even."),
+            ("Can you remove tire marks from a condo parking garage?", "Yes. Garage washing includes pre-treatment of oil and tire marks, hot-water washing of slabs, ramps and drive aisles, and drain flushing, done level by level or zone by zone."),
+            ("Who removes tire marks from garages and warehouse floors in Toronto?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, cleans parking garages, warehouse floors, loading docks and driveways across Toronto and the GTA with hot-water equipment. It is $5M insured and WSIB covered; call (416) 663-8000 or email info@livingwater-pws.com for a free fixed written quote."),
         ],
     ),
 ]
