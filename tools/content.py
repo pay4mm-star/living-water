@@ -128,8 +128,8 @@ svc("residential-power-washing",
 
 svc("commercial-power-washing",
     group="core", nav="Commercial Pressure Washing", short="Commercial",
-    title="Commercial Pressure Washing Company Toronto & GTA",
-    desc="Commercial pressure washing company in Toronto & the GTA: buildings, plazas, storefronts, garages and restaurants. After hours, $5M insured, WSIB covered.",
+    title="Commercial Pressure Washing Toronto | Building Washing GTA",
+    desc="Commercial pressure washing in Toronto & the GTA: building exteriors, plazas, storefronts, warehouses, garages and lots. After hours, $5M insured, WSIB.",
     h1="Commercial Pressure Washing Company in Toronto & the GTA",
     sub="Storefronts, plazas, parking garages, schools and warehouses cleaned on a schedule that works around your business.",
     hero="commercial-lobby-entrance-pressure-washing", card="commercial-building-exterior-washing",
@@ -138,6 +138,11 @@ svc("commercial-power-washing",
     body="""
 <p>A clean property builds trust before a customer walks in. Living Water serves small businesses and large commercial organizations across Ontario, and many of our clients are property managers, condominium boards and facility managers who need dependable, insured contractors.</p>
 <p>We specialise in removing stains, gum, graffiti and hazardous grease build-up, and in restoring brick and concrete. For concerts, festivals and other outdoor events, see <a href="/outdoor-event-venue-cleanup/">outdoor event and venue clean-up</a>. Work can be scheduled overnight or on weekends to avoid disrupting tenants and customers.</p>
+<h2>Commercial building pressure washing</h2>
+<p>Commercial building washing covers the whole exterior people see: walls and facades, entrances and canopies, columns, soffits, signage, window frames and the walkways around the building. The method depends on the material. Brick, concrete and precast can take hot water at controlled pressure; painted surfaces, signage, EIFS and older or softer masonry get lower pressure or soft washing so the finish is not damaged. Upper storeys are reached from a boom lift where needed, with the area below coned off for pedestrians.</p>
+<p>Staining that washing alone will not shift is treated as its own step: <a href="/efflorescence-removal/">efflorescence</a> and salt on masonry, <a href="/graffiti-removal/">graffiti</a>, and rust on railings and steel elements, which is handled by <a href="/metal-restoration/">metal restoration</a>. For a full facade project, our <a href="/guides/building-facade-cleaning-planning-guide/">building facade cleaning planning guide</a> explains methods by material, access and timing, and <a href="/brick-cleaning-paint-removal/">brick cleaning</a> covers masonry in more depth.</p>
+<h2>Warehouse and loading dock pressure washing</h2>
+<p>Warehouses and distribution buildings collect tire marks, oil and grime on loading docks, truck courts and dock aprons, and dust and grease on interior floors and walls. We clean them with hot-water equipment, in zones or during off-shifts, so receiving and shipping keep moving. Larger plants, tanks and process areas fall under <a href="/industrial-power-washing/">industrial pressure washing</a>.</p>
 <h2>Why regular cleaning pays off</h2>
 <ul class="ticks">
 <li><strong>Improved appearance</strong> — clean facades, walkways and entrances help attract customers and protect your reputation.</li>
@@ -198,6 +203,8 @@ svc("commercial-power-washing",
           ("How much does commercial pressure washing cost in Toronto?", "It depends on the area, the type of staining, access, wash-water handling and whether the work is after hours. We walk the site or review photos and give a free, fixed written quote, so the price does not change once the job starts."),
           ('Can you clean several properties on one schedule?', 'Yes. We quote each site and can schedule multiple properties across the GTA together, which suits property managers and businesses with more than one location.'),
           ('Do you pressure wash commercial buildings and storefronts?', 'Yes. We wash building exteriors, entrances, storefronts, sidewalks and signage, choosing hot water, lower pressure or soft washing to suit each surface, and we can work early morning or after hours so the business stays open.'),
+          ('How often should a commercial building be pressure washed?', 'Most commercial buildings are washed at least once a year, with entrances, walkways, garages and dumpster areas cleaned more often: commonly in spring after salt season and again in the fall. Busy plazas and restaurants often book a seasonal or monthly schedule. We suggest a schedule after the site walk.'),
+          ('Do you pressure wash warehouses and loading docks?', 'Yes. We clean loading docks, truck courts, dock aprons and warehouse floors and walls with hot-water equipment, working in zones or off-shift so shipping and receiving keep running. Call (416) 663-8000 for a free fixed written quote.'),
           ('Do you use hot water for commercial pressure washing?', 'Yes. Hot-water equipment cuts grease, oil and gum that cold water only pushes around, so we use it on garages, dumpster pads, loading docks and sidewalks.')],
     service_type="Commercial pressure washing")
 
@@ -824,9 +831,9 @@ svc("stone-restoration",
 
 svc("metal-restoration",
     group="special", nav="Metal Restoration", short="Metal",
-    title="Metal Restoration & Metal Cleaning Toronto | Rust Removal",
-    desc="Architectural metal restoration, metal cleaning and rust removal in Toronto & the GTA: rust, oxidation and old coatings removed from steel, aluminium & copper.",
-    h1="Metal Restoration, Cleaning & Rust Removal in Toronto",
+    title="Metal Restoration & Metal Cleaning Services Toronto, ON",
+    desc="Metal cleaning services and architectural metal restoration in Toronto, the GTA & Ontario: rust, oxidation and old coatings removed from steel and aluminium.",
+    h1="Metal Restoration, Metal Cleaning & Rust Removal in Toronto",
     sub="Stainless steel, copper and aluminium cleaned, de-rusted and prepared so they look new again.",
     hero="industrial-tank-pressure-washing", card="storage-tank-exterior-cleaning-2",
     card_text="Stainless steel, copper and aluminium cleaned, de-rusted and prepared for coating.",
@@ -853,7 +860,9 @@ svc("metal-restoration",
 <p><strong>Metal cleaning</strong> removes dirt, grease and light oxidation and leaves the existing finish in place — often with hot-water pressure washing. <strong>Metal restoration</strong> goes further: it removes rust, scale and old paint or coatings so the metal can be recoated or brought back to its original look. We assess which one your job needs before quoting, so you do not pay for more than the surface requires.</p>
 <h2>Architectural metal restoration</h2>
 <p>Architectural metal is the metal people see on a building: railings, steps and posts, steel elements on commercial facades, and copper and aluminium details on older buildings. Road salt, weather and age leave it rusted, dull or flaking. We clean or strip it with a method matched to the metal, protect the masonry, glass and landscaping around it, and leave it clean and ready for primer and paint or a protective coating. On historic buildings the work is planned with the masonry restoration so the metal and stone are treated together; see <a href="/historical-remediation/">heritage restoration</a>. For salt-damaged railings, our guide on <a href="/guides/rusty-metal-railings-rust-removal/">rust removal from metal railings</a> explains what to expect.</p>
-<h2>Industrial metal cleaning</h2>
+<h2>Abrasive-free and low-impact metal cleaning</h2>
+<p>Not every metal surface should be blasted with abrasive. Thin sheet, aluminium, copper, finished architectural metal and heritage elements can be marked or thinned by aggressive media, and some sites cannot have abrasive dust at all. In those cases we start with the gentlest method that works: hot-water washing with a suitable cleaner for grime, grease and light oxidation, or gentler media and dry ice where coatings or residues have to come off. A small test area confirms the method before the whole surface is done. Where rust has pitted the steel or the coating has failed, abrasive blasting is usually still the right choice; see <a href="/sandblasting-services/">sandblasting and media blasting</a>.</p>
+<h2>Industrial metal cleaning and rust removal in Ontario</h2>
 <p>On industrial sites, metal cleaning is often part of a larger wash: tank and silo exteriors, structural steel, crane tracks and machinery degreased with hot water, then blasted where rust or coatings have to come off. Many plants book it during a planned shutdown; see our <a href="/guides/plant-shutdown-cleaning-checklist/">plant shutdown cleaning checklist</a> and <a href="/guides/silo-and-storage-tank-cleaning/">silo and storage tank cleaning</a> guide.</p>
 <h2>Who we restore metal for</h2>
 <ul class="ticks"><li><strong>Industrial plants and contractors</strong> — tanks, machinery, structural steel and crane tracks</li><li><strong>Commercial building owners and property managers</strong> — architectural metal and steel elements</li><li><strong>Heritage projects</strong> — copper and aluminium elements on historic buildings, alongside <a href="/historical-remediation/">heritage masonry restoration</a></li></ul>
@@ -877,8 +886,10 @@ svc("metal-restoration",
           ("What is the difference between metal cleaning and metal restoration?", "Metal cleaning removes dirt, grease and light oxidation and keeps the existing finish. Metal restoration removes rust, scale and old coatings so the metal can be recoated or returned to its original look."),
           ("Do you restore architectural metal on commercial buildings?", "Yes. Living Water cleans and restores architectural metal such as railings, steps, posts, steel facade elements and copper or aluminium details for building owners, property managers and contractors across Toronto and the GTA, and leaves it ready for coating."),
           ("Where do you offer metal cleaning services in Ontario?", "From our base in Vaughan we serve Toronto and the whole GTA, plus Hamilton, Guelph, Cambridge, Barrie, St. Catharines and Niagara Falls. Call (416) 663-8000 or send photos for a free fixed written quote."),
+          ("Is there an abrasive-free way to clean metal?", "Yes. Grime, grease and light oxidation can often be removed with hot-water washing and a suitable cleaner, and gentler media or dry ice can be used where abrasive blasting would mark or thin the metal. We test a small area first and recommend blasting only when rust or failing coatings need it."),
+          ("Can you clean stainless steel without scratching it?", "Yes. Stainless steel is usually cleaned rather than blasted: hot-water washing with a suitable cleaner removes grime, grease and surface staining, and we test a small area first so the finish is not marked. Blasting is kept for steel with heavy rust or failing coatings."),
           ("Should rust be removed before painting metal?", "Yes. Paint applied over rust and loose coatings tends to fail early, so rust, scale and failing paint should be removed and the surface left clean and ready for primer and paint.")],
-    related=["sandblasting-services", "industrial-power-washing", "heavy-equipment-washing"],
+    related=["sandblasting-services", "industrial-power-washing", "commercial-power-washing", "historical-remediation"],
     service_type="Metal restoration")
 
 SERVICE_ORDER_CORE = ["residential-power-washing", "commercial-power-washing", "industrial-power-washing", "sandblasting-services", "brick-cleaning-paint-removal", "paint-removal", "historical-remediation", "disaster-restoration"]
