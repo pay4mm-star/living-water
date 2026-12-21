@@ -582,3 +582,5 @@ h2[id],h3[id]{scroll-margin-top:90px}
   .menu-toggle span,.menu-toggle span::before,.menu-toggle span::after{position:absolute;left:13px;width:22px;height:2.5px;border-radius:2px;background:var(--navy);content:""}
   .menu-toggle span{top:50%;margin-top:-1.25px}.menu-toggle span::before{left:0;top:-7px}.menu-toggle span::after{left:0;top:7px}
 }
+
+.ba{cursor:ew-resize;-webkit-user-select:none;-webkit-touch-callout:none}.ba input{pointer-events:none}.ba img{-webkit-user-drag:none;pointer-events:none}

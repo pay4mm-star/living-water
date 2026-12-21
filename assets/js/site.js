@@ -51,7 +51,7 @@
     // banner slider teaser: sweep left then back to the start position (3 s total), once after load
     if (ba.closest('.hero2') && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) {
       var start = +r.value, low = 8, dur = 3000, stop = false, t0;
-      ['pointerdown', 'touchstart', 'keydown'].forEach(function (e) { r.addEventListener(e, function () { stop = true; }, { passive: true }); });
+      ['pointerdown', 'touchstart', 'keydown'].forEach(function (e) { ba.addEventListener(e, function () { stop = true; }, { passive: true }); });
       var ease = function (x) { return x < .5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2; };
       var step = function (now) {
         if (stop) return; if (!t0) t0 = now;
@@ -245,4 +245,30 @@ document.addEventListener('click', function (e) { if (e.target.closest('[data-wa
   });
   q.addEventListener('input', run); sort.addEventListener('change', run);
   var h = location.hash.slice(1), hb = h && bar.querySelector('[data-gf="' + h + '"]'); if (hb) hb.click();
+})();
+
+// before/after sliders: drag anywhere on the image with a finger or mouse (works for sliders added later too)
+(function () {
+  var cur = null, startX = 0, startY = 0, dragging = false;
+  function move(e) {
+    var r = cur.querySelector('input[type=range]'); if (!r) return;
+    var b = cur.getBoundingClientRect(), pct = (e.clientX - b.left) / b.width * 100;
+    var min = +r.min || 0, max = r.max === '' ? 100 : +r.max;
+    r.value = Math.max(min, Math.min(max, pct));
+    r.dispatchEvent(new Event('input', { bubbles: true }));
+  }
+  document.addEventListener('pointerdown', function (e) {
+    if (e.button > 0) return;
+    var ba = e.target.closest && e.target.closest('.ba'); if (!ba || e.target.closest('a,button')) return;
+    cur = ba; startX = e.clientX; startY = e.clientY; dragging = e.pointerType === 'mouse';
+    if (dragging) { move(e); e.preventDefault(); }
+    try { ba.setPointerCapture(e.pointerId); } catch (_) {}
+  });
+  document.addEventListener('pointermove', function (e) {
+    if (!cur) return;
+    if (!dragging) { var dx = Math.abs(e.clientX - startX), dy = Math.abs(e.clientY - startY); if (dx < 4 && dy < 4) return; if (dy > dx) { cur = null; return; } dragging = true; }
+    move(e);
+  });
+  function end(e) { if (cur && !dragging && e.type === 'pointerup') move(e); cur = null; dragging = false; }
+  document.addEventListener('pointerup', end); document.addEventListener('pointercancel', function () { cur = null; dragging = false; });
 })();
