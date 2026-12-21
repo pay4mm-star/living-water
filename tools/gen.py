@@ -118,6 +118,7 @@ def nav_html(current):
     core = "".join(f"<li>{a('/'+s+'/', SERVICES[s]['nav'])}</li>" for s in SERVICE_ORDER_CORE if s not in _moved)
     spec = "".join(f"<li>{a('/'+s+'/', SERVICES[s]['nav'])}</li>" for s in _moved + SERVICE_ORDER_SPECIAL)
     return f'''<nav class="nav" id="nav" aria-label="Main">
+<div class="nav-head"><span>Menu</span><button class="nav-close" type="button" aria-label="Close menu">✕</button></div>
 <ul>
 <li>{a("/", "Home")}</li>
 <li class="has-sub"><button type="button" aria-expanded="false" aria-controls="sub-services">Services ▾</button>
@@ -129,7 +130,9 @@ def nav_html(current):
 <li class="has-sub"><button type="button" aria-expanded="false" aria-controls="sub-about">About ▾</button>
 <ul class="sub" id="sub-about"><li>{a("/about-us/", "About Living Water")}</li><li>{a("/reviews/", "Customer Reviews")}</li><li>{a("/industries/", "Industries We Serve")}</li><li>{a("/gallery/", "Project Gallery")}</li>{("<li>" + a("/projects/", "Case Studies") + "</li>") if PROJECTS else ""}<li>{a("/faq/", "FAQ")}</li></ul></li>
 <li>{a("/contact/", "Contact")}</li>
-</ul></nav>'''
+</ul>
+<div class="nav-foot"><a class="btn" href="/contact/#quote">Get a Free Quote</a><a class="nav-call" href="tel:{PHONE_MAIN[0]}">📞 Call {PHONE_MAIN[1]}</a><a class="nav-call em" href="tel:{PHONE_EMERG[0]}">🚨 24/7 Emergency {PHONE_EMERG[1]}</a></div>
+</nav><div class="nav-scrim" hidden></div>'''
 
 def footer_html():
     core = "".join(f'<li><a href="/{s}/">{SERVICES[s]["nav"]}</a></li>' for s in SERVICE_ORDER_CORE)

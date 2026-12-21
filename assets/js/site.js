@@ -1,9 +1,24 @@
 // Living Water — small progressive enhancements (no dependencies)
 (function () {
   var toggle = document.querySelector('.menu-toggle'), nav = document.getElementById('nav');
-  if (toggle && nav) toggle.addEventListener('click', function () {
-    var open = nav.classList.toggle('open'); toggle.setAttribute('aria-expanded', open);
-  });
+  var scrim = document.querySelector('.nav-scrim');
+  function setNav(open) {
+    if (!nav) return;
+    nav.classList.toggle('open', open); toggle.setAttribute('aria-expanded', open);
+    document.body.classList.toggle('nav-open', open);
+    if (scrim) { if (open) { scrim.hidden = false; requestAnimationFrame(function () { scrim.classList.add('show'); }); } else { scrim.classList.remove('show'); setTimeout(function () { if (!nav.classList.contains('open')) scrim.hidden = true; }, 280); } }
+    if (open) { var c = nav.querySelector('.nav-close'); if (c) c.focus({ preventScroll: true }); } else if (nav.contains(document.activeElement)) toggle.focus({ preventScroll: true });
+  }
+  if (toggle && nav) {
+    toggle.addEventListener('click', function () { setNav(!nav.classList.contains('open')); });
+    var nc = nav.querySelector('.nav-close'); if (nc) nc.addEventListener('click', function () { setNav(false); });
+    if (scrim) scrim.addEventListener('click', function () { setNav(false); });
+    nav.addEventListener('click', function (e) { if (e.target.closest('a')) setNav(false); });
+    document.addEventListener('click', function (e) { if (nav.classList.contains('open') && !nav.contains(e.target) && !toggle.contains(e.target)) setNav(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.classList.contains('open')) setNav(false); });
+    window.addEventListener('resize', function () { if (window.innerWidth > 1000 && nav.classList.contains('open')) setNav(false); });
+    nav.querySelectorAll('.has-sub > button').forEach(function (b) { b.setAttribute('data-label', b.textContent.replace('▾', '').trim()); });
+  }
   // only one dropdown open at a time (a clicked menu used to stay open while hovering another)
   var subs = Array.prototype.slice.call(document.querySelectorAll('.has-sub'));
   function closeOthers(keep) {
