@@ -17,6 +17,22 @@ def _norm(t, stamps):
     return t
 
 
+# dateModified/lastmod follow the page's own words (title, description, main text minus sidebars/nav),
+# so template, CSS, menu or related-link changes don't re-date every page.
+from bs4 import BeautifulSoup as _BS
+_MONTHS='January|February|March|April|May|June|July|August|September|October|November|December'
+def _text_hash(html):
+    s=_BS(html,'lxml')
+    t=(s.title.get_text() if s.title else '')
+    m=s.find('meta',attrs={'name':'description'}); t+='|'+(m.get('content','') if m else '')
+    main=s.find('main') or s.body or s
+    for x in main.find_all(['script','style','noscript','aside','nav']): x.decompose()
+    t+='|'+main.get_text(' ',strip=True)
+    t=re.sub(r'\b(%s) \d{4}\b'%_MONTHS,'@M',t); t=re.sub(r'\b\d{4}-\d{2}-\d{2}\b','@D',t)
+    t=re.sub(r'\s+',' ',t)
+    return hashlib.sha1(t.encode()).hexdigest()
+
+
 def _hash(t):
     return hashlib.sha1(t.encode()).hexdigest()
 
@@ -35,7 +51,7 @@ for p, _pr in PAGES:
         continue
     txt = open(fp).read()
     norm = _norm(txt, [TODAY])
-    h = _hash(norm)
+    h = _text_hash(norm)
     ent = _reg.get(p)
     if ent and ent["h"] == h:
         d = ent["d"]

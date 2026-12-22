@@ -272,3 +272,5 @@ document.addEventListener('click', function (e) { if (e.target.closest('[data-wa
   function end(e) { if (cur && !dragging && e.type === 'pointerup') move(e); cur = null; dragging = false; }
   document.addEventListener('pointerup', end); document.addEventListener('pointercancel', function () { cur = null; dragging = false; });
 })();
+// wide tables that scroll sideways on phones: make them keyboard-scrollable
+(function () { function f() { document.querySelectorAll('.prose table').forEach(function (t) { if (t.scrollWidth > t.clientWidth + 1) { t.tabIndex = 0; if (!t.getAttribute('aria-label')) { var c = t.querySelector('caption, th'); t.setAttribute('aria-label', c ? 'Table: ' + c.textContent.trim().slice(0, 60) : 'Table'); } } }); } if (document.readyState !== 'loading') f(); else document.addEventListener('DOMContentLoaded', f); })();

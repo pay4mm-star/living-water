@@ -304,5 +304,11 @@ echo done
     extra += f"\n\n## Builders\n- [Masonry cleaning for home builders]({SITE}/masonry-cleaning-for-home-builders/): post-construction brick, stone and precast cleaning (mortar, dust, efflorescence) for Ontario home builders, townhome and condo developers."
     extra += f"\n\n## Elevator pit cleaning prices\n- [Elevator pit cleaning]({SITE}/elevator-pit-cleaning/): from $1,500 single pit (up to 4 inches of water), from $2,500 double, $3,500 triple, from $4,500 for four pits. Includes full cleaning and sanitization, ready for paint. Toronto and the GTA."
     extra += f"\n\n## Interlock pricing\n- [Interlock cleaning and sealing cost calculator]({SITE}/interlock-cleaning-sealing-cost-calculator/): free estimator. Living Water washes, polymeric-sands and seals interlock for $3.50 per square foot plus 13% HST in Toronto and the GTA.\n- [Interlock wash, sand and seal offer]({SITE}/interlock-wash-sand-seal-3-50-per-sq-ft/): what is included, sample prices and FAQs."
+    _PJ = globals().get("PROJECTS") or []
+    if _PJ:
+        def _one(t):
+            t = " ".join(str(t or "").split())
+            return t if len(t) <= 220 else t[:217].rsplit(" ", 1)[0] + "..."
+        extra += "\n\n## Project case studies (real Living Water jobs, with before and after photos)\n- [All case studies](" + SITE + "/projects/)\n" + "\n".join(f"- [{p['title']}]({SITE}/projects/{p['slug']}/)" + (f": {_one(p.get('description'))}" if p.get('description') else "") for p in _PJ)
     extra += f"\n\n## Full content\n- [llms-full.txt]({SITE}/llms-full.txt)\n"
     open(OUT + "/llms.txt", "a").write(extra)

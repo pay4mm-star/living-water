@@ -241,7 +241,7 @@ def page(path, title, desc, body, schema=(), og_img=None, preload=None, priority
 {body}
 </main>
 {footer_html()}
-<div class="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer"><button type="button" aria-label="Close">×</button><img alt=""><p></p></div>
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer"><button type="button" aria-label="Close">×</button><img alt="" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><p></p></div>
 <script src="/assets/js/site.js?v={JS_V}" defer></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}(function(){{var h=location.hostname;if(!/(^|\\.)livingwater-pws\\.com$/.test(h)&&!/[?&]ga=1/.test(location.search))return;gtag('js',new Date());gtag('config','{GA_ID}');addEventListener('load',function(){{setTimeout(function(){{var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtag/js?id={GA_ID}';document.head.appendChild(s)}},1500)}})}})()</script>
 </body>
@@ -281,7 +281,7 @@ def reviews_block(slug=None):
     items = "".join(f'<figure class="review"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“{esc(REVIEWS[i][1])}”</blockquote><figcaption><cite>{esc(REVIEWS[i][0])}</cite><small>Google review</small></figcaption></figure>' for i in picks)
     return f'''<section class="soft"><div class="wrap">
 <div class="section-head"><span class="pill light">Verified Feedback</span><h2>What Our Clients Say</h2><p>Rated 4.9 / 5 on Google by homeowners, property management firms, condominium boards and facility managers across the GTA.</p></div>
-<div class="reviews">{items}</div><p class="swipe-hint" aria-hidden="true">Swipe for more reviews →</p>
+<div class="reviews" tabindex="0" role="region" aria-label="Customer reviews">{items}</div><p class="swipe-hint" aria-hidden="true">Swipe for more reviews →</p>
 <p class="center" style="margin-top:30px"><a class="btn line" href="/reviews/">Read all {GBP_COUNT} reviews</a></p>
 </div></section>'''
 
