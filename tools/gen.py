@@ -91,7 +91,7 @@ BUSINESS = {
     "slogan": "Trusted surface restoration, done with integrity.",
     "priceRange": "$$",
     "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Pressure washing and restoration services",
-                        "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": SERVICES[s]["nav"], "url": f"{SITE}/{s}/"}} for s in SERVICE_ORDER_CORE + SERVICE_ORDER_SPECIAL + SERVICE_ORDER_SUB]},
+                        "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": SERVICES[s]["nav"], "url": f"{SITE}/{s}/"}} for s in SERVICE_ORDER_CORE + SERVICE_ORDER_SPECIAL + SERVICE_ORDER_SUB + SERVICE_ORDER_IND]},
 }
 WEBSITE = {"@context": "https://schema.org", "@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": NAME, "publisher": {"@id": ORG_ID}, "inLanguage": "en-CA"}
 
@@ -122,7 +122,7 @@ def nav_html(current):
 <ul>
 <li class="ni-home">{a("/", "Home")}</li>
 <li class="has-sub ni-svc"><button type="button" aria-expanded="false" aria-controls="sub-services">Services ▾</button>
-<ul class="sub" id="sub-services"><li>{a("/power-washing-services/", "<strong>All Services</strong>")}</li>{core}<li class="sub-label">Specialised &amp; Restoration</li>{spec}<li class="sub-label">Popular</li>{"".join(f"<li>{a('/'+s+'/', SERVICES[s]['nav'])}</li>" for s in SERVICE_ORDER_SUB)}</ul></li>
+<ul class="sub" id="sub-services"><li>{a("/power-washing-services/", "<strong>All Services</strong>")}</li>{core}<li class="sub-label">Specialised &amp; Restoration</li>{spec}<li class="sub-label">Popular</li>{"".join(f"<li>{a('/'+s+'/', SERVICES[s]['nav'])}</li>" for s in SERVICE_ORDER_SUB)}<li class="sub-label">Industrial &amp; Warehouse</li>{"".join(f"<li>{a('/'+s+'/', SERVICES[s]['nav'])}</li>" for s in SERVICE_ORDER_IND)}</ul></li>
 <li class="has-sub ni-area"><button type="button" aria-expanded="false" aria-controls="sub-areas">Areas ▾</button>
 <ul class="sub" id="sub-areas"><li>{a("/service-areas/", "<strong>All Service Areas</strong>")}</li>{"".join(f"<li>{a('/pressure-washing-'+c['slug']+'/', c['name'])}</li>" for c in CITIES)}</ul></li>
 <li class="ni-price">{a("/pressure-washing-prices-toronto/", "Pricing")}</li>
@@ -145,7 +145,7 @@ def footer_html():
 <div class="badges"><span>Since 1998</span><span>$5M Insured</span><span>WSIB</span><span>ISSA-GBAC</span><span>4.9★ Google</span></div>
 </div>
 <div><h3>Services</h3><ul>{core}</ul></div>
-<div><h3>Specialised</h3><ul>{spec}{"".join(f'<li><a href="/{x}/">{SERVICES[x]["nav"]}</a></li>' for x in SERVICE_ORDER_SUB)}</ul><h3 style="margin-top:22px">Resources</h3><ul><li><a href="/guides/">Expert Guides</a></li><li><a href="/pressure-washing-prices-toronto/">Pricing</a></li><li><a href="/reviews/">Reviews</a></li><li><a href="/industries/">Industries</a></li><li><a href="/faq/">FAQ</a></li><li><a href="/glossary/">Glossary</a></li><li><a href="/gallery/">Project Gallery</a></li><li><a href="/interlock-cleaning-sealing-cost-calculator/">Interlock Cost Calculator</a></li><li><a href="/masonry-cleaning-for-home-builders/">For Home Builders</a></li><li><a href="/about-us/">About Us</a></li></ul></div>
+<div><h3>Specialised</h3><ul>{spec}{"".join(f'<li><a href="/{x}/">{SERVICES[x]["nav"]}</a></li>' for x in SERVICE_ORDER_SUB)}</ul><h3 style="margin-top:22px">Industrial</h3><ul>{"".join(f'<li><a href="/{x}/">{SERVICES[x]["nav"]}</a></li>' for x in SERVICE_ORDER_IND)}</ul><h3 style="margin-top:22px">Resources</h3><ul><li><a href="/guides/">Expert Guides</a></li><li><a href="/pressure-washing-prices-toronto/">Pricing</a></li><li><a href="/reviews/">Reviews</a></li><li><a href="/industries/">Industries</a></li><li><a href="/faq/">FAQ</a></li><li><a href="/glossary/">Glossary</a></li><li><a href="/gallery/">Project Gallery</a></li><li><a href="/interlock-cleaning-sealing-cost-calculator/">Interlock Cost Calculator</a></li><li><a href="/masonry-cleaning-for-home-builders/">For Home Builders</a></li><li><a href="/about-us/">About Us</a></li></ul></div>
 <div><h3>Service Areas</h3><ul>{"".join(f'<li><a href="/pressure-washing-{c["slug"]}/">{c["name"]}</a></li>' for c in CITIES)}<li><a href="/service-areas/">All areas →</a></li></ul></div>
 <div><h3>Get in Touch</h3><ul class="nap">
 <li>Main Office<br><a href="tel:{PHONE_MAIN[0]}">{PHONE_MAIN[1]}</a></li>
@@ -264,7 +264,7 @@ def service_cards(slugs, tag_attr="short"):
 
 # Service pages show only 2 relevant reviews (Dec 14 2026): the full 6-review block (~560 identical words)
 # on every service page was the largest shared boilerplate across service pages.
-_REV_COMMERCIAL = {"commercial-power-washing", "industrial-power-washing", "heavy-equipment-washing", "graffiti-removal",
+_REV_COMMERCIAL = {"warehouse-cleaning", "industrial-floor-cleaning", "loading-dock-cleaning", "factory-plant-cleaning", "commercial-power-washing", "industrial-power-washing", "heavy-equipment-washing", "graffiti-removal",
                    "elevator-pit-cleaning", "elevator-pit-water-removal", "parking-garage-cleaning", "sandblasting-services",
                    "disaster-restoration", "historical-remediation", "metal-restoration", "dry-ice-blasting", "soda-blasting"}
 _REV_HOME = {"driveway-interlock-cleaning", "paver-stone-sealing", "deck-fence-cleaning", "residential-power-washing"}
@@ -431,7 +431,7 @@ def home():
 <section class="soft"><div class="wrap split">
 <div><span class="pill light">For Property Managers</span><h2>Commercial pressure washing in Toronto</h2>
 <p>We clean plazas, storefronts, office and condo buildings, parking garages, loading docks, warehouses and plants across Toronto and the GTA. We can schedule around your tenants, including early mornings, after hours and weekends, and send a Certificate of Insurance and WSIB clearance before we start.</p>
-<ul class="ticks"><li><a href="/commercial-power-washing/">Commercial pressure washing</a> for storefronts, sidewalks, plazas and building exteriors</li><li><a href="/condo-property-manager-pressure-washing-toronto/">Condo and property management</a>: facades, garages, <a href="/elevator-pit-cleaning/">elevator pits</a> and <a href="/graffiti-removal/">graffiti</a></li><li><a href="/industrial-power-washing/">Industrial pressure washing</a> and hydro jetting for plants, floors and equipment</li><li><a href="/outdoor-event-venue-cleanup/">Outdoor event and venue clean-up</a>: plazas, patios and seating washed before and after concerts, festivals and events</li><li>One fixed written quote per property, with before-and-after photos for your records</li></ul>
+<ul class="ticks"><li><a href="/commercial-power-washing/">Commercial pressure washing</a> for storefronts, sidewalks, plazas and building exteriors</li><li><a href="/condo-property-manager-pressure-washing-toronto/">Condo and property management</a>: facades, garages, <a href="/elevator-pit-cleaning/">elevator pits</a> and <a href="/graffiti-removal/">graffiti</a></li><li><a href="/industrial-power-washing/">Industrial pressure washing</a> and hydro jetting for plants, floors and equipment</li><li><a href="/warehouse-cleaning/">Warehouse cleaning</a>, <a href="/industrial-floor-cleaning/">industrial floor degreasing</a> and <a href="/loading-dock-cleaning/">loading dock cleaning</a>, done in zones after hours or between shifts</li><li><a href="/outdoor-event-venue-cleanup/">Outdoor event and venue clean-up</a>: plazas, patios and seating washed before and after concerts, festivals and events</li><li>One fixed written quote per property, with before-and-after photos for your records</li></ul>
 <a class="btn" href="/contact/#quote">Get a commercial quote</a></div>
 <div>{img("crew-washing-a-plaza", "(max-width:1000px) 100vw, 45vw")}</div>
 </div></section>
@@ -500,7 +500,7 @@ def guide_aside(s):
     return '<div><h3>Expert guides</h3><nav class="related" aria-label="Guides">' + "".join(f'<a href="/guides/{g["slug"]}/">{esc(g["title"])}</a>' for g in gs) + "</nav></div>"
 
 def sub_cards(s):
-    kids = [x for x in SERVICE_ORDER_SUB if SERVICES[x].get("parent") == s]
+    kids = [x for x in SERVICE_ORDER_IND + SERVICE_ORDER_SUB if SERVICES[x].get("parent") == s]
     if not kids: return ""
     return f'<section><div class="wrap"><div class="section-head"><span class="pill light">Popular</span><h2>Popular {esc(SERVICES[s]["short"].lower())} services</h2></div>{service_cards(kids)}</div></section>'
 
@@ -523,10 +523,10 @@ def hero_chips(s):
 
 def service_page(s):
     d = SERVICES[s]
-    group = {"special": "Specialised Cleaning", "sub": "Popular Service"}.get(d["group"], "Services")
+    group = {"special": "Specialised Cleaning", "sub": "Popular Service", "ind": "Industrial Cleaning"}.get(d["group"], "Services")
     trail = [("Home", "/"), ("Services", "/power-washing-services/")] + ([(SERVICES[d["parent"]]["nav"], f"/{d['parent']}/")] if d.get("parent") else []) + [(d["nav"], f"/{s}/")]
     photos = "".join(photo(p) for p in d["photos"])
-    pool = SERVICE_ORDER_CORE + SERVICE_ORDER_SPECIAL + SERVICE_ORDER_SUB
+    pool = SERVICE_ORDER_CORE + SERVICE_ORDER_SPECIAL + SERVICE_ORDER_SUB + SERVICE_ORDER_IND
     related = [x for x in pool if x != s][:]
     fam = [x for x in pool if x != s and (SERVICES[x].get("parent") == s or x == d.get("parent") or (d.get("parent") and SERVICES[x].get("parent") == d.get("parent")))]
     fam = d.get("related", []) + [x for x in fam if x not in d.get("related", [])]
@@ -603,7 +603,8 @@ def services_hub():
 <div>{img("parking-lot-pressure-washing-crew", "(max-width:1000px) 100vw, 45vw")}</div></div></section>
 <section class="soft"><div class="wrap"><div class="section-head"><span class="pill light">Comprehensive Capabilities</span><h2>Pressure Washing, Restoration &amp; Sandblasting</h2></div>{service_cards(SERVICE_ORDER_CORE)}</div></section>
 <section class="soft"><div class="wrap"><div class="section-head"><span class="pill light">Popular</span><h2>Most-Requested Cleaning Services</h2><p>Driveways, house washing, roofs, decks, sealing and parking garages.</p></div>{service_cards(SERVICE_ORDER_SUB)}</div></section>
-<section><div class="wrap"><div class="section-head"><span class="pill light">Specialised Cleaning</span><h2>Specialised Cleaning Services</h2><p>The right technique for each surface — elevator pits, efflorescence, graffiti, stone and metal.</p></div>{service_cards(SERVICE_ORDER_SPECIAL)}</div></section>
+<section><div class="wrap"><div class="section-head"><span class="pill light">Industrial</span><h2>Warehouse, Factory &amp; Industrial Floor Cleaning</h2><p>Indoor floor washing, degreasing, loading docks and plant shutdown cleaning, planned around your shifts.</p></div>{service_cards(SERVICE_ORDER_IND)}</div></section>
+<section class="soft"><div class="wrap"><div class="section-head"><span class="pill light">Specialised Cleaning</span><h2>Specialised Cleaning Services</h2><p>The right technique for each surface — elevator pits, efflorescence, graffiti, stone and metal.</p></div>{service_cards(SERVICE_ORDER_SPECIAL)}</div></section>
 <section><div class="wrap"><div class="section-head"><span class="pill light">Compare</span><h2>Which service do you need?</h2><p>A quick guide to matching the problem to the right method.</p></div>
 <div class="prose" style="max-width:1000px;margin:0 auto"><table>
 <thead><tr><th>Problem</th><th>Best service</th><th>Typical method</th></tr></thead><tbody>

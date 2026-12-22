@@ -1,7 +1,7 @@
 {
 "/": {
 "d": "2026-12-22",
-"h": "99ccd3cba544bc760812c63231cc83867484d982"
+"h": "a6b90ba33b58ea95bfb53be59a1aaaf4daf18d5b"
 },
 "/about-us/": {
 "d": "2026-12-14",
@@ -13,7 +13,7 @@
 },
 "/commercial-power-washing/": {
 "d": "2026-12-22",
-"h": "c408f3f248a5110cbaa4b5728de59844ea00164a"
+"h": "4f8519ce4df1378134099c8fe224e14b44ac0c2c"
 },
 "/condo-property-manager-pressure-washing-toronto/": {
 "d": "2026-12-14",
@@ -51,9 +51,13 @@
 "d": "2026-12-22",
 "h": "560348567bd488ef5aea1f146641fdc0af50ab6d"
 },
+"/factory-plant-cleaning/": {
+"d": "2026-12-22",
+"h": "67997926cc8b6db689c9b787c43e869707f3c2c3"
+},
 "/faq/": {
-"d": "2026-12-21",
-"h": "3c96df2c01d08cd1977997b9660cfefbbf7acfab"
+"d": "2026-12-22",
+"h": "d440f8ee2111e8f3599f6d72274d315424649dcf"
 },
 "/gallery/": {
 "d": "2026-12-18",
@@ -120,8 +124,8 @@
 "h": "474abde7d452e2a02e837892e93e667e6f905a61"
 },
 "/guides/heavy-equipment-degreasing-guide/": {
-"d": "2026-12-13",
-"h": "9e7da73a76410b5e2cbdb1401185647615906d8f"
+"d": "2026-12-22",
+"h": "e2f171bc395d04fcd86535fadeb5494211815fc9"
 },
 "/guides/hiring-a-pressure-washing-contractor/": {
 "d": "2026-12-13",
@@ -160,8 +164,8 @@
 "h": "b3c970fe7dffa8544a43b122b530a16c7439c4bf"
 },
 "/guides/hydro-jetting-vs-pressure-washing/": {
-"d": "2026-12-13",
-"h": "3196bacea8a1574110d37ad90d1ac46402a5af95"
+"d": "2026-12-22",
+"h": "68fdcdbd6cfc7d3c9cca8c091fc023dab950ff20"
 },
 "/guides/interlock-cleaning-and-resanding/": {
 "d": "2026-12-13",
@@ -260,8 +264,8 @@
 "h": "880e5f718150e5d104d2fe793434c84d1eec8220"
 },
 "/guides/warehouse-floor-loading-dock-pressure-washing/": {
-"d": "2026-12-13",
-"h": "21bbb5c2a43886819b19cbfbff67df75fe692161"
+"d": "2026-12-22",
+"h": "7fb406ac88b9e8c6a54e2fbdf6f4447fa59517df"
 },
 "/guides/winter-elevator-pit-checklist/": {
 "d": "2026-12-13",
@@ -272,8 +276,8 @@
 "h": "b0cf1d29813fefd5d99bb514c38ebe9ad59e2631"
 },
 "/heavy-equipment-washing/": {
-"d": "2026-12-18",
-"h": "371cf0ca1ceb59d848729152cc92bd4015686ffb"
+"d": "2026-12-22",
+"h": "ff0d06643bee40f843a7a2c79df1359d4ce3fc74"
 },
 "/heritage-restoration-vaughan/": {
 "d": "2026-12-14",
@@ -287,13 +291,17 @@
 "d": "2026-12-19",
 "h": "36040250133ca1894a3f2d6830b754e7811389a3"
 },
+"/industrial-floor-cleaning/": {
+"d": "2026-12-22",
+"h": "f3636329e118d1af8a90a89dc8db6391910daead"
+},
 "/industrial-power-washing/": {
-"d": "2026-12-19",
-"h": "71fa71a90a79ab5042240dc5c048b02e66b510b0"
+"d": "2026-12-22",
+"h": "72ce482e6fc61bfae3005c94d86a2720568ef552"
 },
 "/industries/": {
-"d": "2026-12-14",
-"h": "6bfe9fd0a106f7236ae6683698ec90705f329b54"
+"d": "2026-12-22",
+"h": "32af178526b18fb68dc1ce1b63797b4bf91fe352"
 },
 "/interlock-cleaning-sealing-cost-calculator/": {
 "d": "2026-12-22",
@@ -302,6 +310,10 @@
 "/interlock-wash-sand-seal-3-50-per-sq-ft/": {
 "d": "2026-12-22",
 "h": "f8596ee689c2a123ca3aa3a82ffddf339bf24492"
+},
+"/loading-dock-cleaning/": {
+"d": "2026-12-22",
+"h": "2bc0f03fa83752094e10a9e99a6a97b9aee42ac1"
 },
 "/masonry-cleaning-for-home-builders/": {
 "d": "2026-12-22",
@@ -328,40 +340,40 @@
 "h": "e2e5d2c3413bce4c076e164633dd7f1f6fb8a4fa"
 },
 "/power-washing-services/": {
-"d": "2026-12-14",
-"h": "cf89e3f83fe0660bf9ecb6e576b7f1a8990e7323"
+"d": "2026-12-22",
+"h": "3e849db4279be65dfaf8896561096686d2cf4d4d"
 },
 "/pressure-washing-barrie/": {
-"d": "2026-12-21",
-"h": "f996810f6c3738ec14992899e5494f91190131bf"
+"d": "2026-12-22",
+"h": "dfb170891924ceae6106ad18900bc910e7f98ab5"
 },
 "/pressure-washing-brampton/": {
-"d": "2026-12-18",
-"h": "bb5e24b7369e54bcbe05505595a287f08a3a5b7f"
+"d": "2026-12-22",
+"h": "92a5c3fe379bb5b055b0b7cd1670b012f75fc59d"
 },
 "/pressure-washing-burlington/": {
-"d": "2026-12-18",
-"h": "e609767853c00f44df1d130b65f50095458137e3"
+"d": "2026-12-22",
+"h": "01abe98a5beed986ba009c15cdaaeedc0e77e96e"
 },
 "/pressure-washing-etobicoke/": {
-"d": "2026-12-18",
-"h": "26279a41d38e479f15931fe9f0e9669283f2a42b"
+"d": "2026-12-22",
+"h": "3dd5cd8092dfa11497970f76ec40c10bcb821d07"
 },
 "/pressure-washing-hamilton/": {
-"d": "2026-12-19",
-"h": "47ecf5d9b2541a7b6088e2f65ec665b9c8003d3d"
+"d": "2026-12-22",
+"h": "c55aa8e7a520fc480405f077d2cbdfb7b66aa780"
 },
 "/pressure-washing-markham/": {
 "d": "2026-12-18",
 "h": "369e3153e90dab887a82a5fc62aaef8cdba94906"
 },
 "/pressure-washing-milton/": {
-"d": "2026-12-20",
-"h": "056a7bae65c6f3899925b5b14d00fd73ad2249cd"
+"d": "2026-12-22",
+"h": "b5331e53efcddb567f6a9e2e94987f0c199fb0c2"
 },
 "/pressure-washing-mississauga/": {
-"d": "2026-12-18",
-"h": "23b8b1ee9eb17fa35eb31f9591e0a89f3eeddc94"
+"d": "2026-12-22",
+"h": "342d4ea914ae73e4cd2bc4347a0ce5f5c648ca01"
 },
 "/pressure-washing-newmarket-aurora/": {
 "d": "2026-12-18",
@@ -376,12 +388,12 @@
 "h": "c27aad65e0ad25cca95f8be75094459142155982"
 },
 "/pressure-washing-oshawa/": {
-"d": "2026-12-18",
-"h": "ad7495ac03cdcc494afbfee56e19a4f14ad16911"
+"d": "2026-12-22",
+"h": "5ee219657e7c01126f1a8a1178d8c6554b82c029"
 },
 "/pressure-washing-pickering/": {
-"d": "2026-12-18",
-"h": "4eb238b68f2d6c65373d748c084743aa9d671a3c"
+"d": "2026-12-22",
+"h": "b3c982212fb751875e3a632198a02df4770a00e7"
 },
 "/pressure-washing-prices-toronto/": {
 "d": "2026-12-22",
@@ -392,8 +404,8 @@
 "h": "67ab73f633e3cfb3737ee5ed7a4c29d4cbefe674"
 },
 "/pressure-washing-scarborough/": {
-"d": "2026-12-18",
-"h": "c8ea45ac3a58d944144223db474a60269f7d9267"
+"d": "2026-12-22",
+"h": "61605b82f912e53b4107a1af63aa4d6a2a93a636"
 },
 "/pressure-washing-st-catharines-niagara/": {
 "d": "2026-12-18",
@@ -404,12 +416,12 @@
 "h": "95405ae8eba8ff10d86b815ca7aef1d232c4d89f"
 },
 "/pressure-washing-vaughan/": {
-"d": "2026-12-20",
-"h": "94ca97275188839e01b57510b0141a702461d193"
+"d": "2026-12-22",
+"h": "d0bcce31a6d03b52d0416976a07e0d4d59469d05"
 },
 "/pressure-washing-whitby/": {
-"d": "2026-12-18",
-"h": "1bb07ef01cc1129db4a0b26a1db5f4991ff831c2"
+"d": "2026-12-22",
+"h": "96c7bf18fa2a693b3d45de86c25f4c2aadd9489f"
 },
 "/privacy-policy/": {
 "d": "2026-12-14",
@@ -592,11 +604,15 @@
 "h": "e9bc64a4b61d72ad05c3e383e3d3f88631a6389d"
 },
 "/sitemap/": {
-"d": "2026-12-21",
-"h": "e4e40edee66ad17886ab5ec8bfc9b384f90710f1"
+"d": "2026-12-22",
+"h": "fd7c8ffe9a5c08026528dbd8ef27a94410b68cc8"
 },
 "/stone-restoration/": {
 "d": "2026-12-14",
 "h": "92294ec594b8f275f64155c6025d26720e041a6f"
+},
+"/warehouse-cleaning/": {
+"d": "2026-12-22",
+"h": "08f07251d532bc16b713775aa5732a1d8a0af240"
 }
 }

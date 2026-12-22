@@ -248,7 +248,7 @@ dict(slug="spring-pressure-washing-checklist-toronto",
 dict(slug="hydro-jetting-vs-pressure-washing",
   title="Hydro Jetting vs Pressure Washing: Industrial Cleaning Explained",
   meta="Hydro jetting (high-pressure water jetting) vs pressure washing: what each cleans, when industrial sites need jetting, and how it differs from residential drain jetting in Toronto.",
-  hero="industrial-plant-cleaning-at-night-1", related=["industrial-power-washing", "heavy-equipment-washing"],
+  hero="industrial-plant-cleaning-at-night-1", related=["industrial-power-washing", "heavy-equipment-washing", "factory-plant-cleaning"],
   answer="Pressure washing cleans surfaces such as floors, walls, tanks and equipment exteriors. Hydro jetting, also called high-pressure water jetting or hydro blasting, uses much higher pressure through specialised nozzles to clear scale, sludge and hardened build-up from pipes, condensers, tanks and process equipment. Industrial sites often need both; homeowners with a blocked drain need a plumber, not an exterior cleaning contractor.",
   body="""
 <h2>What pressure washing does</h2>
@@ -390,7 +390,7 @@ dict(slug="gum-removal-sidewalks-storefronts",
 dict(slug="warehouse-floor-loading-dock-pressure-washing",
   title="Warehouse Floor and Loading Dock Pressure Washing",
   meta="How warehouse floors and loading docks are pressure washed: hot water for oil and tire marks, working around operations, drainage, safety and how often to clean in the GTA.",
-  hero="warehouse-concrete-floor-during-hot-water-floor-washing", related=["industrial-power-washing", "commercial-power-washing"],
+  hero="warehouse-concrete-floor-during-hot-water-floor-washing", related=["industrial-power-washing", "commercial-power-washing", "warehouse-cleaning", "loading-dock-cleaning", "industrial-floor-cleaning"],
   answer="Warehouse floors and loading docks are cleaned with hot-water pressure washing and degreaser to lift oil, tire marks, salt and grime, worked in zones around operations, with wastewater controlled to the right drains. Most sites clean docks at least seasonally and floors on a schedule set by traffic.",
   body="""
 <h2>Why hot water</h2>
@@ -401,7 +401,7 @@ dict(slug="warehouse-floor-loading-dock-pressure-washing",
 <p>Docks collect salt, oil, cardboard debris and grime that make surfaces slippery and clog trench drains. Seasonal washing, especially after winter, keeps them safer.</p>
 <h2>Working around operations</h2>
 <p>Floor and dock washing is usually scheduled nights, weekends or between shifts, one zone at a time, so receiving and shipping keep moving.</p>
-<p>Living Water cleans warehouses, factories and loading areas across the GTA. See <a href="/industrial-power-washing/">industrial pressure washing</a>, and <a href="/heavy-equipment-washing/">heavy equipment washing</a> for machinery.</p>
+<p>Living Water cleans warehouses, factories and loading areas across the GTA. See our <a href="/warehouse-cleaning/">warehouse cleaning</a>, <a href="/industrial-floor-cleaning/">industrial floor cleaning</a> and <a href="/loading-dock-cleaning/">loading dock cleaning</a> services, <a href="/industrial-power-washing/">industrial pressure washing</a> for plants and tanks, and <a href="/heavy-equipment-washing/">heavy equipment washing</a> for machinery.</p>
 """,
   faqs=[("How do you clean an oily warehouse floor?", "With a degreaser and hot-water pressure washing, which breaks down oil and tire marks, worked zone by zone."),
         ("How often should loading docks be pressure washed?", "At least seasonally, and especially in spring after winter salt, or more often for busy docks."),
@@ -767,7 +767,7 @@ dict(slug="remove-mortar-smears-from-brick",
         title="Plant Shutdown Cleaning: A Checklist for GTA Facilities",
         meta="Planning plant shutdown cleaning in the GTA: what to clean while lines are down, how to scope it, book a contractor, and get a fixed quote before the shutdown.",
         hero="industrial-plant-cleaning-at-night-2",
-        related=["industrial-power-washing", "heavy-equipment-washing", "sandblasting-services"],
+        related=["industrial-power-washing", "heavy-equipment-washing", "sandblasting-services", "factory-plant-cleaning"],
         answer="Plant shutdown cleaning works best when the scope is set weeks ahead: list the tanks, lines, floors, equipment and structures that can only be reached while production is stopped, walk them with the contractor, and agree a fixed written price and schedule before the shutdown starts. Book early, because shutdown windows such as the December holidays are short and contractors' calendars fill up.",
         body="""
 <h2>Why shutdowns are the time to clean</h2>
@@ -845,7 +845,7 @@ dict(slug="remove-mortar-smears-from-brick",
         title="How to Clean a Dumpster Pad: Grease, Odour and Stains",
         meta="How to clean a dumpster pad: why hot water and degreaser work on grease and food residue, how often to wash, wash water rules, and planning it for GTA sites.",
         hero="concrete-surface-cleaning-residue-removal",
-        related=["commercial-power-washing", "parking-garage-cleaning", "graffiti-removal"],
+        related=["commercial-power-washing", "parking-garage-cleaning", "graffiti-removal", "loading-dock-cleaning"],
         answer="A dumpster pad is cleaned by clearing loose debris, applying a degreaser to the grease and food residue, then washing the concrete with hot water and steady pressure so the residue lifts instead of being pushed around. Plan where the wash water goes before you start, because municipal sewer bylaws restrict what can enter storm drains. Busy restaurant and plaza pads usually need it on a regular schedule, not once a year.",
         body="""
 <h2>Why dumpster pads get so dirty</h2>
@@ -995,7 +995,7 @@ dict(slug="remove-mortar-smears-from-brick",
         title="Silo and Storage Tank Cleaning: Methods and Planning",
         meta="How silos and storage tanks are cleaned inside and out: pressure washing, hot water, hydro jetting and blasting, lift access and planning for GTA plants.",
         hero="storage-tank-exterior-cleaning-1",
-        related=["industrial-power-washing", "sandblasting-services", "metal-restoration"],
+        related=["industrial-power-washing", "sandblasting-services", "metal-restoration", "factory-plant-cleaning"],
         answer="Silos and storage tanks are cleaned on the outside with pressure washing (often with hot water and a degreaser) from boom or scissor lifts, and on the inside with pressure washing or hydro jetting once the vessel is empty, isolated and cleared for entry. The method depends on the residue, the coating and the height, so start with a site walk and a test patch, then book the work into a shutdown or quiet period.",
         body="""
 <p>Silos and storage tanks collect dust, product residue, grease, exhaust film, bird droppings, algae and rust staining, and on a busy plant they are easy to ignore until an inspection, a repaint or a product change makes cleaning urgent. This guide covers how tank and silo cleaning is done, how to choose a method, and how to plan the job so it fits around production at a GTA plant or yard.</p>
@@ -1173,7 +1173,7 @@ dict(slug="remove-mortar-smears-from-brick",
         title="How to Remove Paint and Epoxy from Concrete",
         meta="How paint, epoxy and old coatings come off concrete floors, walls and steps: strippers, hot water, media blasting, what to avoid and when to call a pro.",
         hero="dustless-sandblasting-concrete",
-        related=["paint-removal", "sandblasting-services", "industrial-power-washing"],
+        related=["paint-removal", "sandblasting-services", "industrial-power-washing", "industrial-floor-cleaning"],
         answer="Paint and epoxy come off concrete with one of three approaches, chosen after a test patch: a chemical or paste stripper followed by low-pressure rinsing, hot-water pressure washing for loose and peeling paint, or media blasting for well-bonded epoxy and heavy coatings. The goal is to remove the coating and leave sound, clean concrete that a new finish can bond to, without scarring the slab or wall.",
         body="""
 <p>Concrete gets painted and coated everywhere in the GTA: garage and basement floors, warehouse and shop slabs, retaining walls, foundation walls, steps and parking garage lines. Sooner or later that coating peels, yellows or needs to change, and it has to come off before anything new goes on. This guide explains how paint and epoxy are removed from concrete, how to pick the method, what to avoid and when it is worth calling a contractor.</p>
@@ -1767,7 +1767,7 @@ dict(slug="remove-mortar-smears-from-brick",
         title="How to Remove Tire Marks from Concrete and Garage Floors",
         meta="How to remove tire marks from concrete driveways, garage floors, parking garages and warehouse floors: what works, what to avoid, and when to call a pro.",
         hero="industrial-bay-floor-wet-from-pressure-washing",
-        related=["parking-garage-cleaning", "driveway-interlock-cleaning", "industrial-power-washing"],
+        related=["parking-garage-cleaning", "driveway-interlock-cleaning", "industrial-power-washing", "industrial-floor-cleaning"],
         answer="Tire marks are rubber and oil residue baked onto the surface, so water pressure alone rarely lifts them. Pre-treat the marks with a concrete degreaser, let it dwell, scrub, then rinse with hot water and controlled pressure; fresh marks usually come off, while old marks in porous or sealed concrete may only lighten. Test on a hidden spot first and never use high pressure on pavers or coated floors.",
         body="""
 <h2>Why tire marks stick to concrete</h2>
