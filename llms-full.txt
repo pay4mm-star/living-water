@@ -7627,8 +7627,10 @@ QuoteFree assessment, fixed written price
 - 
 - 
 - 
+- 
+- 
 Shaded walls turn green with algae, north faces collect black mildew, and every home picks up road dust and spider webs. High-pressure washing can crack siding, force water behind panels and wash out mortar — so we soft wash.
-## Surfaces we wash
+## Exterior house cleaning: surfaces we wash
 - Vinyl and aluminium siding
 - Brick and natural stone
 - Stucco and EIFS
@@ -7643,8 +7645,17 @@ Shaded walls turn green with algae, north faces collect black mildew, and every 
 - It dwells to kill algae, mould and mildew at the root.
 - Surfaces are gently rinsed top to bottom.
 Because the growth is killed rather than knocked off, results typically last much longer than a pressure-only wash.
-## Soft washing or pressure washing a house?
+## Can you pressure wash a house? Soft washing vs pressure washing
 Most siding, stucco and older brick is soft washed: low pressure plus a cleaner that does the work. Concrete steps, walkways and the driveway in front of the house can take more pressure and hot water, so they are cleaned separately as driveway and interlock cleaning. The full comparison is in our soft washing vs pressure washing guide, step-by-step DIY advice is in how to clean vinyl siding and how to clean stucco and EIFS, and moss on the roof is covered by roof moss removal.
+## House washing by material: siding, brick and stucco
+- Vinyl and aluminium siding: soft washed and rinsed from the top down, with no high-pressure wand aimed up under the laps where water can get behind the panels.
+- Brick and stone: cleaned at low pressure so mortar joints are not washed out; heavy staining, paint or efflorescence is a masonry job (see brick cleaning and removing algae and moss from brick).
+- Stucco and EIFS: soft washed only, because high pressure can gouge the finish or push water into the wall system.
+- Painted trim, soffits and fascia: washed gently so sound paint stays on; peeling paint is pointed out rather than blasted off.
+## Getting ready for a house wash
+- Close windows and doors, and move cars, patio furniture and planters away from the walls.
+- Let us know about loose siding, damaged trim, leaky windows or delicate plants before we start.
+- Keep children and pets inside while cleaners are being applied and rinsed.
 ## When to wash your house
 - Spring to fall, when temperatures stay above freezing and the walls can dry.
 - When green algae or black mildew appears, usually first on shaded and north-facing walls.
@@ -7689,6 +7700,12 @@ How long does a house wash last?
 Because soft washing kills algae and mildew, homes typically stay clean considerably longer than with pressure alone; shaded or wooded lots need cleaning more often.
 Do you clean brick and stucco too?
 Yes — brick, stone and stucco are washed with methods suited to each material.
+Can you pressure wash a house in Toronto?
+Most house exteriors should be soft washed rather than pressure washed: high pressure can crack vinyl, force water behind siding and wash out mortar. Living Water soft washes siding, brick and stucco at low pressure and uses more pressure and hot water only on concrete steps, walkways and driveways.
+Who does house washing and soft washing in Toronto?
+Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, soft washes homes across Toronto, North York, Vaughan, Markham, Mississauga and the GTA. It carries $5M liability insurance and WSIB coverage and gives free fixed written quotes; call (416) 663-8000.
+How much does house washing cost?
+It depends on the size and height of the house, the siding or masonry, how much algae and mildew has built up, and access. Living Water gives a free, fixed written quote, usually from photos; the pressure washing prices page explains what affects the price.
 How much does it cost to pressure wash a house in Toronto?
 It depends on the size, the siding or masonry and how dirty it is. Every job is a fixed written quote after a free assessment, so you know the price before work starts.
 Is house washing safe for windows and plants?
@@ -8544,6 +8561,8 @@ QuoteFree assessment, fixed written price
 - 
 - 
 - 
+- 
+- 
 Sealing is the last step of a good clean, not a shortcut around one. Sealer applied over dirt, efflorescence or damp pavers traps them — leading to white haze, peeling and blotchy colour.
 ## Interlock wash, sand & seal: $3.50 per sq ft
 One price for the hot-water wash, polymeric sand and protective sealer. Price your own driveway, walkway or patio in seconds.Open the cost calculator See what is included
@@ -8565,6 +8584,13 @@ One price for the hot-water wash, polymeric sand and protective sealer. Price yo
 - Enhanced / wet look — deepens colour and adds sheen, but shows wear more.
 - Breathable penetrating sealers — often the better choice for natural stone.
 Our interlock and paver sealing guide compares finishes, timing and what to expect.
+## Stone sealing in Toronto: natural stone, flagstone and pool coping
+Natural stone needs a different approach from concrete pavers. Limestone, flagstone and other porous stone are usually sealed with a breathable penetrating sealer that soaks in and lets moisture escape, rather than a film that can trap water, haze or peel through freeze-thaw winters. Pool coping and steps also need traction, so a matte or penetrating finish is normally the safer choice there. Before sealing, the stone is cleaned with a method suited to it (see how to clean limestone and natural stone) and allowed to dry fully.
+## Signs your interlock or stone needs sealing or re-sealing
+- Colour has faded and the surface looks dull even right after cleaning.
+- Oil, food and leaf stains soak in quickly.
+- Joint sand keeps washing out, or weeds and moss grow between pavers (see interlock cleaning and re-sanding).
+- Old sealer is patchy, peeling or turning white and cloudy, and needs to be removed before re-sealing.
 ## Is sealing worth it?
 For driveways, pool decks and light-coloured stone, sealing makes cleaning easier and keeps colour richer. For some natural stone a breathable penetrating sealer is better than a film-forming one. We'll tell you honestly whether your surface benefits.
 ## When to seal interlock and stone
@@ -8604,6 +8630,10 @@ When is the best time to seal pavers in Ontario?
 Most sealers need a dry surface and suitable temperatures, so exterior sealing is usually done from spring through fall, after the pavers have been cleaned, re-sanded and fully dried.
 Can you seal natural stone and pool coping?
 Yes. We seal natural stone patios, flagstone and pool coping after cleaning, usually with a breathable penetrating sealer so moisture can escape, and we advise by stone type and use.
+Should I seal my interlock driveway?
+Sealing is optional but useful on driveways: it keeps colour richer, helps stop oil and salt staining from soaking in and helps hold joint sand. It is only worth doing after a proper clean, efflorescence treatment and re-sand, on a fully dry surface.
+Can you remove old or failing paver sealer?
+Yes. Patchy, peeling or cloudy sealer is removed before the surface is cleaned, re-sanded and re-sealed, because new sealer over failing sealer does not bond well.
 Will sealing make pavers slippery?
 Some glossy sealers can; matte and penetrating sealers, or added anti-slip additive, keep traction on steps and pool decks.
 Who does interlock cleaning and sealing in Vaughan?
@@ -25449,6 +25479,12 @@ How long does a house wash last?
 Because soft washing kills algae and mildew, homes typically stay clean considerably longer than with pressure alone; shaded or wooded lots need cleaning more often.
 Do you clean brick and stucco too?
 Yes — brick, stone and stucco are washed with methods suited to each material.
+Can you pressure wash a house in Toronto?
+Most house exteriors should be soft washed rather than pressure washed: high pressure can crack vinyl, force water behind siding and wash out mortar. Living Water soft washes siding, brick and stucco at low pressure and uses more pressure and hot water only on concrete steps, walkways and driveways.
+Who does house washing and soft washing in Toronto?
+Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, soft washes homes across Toronto, North York, Vaughan, Markham, Mississauga and the GTA. It carries $5M liability insurance and WSIB coverage and gives free fixed written quotes; call (416) 663-8000.
+How much does house washing cost?
+It depends on the size and height of the house, the siding or masonry, how much algae and mildew has built up, and access. Living Water gives a free, fixed written quote, usually from photos; the pressure washing prices page explains what affects the price.
 How much does it cost to pressure wash a house in Toronto?
 It depends on the size, the siding or masonry and how dirty it is. Every job is a fixed written quote after a free assessment, so you know the price before work starts.
 Is house washing safe for windows and plants?
@@ -25528,6 +25564,10 @@ When is the best time to seal pavers in Ontario?
 Most sealers need a dry surface and suitable temperatures, so exterior sealing is usually done from spring through fall, after the pavers have been cleaned, re-sanded and fully dried.
 Can you seal natural stone and pool coping?
 Yes. We seal natural stone patios, flagstone and pool coping after cleaning, usually with a breathable penetrating sealer so moisture can escape, and we advise by stone type and use.
+Should I seal my interlock driveway?
+Sealing is optional but useful on driveways: it keeps colour richer, helps stop oil and salt staining from soaking in and helps hold joint sand. It is only worth doing after a proper clean, efflorescence treatment and re-sand, on a fully dry surface.
+Can you remove old or failing paver sealer?
+Yes. Patchy, peeling or cloudy sealer is removed before the surface is cleaned, re-sanded and re-sealed, because new sealer over failing sealer does not bond well.
 Will sealing make pavers slippery?
 Some glossy sealers can; matte and penetrating sealers, or added anti-slip additive, keep traction on steps and pool decks.
 Who does interlock cleaning and sealing in Vaughan?
