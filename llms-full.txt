@@ -3191,7 +3191,7 @@ Exterior washing scheduled around buildings that never close. Recent work includ
 ### Plazas & shared buildings
 Sidewalks, walls, storefronts and common areas. For brick, stone and precast exteriors, see our building facade cleaning planning guide.
 ## Hot water vs cold water
-Cold water pushes grease and oil around; heat breaks them down. That is why we use hot-water equipment on parking garages, dumpster pads, loading docks, restaurant patios and gum-stained sidewalks, and lower pressure or soft washing on facades, signage and painted surfaces. Our guide on how to clean a dumpster pad covers grease, odour and wash water in more detail.
+Cold water pushes grease and oil around; heat breaks them down. That is why we use hot-water equipment on parking garages, dumpster pads, loading docks, restaurant patios and gum-stained sidewalks, and lower pressure or soft washing on facades, signage and painted surfaces. Our guide on how to clean a dumpster pad covers grease, odour and wash water in more detail. For which surfaces need heat and which do not, see hot water vs cold water pressure washing.
 ## Wash water and runoff
 Municipal sewer bylaws restrict what can enter storm drains. We plan how wash water will be directed or recovered during the site walk, based on the property's drainage and the local rules, and confirm the approach with the property manager before work starts.
 ## Storefront, sidewalk and sign cleaning
@@ -14918,12 +14918,14 @@ URL: https://livingwater-pws.com/guides/
 - 
 Expert Guides
 # Pressure Washing & Restoration Guides
-Straight answers from a GTA contractor with 28 years of experience: methods, schedules, costs and what to ask before you hire. 50 guides, newest first.
-All guides 50Homeowners 13Condo & Commercial 11Masonry & Restoration 13Industrial & Equipment 5Methods & Seasons 5Costs & Hiring 3
+Straight answers from a GTA contractor with 28 years of experience: methods, schedules, costs and what to ask before you hire. 51 guides, newest first.
+All guides 51Homeowners 13Condo & Commercial 11Masonry & Restoration 13Industrial & Equipment 5Methods & Seasons 6Costs & Hiring 3
 Search guides
 Sort guidesNewest firstOldest firstA to Z
-Showing all 50 guides
-## All guidesHomeownersDec 21, 2026 · 6 min read
+Showing all 51 guides
+## All guidesMethods & SeasonsDec 22, 2026 · 6 min read
+### Hot Water vs Cold Water Pressure Washing: Which to Use
+Hot water vs cold water pressure washing: what heat does to grease, oil and gum, which surfaces need it, and when cold water or soft washing is safer.Read guide →HomeownersDec 21, 2026 · 6 min read
 ### How to Remove Tire Marks from Concrete and Garage Floors
 How to remove tire marks from concrete driveways, garage floors, parking garages and warehouse floors: what works, what to avoid, and when to call a pro.Read guide →Masonry & RestorationDec 20, 2026 · 6 min read
 ### How to Remove Algae, Moss and Mildew from Brick
@@ -24850,6 +24852,214 @@ Request a quote onlineCall (416) 663-8000
 -
 
 ---
+URL: https://livingwater-pws.com/guides/hot-water-vs-cold-water-pressure-washing/
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+Expert Guide
+# Hot Water vs Cold Water Pressure Washing: Which to Use
+By the Living Water team · 28 years cleaning and restoring GTA properties · Published Dec 22, 2026 · Updated December 2026 · 6 min read
+Short answer: Use hot water when the dirt is oily or greasy: heat softens and breaks down grease, oil, gum and food residue that cold water only pushes around. Cold water, or low-pressure soft washing, is the better choice for loose dirt, mud and pollen and for delicate surfaces such as siding, stucco, roofs, painted wood and soft masonry. Most commercial and industrial jobs in the GTA use both, matched surface by surface.
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+## What heat actually does
+Pressure moves dirt; heat changes it. Grease, motor oil, hydraulic fluid, cooking fat and chewing gum are all softer and thinner when warm, so a hot-water wash loosens them from the surface and lets the rinse carry them away. With cold water the same residue stays firm, smears, and is often just spread across a wider area. That is why hot water is far more effective on oil, grease and food residue, and why it is standard on warehouse floors, loading docks, garages and equipment.
+Heat does not make the water jet harder or sharper. A hot-water wash does not need more pressure to clean oily surfaces; it often needs less, because the heat and the cleaner are doing part of the work. That matters on concrete that is starting to scale, on older joints, and anywhere a narrow high-pressure tip could etch or stripe the surface.
+## When hot water is the right choice
+- Oil and grease on concrete: driveways, garage floors, parking garage ramps and drive aisles, where vehicles drip oil and drag in winter grime.
+- Commercial grease and gum: restaurant patios, dumpster pads, plaza sidewalks and storefront entrances.
+- Industrial floors and docks: warehouse and plant floors, loading docks and dock plates, where forklift traffic, hydraulic leaks and spills build up.
+- Equipment and fleets: excavators, cranes, trucks and machinery covered in grease, packed dirt and fluid residue.
+- Tire marks and stubborn stains: rubber and oil residue bonded to the slab responds to a degreaser, dwell time and a hot rinse far better than to cold water alone.
+Our industrial pressure washing and heavy equipment washing pages cover how this work is scheduled around shifts, in zones or during shutdowns, so receiving and production keep moving.
+## When cold water or soft washing is better
+Hot water is not automatically better. On many surfaces the problem is organic growth or loose dirt rather than grease, and the bigger risk is damage, not residue left behind.
+- Vinyl and aluminium siding, stucco and EIFS: cleaned with low-pressure soft washing and biodegradable cleaners, not a hot high-pressure wand.
+- Roofs: moss and algae are treated with soft washing; high pressure strips granules from shingles.
+- Painted surfaces, signage and wood: heat and pressure together can lift paint, raise wood grain and dull finishes, so these get lower pressure.
+- Soft or older brick and stone: heritage clay brick, limestone and old mortar need the gentlest method that works, chosen after a test patch.
+- Light dirt, mud and pollen: on sound concrete, cold water at the right pressure is often all that is needed.
+For the difference between low-pressure and high-pressure cleaning, see soft washing vs pressure washing.
+## Hot water vs cold water at a glance
+Surface or soilUsual approachWhy
+Oil, grease, hydraulic fluid on concreteDegreaser, then hot-water washHeat softens oily residue so it rinses away instead of smearing.
+Gum on sidewalks and entrancesHot water at controlled pressureWarm gum releases from the concrete; cold gum stays bonded.
+Restaurant patios and dumpster padsHot water plus degreaserFood fats and grease need heat to break down, and odour goes with them.
+Warehouse floors and loading docksHot water, in zones or off-shiftForklift traffic and leaks leave an oily film and tire marks.
+Heavy equipment and fleetsHot-water degreasingPacked grease and dirt around tracks, booms and undercarriages.
+Siding, stucco, roofsLow-pressure soft washThe problem is algae and dirt; high pressure causes damage.
+Painted metal, signs, woodLower pressure, cleaner suited to the finishHeat and pressure can lift paint and raise grain.
+Light dirt on sound concreteCold water at the right pressureNo grease to break down, so heat adds little.
+## Toronto and GTA conditions that change the choice
+Winter salt and garage grime. Underground garages and ramps collect road salt, slush and oil every winter. Hot water lifts salt residue and oily grime from ramps, drive aisles and stalls together, which is why garage washes are normally done with hot-water equipment, after hours, level by level.
+Cold weather. Heating the wash water helps the cleaning, but it does not stop rinse water from freezing on a cold slab, sidewalk or ramp. In winter the plan has to cover where the water goes and whether the surface can be left safe for people and vehicles, not just how hot the water is.
+Wash water and drains. Hot water does not change the rules about runoff. Municipal sewer bylaws restrict what can enter storm drains, so how wash water will be directed or recovered is planned during the site walk, based on the property's drainage and the local rules, and confirmed with the property manager before work starts.
+Mixed properties. A plaza or condo is rarely one surface. A single visit might use hot water on the garage, dumpster pad and sidewalks, lower pressure on signage and painted railings, and soft washing on the facade. Our commercial pressure washing scopes are written that way, surface by surface.
+## Can you do hot-water pressure washing yourself?
+Most rental and homeowner pressure washers are cold-water machines. For light dirt on a small driveway or patio, cold water and a degreaser on oil spots may be enough. Large oily areas, commercial grease, gum-covered sidewalks, garage floors and equipment are where hot-water commercial equipment, a surface cleaner and an experienced operator make the difference, both in the result and in avoiding etched or striped concrete.
+## How it affects the price
+Whether a job needs hot water is one of several factors in a quote, along with the area, the type and amount of staining, access, wash-water handling, after-hours scheduling and how often the property is cleaned. See pressure washing prices in Toronto for published pricing and what changes it. Living Water gives free, fixed written quotes after looking at the site.
+## Need help with your property?
+Living Water has cleaned and restored 7,500+ properties across Toronto and the GTA since 1998. Call (416) 663-8000 or request a free quote.
+## 
+- 
+- 
+### 
+### 
+### 
+Questions
+## Related questions
+Anything not covered here? Call (416) 663-8000 and ask.
+Is hot water pressure washing better than cold water?
+For oil, grease, gum and food residue, yes: heat softens the residue so it rinses away instead of smearing. For loose dirt and for delicate surfaces such as siding, stucco, roofs, paint and soft masonry, cold water at lower pressure or soft washing is the safer and better choice.
+Does hot water damage concrete or interlock?
+Hot water on its own is not what damages concrete; too much pressure, a narrow tip held too close or poor technique is. Because heat does part of the cleaning, hot-water washing of oily concrete can often be done at lower pressure, which is gentler on the surface.
+Is power washing the same as hot water pressure washing?
+The terms are used loosely. Many people call hot-water machines power washers and cold-water machines pressure washers. What matters is that the method, pressure and water temperature suit the surface and the soil.
+When is hot water used for commercial pressure washing?
+On parking garages, dumpster pads, loading docks, restaurant patios, gum-stained sidewalks, warehouse floors and equipment, where grease and oil are the problem. Facades, signage and painted surfaces get lower pressure or soft washing.
+Who offers hot water pressure washing in Toronto?
+Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, uses hot-water equipment on garages, sidewalks, plazas, warehouse floors, loading docks and heavy equipment across Toronto and the GTA. It is $5M insured and WSIB covered; call (416) 663-8000 or email info@livingwater-pws.com for a free fixed written quote.
+## Is your property looking tired?
+Toronto & GTA · typically booked within 2–5 days. Emergency and disaster restoration answered 24/7 on (647) 833-4343.
+Request a quote onlineCall (416) 663-8000
+- Free no-obligation assessment
+- Fixed written quote before any work starts
+- Certificate of insurance and WSIB clearance supplied
+- Re-clean guarantee
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+### 
+- 
+- 
+- 
+- 
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+-
+
+---
 URL: https://livingwater-pws.com/reviews/
 - 
 - 
@@ -26319,6 +26529,7 @@ URL: https://livingwater-pws.com/sitemap/
 - How to Clean Stucco and EIFS Without Damaging It
 - How to Remove Algae, Moss and Mildew from Brick
 - How to Remove Tire Marks from Concrete and Garage Floors
+- Hot Water vs Cold Water Pressure Washing: Which to Use
 ## Case studies
 - All case studies
 - Interior brick stairwell wall cleaning

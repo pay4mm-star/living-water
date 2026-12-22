@@ -171,7 +171,7 @@ svc("commercial-power-washing",
 <div><h3>Plazas & shared buildings</h3><p>Sidewalks, walls, storefronts and common areas. For brick, stone and precast exteriors, see our <a href="/guides/building-facade-cleaning-planning-guide/">building facade cleaning planning guide</a>.</p></div>
 </div>
 <h2>Hot water vs cold water</h2>
-<p>Cold water pushes grease and oil around; heat breaks them down. That is why we use hot-water equipment on parking garages, dumpster pads, loading docks, restaurant patios and gum-stained sidewalks, and lower pressure or soft washing on facades, signage and painted surfaces. Our guide on <a href="/guides/how-to-clean-a-dumpster-pad/">how to clean a dumpster pad</a> covers grease, odour and wash water in more detail.</p>
+<p>Cold water pushes grease and oil around; heat breaks them down. That is why we use hot-water equipment on parking garages, dumpster pads, loading docks, restaurant patios and gum-stained sidewalks, and lower pressure or soft washing on facades, signage and painted surfaces. Our guide on <a href="/guides/how-to-clean-a-dumpster-pad/">how to clean a dumpster pad</a> covers grease, odour and wash water in more detail. For which surfaces need heat and which do not, see <a href="/guides/hot-water-vs-cold-water-pressure-washing/">hot water vs cold water pressure washing</a>.</p>
 <h2>Wash water and runoff</h2>
 <p>Municipal sewer bylaws restrict what can enter storm drains. We plan how wash water will be directed or recovered during the site walk, based on the property's drainage and the local rules, and confirm the approach with the property manager before work starts.</p>
 <h2>Storefront, sidewalk and sign cleaning</h2>
