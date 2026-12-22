@@ -20,5 +20,11 @@
 /llms-full.txt
   Content-Type: text/plain; charset=utf-8
 
+/gallery/more-tiles.html
+  X-Robots-Tag: noindex
+
+/gallery/more-tiles
+  X-Robots-Tag: noindex
+
 https://:project.pages.dev/*
   X-Robots-Tag: noindex

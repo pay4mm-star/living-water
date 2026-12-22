@@ -231,6 +231,9 @@ def tech_extra():
 /wp-admin/* / 301
 /wp-content/uploads/* /gallery/ 301
 /index.php / 301
+/index.php/* /:splat 301
+/New / 301
+/New/* /:splat 301
 # Short link for review requests (texts, invoices, QR codes)
 /review https://g.page/r/CQaollgymrYtEBM/review 302
 /review/ https://g.page/r/CQaollgymrYtEBM/review 302
@@ -257,6 +260,12 @@ def tech_extra():
 
 /llms-full.txt
   Content-Type: text/plain; charset=utf-8
+
+/gallery/more-tiles.html
+  X-Robots-Tag: noindex
+
+/gallery/more-tiles
+  X-Robots-Tag: noindex
 
 https://:project.pages.dev/*
   X-Robots-Tag: noindex
