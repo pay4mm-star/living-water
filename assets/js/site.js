@@ -274,3 +274,12 @@ document.addEventListener('click', function (e) { if (e.target.closest('[data-wa
 })();
 // wide tables that scroll sideways on phones: make them keyboard-scrollable
 (function () { function f() { document.querySelectorAll('.prose table').forEach(function (t) { if (t.scrollWidth > t.clientWidth + 1) { t.tabIndex = 0; if (!t.getAttribute('aria-label')) { var c = t.querySelector('caption, th'); t.setAttribute('aria-label', c ? 'Table: ' + c.textContent.trim().slice(0, 60) : 'Table'); } } }); } if (document.readyState !== 'loading') f(); else document.addEventListener('DOMContentLoaded', f); })();
+// quote forms: email OR phone is enough (whichever the visitor prefers)
+(function () {
+  document.querySelectorAll('form').forEach(function (f) {
+    var fs = f.querySelectorAll('[data-either]'); if (fs.length < 2) return;
+    var msg = 'Please add an email or a phone number so we can send your quote.';
+    function check() { var any = [].some.call(fs, function (i) { return i.value.trim() !== ''; }); fs.forEach(function (i, k) { i.setCustomValidity(any || k > 0 ? '' : msg); }); }
+    fs.forEach(function (i) { i.addEventListener('input', check); }); check();
+  });
+})();

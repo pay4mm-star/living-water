@@ -490,7 +490,7 @@ def home():
 {faq_block(GENERAL_FAQ)}
 {cta_block()}'''
     page("/", "Pressure & Power Washing Company Toronto | Commercial & Home",
-         "Toronto pressure washing company since 1998 for commercial, condo, industrial and home exteriors. 4.9★ from 39 Google reviews, $5M insured. Free fixed quote.",
+         f"Rated {GBP_RATING}★ by {GBP_COUNT} Google reviewers. Toronto power washing company since 1998: homes, condos, commercial, industrial. $5M insured. Get a free fixed quote.",
          body, schema=[faq_ld(GENERAL_FAQ)], preload=(HERO_PAIR[0] if HERO_STYLE == "slider" else "heritage-stone-wall-pressure-washing-toronto"), priority="1.0")
 
 # ------------------------------------------------------------ SERVICE PAGES
@@ -792,8 +792,8 @@ def contact():
 <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
 <div class="row"><div class="field"><label for="fn">First name *</label><input id="fn" name="first_name" autocomplete="given-name" required></div>
 <div class="field"><label for="ln">Last name</label><input id="ln" name="last_name" autocomplete="family-name"></div></div>
-<div class="row"><div class="field"><label for="em">Email *</label><input id="em" type="email" name="email" autocomplete="email" required></div>
-<div class="field"><label for="ph">Phone *</label><input id="ph" type="tel" name="phone" autocomplete="tel" required></div></div>
+<div class="row"><div class="field"><label for="em">Email <small class="either">(or phone) *</small></label><input id="em" type="email" name="email" autocomplete="email" data-either></div>
+<div class="field"><label for="ph">Phone <small class="either">(or email) *</small></label><input id="ph" type="tel" name="phone" autocomplete="tel" data-either></div></div>
 <div class="row"><div class="field"><label for="sv">Service *</label><select id="sv" name="service" required><option value="">Choose a service…</option>{opt_html}</select></div>
 <div class="field"><label for="pc">Postal code / city</label><input id="pc" name="location" autocomplete="postal-code"></div></div>
 <div class="field"><label for="msg">Tell us about the surface and project</label><textarea id="msg" name="message" rows="5" placeholder="e.g. interlock driveway about 600 sq ft, moss and oil stains"></textarea></div>

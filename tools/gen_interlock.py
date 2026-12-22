@@ -58,8 +58,8 @@ def estimator_html(compact=False):
 <input type="hidden" name="estimate_sqft" value=""><input type="hidden" name="estimate_before_hst" value=""><input type="hidden" name="estimate_details" value="">
 <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
 <div class="row"><div class="field"><label for="eq-n">Name *</label><input id="eq-n" name="name" autocomplete="name" required></div>
-<div class="field"><label for="eq-p">Phone *</label><input id="eq-p" type="tel" name="phone" autocomplete="tel" required></div></div>
-<div class="row"><div class="field"><label for="eq-e">Email *</label><input id="eq-e" type="email" name="email" autocomplete="email" required></div>
+<div class="field"><label for="eq-p">Phone <small class="either">(or email) *</small></label><input id="eq-p" type="tel" name="phone" autocomplete="tel" data-either></div></div>
+<div class="row"><div class="field"><label for="eq-e">Email <small class="either">(or phone) *</small></label><input id="eq-e" type="email" name="email" autocomplete="email" data-either></div>
 <div class="field"><label for="eq-pc">Postal code / city *</label><input id="eq-pc" name="location" autocomplete="postal-code" required></div></div>
 <div class="field"><label for="eq-m">Anything we should know? (optional)</label><textarea id="eq-m" name="message" rows="3" placeholder="e.g. sealed before, weeds in the joints, oil stains near the garage"></textarea></div>
 <button class="btn" type="submit">Send my quote request</button>

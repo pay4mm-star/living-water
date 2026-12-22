@@ -74,8 +74,8 @@ Turn on JavaScript to use the calculator, or work it out yourself: length × wid
 ## Send me this quote
 Tell us where to send it. We reply within one business day with a fixed written price — no obligation.
 Name *
-Phone *
-Email *
+Phone (or email) *
+Email (or phone) *
 Postal code / city *
 Anything we should know? (optional)
 Send my quote request
@@ -382,8 +382,8 @@ Turn on JavaScript to use the calculator, or work it out yourself: length × wid
 ## Send me this quote
 Tell us where to send it. We reply within one business day with a fixed written price — no obligation.
 Name *
-Phone *
-Email *
+Phone (or email) *
+Email (or phone) *
 Postal code / city *
 Anything we should know? (optional)
 Send my quote request
@@ -650,7 +650,7 @@ Dark brick condo tower corner with a crew washing the podiumLiving Water vans on
 ## Request a builder quote
 Tell us about your project. We reply within one business day with a fixed written price.
 Company *Your name *
-Phone *Email *
+Phone (or email) *Email (or phone) *
 Project location *Number of homes / units / elevations
 Project typeSingle / custom homeTownhome blocksCondo or apartment buildingSubdivision programOtherTarget date
 Masonry and issues (optional)
@@ -901,6 +901,28 @@ These vary too much by site to publish one number, so we quote each after a phot
 Our guide to pressure washing cost factors explains these in more detail.
 ## Is pressure washing priced per square foot?
 Flat surfaces such as interlock, driveways and parking areas are usually priced by the square foot, while house washing, roofs, decks and commercial work are priced per job because height, access and detail matter more than area. Our interlock wash, sand and seal is a published per-square-foot price; for a driveway pressure washing cost or any other job, we measure the area and give you one fixed number.
+## Price examples at our published rates
+Worked examples using Living Water's two published prices, with 13% HST shown. Everything else is quoted per job.
+Interlock wash, sand and seal at $3.50 per sq ft
+AreaPrice before HSTHST (13%)Total
+300 sq ft$1,050$136.50$1,186.50
+500 sq ft$1,750$227.50$1,977.50
+800 sq ft$2,800$364$3,164
+1,200 sq ft$4,200$546$4,746
+For your own measurements, use the interlock cost calculator. Not sure of the area? Length times width of each section, added together, is close enough for an estimate.
+Elevator pit cleaning, starting prices
+PitsBefore HSTHST (13%)Total
+Single pitFrom $1,500$195From $1,695
+Double pitFrom $2,500$325From $2,825
+Triple pitFrom $3,500$455From $3,955
+Four pitsFrom $4,500$585From $5,085
+Starting prices cover up to 4 inches of water and a full clean and sanitize, ready for paint. Deeper water, sludge or oil is quoted after we see the pit. See elevator pit cleaning.
+## Ways to keep the cost down
+- Send clear photos and rough measurements with your request, so the quote is accurate the first time.
+- Combine surfaces in one visit (driveway, walkway, steps and patio together), since setup and travel happen once.
+- Clear the area of cars, furniture and planters before the crew arrives.
+- Fix the cause where you can: a leaking downspout or blocked gutter brings back staining, moss and efflorescence.
+- Clean before build-up gets heavy. Light, regular cleaning takes less time than removing years of oil, moss or salt. Our guide on how often to pressure wash gives typical intervals.
 ## What to check before you accept a pressure washing quote
 Two quotes for the same driveway or building can differ because they do not cover the same work. Before you compare prices, ask:
 - Is the price fixed and in writing, or hourly?
@@ -3032,6 +3054,8 @@ Oil, salt and grime lifted from stalls, ramps, curbs and walls. Our parking lot 
 Exterior surfaces, entrances and playgrounds cleaned safely. See our school pressure washing guide for scheduling around the school year.
 ### Restaurants
 Patios, sidewalks, dumpster pads and grease-stained areas.
+### Hospitals & institutions
+Exterior washing scheduled around buildings that never close. Recent work includes facade washing at Sunnybrook Health Sciences Centre in Toronto, done from boom lifts around an operating hospital.
 ### Plazas & shared buildings
 Sidewalks, walls, storefronts and common areas. For brick, stone and precast exteriors, see our building facade cleaning planning guide.
 ## Hot water vs cold water
@@ -3082,12 +3106,18 @@ Method, scope, timing and price in writing — with our Certificate of Insurance
 Before and after photos on every job. Not happy? We come back and re-clean it for free.
 Case studies
 ## Recent projectsCase study
+### Hospital facade washing at Sunnybrook Health Sciences Centre
+Commercial Pressure Washing · TorontoView project →Case study
 ### Commercial facade washing from a boom lift
 Commercial Pressure Washing · 2026-11View project →Case study
 ### Ghost sign cleaning on a concrete facade
 Commercial Pressure Washing · 2026-11View project →Case study
 ### Red brick facade washing from a boom lift
-Commercial Pressure Washing · 2026-11View project →
+Commercial Pressure Washing · 2026-11View project →Case study
+### Storefront sidewalk hot-water cleaning
+Commercial Pressure Washing · 2026-11View project →Case study
+### Block wall steam cleaning
+Commercial Pressure WashingView project →
 Questions
 ## Commercial Pressure Washing FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -4022,7 +4052,13 @@ Brick Cleaning · 2026-12View project →Case study
 ### Paint stripping on a painted brick home
 Brick Cleaning · 2026-11View project →Case study
 ### Red brick house washing with windows masked
-Brick Cleaning · 2026-11View project →
+Brick Cleaning · 2026-11View project →Case study
+### Red brick wall cleaning
+Brick Cleaning · 2026-11View project →Case study
+### Red brick wall pressure washing
+Brick Cleaning · 2026-11View project →Case study
+### Grey paint removal from a brick home
+Brick CleaningView project →
 Questions
 ## Brick Cleaning FAQ
 Anything not covered here? Call (416) 663-8000 and ask.
@@ -5307,8 +5343,8 @@ Service areaToronto, the GTA, Hamilton, Niagara, Guelph, Cambridge, Barrie & Sim
 Phone(416) 663-8000 · 24/7 emergency (647) 833-4343
 Name *
 RoleProperty managerCondo board memberBuilding superintendentElevator contractorOwnerOther
-Email *
-Phone *
+Email (or phone) *
+Phone (or email) *
 Building / company
 Address or postal code *
 Number of elevators
@@ -5621,8 +5657,8 @@ Service areaToronto, the GTA, Hamilton, Niagara, Guelph, Cambridge, Barrie & Sim
 Phone(416) 663-8000 · 24/7 emergency (647) 833-4343
 Name *
 RoleProperty managerCondo board memberBuilding superintendentElevator contractorOwnerOther
-Email *
-Phone *
+Email (or phone) *
+Phone (or email) *
 Building / company
 Address or postal code *
 Number of elevators
@@ -7580,6 +7616,7 @@ QuoteFree assessment, fixed written price
 - 
 - 
 - 
+- 
 Roof moss removal, also called roof demossing, treats moss, algae and lichen at the root instead of scraping or blasting it off. Black streaks on shingles are algae; green cushions are moss. Both hold moisture against the roof, lift shingle edges and speed up wear — especially on north-facing and tree-shaded slopes common across the GTA. Through a Toronto winter, the water moss holds freezes and expands, so lifted shingle edges open further with every freeze-thaw cycle.
 ## Roofs we clean
 - Asphalt shingle roofs
@@ -7626,6 +7663,14 @@ Our roof demossing service treats moss, algae and lichen with a low-pressure sof
 - How heavy the growth is: thick moss cushions take longer than light algae streaks.
 - Extras such as gutter clearing or washing the siding and driveway on the same visit.
 We price each roof after seeing it and put the figure in a fixed written quote, so the number does not change on the day. See pressure washing prices in Toronto for how our pricing works.
+## Can you remove roof moss yourself?
+On a low, single-storey roof with light moss, a careful homeowner can treat it from a ladder or the ground. On a steep, two-storey or wet roof, the fall risk is the main reason to hire a crew with fall protection. If you do it yourself:
+- Stay off the roof where you can. Moss is slippery even when dry, and walking on shingles loosens granules.
+- Use a cleaner made for roofs, applied at garden-hose pressure and left to work, rather than scraping. Follow the label and pre-wet plants below.
+- Brush gently downward only, with a soft brush, so you never lift shingle edges.
+- Never use a pressure washer on shingles or cedar.
+- Give it time. Treated moss can take weeks to dry out and let go; rain finishes the job.
+Our roof moss removal guide covers methods, prevention and what to avoid in more detail. You can also see a real job: roof moss removal with low-pressure soft washing.
 ## Choosing a roof moss removal company
 Ask any roof cleaning company how they remove moss. If the answer is a high-pressure wand on shingles, look elsewhere. Also ask for proof of liability insurance and WSIB coverage, since roof work happens at height, and for a written quote before work starts. Living Water uses low-pressure soft washing only, carries $5M liability insurance and WSIB, and has served GTA homeowners and property managers since 1998. Property managers can have several roofs, flat roofs or rooftop terraces on one site priced together in one fixed written quote. Our guide to hiring a pressure washing contractor lists more questions to ask.
 ## Roof cleaning near you in the GTA
@@ -13227,7 +13272,7 @@ How to remove oil, grease and rust stains from driveways, garage floors and pave
 ### Cleaning Heritage Brick & Stone in Toronto: Safe Methods and What to Avoid
 How to clean old brick and stone safely: why historic masonry needs gentler methods, what damages it, how to test, and how to hire a restoration cleaner in Toronto.Read guide →Masonry & RestorationNov 26, 2026 · 2 min read
 ### Sandblasting vs Soda Blasting vs Dry Ice Blasting: Which Is Right?
-Compare abrasive sandblasting, soda blasting, micro-abrasive and dry ice blasting: what each removes, which surfaces they suit and when to choose one.Read guide →HomeownersNov 26, 2026 · 2 min read
+Compare abrasive sandblasting, soda blasting, micro-abrasive and dry ice blasting: what each removes, which surfaces they suit and when to choose one.Read guide →HomeownersNov 26, 2026 · 3 min read
 ### Roof Moss Removal in Ontario: Safe Methods and What to Avoid
 How to remove moss and algae from Ontario roofs safely: why high-pressure washing damages shingles, soft washing, prevention and when to call a pro.Read guide →HomeownersNov 26, 2026 · 2 min read
 ### Pressure Washing Before Selling Your Home: What to Clean First
@@ -13247,7 +13292,7 @@ Soft washing vs pressure washing, explained by a Toronto contractor: which surfa
 ### Is Sandblasting Safe for Brick? Media Blasting Options Explained
 When sandblasting damages brick, safer options like soda, micro and dry ice blasting, and how to choose a method for paint removal.Read guide →Masonry & RestorationNov 17, 2026 · 2 min read
 ### How to Remove Paint from Brick Without Damaging It
-Safe ways to strip paint from interior and exterior brick — chemical strippers, low-pressure rinsing and micro blasting — and what to avoid.Read guide →Masonry & RestorationNov 17, 2026 · 3 min read
+Safe ways to strip paint from interior and exterior brick — chemical strippers, low-pressure rinsing and micro blasting — and what to avoid.Read guide →Masonry & RestorationNov 17, 2026 · 6 min read
 ### How to Remove Efflorescence from Brick, Stone & Interlock
 What causes efflorescence on brick, stone and interlock, how professionals remove it safely, and how to stop it from coming back.Read guide →Costs & HiringNov 17, 2026 · 2 min read
 ### How to Hire a Pressure Washing Contractor in the GTA: 10 Questions to Ask
@@ -13571,8 +13616,13 @@ URL: https://livingwater-pws.com/guides/how-to-remove-efflorescence/
 - 
 Expert Guide
 # How to Remove Efflorescence from Brick, Stone & Interlock
-By the Living Water team · 28 years cleaning and restoring GTA properties · Published Nov 17, 2026 · Updated December 2026 · 3 min read
+By the Living Water team · 28 years cleaning and restoring GTA properties · Published Nov 17, 2026 · Updated December 2026 · 6 min read
 Short answer: Efflorescence is a white, powdery salt deposit left when water moves through brick, concrete, stone or mortar and evaporates at the surface. Light, fresh efflorescence can be dry-brushed off; established deposits need a masonry cleaner suited to the material, applied to a pre-wetted surface and thoroughly rinsed. It stops returning only when the moisture source is controlled or the material finishes curing.
+- 
+- 
+- 
+- 
+- 
 - 
 - 
 - 
@@ -13600,6 +13650,31 @@ For light, fresh efflorescence on durable brick or concrete, a careful DIY appro
 - Use a cleaner made for the material, diluted as directed, and rinse with plenty of clean water at low pressure.
 - Let it dry and check before repeating, and fix leaks, downspouts or grading that keep adding water.
 Hard crusts, limestone, marble, natural stone, heritage brick and large areas are better left to a professional, because the wrong acid or pressure can etch or stain the surface. See our efflorescence removal service or call (416) 663-8000.
+## How to remove efflorescence from interlock and pavers
+Concrete pavers and interlock are where most GTA homeowners first see efflorescence, usually as a white haze across a new driveway or patio in its first year.
+- Give new pavers time. Many paver manufacturers advise waiting a couple of months after installation before using an efflorescence cleaner, because the first blooms are part of normal curing and often weather off on their own.
+- Dry-brush first on a dry day and sweep the powder away instead of hosing it into the joints.
+- Use a cleaner made for concrete pavers, not straight muriatic acid, on a pre-wetted surface, working small sections and rinsing well.
+- Check the joints. Cleaning often loosens joint sand; refill with polymeric sand once the pavers are dry. See our interlock cleaning and re-sanding guide.
+- Seal last, and only when the bloom has stopped and the pavers are fully dry. Sealing too early traps salts under the sealer and leaves a cloudy film that is hard to remove. Our paver sealing guide explains timing.
+If your interlock also needs re-sanding and sealing, Living Water's interlock wash, sand and seal is $3.50 per square foot before HST.
+## How to remove efflorescence from brick walls and foundations
+On brick houses, chimneys and foundation walls, efflorescence usually shows where water is getting in: under a leaking downspout, below a window sill, at grade where soil or mulch sits against the brick, or under a cap or ledge without a drip edge.
+- Work from the bottom up when applying cleaner and keep the wall below wet, so runs do not streak clean brick.
+- Protect windows, metal, landscaping and lighter stone trim from any cleaner.
+- Rinse at low pressure; high pressure drives water into the joints and feeds the next bloom.
+- Fix the water source first. Cleaning a wall that is still being soaked will bring the salts straight back.
+Older and heritage brick is softer and often laid in lime mortar, so test patches matter even more. See cleaning heritage brick and stone.
+## How to remove efflorescence from concrete steps, walls and floors
+Precast steps, retaining walls and poured concrete bloom for the same reason as brick. Outdoors, dry-brush, then use a masonry or concrete cleaner and rinse well. On basement floors and walls, efflorescence means moisture is coming through from the soil side; clean it before any paint or epoxy coating, or the coating can lift.
+## Efflorescence or road salt?
+In Toronto and the GTA, winter de-icing salt leaves a similar white film on driveways, steps and the bottom of walls. Road salt sits where salt was spread or tracked and appears after winter; efflorescence comes from inside the material and can appear anywhere, including vertical walls far from any salt. Our guide to removing road salt stains covers the difference in treatment.
+## Efflorescence jobs we have done
+Recent Living Water efflorescence work, with before and after photos:
+- Efflorescence cleaning on a black brick wall: white streaks cleaned from dark brick, restoring an even finish.
+- Efflorescence removal on black granite stairs: efflorescence and mineral staining removed from exterior stairs and landings.
+- Efflorescence removal on precast steps: a run of precast concrete steps returned to an even dark finish.
+- Efflorescence removal on a stone wall: white mineral streaks removed from manufactured stone.
 ## Mistakes to avoid
 - Using undiluted muriatic acid — it can burn brick, etch stone and leave new stains.
 - Blasting with high pressure — it drives more water in and can damage the face.
@@ -13621,6 +13696,10 @@ Does vinegar remove efflorescence?
 Diluted vinegar can lift light efflorescence on durable brick, but it is acidic and can etch limestone, marble and some precast. Test first or use a product made for the specific material.
 Is efflorescence harmful?
 Efflorescence itself is cosmetic, but it shows water is moving through the masonry, which can lead to freeze-thaw damage over time.
+How long does efflorescence last on new pavers?
+It varies with the product, the base and the weather. Most new interlock blooms on and off through its first year or two and then stops once the free salts have worked out. Cleaning shortens how long it shows, but it can return until the curing process has finished.
+Should I seal pavers after removing efflorescence?
+Only once the efflorescence has stopped and the pavers are clean and completely dry. Sealing over active efflorescence traps the salts and can leave a cloudy film under the sealer.
 Is efflorescence covered under paver or stone warranties?
 Many manufacturers treat it as a natural occurrence; some use specialist contractors such as Living Water for warranty service. Check with your supplier.
 ## Is your property looking tired?
@@ -15772,8 +15851,11 @@ URL: https://livingwater-pws.com/guides/roof-moss-removal-ontario/
 - 
 Expert Guide
 # Roof Moss Removal in Ontario: Safe Methods and What to Avoid
-By the Living Water team · 28 years cleaning and restoring GTA properties · Published Nov 26, 2026 · Updated December 2026 · 2 min read
+By the Living Water team · 28 years cleaning and restoring GTA properties · Published Nov 26, 2026 · Updated December 2026 · 3 min read
 Short answer: Moss and algae on Ontario roofs should be removed with low-pressure soft washing and a roof-safe cleaning solution, never a high-pressure jet, which strips granules and shortens shingle life. Shade, damp and tree debris cause regrowth, so trimming branches and periodic treatment help keep it from returning.
+- 
+- 
+- 
 - 
 - 
 - 
@@ -15786,6 +15868,23 @@ Moss and algae thrive on shaded, damp north-facing slopes, under overhanging tre
 - Do not work on a steep or wet roof without proper fall protection
 ## Soft washing: the safer method
 Soft washing applies a roof-safe cleaning solution at low pressure, lets it work on the moss and algae, then rinses gently. It cleans without damaging the shingle surface. Read more in our guide on soft washing vs pressure washing.
+## Removing roof moss yourself, step by step
+Only attempt this on a low roof you can reach safely from a ladder, in dry, mild weather. Steep, high or wet roofs are a job for a crew with fall protection.
+- Check the forecast. Pick a dry stretch above freezing so the cleaner can work and the roof is not slippery.
+- Protect plants and surfaces below. Wet down shrubs and lawn before and after, and cover anything delicate.
+- Apply a roof-safe moss cleaner at low, garden-hose pressure, following the label. Do not mix products.
+- Let it dwell for the time on the label; do not scrape thick moss off while it is still attached.
+- Brush gently downward only, with a soft brush, if loose moss needs help. Never brush upward under shingle edges.
+- Rinse at low pressure and clear the gutters and downspouts of moss that washes off.
+- Be patient. Dead moss can take several weeks of weather to release completely.
+## Do zinc or copper strips stop roof moss?
+Zinc or copper strips installed near the ridge release small amounts of metal when rain runs over them, which discourages moss and algae on the shingles below. They help most on the area just under the strip and work best on a roof that has already been cleaned. They do not remove existing moss, and the effect fades with distance from the strip.
+## When to call a professional
+- The roof is steep, two storeys or higher, or you would need to walk on it
+- Moss is thick enough to lift shingle edges, or there are signs of leaks
+- The roof is cedar shake, tile or slate, which need specialist care
+- Growth comes back every year on the same shaded slope
+See a real example: thick moss removed from a shingle roof with low-pressure soft washing.
 ## Keeping moss from coming back
 - Trim branches to let sun and air reach the roof
 - Keep gutters and valleys clear of leaves
@@ -30758,8 +30857,8 @@ Takes two minutes. We reply within one business day. In a hurry? Call (416) 663-
 ★ 4.9 from 39 Google reviews · $5M insured · WSIB covered · Since 1998
 First name *
 Last name
-Email *
-Phone *
+Email (or phone) *
+Phone (or email) *
 Service *Choose a service…Residential Power WashCommercial Power WashIndustrial Power WashSandblastingBrick Cleaning & Paint RemovalHistorical RemediationDisaster RestorationElevator Pit CleaningElevator Pit Water Removal (emergency)Efflorescence RemovalGraffiti RemovalStone RestorationMetal RestorationOther
 Postal code / city
 Tell us about the surface and project

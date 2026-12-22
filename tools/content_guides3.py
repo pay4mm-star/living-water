@@ -41,6 +41,14 @@ GUIDES_3 = [
 <ul class="ticks"><li>Do not high-pressure wash shingles; it removes protective granules</li><li>Do not scrape moss off aggressively</li><li>Do not work on a steep or wet roof without proper fall protection</li></ul>
 <h2>Soft washing: the safer method</h2>
 <p>Soft washing applies a roof-safe cleaning solution at low pressure, lets it work on the moss and algae, then rinses gently. It cleans without damaging the shingle surface. Read more in our guide on <a href="/guides/soft-washing-vs-pressure-washing/">soft washing vs pressure washing</a>.</p>
+<h2>Removing roof moss yourself, step by step</h2>
+<p>Only attempt this on a low roof you can reach safely from a ladder, in dry, mild weather. Steep, high or wet roofs are a job for a crew with fall protection.</p>
+<ol class="ticks"><li><strong>Check the forecast.</strong> Pick a dry stretch above freezing so the cleaner can work and the roof is not slippery.</li><li><strong>Protect plants and surfaces below.</strong> Wet down shrubs and lawn before and after, and cover anything delicate.</li><li><strong>Apply a roof-safe moss cleaner</strong> at low, garden-hose pressure, following the label. Do not mix products.</li><li><strong>Let it dwell</strong> for the time on the label; do not scrape thick moss off while it is still attached.</li><li><strong>Brush gently downward only</strong>, with a soft brush, if loose moss needs help. Never brush upward under shingle edges.</li><li><strong>Rinse at low pressure</strong> and clear the gutters and downspouts of moss that washes off.</li><li><strong>Be patient.</strong> Dead moss can take several weeks of weather to release completely.</li></ol>
+<h2>Do zinc or copper strips stop roof moss?</h2>
+<p>Zinc or copper strips installed near the ridge release small amounts of metal when rain runs over them, which discourages moss and algae on the shingles below. They help most on the area just under the strip and work best on a roof that has already been cleaned. They do not remove existing moss, and the effect fades with distance from the strip.</p>
+<h2>When to call a professional</h2>
+<ul class="ticks"><li>The roof is steep, two storeys or higher, or you would need to walk on it</li><li>Moss is thick enough to lift shingle edges, or there are signs of leaks</li><li>The roof is cedar shake, tile or slate, which need specialist care</li><li>Growth comes back every year on the same shaded slope</li></ul>
+<p>See a real example: <a href="/projects/roof-moss-removal-cottage/">thick moss removed from a shingle roof with low-pressure soft washing</a>.</p>
 <h2>Keeping moss from coming back</h2>
 <ul class="ticks"><li>Trim branches to let sun and air reach the roof</li><li>Keep gutters and valleys clear of leaves</li><li>Consider periodic treatment on shaded slopes</li></ul>
 <p>See our <a href="/roof-cleaning/">roof cleaning service</a> for Toronto and the GTA.</p>""",

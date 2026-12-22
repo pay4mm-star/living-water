@@ -43,7 +43,10 @@ def project_card(p):
 
 
 def projects_section(service=None, location=None):
-    ps = projects_for(service, location)[:3]
+    ps = projects_for(service, location)
+    if service:
+        ps = sorted(ps, key=lambda q: 0 if q.get("location") else 1)  # named, verifiable jobs first
+    ps = ps[:6] if len(ps) >= 6 else ps[:3]
     if len(ps) < 3 and PROJECTS:
         # top up with other case studies, rotated per page, so every project gets internal links and pages differ
         import hashlib as _hl

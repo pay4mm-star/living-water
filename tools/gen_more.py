@@ -153,8 +153,8 @@ def pm_form_block(slug):
 <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
 <div class="row"><div class="field"><label for="pm-n">Name *</label><input id="pm-n" name="name" autocomplete="name" required></div>
 <div class="field"><label for="pm-r">Role</label><select id="pm-r" name="role"><option>Property manager</option><option>Condo board member</option><option>Building superintendent</option><option>Elevator contractor</option><option>Owner</option><option>Other</option></select></div></div>
-<div class="row"><div class="field"><label for="pm-e">Email *</label><input id="pm-e" type="email" name="email" autocomplete="email" required></div>
-<div class="field"><label for="pm-p">Phone *</label><input id="pm-p" type="tel" name="phone" autocomplete="tel" required></div></div>
+<div class="row"><div class="field"><label for="pm-e">Email <small class="either">(or phone) *</small></label><input id="pm-e" type="email" name="email" autocomplete="email" data-either></div>
+<div class="field"><label for="pm-p">Phone <small class="either">(or email) *</small></label><input id="pm-p" type="tel" name="phone" autocomplete="tel" data-either></div></div>
 <div class="row"><div class="field"><label for="pm-b">Building / company</label><input id="pm-b" name="building" autocomplete="organization"></div>
 <div class="field"><label for="pm-a">Address or postal code *</label><input id="pm-a" name="address" required></div></div>
 <div class="row"><div class="field"><label for="pm-c">Number of elevators</label><input id="pm-c" type="number" min="1" name="elevators" inputmode="numeric"></div>
