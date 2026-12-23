@@ -704,7 +704,7 @@ dict(slug="remove-mortar-smears-from-brick",
 <tr><td>Precast and cast stone</td><td>Coping, trim, columns, newer facades</td><td>Cement-based and often acid-sensitive; treat it like limestone until tested</td></tr>
 </tbody>
 </table>
-<p>If you are not sure, treat the stone as acid-sensitive and soft. Many newer GTA homes also use stone-look cladding or veneer, and the manufacturer's cleaning instructions should be checked before anything is applied.</p>
+<p>If you are not sure, treat the stone as acid-sensitive and soft. Many newer GTA homes also use stone-look cladding or veneer (see <a href="/stone-restoration/">stone cladding cleaning</a>), and the manufacturer's cleaning instructions should be checked before anything is applied.</p>
 
 <h2>What is actually on the stone?</h2>
 <p>The second question is what you are removing, because each deposit needs a different approach:</p>

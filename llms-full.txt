@@ -1,6 +1,6 @@
 # Living Water Pressure Wash Services — full site content
 
-Source: https://livingwater-pws.com/ · Updated 2026-12-22
+Source: https://livingwater-pws.com/ · Updated 2026-12-23
 
 
 ---
@@ -3803,7 +3803,7 @@ Get a Free QuoteCall (416) 663-8000
 - $5Mliability insured
 - WSIBcovered & ISSA-GBAC
 - 4.9 / 5rated on Google
-Living Water offers mobile sandblasting across Toronto and the GTA — dustless (wet) and dry abrasive blasting, micro blasting, soda blasting and dry ice blasting — to remove rust, scale, paint and epoxy from steel, aluminium, brick, concrete and pool shells. The method and media are chosen for each surface, and delicate or heritage brick is tested first. It serves general contractors, pool companies, restoration firms and property owners. Quotes are free and fixed in writing: call (416) 663-8000.
+Living Water offers mobile sandblasting across Toronto and the GTA — dustless (wet) and dry abrasive blasting, micro blasting, soda blasting and dry ice blasting — to remove rust, scale, paint and epoxy from steel, aluminium, brick, concrete and pool shells. The method and media are chosen for each surface, and delicate or heritage brick is tested first. It serves general contractors, pool companies, restoration firms and residential, commercial and industrial property owners. Living Water has worked from Vaughan since 1998 and is $5M insured and WSIB covered. Quotes are free and fixed in writing: call (416) 663-8000.
 Reviewed by the Living Water team · December 2026 · 28 years of field experience
 ## At a glance
 Best forSteel, aluminium, concrete, pools, durable masonry, coatings
@@ -3820,6 +3820,9 @@ QuoteFree assessment, fixed written price
 - 
 - 
 - 
+- 
+- 
+- 
 Sandblasting — also called abrasive blasting — drives a high-pressure stream of media against a surface to remove rust, scale, stains and old paint. It is the fastest way to prepare metal, masonry and concrete for painting, coating or other treatments.
 We work for general contractors, pool painting companies, fire restoration firms, renovation and maintenance companies, and residential, commercial and industrial property owners. Our team can explain why a particular blasting method will — or will not — suit your project.
 ## Mobile dustless sandblasting in Toronto and the GTA
@@ -3827,7 +3830,7 @@ Our blasting units are mobile: the equipment comes to your building, pool, yard 
 - Efficient and effective — removes rust, scale, stains and old coatings quickly, leaving a clean profile ready for treatment.
 - Versatile — steel and aluminium, brick facades, concrete pool shells, machinery, bridges, tanks, and water and sewage plants.
 - Environmentally responsible — dustless technology keeps airborne dust down and uses environmentally friendly media.
-## Blasting services
+## Our sandblasting services
 ### Abrasive blasting
 Removes rust, scale, stains and old paint from a wide range of surfaces.
 ### Aluminium & steel blasting
@@ -3840,14 +3843,19 @@ Lifts coatings and residue without abrasive media or secondary waste.
 Concrete pool shells blasted clean and ready to repaint.
 ### Epoxy coating removal
 Old epoxy floors and coatings stripped back to sound concrete. See removing paint and epoxy from concrete.
-## Metal and commercial sandblasting
+## Metal, commercial and industrial sandblasting
 On steel and aluminium, blasting removes rust, mill scale and failing paint and leaves a clean profile so the new coating can bond. We blast railings, gates, structural steel, machinery and tanks, and work on commercial and industrial sites including bridges and water and sewage plants. For rust and coating work on metal see metal restoration and our guide to removing rust from metal railings; for grease and grime that does not need blasting, industrial pressure washing is often enough.
+## Concrete sandblasting
+Blasting strips paint, epoxy and stains from concrete walls, floors and pool shells and leaves a clean, slightly rough surface that a new coating can grip. It also changes how the concrete looks: the smooth outer layer comes off and more of the sand and stone shows, so on a visible wall we blast a small area first for you to approve. See a concrete retaining wall and a modern home we blasted, the second with the pool, windows and landscaping covered.
 ## Brick sandblasting, done carefully
 Brick sandblasting removes paint, soot and heavy staining, but the wrong media or pressure can cut into the face of the brick and the mortar. We assess the brick first, test a small area and, on soft or heritage brick, usually switch to micro blasting or soda blasting at lower pressure. Read is sandblasting safe for brick? and how paint is removed from brick, or see brick cleaning and paint removal and heritage restoration.
 ## Sandblasting vs soda, media and dry ice blasting
-- Sandblasting (abrasive blasting) — for hard surfaces and heavy rust, scale or coatings on steel and concrete.
-- Soda and micro blasting — gentler media for brick, stone and surfaces that must keep their face.
-- Dry ice blasting — no abrasive and no secondary media waste, for coatings and residue on equipment and sensitive areas.
+SurfaceUsual blasting methodWhat to watch
+Steel with rust, scale or old paintAbrasive blasting, wet or dryBare steel starts to rust again quickly, so plan the primer right after
+Aluminium and thin metalFiner media at lower pressureCoarse media can mark or warp it
+Concrete, epoxy floors and pool shellsDustless (wet) abrasive blastingTexture changes, so approve a test area
+Brick and stoneMicro or soda blasting after a test patchCoarse sand can strip the hard face for good
+Machinery and sensitive areasDry ice blastingNo blasting media left behind to clean up
 See also pool shell sandblasting and prep. Our guide sandblasting vs soda vs dry ice blasting compares them in detail. Where blasting is not needed, hot-water pressure washing may be enough.
 ## How a sandblasting job works
 - Assess — photos or a site visit to see the surface, coating and access.
@@ -3855,10 +3863,19 @@ See also pool shell sandblasting and prep. Our guide sandblasting vs soda vs dry
 - Quote — method, media, scope and price as a fixed written quote, with our Certificate of Insurance and WSIB clearance.
 - Protect and blast — surrounding surfaces are protected and dust is controlled with wet (dustless) blasting where needed.
 - Clean up — spent media and debris are removed and the surface is left ready for the next trade.
+## Sandblasting before painting
+Most people who ask for "sandblast and paint" need two jobs in the right order. We do the first: stripping the rust or old coating and leaving the surface clean and ready for your painter or coating contractor. Tell us which coating is going on, because the product data sheet normally states how clean and how rough the surface must be, and that decides the media. Book the painter close to the blasting date, since bare steel left in damp air will show rust again.
+## What to send for a sandblasting quote
+- Photos of the whole area and a close-up of the rust, paint or stain
+- Rough dimensions, or the number and size of pieces such as railings and gates
+- What the surface is (steel, aluminium, concrete, brick, stone) and what will go on it afterwards
+- Access: height, parking for the mobile unit, and anything close by such as windows, cars, a pool or neighbours
+- The building's age if old paint is coming off, since older paint can contain lead and should be tested first; see paint removal
+Send them through the quote form or to info@livingwater-pws.com and we reply with a fixed written price, after a site visit if the job needs one.
 ## What affects the price of sandblasting?
 Every blasting job is quoted after seeing it. The main factors are the area, the surface (steel, brick, concrete or pool shell), what is being removed and how thick it is, the media required, access and height, containment and protection needs, and clean-up of spent media. See our pricing page for how quotes work.
 ## Sandblasting across Toronto and the GTA
-Our mobile units are based in Vaughan and travel to Toronto, Scarborough, Vaughan, Mississauga, Oakville, Milton, Burlington, Hamilton and the rest of the GTA.
+Our mobile units are based in Vaughan and travel to Toronto, North York, Etobicoke, Scarborough, Vaughan, Markham, Mississauga, Oakville, Milton, Burlington, Hamilton and the rest of the GTA.
 ## 
 - 
 - 
@@ -3900,7 +3917,7 @@ Dustless blasting mixes water with the abrasive media so dust is captured at the
 Do you blast swimming pools?
 Yes. We blast concrete pool shells to remove failing paint so they can be repainted.
 Do you offer sandblasting in Hamilton, Mississauga, Oakville and Milton?
-Yes. Our sandblasting units are mobile and work across Toronto and the GTA, including Hamilton, Mississauga, Oakville, Milton, Burlington, Vaughan and Scarborough.
+Yes. Our sandblasting units are mobile and work across Toronto and the GTA, including Hamilton, Mississauga, Oakville, Milton, Burlington, Vaughan, North York, Etobicoke and Scarborough.
 How much does sandblasting cost?
 It depends on the area, the surface, what is being removed, the media, access and containment. Every job gets a free fixed written quote after we see photos or the site.
 Do you offer mobile sandblasting in Toronto?
@@ -3911,6 +3928,10 @@ Are you a soda blasting and media blasting contractor?
 Yes. Besides sandblasting we offer soda, micro and dry ice blasting, and choose the media for each surface: gentler media for brick, stone and surfaces that must keep their face, and abrasive blasting for heavy rust and coatings on steel and concrete.
 Which is better, dry ice blasting or sandblasting?
 It depends on the job. Sandblasting suits hard surfaces and heavy rust or coatings; dry ice blasting leaves no abrasive waste and suits equipment and sensitive areas. We recommend the method after assessing the surface.
+Do you sandblast and paint?
+We do the sandblasting and surface preparation, and leave the metal, masonry or concrete clean and ready for your painter or coating contractor. Book the painter close to the blasting date, because bare steel starts to rust again in damp air.
+Does sandblasting damage concrete?
+It removes the smooth outer layer and leaves a rougher texture, which is what a new coating needs. On concrete that will stay visible, we blast a small test area first so you can approve the look.
 What is the difference between sandblasting and media blasting?
 Sandblasting is a general name for abrasive blasting. Media blasting uses a chosen material, such as soda, glass or dry ice, matched to the surface, so softer materials like brick, stone and aluminium can be cleaned with less risk of damage.
 What surfaces can you blast?
@@ -6724,7 +6745,7 @@ Get a Free QuoteCall (416) 663-8000
 - $5Mliability insured
 - WSIBcovered & ISSA-GBAC
 - 4.9 / 5rated on Google
-Living Water cleans and restores natural stone — marble, granite, limestone, sandstone and precast — on homes, commercial buildings and heritage properties across Toronto and the GTA, removing stains, mineral deposits and organic growth with methods matched to the stone. It suits homeowners, property managers and heritage owners, and every job starts with an assessment of the stone. Based in Vaughan since 1998, $5M insured and WSIB covered, with free fixed written quotes: call (416) 663-8000.
+Living Water cleans and restores natural stone — marble, granite, limestone, sandstone, stone cladding and precast — on homes, commercial buildings and heritage properties across Toronto and the GTA, removing stains, mineral deposits and organic growth with methods matched to the stone. It suits homeowners, property managers and heritage owners, and every job starts with an assessment of the stone. Based in Vaughan since 1998, $5M insured and WSIB covered, with free fixed written quotes: call (416) 663-8000.
 Reviewed by the Living Water team · December 2026 · 28 years of field experience
 ## At a glance
 Best forMarble, granite, limestone, sandstone, natural stone, precast
@@ -6733,6 +6754,9 @@ Who we serveHomeowners, commercial and heritage owners
 AvailabilityAssessment before cleaning
 CoverageToronto & the GTA, Hamilton, Niagara, Barrie
 QuoteFree assessment, fixed written price
+- 
+- 
+- 
 - 
 - 
 - 
@@ -6757,6 +6781,18 @@ For a step-by-step look at safe methods, and what to avoid on acid-sensitive sto
 - Clean with the right method. pH-appropriate products and low pressure on soft or acid-sensitive stone, hot water or stronger methods only on stone that can take them.
 - Treat stains. Rust, efflorescence and salt are treated separately; see efflorescence removal and rust removal.
 - Seal where it helps. Patios and pool coping are often sealed afterwards; see paver and stone sealing.
+## Limestone cleaning, marble, granite and other stone
+StoneHow we clean itWhat to avoid
+Limestone and marblepH-appropriate cleaner, soft brushing, low-pressure rinseAcids, including vinegar and brick acid, which etch the face
+SandstoneLowest pressure that works, after a test patchHigh pressure and coarse blasting, which wear the surface away
+GraniteHard and dense, so it takes a stronger washHarsh treatment of polished faces
+FlagstoneControlled pressure along the stone, joints checked firstClose, high pressure that flakes layers and empties joints
+Precast and cast stoneTreated as acid-sensitive until a test shows otherwiseStrong acid cleaners
+## Stone cladding and stone facade cleaning
+Stone cladding is a thin layer of natural or manufactured stone fixed to the wall behind it, so the joints, fixings and edges matter as much as the stone. We check for loose pieces and open joints, test the cleaner in a hidden spot, then wash with controlled pressure and keep water from being driven behind the panels. If the cladding is a manufactured product, send us the brand if you know it, so its cleaning instructions can be followed.
+Common cladding problems are rust streaks from metal fixings and railings, white mineral deposits, and green growth on shaded walls. See two finished jobs: a long stone cladding wall below a glass railing and rust streaks removed from stone cladding on a modern home. For whole commercial elevations, start with our building facade cleaning guide.
+## When to clean stone in Toronto
+Outdoor stone is washed in above-freezing weather, because water that soaks into porous stone and freezes can crack or flake it. Spring is a good time to clear road salt from steps and walkways, and late spring to early fall suits facades and any stone that will be sealed, since it has to dry fully first. Winter is a good time to send photos and book.
 ## Stone we clean
 Marble, granite, limestone, sandstone, flagstone, precast stone and stone cladding, on walkways, steps, patios, pool coping, facades and monuments. Heritage buildings follow the approach on our heritage restoration page, and masonry on new builds is covered for home builders.
 ## What affects the price of stone cleaning
@@ -6803,6 +6839,12 @@ Who does stone cleaning in Toronto?
 Living Water Pressure Wash Services, based in Vaughan and working since 1998, cleans natural stone, precast and stone facades for homes, commercial buildings and heritage properties across Toronto and the GTA. It is $5M insured and WSIB covered, and quotes are free and fixed in writing: call (416) 663-8000.
 Can you remove rust or salt stains from stone?
 Yes. Rust, efflorescence and road salt are treated with products chosen for the stone, after a test patch, because the wrong acid can etch limestone and marble.
+Can you pressure wash stone cladding?
+Yes, at controlled pressure and after a check for loose pieces and open joints. Too much pressure can force water behind the cladding or dislodge it, so we test a hidden spot first and let the cleaner do most of the work.
+Can limestone be pressure washed?
+Only gently. Limestone is fairly soft and acid-sensitive, so it is cleaned with a pH-appropriate product, a soft brush and a low-pressure rinse. High pressure can erode the face and acid cleaners etch it.
+How much does stone cleaning cost in Toronto?
+It depends on the type of stone, the area, the staining, access and height, and whether sealing is added. Living Water gives a free fixed written quote from photos or a site visit, so you know the price before work starts.
 Do you clean monuments and statues?
 Yes. Monuments, memorials and statues are cleaned with gentle, conservation-appropriate methods.
 How do you clean natural stone steps and walls?
@@ -11239,7 +11281,7 @@ Natural stone, flagstone walkways and heritage brick need gentle, surface-specif
 - Humber Bay Shores condo towers face lakefront wind and spray, plus winter salt in garages and elevator pits.
 - Industrial parks along Highway 427 and Kipling need heavy-duty degreasing and hydro jetting.
 ## Commercial and industrial pressure washing in Etobicoke
-For plazas, storefronts and office buildings along The Queensway, Bloor Street West and Kipling Avenue, and for warehouses and plants near Highway 427 and in Rexdale, Living Water provides commercial pressure washing with hot-water equipment and after-hours scheduling. Industrial sites get industrial power washing and heavy equipment washing, and lakeside condo buildings at Humber Bay Shores can book underground parking garage cleaning and elevator pit cleaning through our condo and property manager service.
+For plazas, storefronts and office buildings along The Queensway, Bloor Street West and Kipling Avenue, and for warehouses and plants near Highway 427 and in Rexdale, Living Water provides commercial pressure washing with hot-water equipment and after-hours scheduling. Industrial sites get industrial power washing and heavy equipment washing, rusted steel and old coatings can be stripped on site by our mobile sandblasting units, and lakeside condo buildings at Humber Bay Shores can book underground parking garage cleaning and elevator pit cleaning through our condo and property manager service.
 We have worked from our Vaughan base since 1998, carry $5M liability insurance and WSIB coverage, and send a Certificate of Insurance and WSIB clearance with a free fixed written quote. Call (416) 663-8000.
 Wondering about cost? See our pressure washing prices or try the interlock cost calculator.
 ## Neighbourhoods we serve in Etobicoke
@@ -15618,6 +15660,7 @@ Abrasive blasting is excellent for steel, aluminium, concrete, pool shells, brid
 - What media and pressure will you use, and why?
 - How will dust, runoff and neighbouring property be protected?
 - Are you WSIB covered and insured, and can you provide a certificate?
+For a quote on brick, concrete or metal, see our mobile sandblasting services in Toronto.
 ## Need help with your property?
 Living Water has cleaned and restored 7,500+ properties across Toronto and the GTA since 1998. Call (416) 663-8000 or request a free quote.
 ## 
@@ -21729,7 +21772,7 @@ SandstoneHeritage buildings, garden walls, older foundationsSoft and porous; the
 GraniteSteps, cladding, curbs, copingHard and dense; tolerates more, but polished faces still need care
 Flagstone and slateWalkways, porches, patios, stepsLayered stone can flake if blasted with too much pressure
 Precast and cast stoneCoping, trim, columns, newer facadesCement-based and often acid-sensitive; treat it like limestone until tested
-If you are not sure, treat the stone as acid-sensitive and soft. Many newer GTA homes also use stone-look cladding or veneer, and the manufacturer's cleaning instructions should be checked before anything is applied.
+If you are not sure, treat the stone as acid-sensitive and soft. Many newer GTA homes also use stone-look cladding or veneer (see stone cladding cleaning), and the manufacturer's cleaning instructions should be checked before anything is applied.
 ## What is actually on the stone?
 The second question is what you are removing, because each deposit needs a different approach:
 - General dirt and traffic grime on steps, walkways and facades.
@@ -25410,7 +25453,7 @@ Dustless blasting mixes water with the abrasive media so dust is captured at the
 Do you blast swimming pools?
 Yes. We blast concrete pool shells to remove failing paint so they can be repainted.
 Do you offer sandblasting in Hamilton, Mississauga, Oakville and Milton?
-Yes. Our sandblasting units are mobile and work across Toronto and the GTA, including Hamilton, Mississauga, Oakville, Milton, Burlington, Vaughan and Scarborough.
+Yes. Our sandblasting units are mobile and work across Toronto and the GTA, including Hamilton, Mississauga, Oakville, Milton, Burlington, Vaughan, North York, Etobicoke and Scarborough.
 How much does sandblasting cost?
 It depends on the area, the surface, what is being removed, the media, access and containment. Every job gets a free fixed written quote after we see photos or the site.
 Do you offer mobile sandblasting in Toronto?
@@ -25421,6 +25464,10 @@ Are you a soda blasting and media blasting contractor?
 Yes. Besides sandblasting we offer soda, micro and dry ice blasting, and choose the media for each surface: gentler media for brick, stone and surfaces that must keep their face, and abrasive blasting for heavy rust and coatings on steel and concrete.
 Which is better, dry ice blasting or sandblasting?
 It depends on the job. Sandblasting suits hard surfaces and heavy rust or coatings; dry ice blasting leaves no abrasive waste and suits equipment and sensitive areas. We recommend the method after assessing the surface.
+Do you sandblast and paint?
+We do the sandblasting and surface preparation, and leave the metal, masonry or concrete clean and ready for your painter or coating contractor. Book the painter close to the blasting date, because bare steel starts to rust again in damp air.
+Does sandblasting damage concrete?
+It removes the smooth outer layer and leaves a rougher texture, which is what a new coating needs. On concrete that will stay visible, we blast a small test area first so you can approve the look.
 What is the difference between sandblasting and media blasting?
 Sandblasting is a general name for abrasive blasting. Media blasting uses a chosen material, such as soda, glass or dry ice, matched to the surface, so softer materials like brick, stone and aluminium can be cleaned with less risk of damage.
 What surfaces can you blast?
@@ -25637,6 +25684,12 @@ Who does stone cleaning in Toronto?
 Living Water Pressure Wash Services, based in Vaughan and working since 1998, cleans natural stone, precast and stone facades for homes, commercial buildings and heritage properties across Toronto and the GTA. It is $5M insured and WSIB covered, and quotes are free and fixed in writing: call (416) 663-8000.
 Can you remove rust or salt stains from stone?
 Yes. Rust, efflorescence and road salt are treated with products chosen for the stone, after a test patch, because the wrong acid can etch limestone and marble.
+Can you pressure wash stone cladding?
+Yes, at controlled pressure and after a check for loose pieces and open joints. Too much pressure can force water behind the cladding or dislodge it, so we test a hidden spot first and let the cleaner do most of the work.
+Can limestone be pressure washed?
+Only gently. Limestone is fairly soft and acid-sensitive, so it is cleaned with a pH-appropriate product, a soft brush and a low-pressure rinse. High pressure can erode the face and acid cleaners etch it.
+How much does stone cleaning cost in Toronto?
+It depends on the type of stone, the area, the staining, access and height, and whether sealing is added. Living Water gives a free fixed written quote from photos or a site visit, so you know the price before work starts.
 Do you clean monuments and statues?
 Yes. Monuments, memorials and statues are cleaned with gentle, conservation-appropriate methods.
 How do you clean natural stone steps and walls?
@@ -29222,7 +29275,7 @@ Before & after
 BeforeAfter
 Before & after
 ## How we approach stone restoration jobs like this
-Every stone restoration job starts with an on-site assessment of the surface and the soiling, followed by a test patch in an inconspicuous spot so the method and pressure are proven before the full clean. Living Water cleans and restores natural stone — marble, granite, limestone, sandstone and precast — on homes, commercial buildings and heritage properties across Toronto and the GTA, removing stains, mineral deposits and organic growth with methods matched to the stone. It suits homeowners, property managers and heritage owners, and every job starts with an assessment of the stone. Based in Vaughan since 1998, $5M insured and WSIB covered, with free fixed written quotes: call (416) 663-8000.
+Every stone restoration job starts with an on-site assessment of the surface and the soiling, followed by a test patch in an inconspicuous spot so the method and pressure are proven before the full clean. Living Water cleans and restores natural stone — marble, granite, limestone, sandstone, stone cladding and precast — on homes, commercial buildings and heritage properties across Toronto and the GTA, removing stains, mineral deposits and organic growth with methods matched to the stone. It suits homeowners, property managers and heritage owners, and every job starts with an assessment of the stone. Based in Vaughan since 1998, $5M insured and WSIB covered, with free fixed written quotes: call (416) 663-8000.
 SurfacesMarble, granite, limestone, sandstone, natural stone, precast
 MethodspH-appropriate cleaners, low pressure, stain removal, sealing
 Typical clientsHomeowners, commercial and heritage owners
@@ -30242,7 +30295,7 @@ BeforeAfter
 Before & after
 ## VideoConcrete retaining wall blasting — video (20s)Concrete retaining wall blasting — video (17s)Concrete retaining wall blasting — video (15s)
 ## How we approach sandblasting & media blasting jobs like this
-Every sandblasting & media blasting job starts with an on-site assessment of the surface and the soiling, followed by a test patch in an inconspicuous spot so the method and pressure are proven before the full clean. Living Water offers mobile sandblasting across Toronto and the GTA — dustless (wet) and dry abrasive blasting, micro blasting, soda blasting and dry ice blasting — to remove rust, scale, paint and epoxy from steel, aluminium, brick, concrete and pool shells. The method and media are chosen for each surface, and delicate or heritage brick is tested first. It serves general contractors, pool companies, restoration firms and property owners. Quotes are free and fixed in writing: call (416) 663-8000.
+Every sandblasting & media blasting job starts with an on-site assessment of the surface and the soiling, followed by a test patch in an inconspicuous spot so the method and pressure are proven before the full clean. Living Water offers mobile sandblasting across Toronto and the GTA — dustless (wet) and dry abrasive blasting, micro blasting, soda blasting and dry ice blasting — to remove rust, scale, paint and epoxy from steel, aluminium, brick, concrete and pool shells. The method and media are chosen for each surface, and delicate or heritage brick is tested first. It serves general contractors, pool companies, restoration firms and residential, commercial and industrial property owners. Living Water has worked from Vaughan since 1998 and is $5M insured and WSIB covered. Quotes are free and fixed in writing: call (416) 663-8000.
 SurfacesSteel, aluminium, concrete, pools, durable masonry, coatings
 MethodsDustless wet blasting, dry blasting, micro, soda and dry ice blasting
 Typical clientsContractors, pool companies, restoration firms, owners
@@ -30759,7 +30812,7 @@ BeforeAfter
 Before & after
 ## On the jobFlagstone garden path during cleaningFlagstone path under pergola
 ## How we approach stone restoration jobs like this
-Every stone restoration job starts with an on-site assessment of the surface and the soiling, followed by a test patch in an inconspicuous spot so the method and pressure are proven before the full clean. Living Water cleans and restores natural stone — marble, granite, limestone, sandstone and precast — on homes, commercial buildings and heritage properties across Toronto and the GTA, removing stains, mineral deposits and organic growth with methods matched to the stone. It suits homeowners, property managers and heritage owners, and every job starts with an assessment of the stone. Based in Vaughan since 1998, $5M insured and WSIB covered, with free fixed written quotes: call (416) 663-8000.
+Every stone restoration job starts with an on-site assessment of the surface and the soiling, followed by a test patch in an inconspicuous spot so the method and pressure are proven before the full clean. Living Water cleans and restores natural stone — marble, granite, limestone, sandstone, stone cladding and precast — on homes, commercial buildings and heritage properties across Toronto and the GTA, removing stains, mineral deposits and organic growth with methods matched to the stone. It suits homeowners, property managers and heritage owners, and every job starts with an assessment of the stone. Based in Vaughan since 1998, $5M insured and WSIB covered, with free fixed written quotes: call (416) 663-8000.
 SurfacesMarble, granite, limestone, sandstone, natural stone, precast
 MethodspH-appropriate cleaners, low pressure, stain removal, sealing
 Typical clientsHomeowners, commercial and heritage owners
@@ -31269,7 +31322,7 @@ Sandblasting on a new modern home, with landscaping, pool and windows fully prot
 ServiceSandblasting & Media Blasting
 ## On the jobModern home with sandblasting set-upSandblasting with landscaping protectedSandblasting a modern home wallModern home during sandblastingPool covered for blasting
 ## How we approach sandblasting & media blasting jobs like this
-Every sandblasting & media blasting job starts with an on-site assessment of the surface and the soiling, followed by a test patch in an inconspicuous spot so the method and pressure are proven before the full clean. Living Water offers mobile sandblasting across Toronto and the GTA — dustless (wet) and dry abrasive blasting, micro blasting, soda blasting and dry ice blasting — to remove rust, scale, paint and epoxy from steel, aluminium, brick, concrete and pool shells. The method and media are chosen for each surface, and delicate or heritage brick is tested first. It serves general contractors, pool companies, restoration firms and property owners. Quotes are free and fixed in writing: call (416) 663-8000.
+Every sandblasting & media blasting job starts with an on-site assessment of the surface and the soiling, followed by a test patch in an inconspicuous spot so the method and pressure are proven before the full clean. Living Water offers mobile sandblasting across Toronto and the GTA — dustless (wet) and dry abrasive blasting, micro blasting, soda blasting and dry ice blasting — to remove rust, scale, paint and epoxy from steel, aluminium, brick, concrete and pool shells. The method and media are chosen for each surface, and delicate or heritage brick is tested first. It serves general contractors, pool companies, restoration firms and residential, commercial and industrial property owners. Living Water has worked from Vaughan since 1998 and is $5M insured and WSIB covered. Quotes are free and fixed in writing: call (416) 663-8000.
 SurfacesSteel, aluminium, concrete, pools, durable masonry, coatings
 MethodsDustless wet blasting, dry blasting, micro, soda and dry ice blasting
 Typical clientsContractors, pool companies, restoration firms, owners
@@ -32297,7 +32350,7 @@ ServiceStone Restoration
 ## On the jobTechnician cleaning stone claddingStone cladding after cleaningStone wall before cleaningStone wall and glass railingStone wall after cleaning
 ## VideoStone cladding wall cleaning — video (9s)Stone cladding wall cleaning — video (6s)
 ## How we approach stone restoration jobs like this
-Every stone restoration job starts with an on-site assessment of the surface and the soiling, followed by a test patch in an inconspicuous spot so the method and pressure are proven before the full clean. Living Water cleans and restores natural stone — marble, granite, limestone, sandstone and precast — on homes, commercial buildings and heritage properties across Toronto and the GTA, removing stains, mineral deposits and organic growth with methods matched to the stone. It suits homeowners, property managers and heritage owners, and every job starts with an assessment of the stone. Based in Vaughan since 1998, $5M insured and WSIB covered, with free fixed written quotes: call (416) 663-8000.
+Every stone restoration job starts with an on-site assessment of the surface and the soiling, followed by a test patch in an inconspicuous spot so the method and pressure are proven before the full clean. Living Water cleans and restores natural stone — marble, granite, limestone, sandstone, stone cladding and precast — on homes, commercial buildings and heritage properties across Toronto and the GTA, removing stains, mineral deposits and organic growth with methods matched to the stone. It suits homeowners, property managers and heritage owners, and every job starts with an assessment of the stone. Based in Vaughan since 1998, $5M insured and WSIB covered, with free fixed written quotes: call (416) 663-8000.
 SurfacesMarble, granite, limestone, sandstone, natural stone, precast
 MethodspH-appropriate cleaners, low pressure, stain removal, sealing
 Typical clientsHomeowners, commercial and heritage owners
@@ -32466,7 +32519,7 @@ Natural stone pool walls cleaned by hand with the pool covered to keep cleaning 
 ServiceStone Restoration
 ## On the jobStone pool wall cleaning with pool coveredPool protected with plastic during stone cleaningCleaning stone tile at a poolPool wall tile cleaningPool covered during stone cleaning
 ## How we approach stone restoration jobs like this
-Every stone restoration job starts with an on-site assessment of the surface and the soiling, followed by a test patch in an inconspicuous spot so the method and pressure are proven before the full clean. Living Water cleans and restores natural stone — marble, granite, limestone, sandstone and precast — on homes, commercial buildings and heritage properties across Toronto and the GTA, removing stains, mineral deposits and organic growth with methods matched to the stone. It suits homeowners, property managers and heritage owners, and every job starts with an assessment of the stone. Based in Vaughan since 1998, $5M insured and WSIB covered, with free fixed written quotes: call (416) 663-8000.
+Every stone restoration job starts with an on-site assessment of the surface and the soiling, followed by a test patch in an inconspicuous spot so the method and pressure are proven before the full clean. Living Water cleans and restores natural stone — marble, granite, limestone, sandstone, stone cladding and precast — on homes, commercial buildings and heritage properties across Toronto and the GTA, removing stains, mineral deposits and organic growth with methods matched to the stone. It suits homeowners, property managers and heritage owners, and every job starts with an assessment of the stone. Based in Vaughan since 1998, $5M insured and WSIB covered, with free fixed written quotes: call (416) 663-8000.
 SurfacesMarble, granite, limestone, sandstone, natural stone, precast
 MethodspH-appropriate cleaners, low pressure, stain removal, sealing
 Typical clientsHomeowners, commercial and heritage owners
@@ -32636,7 +32689,7 @@ ServiceStone Restoration
 ## On the jobStone steps before cleaningStone steps during cleaningStone steps with grime and stainingStone steps after cleaningFlagstone landing and stepsClean stone steps and railing
 ## VideoNatural stone steps cleaning — video (30s)Natural stone steps cleaning — video (29s)
 ## How we approach stone restoration jobs like this
-Every stone restoration job starts with an on-site assessment of the surface and the soiling, followed by a test patch in an inconspicuous spot so the method and pressure are proven before the full clean. Living Water cleans and restores natural stone — marble, granite, limestone, sandstone and precast — on homes, commercial buildings and heritage properties across Toronto and the GTA, removing stains, mineral deposits and organic growth with methods matched to the stone. It suits homeowners, property managers and heritage owners, and every job starts with an assessment of the stone. Based in Vaughan since 1998, $5M insured and WSIB covered, with free fixed written quotes: call (416) 663-8000.
+Every stone restoration job starts with an on-site assessment of the surface and the soiling, followed by a test patch in an inconspicuous spot so the method and pressure are proven before the full clean. Living Water cleans and restores natural stone — marble, granite, limestone, sandstone, stone cladding and precast — on homes, commercial buildings and heritage properties across Toronto and the GTA, removing stains, mineral deposits and organic growth with methods matched to the stone. It suits homeowners, property managers and heritage owners, and every job starts with an assessment of the stone. Based in Vaughan since 1998, $5M insured and WSIB covered, with free fixed written quotes: call (416) 663-8000.
 SurfacesMarble, granite, limestone, sandstone, natural stone, precast
 MethodspH-appropriate cleaners, low pressure, stain removal, sealing
 Typical clientsHomeowners, commercial and heritage owners

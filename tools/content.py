@@ -280,12 +280,12 @@ svc("industrial-power-washing",
 svc("sandblasting-services",
     group="core", nav="Sandblasting & Media Blasting", short="Sandblasting",
     title="Sandblasting Toronto | Mobile Dustless & Media Blasting",
-    desc="Mobile sandblasting company in Toronto & the GTA: dustless, soda, media and dry ice blasting for brick, concrete, steel and pools. Free fixed written quotes.",
+    desc="Sandblasting services in Toronto & the GTA: mobile dustless, soda and dry ice blasting for metal, concrete, brick and pools, homes to plants. Free fixed quotes.",
     h1="Sandblasting & Dustless Media Blasting in Toronto & the GTA",
     sub="The efficient way to strip rust, scale, stains and old coatings and prepare surfaces for painting.",
     hero="dustless-sandblasting-concrete", card="media-blasting-stone-technician",
     card_text="High-CFM to micro blasting for rust, paint and coating removal and surface preparation.",
-    answer="Living Water offers mobile sandblasting across Toronto and the GTA — dustless (wet) and dry abrasive blasting, micro blasting, soda blasting and dry ice blasting — to remove rust, scale, paint and epoxy from steel, aluminium, brick, concrete and pool shells. The method and media are chosen for each surface, and delicate or heritage brick is tested first. It serves general contractors, pool companies, restoration firms and property owners. Quotes are free and fixed in writing: call (416) 663-8000.",
+    answer="Living Water offers mobile sandblasting across Toronto and the GTA — dustless (wet) and dry abrasive blasting, micro blasting, soda blasting and dry ice blasting — to remove rust, scale, paint and epoxy from steel, aluminium, brick, concrete and pool shells. The method and media are chosen for each surface, and delicate or heritage brick is tested first. It serves general contractors, pool companies, restoration firms and residential, commercial and industrial property owners. Living Water has worked from Vaughan since 1998 and is $5M insured and WSIB covered. Quotes are free and fixed in writing: call (416) 663-8000.",
     body="""
 <p>Sandblasting — also called abrasive blasting — drives a high-pressure stream of media against a surface to remove rust, scale, stains and old paint. It is the fastest way to prepare <a href="/metal-restoration/">metal</a>, masonry and concrete for painting, coating or other treatments.</p>
 <p>We work for general contractors, pool painting companies, fire restoration firms, renovation and maintenance companies, and residential, commercial and industrial property owners. Our team can explain why a particular blasting method will — or will not — suit your project.</p>
@@ -296,7 +296,7 @@ svc("sandblasting-services",
 <li><strong>Versatile</strong> — steel and aluminium, brick facades, concrete pool shells, machinery, bridges, tanks, and water and sewage plants.</li>
 <li><strong>Environmentally responsible</strong> — dustless technology keeps airborne dust down and uses environmentally friendly media.</li>
 </ul>
-<h2>Blasting services</h2>
+<h2>Our sandblasting services</h2>
 <div class="grid g2">
 <div><h3>Abrasive blasting</h3><p>Removes rust, scale, stains and old paint from a wide range of surfaces.</p></div>
 <div><h3>Aluminium & steel blasting</h3><p>Media and pressure matched to metal so the substrate is not damaged.</p></div>
@@ -305,16 +305,20 @@ svc("sandblasting-services",
 <div><h3>Pool repainting prep</h3><p>Concrete pool shells blasted clean and ready to repaint.</p></div>
 <div><h3>Epoxy coating removal</h3><p>Old epoxy floors and coatings stripped back to sound concrete. See <a href="/guides/how-to-remove-paint-and-epoxy-from-concrete/">removing paint and epoxy from concrete</a>.</p></div>
 </div>
-<h2>Metal and commercial sandblasting</h2>
+<h2>Metal, commercial and industrial sandblasting</h2>
 <p>On steel and aluminium, blasting removes rust, mill scale and failing paint and leaves a clean profile so the new coating can bond. We blast railings, gates, structural steel, machinery and tanks, and work on commercial and industrial sites including bridges and water and sewage plants. For rust and coating work on metal see <a href="/metal-restoration/">metal restoration</a> and our guide to <a href="/guides/rusty-metal-railings-rust-removal/">removing rust from metal railings</a>; for grease and grime that does not need blasting, <a href="/industrial-power-washing/">industrial pressure washing</a> is often enough.</p>
+<h2>Concrete sandblasting</h2>
+<p>Blasting strips paint, epoxy and stains from concrete walls, floors and pool shells and leaves a clean, slightly rough surface that a new coating can grip. It also changes how the concrete looks: the smooth outer layer comes off and more of the sand and stone shows, so on a visible wall we blast a small area first for you to approve. See a <a href="/projects/concrete-retaining-wall-blasting/">concrete retaining wall</a> and a <a href="/projects/modern-home-sandblasting/">modern home</a> we blasted, the second with the pool, windows and landscaping covered.</p>
 <h2>Brick sandblasting, done carefully</h2>
 <p>Brick sandblasting removes paint, soot and heavy staining, but the wrong media or pressure can cut into the face of the brick and the mortar. We assess the brick first, test a small area and, on soft or heritage brick, usually switch to micro blasting or soda blasting at lower pressure. Read <a href="/guides/is-sandblasting-safe-for-brick/">is sandblasting safe for brick?</a> and <a href="/guides/remove-paint-from-brick/">how paint is removed from brick</a>, or see <a href="/brick-cleaning-paint-removal/">brick cleaning and paint removal</a> and <a href="/historical-remediation/">heritage restoration</a>.</p>
 <h2>Sandblasting vs soda, media and dry ice blasting</h2>
-<ul class="ticks">
-<li><strong>Sandblasting (abrasive blasting)</strong> — for hard surfaces and heavy rust, scale or coatings on steel and concrete.</li>
-<li><strong>Soda and micro blasting</strong> — gentler media for brick, stone and surfaces that must keep their face.</li>
-<li><strong>Dry ice blasting</strong> — no abrasive and no secondary media waste, for coatings and residue on equipment and sensitive areas.</li>
-</ul>
+<table><thead><tr><th>Surface</th><th>Usual blasting method</th><th>What to watch</th></tr></thead><tbody>
+<tr><td>Steel with rust, scale or old paint</td><td>Abrasive blasting, wet or dry</td><td>Bare steel starts to rust again quickly, so plan the primer right after</td></tr>
+<tr><td>Aluminium and thin metal</td><td>Finer media at lower pressure</td><td>Coarse media can mark or warp it</td></tr>
+<tr><td>Concrete, epoxy floors and pool shells</td><td>Dustless (wet) abrasive blasting</td><td>Texture changes, so approve a test area</td></tr>
+<tr><td>Brick and stone</td><td>Micro or soda blasting after a test patch</td><td>Coarse sand can strip the hard face for good</td></tr>
+<tr><td>Machinery and sensitive areas</td><td>Dry ice blasting</td><td>No blasting media left behind to clean up</td></tr>
+</tbody></table>
 <p>See also <a href="/guides/pool-shell-sandblasting-and-prep/">pool shell sandblasting and prep</a>. Our guide <a href="/guides/sandblasting-vs-soda-vs-dry-ice-blasting/">sandblasting vs soda vs dry ice blasting</a> compares them in detail. Where blasting is not needed, <a href="/industrial-power-washing/">hot-water pressure washing</a> may be enough.</p>
 <h2>How a sandblasting job works</h2>
 <ol class="ticks">
@@ -324,21 +328,34 @@ svc("sandblasting-services",
 <li><strong>Protect and blast</strong> — surrounding surfaces are protected and dust is controlled with wet (dustless) blasting where needed.</li>
 <li><strong>Clean up</strong> — spent media and debris are removed and the surface is left ready for the next trade.</li>
 </ol>
+<h2>Sandblasting before painting</h2>
+<p>Most people who ask for "sandblast and paint" need two jobs in the right order. We do the first: stripping the rust or old coating and leaving the surface clean and ready for your painter or coating contractor. Tell us which coating is going on, because the product data sheet normally states how clean and how rough the surface must be, and that decides the media. Book the painter close to the blasting date, since bare steel left in damp air will show rust again.</p>
+<h2>What to send for a sandblasting quote</h2>
+<ul class="ticks">
+<li>Photos of the whole area and a close-up of the rust, paint or stain</li>
+<li>Rough dimensions, or the number and size of pieces such as railings and gates</li>
+<li>What the surface is (steel, aluminium, concrete, brick, stone) and what will go on it afterwards</li>
+<li>Access: height, parking for the mobile unit, and anything close by such as windows, cars, a pool or neighbours</li>
+<li>The building's age if old paint is coming off, since older paint can contain lead and should be tested first; see <a href="/paint-removal/">paint removal</a></li>
+</ul>
+<p>Send them through the <a href="/contact/">quote form</a> or to info@livingwater-pws.com and we reply with a fixed written price, after a site visit if the job needs one.</p>
 <h2>What affects the price of sandblasting?</h2>
 <p>Every blasting job is quoted after seeing it. The main factors are the area, the surface (steel, brick, concrete or pool shell), what is being removed and how thick it is, the media required, access and height, containment and protection needs, and clean-up of spent media. See our <a href="/pressure-washing-prices-toronto/">pricing page</a> for how quotes work.</p>
 <h2>Sandblasting across Toronto and the GTA</h2>
-<p>Our mobile units are based in Vaughan and travel to <a href="/pressure-washing-toronto/">Toronto</a>, <a href="/pressure-washing-scarborough/">Scarborough</a>, <a href="/pressure-washing-vaughan/">Vaughan</a>, <a href="/pressure-washing-mississauga/">Mississauga</a>, <a href="/pressure-washing-oakville/">Oakville</a>, <a href="/pressure-washing-milton/">Milton</a>, <a href="/pressure-washing-burlington/">Burlington</a>, <a href="/pressure-washing-hamilton/">Hamilton</a> and the rest of the <a href="/service-areas/">GTA</a>.</p>
+<p>Our mobile units are based in Vaughan and travel to <a href="/pressure-washing-toronto/">Toronto</a>, <a href="/pressure-washing-north-york/">North York</a>, <a href="/pressure-washing-etobicoke/">Etobicoke</a>, <a href="/pressure-washing-scarborough/">Scarborough</a>, <a href="/pressure-washing-vaughan/">Vaughan</a>, <a href="/pressure-washing-markham/">Markham</a>, <a href="/pressure-washing-mississauga/">Mississauga</a>, <a href="/pressure-washing-oakville/">Oakville</a>, <a href="/pressure-washing-milton/">Milton</a>, <a href="/pressure-washing-burlington/">Burlington</a>, <a href="/pressure-washing-hamilton/">Hamilton</a> and the rest of the <a href="/service-areas/">GTA</a>.</p>
 """,
     photos=["dustless-sandblasting-concrete", "media-blasting-stone-technician", "heritage-building-contained-blasting", "concrete-retaining-wall-blasting-before-1|concrete-retaining-wall-blasting-after-1", "sandblasting-on-a-modern-home-3", "limestone-mansion-facade-restoration-7", "technician-abrasive-blasting-the-inside-of-a-pool-shell", "paint-stripping-on-a-painted-brick-home-before-1|paint-stripping-on-a-painted-brick-home-after-1"],
     faqs=[("Is sandblasting safe for brick?", "It can be, with the right media and pressure. Soft or heritage brick often needs micro blasting or soda blasting instead of sand. We assess first and test a small area."),
           ("What is dustless sandblasting?", "Dustless blasting mixes water with the abrasive media so dust is captured at the surface, making it cleaner and safer for occupied or urban sites."),
           ("Do you blast swimming pools?", "Yes. We blast concrete pool shells to remove failing paint so they can be repainted."),
-          ("Do you offer sandblasting in Hamilton, Mississauga, Oakville and Milton?", "Yes. Our sandblasting units are mobile and work across Toronto and the GTA, including Hamilton, Mississauga, Oakville, Milton, Burlington, Vaughan and Scarborough."),
+          ("Do you offer sandblasting in Hamilton, Mississauga, Oakville and Milton?", "Yes. Our sandblasting units are mobile and work across Toronto and the GTA, including Hamilton, Mississauga, Oakville, Milton, Burlington, Vaughan, North York, Etobicoke and Scarborough."),
           ("How much does sandblasting cost?", "It depends on the area, the surface, what is being removed, the media, access and containment. Every job gets a free fixed written quote after we see photos or the site."),
           ("Do you offer mobile sandblasting in Toronto?", "Yes. Our sandblasting and dustless blasting units are mobile and come to your site anywhere in Toronto and the GTA, from our base in Vaughan. Call (416) 663-8000 or email info@livingwater-pws.com with photos for a free fixed written quote."),
           ("Can you sandblast metal railings, gates and machinery?", "Yes. We blast steel and aluminium to remove rust, scale and old paint so the metal is ready for a new coating, including railings, gates, structural steel, machinery and tanks. Media and pressure are matched to the metal so the substrate is not damaged."),
           ("Are you a soda blasting and media blasting contractor?", "Yes. Besides sandblasting we offer soda, micro and dry ice blasting, and choose the media for each surface: gentler media for brick, stone and surfaces that must keep their face, and abrasive blasting for heavy rust and coatings on steel and concrete."),
-          ("Which is better, dry ice blasting or sandblasting?", "It depends on the job. Sandblasting suits hard surfaces and heavy rust or coatings; dry ice blasting leaves no abrasive waste and suits equipment and sensitive areas. We recommend the method after assessing the surface.")],
+          ("Which is better, dry ice blasting or sandblasting?", "It depends on the job. Sandblasting suits hard surfaces and heavy rust or coatings; dry ice blasting leaves no abrasive waste and suits equipment and sensitive areas. We recommend the method after assessing the surface."),
+          ("Do you sandblast and paint?", "We do the sandblasting and surface preparation, and leave the metal, masonry or concrete clean and ready for your painter or coating contractor. Book the painter close to the blasting date, because bare steel starts to rust again in damp air."),
+          ("Does sandblasting damage concrete?", "It removes the smooth outer layer and leaves a rougher texture, which is what a new coating needs. On concrete that will stay visible, we blast a small test area first so you can approve the look.")],
     service_type="Sandblasting")
 
 svc("brick-cleaning-paint-removal",
@@ -799,12 +816,12 @@ svc("graffiti-removal",
 svc("stone-restoration",
     group="special", nav="Stone Restoration", short="Stone",
     title="Stone Cleaning Toronto | Natural Stone Restoration",
-    desc="Stone cleaning in Toronto & the GTA: marble, granite, limestone, sandstone and precast for homes, commercial and heritage buildings. Free fixed quotes.",
+    desc="Stone cleaning in Toronto & the GTA: limestone, marble, granite, stone cladding, facades, steps and patios, cleaned after a test patch. Free fixed quotes.",
     h1="Stone Cleaning & Restoration in Toronto & the GTA",
     sub="Marble, granite, limestone, sandstone, natural stone and precast brought back to life without damage.",
     hero="ornamental-balcony-stone-restoration", card="stone-house-exterior-cleaning",
     card_text="Marble, granite, limestone, sandstone and precast restored without damaging the surface.",
-    answer="Living Water cleans and restores natural stone — marble, granite, limestone, sandstone and precast — on homes, commercial buildings and heritage properties across Toronto and the GTA, removing stains, mineral deposits and organic growth with methods matched to the stone. It suits homeowners, property managers and heritage owners, and every job starts with an assessment of the stone. Based in Vaughan since 1998, $5M insured and WSIB covered, with free fixed written quotes: call (416) 663-8000.",
+    answer="Living Water cleans and restores natural stone — marble, granite, limestone, sandstone, stone cladding and precast — on homes, commercial buildings and heritage properties across Toronto and the GTA, removing stains, mineral deposits and organic growth with methods matched to the stone. It suits homeowners, property managers and heritage owners, and every job starts with an assessment of the stone. Based in Vaughan since 1998, $5M insured and WSIB covered, with free fixed written quotes: call (416) 663-8000.",
     body="""
 <p>Stone collects dirt, stains, mineral deposits and organic growth over time, and heavy-handed cleaning can permanently damage it — especially older or softer stone. Living Water has built a reputation for bringing old, discoloured stone back to life.</p>
 <h2>Stone restoration services</h2>
@@ -815,6 +832,19 @@ svc("stone-restoration",
 <p>For a step-by-step look at safe methods, and what to avoid on acid-sensitive stone, read our guide on <a href="/guides/how-to-clean-limestone-and-natural-stone/">how to clean limestone and natural stone</a>.</p>
 <h2>How a stone cleaning job works</h2>
 <ol class="ticks"><li><strong>Assess the stone.</strong> We identify the stone and the problem: dirt, organic growth, mineral deposits, salt, rust or old coatings.</li><li><strong>Test a small area.</strong> The gentlest effective method and cleaner are confirmed first.</li><li><strong>Clean with the right method.</strong> pH-appropriate products and low pressure on soft or acid-sensitive stone, hot water or stronger methods only on stone that can take them.</li><li><strong>Treat stains.</strong> Rust, efflorescence and salt are treated separately; see <a href="/efflorescence-removal/">efflorescence removal</a> and <a href="/metal-restoration/">rust removal</a>.</li><li><strong>Seal where it helps.</strong> Patios and pool coping are often sealed afterwards; see <a href="/paver-stone-sealing/">paver and stone sealing</a>.</li></ol>
+<h2>Limestone cleaning, marble, granite and other stone</h2>
+<table><thead><tr><th>Stone</th><th>How we clean it</th><th>What to avoid</th></tr></thead><tbody>
+<tr><td>Limestone and marble</td><td>pH-appropriate cleaner, soft brushing, low-pressure rinse</td><td>Acids, including vinegar and brick acid, which etch the face</td></tr>
+<tr><td>Sandstone</td><td>Lowest pressure that works, after a test patch</td><td>High pressure and coarse blasting, which wear the surface away</td></tr>
+<tr><td>Granite</td><td>Hard and dense, so it takes a stronger wash</td><td>Harsh treatment of polished faces</td></tr>
+<tr><td>Flagstone</td><td>Controlled pressure along the stone, joints checked first</td><td>Close, high pressure that flakes layers and empties joints</td></tr>
+<tr><td>Precast and cast stone</td><td>Treated as acid-sensitive until a test shows otherwise</td><td>Strong acid cleaners</td></tr>
+</tbody></table>
+<h2>Stone cladding and stone facade cleaning</h2>
+<p>Stone cladding is a thin layer of natural or manufactured stone fixed to the wall behind it, so the joints, fixings and edges matter as much as the stone. We check for loose pieces and open joints, test the cleaner in a hidden spot, then wash with controlled pressure and keep water from being driven behind the panels. If the cladding is a manufactured product, send us the brand if you know it, so its cleaning instructions can be followed.</p>
+<p>Common cladding problems are rust streaks from metal fixings and railings, white mineral deposits, and green growth on shaded walls. See two finished jobs: <a href="/projects/stone-cladding-cleaning/">a long stone cladding wall below a glass railing</a> and <a href="/projects/rust-stain-removal-on-stone-cladding/">rust streaks removed from stone cladding on a modern home</a>. For whole commercial elevations, start with our <a href="/guides/building-facade-cleaning-planning-guide/">building facade cleaning guide</a>.</p>
+<h2>When to clean stone in Toronto</h2>
+<p>Outdoor stone is washed in above-freezing weather, because water that soaks into porous stone and freezes can crack or flake it. Spring is a good time to clear road salt from steps and walkways, and late spring to early fall suits facades and any stone that will be sealed, since it has to dry fully first. Winter is a good time to send photos and book.</p>
 <h2>Stone we clean</h2>
 <p>Marble, granite, limestone, sandstone, flagstone, precast stone and stone cladding, on walkways, steps, patios, pool coping, facades and monuments. Heritage buildings follow the approach on our <a href="/historical-remediation/">heritage restoration</a> page, and masonry on new builds is covered for <a href="/masonry-cleaning-for-home-builders/">home builders</a>.</p>
 <h2>What affects the price of stone cleaning</h2>
@@ -827,6 +857,9 @@ svc("stone-restoration",
           ("Should natural stone be sealed?", "Often, yes — especially patios and pool coping. Sealing helps resist staining. We advise based on the stone type and use."),
           ("Who does stone cleaning in Toronto?", "Living Water Pressure Wash Services, based in Vaughan and working since 1998, cleans natural stone, precast and stone facades for homes, commercial buildings and heritage properties across Toronto and the GTA. It is $5M insured and WSIB covered, and quotes are free and fixed in writing: call (416) 663-8000."),
           ("Can you remove rust or salt stains from stone?", "Yes. Rust, efflorescence and road salt are treated with products chosen for the stone, after a test patch, because the wrong acid can etch limestone and marble."),
+          ("Can you pressure wash stone cladding?", "Yes, at controlled pressure and after a check for loose pieces and open joints. Too much pressure can force water behind the cladding or dislodge it, so we test a hidden spot first and let the cleaner do most of the work."),
+          ("Can limestone be pressure washed?", "Only gently. Limestone is fairly soft and acid-sensitive, so it is cleaned with a pH-appropriate product, a soft brush and a low-pressure rinse. High pressure can erode the face and acid cleaners etch it."),
+          ("How much does stone cleaning cost in Toronto?", "It depends on the type of stone, the area, the staining, access and height, and whether sealing is added. Living Water gives a free fixed written quote from photos or a site visit, so you know the price before work starts."),
           ("Do you clean monuments and statues?", "Yes. Monuments, memorials and statues are cleaned with gentle, conservation-appropriate methods.")],
     service_type="Stone restoration")
 
