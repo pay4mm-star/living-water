@@ -175,7 +175,7 @@ svc("commercial-power-washing",
 <h2>Wash water and runoff</h2>
 <p>Municipal sewer bylaws restrict what can enter storm drains. We plan how wash water will be directed or recovered during the site walk, based on the property's drainage and the local rules, and confirm the approach with the property manager before work starts.</p>
 <h2>Storefront, sidewalk and sign cleaning</h2>
-<p>Clean entrances bring customers in. We wash storefronts, sidewalks, patios and signage, remove gum and grease stains, and clean dumpster pads and drive lanes, early in the morning or after hours so your business stays open.</p>
+<p>Clean entrances bring customers in. We wash storefronts, sidewalks, patios and signage, remove gum and grease stains, and clean dumpster pads and drive lanes, early in the morning or after hours so your business stays open. Our guide on <a href="/guides/how-to-clean-commercial-signs/">how to clean commercial signs</a> covers methods by material and the ghost lettering left when an old sign comes down.</p>
 <h2>Commercial pressure washing services</h2>
 <p>Most commercial jobs combine several services, quoted together on one written scope:</p>
 <ul class="ticks">

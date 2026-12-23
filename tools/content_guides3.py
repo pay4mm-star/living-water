@@ -1893,4 +1893,78 @@ dict(slug="remove-mortar-smears-from-brick",
             ("Who offers hot water pressure washing in Toronto?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, uses hot-water equipment on garages, sidewalks, plazas, warehouse floors, loading docks and heavy equipment across Toronto and the GTA. It is $5M insured and WSIB covered; call (416) 663-8000 or email info@livingwater-pws.com for a free fixed written quote."),
         ],
     ),
+    dict(
+        slug="how-to-clean-commercial-signs",
+        title="How to Clean Commercial Signs and Remove Ghost Lettering",
+        meta="How to clean commercial signs safely: the right method for metal, acrylic, painted and concrete signs, plus how to remove ghost lettering from an old sign.",
+        hero="commercial-building-sign-cleaning-video-1-poster",
+        related=["commercial-power-washing", "graffiti-removal", "paint-removal"],
+        answer="Clean most commercial signs with low pressure, a mild cleaner, a soft brush and a full rinse, and keep water away from lighting, wiring and seams. Concrete and stone signs can take controlled pressure after a test patch. When an old sign comes down, the ghost lettering left behind is usually dirt and weathering around the letters, so washing the whole panel, not just the letters, is what makes it even out.",
+        body="""
+<h2>First, find out what the sign is made of</h2>
+<p>A sign is often several materials in one: a metal frame, a plastic face, vinyl lettering, sealant and wiring. The weakest one sets the method. Before any water goes on it, check these points from the ground or from safe access:</p>
+<ul class="ticks">
+<li><strong>Face:</strong> acrylic or other plastic, painted metal, bare metal, concrete, stone or brick.</li>
+<li><strong>Lettering:</strong> cut into the surface, painted, applied vinyl, or separate raised letters on mounts.</li>
+<li><strong>Condition:</strong> peeling film, flaking paint, cracked plastic, loose letters or failed sealant. Washing will make each of these worse.</li>
+<li><strong>Power:</strong> whether the sign is lit, and where it is switched off.</li>
+<li><strong>Soiling:</strong> traffic film, road salt, algae, bird droppings, rust streaks or graffiti. Each needs a different cleaner.</li>
+</ul>
+
+<h2>Cleaning method by sign type</h2>
+<table>
+<tr><th>Sign type</th><th>Usual approach</th><th>What to avoid</th></tr>
+<tr><td>Acrylic and plastic faces</td><td>Low-pressure rinse, mild cleaner, soft cloth or brush, rinse again</td><td>Solvents, abrasive pads and dry wiping, which can haze or scratch the face</td></tr>
+<tr><td>Vinyl lettering and printed film</td><td>Gentle wash by hand, rinsing across the edges at low pressure</td><td>A jet aimed at an edge, which can lift the film</td></tr>
+<tr><td>Painted metal panels and frames</td><td>Low pressure with a cleaner suited to the finish</td><td>High pressure or strong heat, which can lift paint</td></tr>
+<tr><td>Raised letters on a wall</td><td>Hand cleaning around the letters, controlled rinse on the wall behind</td><td>Forcing water behind mounts or into wiring holes</td></tr>
+<tr><td>Concrete, precast and stone signs</td><td>Test patch, then controlled pressure washing of the full panel</td><td>A narrow tip held too close, which etches lines you can see from the road</td></tr>
+<tr><td>Signs painted on brick</td><td>Gentle test patch first, and a decision on whether the lettering should stay</td><td>Blasting or strong removers before you know if the paint is wanted or historic</td></tr>
+</table>
+<p>If you are not sure whether a surface can take pressure at all, start with our guide on <a href="/guides/can-pressure-washing-damage-surfaces/">whether pressure washing can damage surfaces</a>.</p>
+
+<h2>How to clean a commercial sign, step by step</h2>
+<ol>
+<li><strong>Switch off the power.</strong> Lit signs should be off and isolated before cleaning. Anything inside the cabinet, such as lamps, drivers or wiring, is work for a sign company or electrician, not for a wash crew.</li>
+<li><strong>Plan the access.</strong> Many storefront signs sit above a door or a public sidewalk. The area below needs to be closed off, and higher signs need proper equipment rather than a stretched ladder.</li>
+<li><strong>Test a small spot.</strong> Pick a low corner, let it dry and look at it in daylight. Check for colour change, haze or lifting edges.</li>
+<li><strong>Rinse off loose grit.</strong> Grit rubbed across plastic or paint is what causes most scratches.</li>
+<li><strong>Apply the cleaner and give it time.</strong> Work from the bottom up so runs do not streak a dry, dirty face.</li>
+<li><strong>Brush softly, then rinse from the top down.</strong> Keep the spray moving and angled away from seams, vents and wiring entries.</li>
+<li><strong>Look again when it is dry.</strong> Wet surfaces hide stains, especially on concrete.</li>
+</ol>
+
+<h2>How to remove ghost lettering after an old sign comes down</h2>
+<p>When a tenant leaves and the letters are removed, their outline often stays on the wall. While the sign was up, the letters sheltered the surface behind them and the rest of the wall collected grime, algae and weathering. Take the letters away and the difference shows as a readable shadow, along with the old mounting holes.</p>
+<ul class="ticks">
+<li><strong>Clean the whole panel, not just the letters.</strong> Scrubbing only the outline leaves a clean patch in the same shape. Work to a natural break such as a joint, a corner or the edge of the band.</li>
+<li><strong>Use controlled, even passes.</strong> On concrete, keeping the same distance and speed prevents stripes. The hard line between washed and unwashed concrete shows how much of the shadow was dirt.</li>
+<li><strong>Treat what is left by cause.</strong> Adhesive, rust from old mounts and paint each need their own remover. Paint that has soaked in is a <a href="/paint-removal/">paint removal</a> job.</li>
+<li><strong>Expect some limits.</strong> If the wall has faded in the sun or worn unevenly for years, washing will reduce the ghost but may not erase it.</li>
+<li><strong>Deal with the holes.</strong> Washing makes mounting holes easier to see. Have them patched once the surface is clean and dry, so the repair can be matched to the real colour.</li>
+</ul>
+<p>The photo at the top of this page shows our technician doing this on a concrete building sign. The <a href="/projects/commercial-sign-cleaning/">commercial sign cleaning project</a> has video of the same work.</p>
+<p>Timing matters for landlords. Clean the sign band after the old sign is removed and before the new one is installed, while the whole panel can be reached.</p>
+
+<h2>Graffiti on a sign</h2>
+<p>Do not start with a strong solvent. Many removers that work on metal or concrete will cloud plastic or dissolve printed film. The right remover depends on the face, and on some vinyl signs replacing the panel is the better option. Speed still helps, because Toronto expects owners to keep private property free of graffiti. See <a href="/graffiti-removal/">graffiti removal</a> for methods by surface and how the bylaw works.</p>
+
+<h2>Toronto conditions: salt, traffic film and freezing weather</h2>
+<p>Low monument signs near driveways and roads take the worst of the winter: salt spray, slush and sand thrown up by plows and traffic. Signs higher on the building collect a grey traffic film, and shaded sides can grow algae.</p>
+<p>In winter, rinse water is the main problem. It can freeze on the sidewalk below the sign, and it can freeze inside seams. Exterior sign cleaning is best left for a mild spell, with a more thorough wash in spring once salting has stopped. It fits well with the other work on our <a href="/guides/spring-pressure-washing-checklist-toronto/">spring pressure washing checklist</a>.</p>
+
+<h2>How often should business signs be cleaned?</h2>
+<p>Go by condition, not a fixed date. A sign beside a busy road may need attention every spring, while one on a quiet office building can go longer. Look at it from where customers see it, by day and, if it is lit, after dark, when a dirty face looks dull and patchy. Plazas and multi-tenant buildings usually get the best value by cleaning all the signs in one visit with the storefronts and sidewalks.</p>
+
+<h2>When to call a contractor</h2>
+<p>A small plastic sign at eye level is a reasonable job for your own staff. Call a contractor when the sign is above a public walkway, when the panel is concrete or stone, when old lettering has to be evened out, or when several units need doing together. Living Water washes storefronts, signage and sidewalks as part of <a href="/commercial-power-washing/">commercial pressure washing</a>, early in the morning or after hours. Send photos, the approximate height and the material if you know it, and we will give you a free fixed written quote. <a href="/pressure-washing-prices-toronto/">Our pricing page</a> explains what affects the cost.</p>
+""",
+        faqs=[
+            ("Can you pressure wash a commercial sign?", "It depends on the material. Concrete and stone signs can usually be washed at controlled pressure after a test patch. Plastic faces, vinyl lettering and painted metal need low pressure, a mild cleaner and a soft brush, with water kept away from seams and wiring."),
+            ("How do you remove ghost lettering from a building?", "Wash the entire panel or sign band evenly instead of only the letter outlines, then treat any remaining adhesive, rust or paint separately. Most of the shadow is often dirt around the old letters. Fading or uneven wear in the wall itself may still show faintly after cleaning."),
+            ("How do you clean an illuminated sign?", "Switch it off and isolate the power first, then clean only the outside face with low pressure and a mild cleaner. Lamps, wiring and the inside of the cabinet should be left to a sign company or electrician."),
+            ("Can signs be cleaned in winter in Toronto?", "Only when conditions allow. Rinse water can freeze on the sidewalk below and in the seams of the sign, so exterior work is best done in a mild spell, with a full wash in spring after salting stops."),
+            ("Who cleans commercial signs in Toronto?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, cleans building signs, storefronts and sidewalks across Toronto and the GTA. It is $5M insured and WSIB covered, and works early mornings or after hours. Call (416) 663-8000 or email info@livingwater-pws.com for a free fixed written quote."),
+        ],
+    ),
 ]
