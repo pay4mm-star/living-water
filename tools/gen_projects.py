@@ -106,6 +106,8 @@ def project_page(p):
     loc = f" in {p['location']}" if p.get("location") else ""
     summary = p.get("description") or f"{svc['nav'] if svc else 'Cleaning and restoration'} project{loc} completed by Living Water Pressure Wash Services."
     faqs = (svc["faqs"][:3] if svc else [])
+    mate = next((q for q in PROJECTS if q["slug"] == p.get("same_site")), None)
+    mate_html = f'<p>We also worked on another part of this property: see the <a href="/projects/{mate["slug"]}/">{esc(mate["title"].lower())} project</a>.</p>' if mate else ""
     faq_html = ('<h2>Common questions about ' + esc(svc["nav"].lower()) + '</h2>' + "".join(f'<details class="faq"><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in faqs)) if faqs else ""
     body = f"""
 <section class="page-hero"><picture>{hero_img(hero)}</picture>
@@ -113,6 +115,7 @@ def project_page(p):
 <section><div class="wrap layout"><article class="prose">
 <p class="answer">{esc(summary)}</p>
 <div class="facts"><dl>{facts}</dl></div>
+{mate_html}
 {('<h2>Before &amp; after</h2><div class="grid ' + ('g2' if len(p["pairs"]) > 1 else '') + '">' + pairs + '</div>') if pairs else ""}
 {('<h2>On the job</h2><div class="grid g2">' + photos + '</div>') if photos else ""}
 {('<h2>Video</h2><div class="grid g2 vids">' + "".join(video_tag(v, p["title"]) for v in p["videos"]) + '</div>') if p["videos"] else ""}
@@ -127,6 +130,7 @@ def project_page(p):
     ld_ = {k: v for k, v in ld_.items() if v}
     title = f"{p['title']}{loc} | Living Water"
     vlds = [video_ld(p, v, i) for i, v in enumerate(p["videos"], 1)]
+    if len(title) > 60: title = f"{p['title']}{loc}"  # keep the location, drop the brand
     if len(title) > 60: title = p["title"][:60]
     page(path, title, meta_desc(p, svc, summary), body, schema=[ld_, crumbs_ld(trail)] + ([faq_ld(faqs)] if faqs else []) + vlds, preload=hero, priority="0.7", crumbs=True)
 

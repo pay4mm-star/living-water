@@ -2,10 +2,10 @@
  "slug": "interlock-driveway-pressure-washing",
  "title": "Interlock driveway pressure washing",
  "service": "driveway-interlock-cleaning",
- "location": "",
+ "location": "North York",
  "date": "",
  "added": "2026-12-24",
- "description": "A large interlock paver driveway with brown dirt and staining across the pavers and joints, pressure washed and rinsed back to its light grey colour.",
+ "description": "A large interlock paver driveway in North York with brown dirt and staining, pressure washed and rinsed back to its light grey colour.",
  "pairs": [
   [
    "interlock-driveway-pressure-washing-before-1",
@@ -13,5 +13,6 @@
   ]
  ],
  "photos": [],
- "videos": []
+ "videos": [],
+ "same_site": "concrete-basement-stairs-cleaning"
 }
