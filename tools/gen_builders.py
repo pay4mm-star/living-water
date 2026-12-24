@@ -7,6 +7,10 @@ BLD_FAQS = [
      "It removes the mortar smears, cement residue, construction dust, rust marks and efflorescence left on new brick, stone and precast once the masons finish, using cleaners and pressure matched to each material and tested first, so the exterior is ready for inspection, closing and the buyer's first look."),
     ("Do you also clean masonry on existing homes and renovations?",
      "Yes. Post-construction cleaning is one part of our masonry work; we also clean brick and stone on existing homes, renovations and commercial buildings. See our brick cleaning and paint removal service or call (416) 663-8000."),
+    ("What is the difference between a masonry cleaning company and a mason?",
+     "A mason builds and repairs brick and stone, including laying, repointing and replacing units. A masonry cleaning company removes what is on the surface: mortar smears, cement haze, efflorescence, stains and grime. On a new build the cleaner usually follows the mason, once the mortar has set and cured."),
+    ("Can new masonry be cleaned in winter?",
+     "Exterior masonry is washed in above-freezing weather, because water left in brick or fresh mortar can freeze and damage it. Indoor masonry such as lobbies and stairwells can usually be cleaned year-round, and winter is a good time to send drawings and get a fixed written quote for spring closings."),
     ("What is post-construction masonry cleaning?",
      "It is the final clean of new brick, stone, precast and concrete after the masons and other trades finish. It removes mortar smears and splatter, construction dust, stains, rust marks and efflorescence so the building looks right at inspection and closing."),
     ("Why does new brick and stone get white efflorescence?",
@@ -34,7 +38,7 @@ def builders_page():
     path = BLD_URL
     trail = [("Home", "/"), ("Services", "/power-washing-services/"), ("Brick Cleaning", "/brick-cleaning-paint-removal/"), ("Masonry Cleaning for Home Builders", path)]
     hero = "new-condo-townhome-blocks-in-dark-brick-and-glass-during-construction-"
-    answer = ("Living Water provides post-construction masonry cleaning for home builders across Ontario: removing mortar smears, construction dust, rust marks and white efflorescence from new brick, stone and precast "
+    answer = ("Living Water is a Vaughan-based masonry cleaning company, working since 1998, that provides post-construction masonry cleaning for home builders across Ontario: removing mortar smears, construction dust, rust marks and white efflorescence from new brick, stone and precast "
               "on single homes, townhome blocks and condo towers, scheduled around your trades and ready for final inspection and closing. We carry $5M liability insurance and WSIB clearance, and every project gets a free fixed written quote: call (416) 663-8000 or send the project details below.")
     figs = "".join(photo(k) for k in ["white-efflorescence-on-a-new-dark-brick-corner-before-cleaning", "technician-washing-the-limestone-base-of-a-new-dark-brick-condo",
                                       "boom-lift-set-up-in-front-of-new-condo-townhomes-for-facade-washing", "grey-brick-condo-building-on-a-corner-lot-after-exterior-cleaning",
@@ -55,6 +59,18 @@ def builders_page():
 <h2>Choosing a masonry cleaning company for a new build</h2>
 <p>Most masonry cleaning companies can wash a wall; fewer are set up for active construction sites. When you compare masonry cleaning services for a new home or development, check that the contractor:</p>
 <ul class="ticks"><li><strong>Tests before cleaning:</strong> a small test area on each brick, stone and precast type, because new masonry and limestone can etch or streak with the wrong cleaner.</li><li><strong>Brings the right access:</strong> boom lifts, lift baskets or pole systems for upper storeys and condo podiums.</li><li><strong>Has site paperwork ready:</strong> a Certificate of Insurance and WSIB clearance before day one.</li><li><strong>Works around your trades:</strong> early, late and weekend scheduling, coordinated with the site super.</li><li><strong>Documents the result:</strong> before-and-after photos for your files and the buyer.</li></ul>
+<h2>Masonry cleaning services by type of building</h2>
+<p>This page covers new construction. We clean masonry on older and occupied buildings too, and the method changes with the age of the wall and what is on it:</p>
+<table><thead><tr><th>Your building</th><th>What usually needs cleaning</th><th>Where to start</th></tr></thead><tbody>
+<tr><td>New home, townhome block or condo</td><td>Mortar smears, cement haze, dust, first-season efflorescence</td><td><a href="#builder-quote">Builder quote form</a></td></tr>
+<tr><td>Existing brick home or storefront</td><td>Dirt, soot, stains, algae</td><td><a href="/brick-cleaning-paint-removal/">Brick cleaning</a></td></tr>
+<tr><td>Office, plaza or condo facade</td><td>Traffic grime, salts, staining at height</td><td><a href="/commercial-power-washing/">Commercial pressure washing</a> and the <a href="/guides/building-facade-cleaning-planning-guide/">facade cleaning guide</a></td></tr>
+<tr><td>Century or designated building</td><td>Soot, old paint, organic growth on soft brick</td><td><a href="/historical-remediation/">Heritage restoration</a>, or <a href="/heritage-restoration-vaughan/">Vaughan and King City</a></td></tr>
+<tr><td>Limestone, granite or stone cladding</td><td>Rust streaks, mineral deposits, grime</td><td><a href="/stone-restoration/">Stone cleaning</a></td></tr>
+</tbody></table>
+<h2>What to compare in masonry cleaning quotes</h2>
+<p>Two prices for the same wall can cover very different work. Before you choose, check that each quote says:</p>
+<ul class="ticks"><li>Which elevations are included, and up to what height</li><li>Which cleaner will be used on each material, and that a test area comes first</li><li>Who supplies the lift, the water and the protection for windows and landscaping</li><li>How acid cleaners are neutralised and rinsed, and where the rinse water goes</li><li>What happens if efflorescence comes back while the new masonry is still drying</li><li>Whether the price is fixed or an hourly estimate. Ours is fixed and in writing.</li></ul>
 <h2>What we remove from new masonry</h2>
 <ul class="ticks cols"><li>Mortar smears and splatter</li><li>Construction dust and dirt</li><li>White efflorescence on brick, stone and precast</li><li>Rust and metal run-off stains</li><li>Grout haze and cement residue</li><li>Efflorescence on pavers, steps and copings</li><li>Algae and organic growth on exposed walls</li><li>General soiling before final photos</li></ul>
 <p>Our guide on <a href="/guides/remove-mortar-smears-from-brick/">how to remove mortar smears and haze from new brick</a> explains why testing, pre-wetting and controlled rinsing matter on new masonry.</p>
@@ -109,8 +125,8 @@ def builders_page():
               "areaServed": [{"@type": "AdministrativeArea", "name": "Ontario"}] + [{"@type": "City", "name": a} for a in AREAS],
               "audience": {"@type": "BusinessAudience", "audienceType": "Home builders, townhome and condo developers, general contractors"},
               "offers": {"@type": "Offer", "url": SITE + path + "#builder-quote", "priceCurrency": "CAD", "description": "Fixed written quote per project, unit or block"}}
-    page(path, "Masonry Cleaning Services for Home Builders | Ontario",
-         "Post-construction masonry cleaning services for Ontario home builders: mortar, dust and efflorescence removed from new brick, stone and precast. Fixed quotes.",
+    page(path, "Masonry Cleaning Company Ontario | Services for Builders",
+         "Masonry cleaning company for Ontario home builders, contractors and property owners: mortar, dust and efflorescence cleaned off brick, stone and precast.",
          body, schema=[svc_ld, crumbs_ld(trail), faq_ld(BLD_FAQS)], preload=hero, priority="0.9", crumbs=True)
 
 

@@ -102,6 +102,10 @@ HV_FAQS = [
      "It depends on the property. Vaughan has four Heritage Conservation Districts (Kleinburg-Nashville, Maple, Thornhill and Woodbridge), and properties in them or individually designated under the Ontario Heritage Act may need approval for exterior changes. Ask the City of Vaughan's heritage planning staff before cleaning or paint removal; we can provide test patches and a written scope for the review."),
     ("What about heritage properties in King City and King Township?",
      "King Township keeps a heritage register of designated and listed properties, and designated properties go through a heritage permit process for alterations. Check with the Township's heritage planning staff, then we can prepare a test patch for approval."),
+    ("Who does heritage masonry cleaning in King City?",
+     "Living Water Pressure Wash Services, based next door in Vaughan and working since 1998, cleans heritage brick and stone in King City, Nobleton and Schomberg. Work starts with a hidden test patch and uses low-pressure steam, poultices, tested cleaners or low-pressure soda and micro blasting. It is $5M insured and WSIB covered: call (416) 663-8000."),
+    ("Is brick restoration the same as brick repair?",
+     "No. Restoring brick by cleaning removes soot, paint, salts and growth from masonry that is still sound. Cracked, loose or spalled brick and missing mortar need repair by a mason. Some buildings need both, and we point out damaged areas when we quote the cleaning."),
     ("Can you remove paint from old brick without damaging it?",
      "Usually, yes. We test first, then use paint strippers applied under sheeting, low-pressure rinsing, or low-pressure soda or micro blasting. Paint on older buildings can contain lead, so it is tested before removal and handled with containment."),
     ("Is pressure washing safe for heritage brick?",
@@ -124,6 +128,24 @@ def heritage_vaughan_page():
 <p>High-pressure washing and coarse sandblasting are not used on historic masonry. For the full background, read our guide to <a href="/guides/cleaning-heritage-brick-and-stone-toronto/">cleaning heritage brick and stone</a> and see our main <a href="/historical-remediation/">heritage and historical restoration</a> service.</p>
 <h2>Heritage permits and approvals in Vaughan and King</h2>
 <p>If a property is individually designated (Part IV of the Ontario Heritage Act) or sits inside a Heritage Conservation District (Part V), exterior alterations can need a heritage permit. Whether cleaning or paint removal counts depends on the work and the property, so ask the City of Vaughan's heritage planning staff, or King Township's heritage planning staff for King City, Nobleton and Schomberg, before work starts. We support that review with a test patch, before-and-after photos and a written scope and method with your quote.</p>
+<h2>Heritage masonry in King City and King Township</h2>
+<p>King City, Nobleton and Schomberg are a short drive from our Vaughan base, so we can visit the property, look at the wall and set up a test patch without a long lead time. On older country properties, the brick house is often only part of the job. Stone foundations, garden walls, steps, chimneys and outbuildings age differently, and each may need its own method.</p>
+<p>If the property is designated, or you are not sure whether it is on the Township's heritage register, ask King Township's heritage planning staff before any exterior work. We can then plan the test patch around what they need to see.</p>
+<h2>Brick restoration or brick repair: which does your wall need?</h2>
+<p>People use "brick restoration" for two different jobs. A quick look at the wall usually tells you which one to ask for, and some buildings need both.</p>
+<table><thead><tr><th>What you see</th><th>What it needs</th></tr></thead><tbody>
+<tr><td>Black soot, grime, moss or algae on sound brick</td><td>Heritage cleaning: steam or a tested cleaner at low pressure</td></tr>
+<tr><td>Peeling or old paint over brick</td><td><a href="/paint-removal/">Paint removal</a>, with a lead test first</td></tr>
+<tr><td>White, powdery salts</td><td><a href="/efflorescence-removal/">Efflorescence removal</a>, plus finding where the water gets in</td></tr>
+<tr><td>Crumbling or missing mortar</td><td>Repointing by a mason, with a lime mortar soft enough for old brick</td></tr>
+<tr><td>Cracked, loose or impact-damaged brick, or faces popping off</td><td>Repair or replacement by a heritage mason</td></tr>
+</tbody></table>
+<p>Where a wall needs both, cleaning often comes before repointing so the new mortar can be matched to the clean colour. The exception is a wall with open joints, where water could get inside: those are dealt with first. We point out loose or damaged areas during the quote so you can plan the order.</p>
+<h2>When to book heritage masonry cleaning</h2>
+<p>Exterior wet cleaning of soft historic brick waits for above-freezing weather, because water left in the wall can freeze and break the face. Use the winter for the assessment, photos, lead testing and any heritage approval, so the work can start in spring. Interior brick, such as fireplaces and exposed walls, can be cleaned year-round.</p>
+<h2>What affects the cost of heritage restoration</h2>
+<ul class="ticks"><li><strong>Material and condition</strong>: soft brick, fieldstone and cut stone each limit how the work can be done</li><li><strong>What is coming off</strong>: soot is simpler than several layers of paint, and lead paint needs containment</li><li><strong>Height and access</strong>, including lifts or scaffolding</li><li><strong>Test patches and approvals</strong> the owner, consultant or municipality asks for</li></ul>
+<p>Send photos of each side of the building with a close-up of the problem, and we will reply with the next step towards a free fixed written quote. To see how a finished job looks, visit our <a href="/projects/limestone-mansion-restoration/">limestone mansion</a> and <a href="/projects/victorian-red-brick-house-exterior-cleaning/">Victorian red brick house</a> projects.</p>
 <h2>What we restore</h2>
 <ul class="ticks cols"><li>Heritage brick homes and storefronts</li><li>Fieldstone and cut-stone walls and foundations</li><li>Churches, halls and institutional buildings</li><li>Painted brick returned to bare masonry</li><li>Efflorescence and salt staining</li><li>Soot, carbon and biological growth</li><li>Stone steps, sills and monuments</li><li>Metal railings, fences and ironwork</li></ul>
 <p>Related services: <a href="/paint-removal/">paint removal</a>, <a href="/brick-cleaning-paint-removal/">brick cleaning</a>, <a href="/efflorescence-removal/">efflorescence removal</a>, <a href="/stone-restoration/">stone restoration</a> and <a href="/metal-restoration/">metal restoration</a>.</p>
@@ -134,13 +156,13 @@ def heritage_vaughan_page():
     _aud_page(HV_URL,
               [("Home", "/"), ("Services", "/power-washing-services/"), ("Historical Remediation", "/historical-remediation/"), ("Vaughan & King City", HV_URL)],
               "Heritage Restoration · Vaughan",
-              "Heritage Masonry Cleaning &amp; Historical Restoration in Vaughan",
+              "Heritage Masonry &amp; Historical Restoration in Vaughan and King City",
               "Test-first cleaning and restoration for heritage brick and stone in Kleinburg, Woodbridge, Maple, Thornhill and King City.",
               "heritage-facade-restoration-after",
               "Living Water Pressure Wash Services, based in Vaughan and working since 1998, cleans and restores heritage brick, stone and historic buildings in Vaughan's Kleinburg-Nashville, Maple, Thornhill and Woodbridge heritage districts and in King City, using test patches, low-pressure steam, poultices, tested masonry cleaners and low-pressure soda or micro blasting instead of high pressure. $5M insured, WSIB covered, free fixed written quotes.",
               sections, figs, HV_FAQS,
               "Heritage Restoration Vaughan & King City | Masonry Cleaning",
-              "Heritage masonry cleaning and historical restoration in Vaughan: Kleinburg, Woodbridge, Maple, Thornhill and King City. Test-first, low-pressure methods.",
+              "Heritage masonry cleaning and historical brick restoration in Vaughan, Kleinburg and King City. Test patch first, low-pressure methods, free fixed quotes.",
               [("/historical-remediation/", "Heritage & historical restoration"), ("/guides/cleaning-heritage-brick-and-stone-toronto/", "Heritage cleaning guide"),
                ("/paint-removal/", "Paint removal"), ("/pressure-washing-vaughan/", "Pressure washing in Vaughan"), ("/projects/limestone-mansion-restoration/", "Limestone mansion case study")])
 
