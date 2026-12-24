@@ -688,13 +688,20 @@ def gallery():
     items = []
     proj_keys = set()
     # OWNER RULE: newest before/after pairs (GALLERY_PAIRS, newest first) lead the gallery
+    pair_proj = {(b, a): p for p in PROJECTS for b, a in p["pairs"]}
     for b, a, t, c_ in GALLERY_PAIRS:
-        c = cat_of_key(a); items.append(_tile("pair", f"{c} pairs", _pair_media(b, a), t, c))
+        p = pair_proj.get((b, a))
+        c = cat_of_service(p.get("service")) if p else cat_of_key(a)
+        link = f'<a class="proj-link" href="/projects/{p["slug"]}/" aria-label="View case study: {esc(p["title"])}">View case study →</a>' if p else ""
+        items.append(_tile("pair", f"{c} pairs", _pair_media(b, a), t, c, link))
+    lead_pairs = {(b, a) for b, a, *_ in GALLERY_PAIRS}
     for p in PROJECTS:
         c = cat_of_service(p.get("service"))
         link = f'<a class="proj-link" href="/projects/{p["slug"]}/" aria-label="View case study: {p["title"].replace(chr(34), chr(39))}">View case study →</a>'
         for b, a in p["pairs"]:
-            proj_keys.update([b, a]); items.append(_tile("pair", f"{c} pairs", _pair_media(b, a), p["title"], c, link))
+            proj_keys.update([b, a])
+            if (b, a) in lead_pairs: continue  # already shown at the top
+            items.append(_tile("pair", f"{c} pairs", _pair_media(b, a), p["title"], c, link))
         for v in p["videos"]:
             proj_keys.add(v["poster"]); items.append(_tile("video", f"{c} videos", _video_media(v, p["title"]), p["title"], c, link))
         for k in p["photos"]:
