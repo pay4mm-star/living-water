@@ -1967,4 +1967,86 @@ dict(slug="remove-mortar-smears-from-brick",
             ("Who cleans commercial signs in Toronto?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, cleans building signs, storefronts and sidewalks across Toronto and the GTA. It is $5M insured and WSIB covered, and works early mornings or after hours. Call (416) 663-8000 or email info@livingwater-pws.com for a free fixed written quote."),
         ],
     ),
+    dict(
+        slug="how-to-clean-a-bunded-wall",
+        title="How to Clean a Bunded Wall and Tank Containment Area",
+        meta="How to clean a bunded wall and tank containment area: what to check first, dealing with rainwater and sludge, washing the concrete, and safe wash water plans.",
+        hero="storage-tank-exterior-cleaning-3",
+        related=["industrial-power-washing", "factory-plant-cleaning", "industrial-floor-cleaning"],
+        answer="Clean a bunded wall by identifying what is in the containment area first, closing the drain valve, and having standing water, oil and sludge removed before any washing. Then pre-treat stains, wash the walls and floor from the top down with hot water at controlled pressure, and collect the wash water instead of letting it drain away. Finish by checking the clean concrete for cracks and failed joints.",
+        body="""
+<h2>What a bunded wall is</h2>
+<p>A bunded wall, or bund, is the low wall around a storage tank, drum store or chemical transfer area. With the floor inside it, it forms a basin meant to hold a leak or spill until it can be dealt with. In Ontario the same thing is more often called secondary containment, a containment dike or a containment berm.</p>
+<p>That job changes how it should be cleaned. On a normal concrete pad the aim is to rinse dirt away. Inside a bund, nothing should leave the basin until someone has decided where it may go.</p>
+
+<h2>Why it needs cleaning</h2>
+<ul class="ticks">
+<li><strong>Lost capacity.</strong> Rainwater, melted snow, sludge and leaves all take up space that is meant for a spill.</li>
+<li><strong>Hidden defects.</strong> Cracks, open joints and gaps around pipes cannot be seen under oil film and silt.</li>
+<li><strong>Missed leaks.</strong> On a clean floor a new drip stands out. On a stained one it looks like every other mark.</li>
+<li><strong>Slips.</strong> Operators walk through these areas to read gauges and work valves, and oily concrete with algae on it is slippery.</li>
+<li><strong>Corrosion.</strong> Wet sludge against a tank base or pipe support keeps the steel damp.</li>
+</ul>
+
+<h2>Before any water is used</h2>
+<ol>
+<li><strong>Find out what is in there.</strong> Ask what the tank holds and has held, and read the safety data sheets. Some products react with water or with cleaning chemicals, and for those pressure washing is the wrong method.</li>
+<li><strong>Close and tag the drain valve.</strong> Confirm it is shut before work starts, and again before washing.</li>
+<li><strong>Rule out an active leak.</strong> Fresh product in the bund is a spill to report and stop under your site's procedure, not a cleaning job.</li>
+<li><strong>Check the hazards.</strong> Vapours, ignition sources, poor ventilation and difficult exits all matter. A deep or enclosed containment area may count as a confined space, which your site safety team needs to decide.</li>
+<li><strong>Protect the equipment.</strong> Mark level sensors, pumps, electrical boxes, vents and pipe insulation that must stay dry.</li>
+</ol>
+
+<h2>How to clean a bunded wall, step by step</h2>
+<ol>
+<li><strong>Remove standing liquid first.</strong> Clean-looking rainwater still has to be checked against your site's rules before release. Water with a sheen, colour or smell is collected and handled as contaminated.</li>
+<li><strong>Lift sludge and debris dry.</strong> Shovel, scrape and use absorbent on oil. Every bucket taken out dry is less contaminated water to manage later.</li>
+<li><strong>Test a small area.</strong> Try the cleaner and pressure on a low section, especially if the concrete is coated or already soft at the surface.</li>
+<li><strong>Pre-treat the stains.</strong> Give degreaser time to work on oil. Heavier marks are covered in our guide to <a href="/guides/remove-oil-and-rust-stains-from-concrete/">removing oil and rust stains from concrete</a>.</li>
+<li><strong>Wash from the top down.</strong> Do the top of the wall, then the inside face, then the floor, working toward the low point or sump. Hot water at controlled pressure lifts oily film without cutting into the concrete.</li>
+<li><strong>Collect as you go.</strong> Pump or vacuum wash water from the low point so it never builds up around the tank base.</li>
+<li><strong>Let it dry and inspect.</strong> Look at cracks, wall-to-floor joints, pipe penetrations and coatings, and take dated photos for the maintenance file.</li>
+<li><strong>Put the area back in service.</strong> Return the valve to its normal position and record what was removed and where it went.</li>
+</ol>
+
+<h2>Method by type of build-up</h2>
+<table>
+<tr><th>Build-up</th><th>Usual approach</th><th>Watch for</th></tr>
+<tr><td>Silt, leaves and litter</td><td>Remove dry, then rinse</td><td>Debris blocking the sump or valve</td></tr>
+<tr><td>Oil or fuel film</td><td>Absorbent, degreaser, hot-water wash</td><td>Oily wash water must be collected</td></tr>
+<tr><td>Algae and moss on shaded walls</td><td>Suitable cleaner, low to moderate pressure</td><td>Growth often marks a damp joint</td></tr>
+<tr><td>White salt deposits on the outside face</td><td>Dry brush, then treat as efflorescence</td><td>Water may be moving through the wall</td></tr>
+<tr><td>Hardened product or scale</td><td>Scraping or high-pressure water jetting, after a compatibility check</td><td>Damage to coatings and joint sealant</td></tr>
+<tr><td>Failing coating</td><td>Surface preparation for recoating, not just washing</td><td>Follow the coating supplier's requirements</td></tr>
+</table>
+<p>For the difference between washing and jetting, see <a href="/guides/hydro-jetting-vs-pressure-washing/">hydro jetting vs pressure washing</a>.</p>
+
+<h2>Where the wash water goes</h2>
+<p>This is the part to settle before the crew arrives. Municipal sewer bylaws across the GTA restrict what can enter storm and sanitary sewers, and water from a containment area may carry whatever the tank holds. Agree in writing on four points: who tests the water, where it is stored, who hauls it if it cannot be discharged, and who signs off. Chemical or oily waste normally goes to a licensed waste hauler arranged through the site.</p>
+<p>Never open the drain valve to get rid of wash water quickly. That sends the contents exactly where the wall was built to stop them going.</p>
+
+<h2>Ontario weather and timing</h2>
+<p>Outdoor bunds fill with snow, and a thaw can turn it into a deep pool of dirty meltwater in a day or two. Before winter, clear leaves and sludge so the sump and valve stay usable. In winter, check levels after each thaw. Wash water can freeze on the floor and around valves, so a full wash is best done in a mild spell or in spring.</p>
+<p>Spring is also a sensible time to look for new cracks, because freeze-thaw cycles open up joints. Indoor containment areas can be cleaned at any time of year, and a <a href="/guides/plant-shutdown-cleaning-checklist/">planned plant shutdown</a> is often the easiest slot.</p>
+
+<h2>Mistakes to avoid</h2>
+<ul class="ticks">
+<li>Washing before the liquid and sludge are out, which only makes more contaminated water.</li>
+<li>Mixing cleaners, or using acid on concrete, without checking what the tank holds.</li>
+<li>Using a narrow high-pressure tip on joint sealant and coatings.</li>
+<li>Cleaning the floor and leaving the sump, where most of the residue sits.</li>
+<li>Skipping the inspection afterwards, when defects are easiest to see.</li>
+</ul>
+
+<h2>Planning the work with a contractor</h2>
+<p>Living Water washes storage tanks, plant floors, walls and yards across the GTA as part of <a href="/industrial-power-washing/">industrial pressure washing</a>. If a tank has a containment area, tell us at the site walk so the concrete, the access and the wash water plan can be assessed with your safety team. It often makes sense to wash the tank first and the bund last, since dirty water runs down into it; our <a href="/guides/silo-and-storage-tank-cleaning/">silo and storage tank cleaning guide</a> covers that side. Send the size of the area, what the tank holds and a few photos for a free fixed written quote.</p>
+""",
+        faqs=[
+            ("How do you clean a bunded wall?", "Identify the tank contents, close the drain valve and remove standing liquid and sludge. Then pre-treat stains, wash the wall and floor from the top down with hot water at controlled pressure, collect the wash water at the low point, and inspect the dry concrete for cracks and open joints."),
+            ("What is the difference between a bund and secondary containment?", "A bund is one type of secondary containment: a wall and floor that form a basin around a tank or storage area. Secondary containment is the wider term, and also covers things such as double-walled tanks and spill pallets. In Ontario you will also hear containment dike or berm."),
+            ("Can you drain rainwater out of a bund?", "Only after it has been checked and your site's rules allow it. Water with a sheen, colour or odour should be treated as contaminated and collected. Keep the drain valve closed the rest of the time."),
+            ("How often should a containment area be cleaned?", "Go by condition and your inspection program. Check it after heavy rain and each thaw, remove liquid and debris as they collect, and plan a full wash when residue hides the concrete, before an inspection, or during a shutdown."),
+            ("Who can pressure wash industrial tanks and concrete in the GTA?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, washes storage tanks, plant floors, walls and yards with hot-water equipment. It is $5M insured and WSIB covered. Call (416) 663-8000 or email info@livingwater-pws.com for a site walk and a free fixed written quote."),
+        ],
+    ),
 ]
