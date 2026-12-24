@@ -9,7 +9,8 @@ for _f in sorted(_glob.glob(os.path.join(HERE, "projects", "*.json"))):
     _p["videos"] = [v for v in _p.get("videos", []) if v.get("poster") in M]
     if _p["pairs"] or _p["photos"] or _p["videos"]:
         PROJECTS.append(_p)
-PROJECTS.sort(key=lambda p: p.get("date", ""), reverse=True)
+# "added" (YYYY-MM-DD) keeps new jobs first when the completion date is not known
+PROJECTS.sort(key=lambda p: p.get("added") or p.get("date", ""), reverse=True)
 
 
 def projects_for(service=None, location=None):

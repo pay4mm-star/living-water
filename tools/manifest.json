@@ -4954,5 +4954,224 @@
    320,
    464
   ]
+ },
+ "red-brick-efflorescence-removal-toronto-before-1": {
+  "alt": "Red brick building in Toronto with white efflorescence around the windows before cleaning",
+  "w": 1600,
+  "h": 1140,
+  "sizes": [
+   320,
+   480,
+   640,
+   800,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "red-brick-efflorescence-removal-toronto-after-1": {
+  "alt": "The same red brick wall in Toronto after efflorescence removal",
+  "w": 1600,
+  "h": 1140,
+  "sizes": [
+   320,
+   480,
+   640,
+   800,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "red-brick-efflorescence-removal-toronto-before-2": {
+  "alt": "White efflorescence on red brick around an upper-floor window before removal",
+  "w": 1250,
+  "h": 960,
+  "sizes": [
+   320,
+   480,
+   640,
+   800,
+   960,
+   1250
+  ]
+ },
+ "red-brick-efflorescence-removal-toronto-after-2": {
+  "alt": "Red brick around the same window after efflorescence removal",
+  "w": 1250,
+  "h": 960,
+  "sizes": [
+   320,
+   480,
+   640,
+   800,
+   960,
+   1250
+  ]
+ },
+ "red-brick-efflorescence-removal-toronto-before-3": {
+  "alt": "White salt deposits on red brick walls and piers before cleaning",
+  "w": 1270,
+  "h": 952,
+  "sizes": [
+   320,
+   480,
+   640,
+   800,
+   960,
+   1270
+  ]
+ },
+ "red-brick-efflorescence-removal-toronto-after-3": {
+  "alt": "The same red brick walls and piers after efflorescence cleaning",
+  "w": 1270,
+  "h": 952,
+  "sizes": [
+   320,
+   480,
+   640,
+   800,
+   960,
+   1270
+  ]
+ },
+ "technician-rinsing-efflorescence-off-red-brick-from-a-boom-lift": {
+  "alt": "Technician on a boom lift rinsing white efflorescence off a red brick wall in Toronto",
+  "w": 1536,
+  "h": 2048,
+  "sizes": [
+   320,
+   480,
+   640,
+   800,
+   960,
+   1280,
+   1536
+  ]
+ },
+ "washing-white-efflorescence-off-brick-around-a-window": {
+  "alt": "Washing white efflorescence off red brick around a window from a boom lift",
+  "w": 1536,
+  "h": 2048,
+  "sizes": [
+   320,
+   480,
+   640,
+   800,
+   960,
+   1280,
+   1536
+  ]
+ },
+ "boom-lift-pressure-washing-a-red-brick-facade-toronto": {
+  "alt": "Pressure washing a red brick facade in Toronto from a boom lift",
+  "w": 2048,
+  "h": 1536,
+  "sizes": [
+   320,
+   480,
+   640,
+   800,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "red-brick-facade-during-efflorescence-cleaning": {
+  "alt": "Red brick facade during efflorescence cleaning, with the crew working from a boom lift",
+  "w": 2048,
+  "h": 1536,
+  "sizes": [
+   320,
+   480,
+   640,
+   800,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "rinsing-a-red-brick-wall-above-a-building-entrance": {
+  "alt": "Rinsing a red brick wall above a building entrance from a boom lift",
+  "w": 1536,
+  "h": 2048,
+  "sizes": [
+   320,
+   480,
+   640,
+   800,
+   960,
+   1280,
+   1536
+  ]
+ },
+ "red-brick-building-corner-after-efflorescence-removal": {
+  "alt": "Upper corner of a red brick building in Toronto after efflorescence removal",
+  "w": 2048,
+  "h": 1536,
+  "sizes": [
+   320,
+   480,
+   640,
+   800,
+   960,
+   1280,
+   1600
+  ]
+ },
+ "interlock-driveway-pressure-washing-before-1": {
+  "alt": "Interlock paver driveway with brown dirt and staining before pressure washing",
+  "w": 1040,
+  "h": 780,
+  "sizes": [
+   320,
+   480,
+   640,
+   800,
+   960,
+   1040
+  ]
+ },
+ "interlock-driveway-pressure-washing-after-1": {
+  "alt": "The same interlock paver driveway rinsed clean after pressure washing",
+  "w": 1536,
+  "h": 1152,
+  "sizes": [
+   320,
+   480,
+   640,
+   800,
+   960,
+   1280,
+   1536
+  ]
+ },
+ "concrete-basement-stairs-cleaning-before-1": {
+  "alt": "Concrete basement walkout stairs and landing with dark staining before cleaning",
+  "w": 1367,
+  "h": 1429,
+  "sizes": [
+   320,
+   480,
+   640,
+   800,
+   960,
+   1280,
+   1367
+  ]
+ },
+ "concrete-basement-stairs-cleaning-after-1": {
+  "alt": "The same concrete basement stairs and landing after pressure washing",
+  "w": 1367,
+  "h": 1429,
+  "sizes": [
+   320,
+   480,
+   640,
+   800,
+   960,
+   1280,
+   1367
+  ]
  }
 }
