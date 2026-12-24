@@ -158,6 +158,15 @@ svc("commercial-power-washing",
 <li><strong>Walk-through.</strong> We review the finished areas with you before we leave.</li>
 </ol>
 <p>Salt is the main winter problem on commercial entrances and lots; see <a href="/guides/remove-road-salt-stains-concrete-interlock/">how to remove road salt stains</a> and <a href="/guides/how-often-to-pressure-wash-ontario/">how often to pressure wash in Ontario</a> for timing.</p>
+<h2>Commercial pressure washing in a Toronto winter</h2>
+<p>Yes, commercial pressure washing carries on through a Toronto winter, but the work shifts to surfaces where water will not freeze. Indoor and sheltered areas can be cleaned all season:</p>
+<ul class="ticks">
+<li><a href="/parking-garage-cleaning/">Underground parking garages</a>, ramps and stairwells, where salt and meltwater collect</li>
+<li><a href="/loading-dock-cleaning/">Loading docks</a> and <a href="/warehouse-cleaning/">warehouse floors</a></li>
+<li><a href="/elevator-pit-cleaning/">Elevator pits</a>, which are indoors and often need attention after salt season starts</li>
+<li>Entrances and ramps on above-freezing days, using hot water and controlling runoff so walkways do not ice over</li>
+</ul>
+<p>Facades, plazas and long sidewalk runs are better booked for milder weather, and winter is a good time to get the quote and the spring date in place. More detail: <a href="/guides/winter-pressure-washing-ontario/">can you pressure wash in winter in Ontario?</a></p>
 <h2>Choosing a commercial pressure washing company in Toronto</h2>
 <p>When you hire a commercial pressure washing company, ask for a certificate of insurance and WSIB clearance, confirm after-hours scheduling, and get the scope in writing. Our <a href="/guides/how-to-choose-a-pressure-washing-company-toronto/">checklist for choosing a pressure washing company</a> lists the questions to ask, and we send the COI and WSIB clearance with every commercial quote.</p>
 <h2>Properties we clean</h2>
@@ -200,6 +209,7 @@ svc("commercial-power-washing",
           ("Can you set up a maintenance schedule?", "Yes. Many property managers book seasonal or monthly cleaning for entrances, garages and walkways."),
           ("How do I choose a commercial pressure washing company in Toronto?", "Look for current liability insurance and WSIB clearance, a certificate of insurance naming your property, after-hours scheduling, a written scope and similar completed commercial jobs. See our checklist for choosing a pressure washing company."),
           ('Who offers reliable commercial pressure washing services in Toronto?', 'Living Water Pressure Wash Services has cleaned commercial, condo and industrial properties across Toronto and the GTA since 1998. We carry $5M liability insurance, are WSIB covered, provide a Certificate of Insurance on request and give a fixed written quote before work starts.'),
+          ("Can you do commercial pressure washing in Toronto in winter?", "Yes. Parking garages, loading docks, warehouse floors and elevator pits can be cleaned all winter, and entrances and ramps can be washed with hot water on above-freezing days with the runoff controlled so it does not freeze. Facades and large outdoor areas are better booked for milder weather."),
           ("How do you manage wash water and runoff?", "We plan it during the site walk: wash water is directed or recovered as the property's drainage and local rules require, and we confirm the approach with the property manager before work starts."),
           ("How much does commercial pressure washing cost in Toronto?", "It depends on the area, the type of staining, access, wash-water handling and whether the work is after hours. We walk the site or review photos and give a free, fixed written quote, so the price does not change once the job starts."),
           ('Can you clean several properties on one schedule?', 'Yes. We quote each site and can schedule multiple properties across the GTA together, which suits property managers and businesses with more than one location.'),
