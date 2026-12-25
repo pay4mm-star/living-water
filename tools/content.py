@@ -792,6 +792,8 @@ svc("graffiti-removal",
 <div><h3>Concrete and stone</h3><p>Removers matched to the stone, tested on a small area first, with pressure kept low enough to protect the surface.</p></div>
 <div><h3>Metal</h3><p>Doors, shutters and railings cleaned without stripping the factory finish where possible.</p></div>
 <div><h3>Painted surfaces</h3><p>Where the tag has bonded with the existing paint, we remove what we can and advise when a repaint is the better option.</p></div>
+<div><h3>Glass and storefront windows</h3><p>Spray paint and marker are lifted with a remover and careful hand work, using little water. Tags scratched or acid-etched into the glass are damage to the glass itself, so they do not wash off.</p></div>
+<div><h3>Storefront signs</h3><p>Remover tested on a hidden corner first and rinsed at low pressure, because printed and painted sign faces mark easily. See <a href="/guides/how-to-clean-commercial-signs/">how to clean commercial signs</a>.</p></div>
 </div>
 <h2>Anti-graffiti coatings</h2>
 <p>For walls that get tagged again and again, a clear anti-graffiti coating makes the next removal faster and gentler on the surface. Ask us which coating suits your brick, stone, concrete or metal. The City also recommends better lighting and cameras, limiting access, and planting vines or shrubs against large blank walls to discourage tagging.</p>
