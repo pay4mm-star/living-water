@@ -2049,4 +2049,83 @@ dict(slug="remove-mortar-smears-from-brick",
             ("Who can pressure wash industrial tanks and concrete in the GTA?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, washes storage tanks, plant floors, walls and yards with hot-water equipment. It is $5M insured and WSIB covered. Call (416) 663-8000 or email info@livingwater-pws.com for a site walk and a free fixed written quote."),
         ],
     ),
+    dict(
+        slug="how-to-clean-a-fence",
+        title="How to Clean a Fence: Wood, Vinyl, Composite and Metal",
+        meta="How to clean a fence without damaging it: safe methods for wood, vinyl, composite and metal, removing green algae and grey boards, and the best time in Toronto.",
+        hero="stamped-concrete-garden-path-beside-a-cedar-deck-after-cleaning",
+        related=["deck-fence-cleaning", "residential-power-washing", "metal-restoration"],
+        answer="Clean a fence with a cleaner made for its material, a soft brush and a low-pressure rinse. Wood should be rinsed along the grain so the fibres are not torn, while vinyl and composite mostly need a mild cleaner to loosen green algae and dirt. In Toronto, plan it for a dry stretch between late spring and early fall, and let wood dry fully before any stain or finish goes on.",
+        body="""
+<h2>Why fences get dirty faster than you expect</h2>
+<p>A fence is thin, open to the weather on both sides and close to soil and plants. Rain splashes mud onto the bottom boards, sprinklers keep one side wet, and shaded runs behind sheds and hedges grow green algae. Sun turns unprotected wood grey. In winter, fences near the street also catch road salt and slush.</p>
+<p>That is why one fence often needs two approaches: a light wash on the sunny side, and a proper algae treatment on the shaded side.</p>
+
+<h2>What kind of dirt is it?</h2>
+<table>
+<tr><th>What you see</th><th>Likely cause</th><th>What helps</th></tr>
+<tr><td>Green film, mostly in shade</td><td>Algae</td><td>Cleaner suited to the material, time to work, gentle rinse</td></tr>
+<tr><td>Black spots or patches</td><td>Mildew</td><td>Mildew-rated cleaner and a soft brush</td></tr>
+<tr><td>Silver-grey boards</td><td>Sun and rain wearing the wood surface</td><td>Wood cleaner, followed by a wood brightener if you plan to stain</td></tr>
+<tr><td>Dark streaks below nails and hinges</td><td>Metal reacting with damp wood, or rust</td><td>A stain remover made for wood; replace the rusting hardware</td></tr>
+<tr><td>Brown splash along the bottom</td><td>Soil and mulch</td><td>Rinse, brush and pull the soil back from the boards</td></tr>
+<tr><td>Peeling or blotchy colour</td><td>Old stain or paint failing</td><td>Stripping or sanding; washing alone will not even it out</td></tr>
+</table>
+
+<h2>Before you start</h2>
+<ul class="ticks">
+<li><strong>Check who owns it.</strong> Many Toronto fences sit on or near the property line. Talk to your neighbour before washing, since spray and runoff will reach their side.</li>
+<li><strong>Test for rot.</strong> Press a screwdriver into the base of posts and the bottom rail. Soft wood needs repair, not washing.</li>
+<li><strong>Fix what is loose.</strong> Loose boards and popped nails can move or break under a rinse.</li>
+<li><strong>Protect plants.</strong> Wet the leaves and soil with clean water first, cover delicate plants, and rinse them again afterwards.</li>
+<li><strong>Try a hidden spot.</strong> Test the cleaner and the rinse on a low section and let it dry before doing the rest.</li>
+</ul>
+
+<h2>How to clean a wood fence</h2>
+<ol>
+<li>Brush off cobwebs, loose dirt and leaves with a dry broom.</li>
+<li>Wet the boards lightly so the cleaner does not dry on contact.</li>
+<li>Apply a wood-safe cleaner from the bottom up and leave it for the time on the label. Do not let it dry.</li>
+<li>Scrub stubborn areas with a soft or medium brush, following the grain. Skip wire brushes, which scar the wood and can leave bits of metal that rust.</li>
+<li>Rinse from the top down at low pressure, moving along the board. Keep the spray wide and never hold it in one place.</li>
+<li>Let the fence dry fully, then look for raised fibres and sand them lightly if you plan to stain.</li>
+</ol>
+<p>Too much pressure is the most common mistake on cedar and pressure-treated boards. It cuts soft wood out from between the harder rings and leaves a furry surface with visible wand marks. Our guide on <a href="/guides/can-pressure-washing-damage-surfaces/">whether pressure washing can damage surfaces</a> explains the warning signs.</p>
+
+<h2>How to clean a vinyl or composite fence</h2>
+<p>Vinyl does not rot or need stain, but it shows green algae clearly, especially on white panels. A mild cleaner and a soft cloth or brush remove most of it. Rinse at low pressure and keep the spray away from joints, post caps and the gaps where panels slot together, because water forced inside carries dirt that later runs back out. Abrasive pads dull the surface, and the dull area then holds dirt.</p>
+<p>Composite panels have texture that traps pollen and mildew. Use a suitable cleaner and a soft brush along the pattern, then a gentle rinse, and check the manufacturer's care instructions first. The method is close to the one in our <a href="/guides/how-to-clean-vinyl-siding/">vinyl siding cleaning guide</a>.</p>
+
+<h2>How to clean a metal fence</h2>
+<p>For aluminium and coated steel, a mild cleaner, a soft brush and a rinse are normally enough. Rinse off road salt in spring, since salt left in corners and welds speeds up rust. If wrought iron or steel is already flaking, washing is only the first step. The loose rust has to come off before primer and paint will hold, as explained in our guide to <a href="/guides/rusty-metal-railings-rust-removal/">rusty metal railings</a>.</p>
+
+<h2>Best time to clean a fence in Toronto</h2>
+<ul class="ticks">
+<li><strong>Late spring:</strong> the usual choice. Salt season is over, the wood has thawed and dried, and nights stay above freezing.</li>
+<li><strong>Summer:</strong> good for drying, but work out of direct sun so the cleaner does not dry on the boards.</li>
+<li><strong>Early fall:</strong> suitable if there is enough dry weather left for any stain to cure.</li>
+<li><strong>Winter:</strong> leave wood alone. It stays damp, cleaners work slowly and rinse water freezes. Use the time to plan repairs and get quotes.</li>
+</ul>
+<p>If you are staining, wood usually needs 24 to 48 hours of dry weather after washing, and the stain maker's instructions come first. The order of work is the same as for a deck; see <a href="/guides/deck-cleaning-before-staining-ontario/">deck cleaning before staining</a>.</p>
+
+<h2>How to keep it clean longer</h2>
+<ul class="ticks">
+<li>Keep soil, mulch and firewood away from the bottom boards.</li>
+<li>Trim hedges and vines so air can move along the shaded side.</li>
+<li>Turn sprinkler heads so they do not hit the fence.</li>
+<li>Rinse off early green growth before it spreads across the panel.</li>
+<li>Avoid piling salted snow against wood or metal.</li>
+</ul>
+
+<h2>When to hire someone</h2>
+<p>A short, sound fence is a fair weekend job. It is worth getting help when the fence is long or tall, when both sides need cleaning, when algae is heavy, or when you want an even surface before staining. Living Water cleans wood, vinyl and composite fences as part of <a href="/deck-fence-cleaning/">deck and fence cleaning</a> across Toronto and the GTA. We do the cleaning and preparation, not the staining. The price depends on the length, height, material, condition and access, and you get it as a free fixed written quote. Photos of both sides help.</p>
+""",
+        faqs=[
+            ("Can you pressure wash a wood fence?", "Yes, at low pressure with a wide spray that follows the grain, after a wood-safe cleaner has loosened the dirt. High pressure gouges cedar and pressure-treated boards and leaves raised fibres and stripes."),
+            ("How do you get green algae off a fence?", "Apply a cleaner suited to the fence material, give it time to work, brush softly and rinse at low pressure. Then deal with the cause: trim plants, redirect sprinklers and let more air and light reach the shaded side."),
+            ("How do you clean a vinyl fence?", "Use a mild cleaner with a soft cloth or brush, then rinse at low pressure from the top down. Avoid abrasive pads and do not aim the spray into joints or post caps."),
+            ("How long should a fence dry before staining?", "Wood usually needs 24 to 48 hours of dry weather after cleaning, and longer in cool, damp or shaded spots. Follow the stain manufacturer's instructions."),
+            ("Who cleans fences in Toronto?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, cleans wood, vinyl and composite fences across Toronto and the GTA. It is $5M insured and WSIB covered. Call (416) 663-8000 or email info@livingwater-pws.com for a free fixed written quote."),
+        ],
+    ),
 ]
