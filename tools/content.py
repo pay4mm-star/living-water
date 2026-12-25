@@ -540,7 +540,7 @@ svc("historical-remediation",
 svc("disaster-restoration",
     group="core", nav="Disaster Restoration", short="Disaster",
     title="Fire, Water & Storm Damage Restoration Toronto | 24/7",
-    desc="24/7 fire and water damage restoration in Toronto, Vaughan & the GTA: flood clean-up, storm and wind damage repair, smoke and mould remediation, one contractor.",
+    desc="24/7 fire and water damage restoration in Toronto, North York, Vaughan & the GTA: flood clean-up, storm damage repair, smoke, soot and mould remediation.",
     h1="Fire, Water, Wind & Storm Damage Restoration in Toronto",
     sub="24/7 emergency response to secure, clean and restore your home or business after fire, flood, storm or mould.",
     hero="wind-damage-deck-tree", card="wind-damage-deck-tree",
@@ -557,6 +557,16 @@ svc("disaster-restoration",
 </ol>
 <h2>Water and flood damage restoration</h2>
 <p>Floods, leaks, burst pipes and failed appliances escalate quickly into mould and structural damage. We find and stop the source, extract standing water with industrial pumps and vacuums, dry walls, floors and ceilings with commercial dehumidifiers, then repair drywall, flooring and structural elements. If a pipe has burst, read <a href="/guides/burst-pipe-water-damage-first-steps/">burst pipe water damage: what to do first</a>.</p>
+<h2>Clean, grey or black water: why the source matters</h2>
+<p>The first question on a water loss is where the water came from, because it decides what can be dried and what has to be removed.</p>
+<table><thead><tr><th>Type of water</th><th>Typical source</th><th>What it usually means</th></tr></thead><tbody>
+<tr><td>Clean water</td><td>Burst supply pipe, overflowing sink, melting ice</td><td>Many materials can be dried in place if extraction starts quickly</td></tr>
+<tr><td>Grey water</td><td>Washing machine, dishwasher, sump failure</td><td>Surfaces are cleaned and disinfected; soaked carpet underlay often goes</td></tr>
+<tr><td>Black water</td><td>Sewer backup, floodwater from outside</td><td>Stay out of it. Soaked drywall, insulation and carpet are normally removed</td></tr>
+</tbody></table>
+<p>Time matters too. Clean water that sits for days picks up contamination and is then treated more cautiously.</p>
+<h2>Winter water damage: frozen pipes and sudden thaws</h2>
+<p>Winter losses often show up a day or two late. A pipe freezes and splits during a cold snap, then leaks once it thaws, sometimes in an empty house or behind a finished wall. Quick thaws add wet basements and roof leaks from ice build-up. If you find water, shut off the main valve if you can reach it safely, keep away from wet outlets and panels, and call the 24/7 line at (647) 833-4343.</p>
 <h2>Storm and wind damage restoration in Toronto</h2>
 <p>We inspect for torn roofing, broken windows, stripped siding and hidden structural damage; tarp roofs and board openings to stop water getting in; complete permanent repairs; and recommend upgrades that make the property more resilient to the next storm. Our guide to <a href="/guides/storm-wind-damage-first-steps/">what to do after storm damage</a> covers the first hours step by step.</p>
 <h2>Fire and flood restoration: one contractor from emergency to rebuild</h2>
@@ -566,6 +576,10 @@ svc("disaster-restoration",
 <ul class="ticks"><li><strong>Secure and stabilize the building</strong>: boarding, tarping and water extraction start from the 24/7 line, including after hours.</li><li><strong>Clean up common areas and lower levels</strong>: corridors, stairwells, <a href="/parking-garage-cleaning/">underground parking garages</a> and <a href="/elevator-pit-water-removal/">flooded elevator pits</a>.</li><li><strong>Coordinate with the building</strong>: work is scheduled with management, the elevator contractor and other trades to keep residents and tenants moving.</li><li><strong>Document everything</strong>: photos and a written scope for the board, the building's insurer and unit owners' claims.</li></ul>
 <h2>Fire and flood restoration in Vaughan, North York and Richmond Hill</h2>
 <p>Our office and crews are at 130 Cook's Mill Crescent in Vaughan, so fire, flood and water remediation calls in <a href="/pressure-washing-vaughan/">Vaughan</a> (Woodbridge, Maple, Concord, Thornhill), <a href="/pressure-washing-north-york/">North York</a> (including Willowdale) and <a href="/pressure-washing-richmond-hill/">Richmond Hill</a> are close to home. The process is the same everywhere: secure the property, stop and extract the water, dry and remove smoke and soot, then repair under one written scope.</p>
+<h2>Water and fire damage restoration in Willowdale and North York</h2>
+<p>Willowdale mixes post-war bungalows, large newer homes and condo towers along Yonge Street, and a loss plays out differently in each:</p>
+<ul class="ticks"><li><strong>Older bungalows:</strong> water usually collects in a finished basement, behind panelling and under flooring. Homes of this age can contain asbestos in tiles, plaster or insulation, so suspect materials should be tested before anything is torn out.</li><li><strong>Newer and custom homes:</strong> a leak upstairs can run through ceilings and open stairwells to several floors. Hardwood and built-ins need drying to start early if they are to be saved.</li><li><strong>Condo suites:</strong> call building management or security first, since they control the riser shut-offs and need to check the units below. The corporation's insurance and your own unit policy may each cover different parts.</li></ul>
+<p>Wherever the property is, the call goes to the same 24/7 line, (647) 833-4343. For planned exterior work in the area, see <a href="/pressure-washing-north-york/">pressure washing in North York</a>.</p>
 <h2>Mould removal & remediation</h2>
 <p>Our technicians locate visible and hidden mould and the moisture behind it, contain the area with negative air pressure and barriers, remove affected materials, treat surfaces with EPA-approved antimicrobials, and restore the space.</p>
 <h2>What to do in the first hours after a fire, flood or storm</h2>
@@ -595,6 +609,8 @@ svc("disaster-restoration",
           ("Do you handle storm damage restoration in Toronto?", "Yes. After wind and storm damage we tarp roofs and board openings to stop water getting in, inspect for torn roofing, broken windows, stripped siding and hidden structural damage, then complete permanent repairs."),
           ("Can you restore a property that has both fire and water damage?", "Yes. Water from firefighting often adds water damage to a fire loss. We extract water and dry the structure, remove smoke and soot, then repair, under one written scope."),
           ("Do you do fire and flood restoration in Vaughan?", "Yes. Living Water is based at 130 Cook's Mill Crescent in Vaughan and provides 24/7 fire, flood and water damage restoration in Vaughan, Woodbridge, Maple, Concord and Thornhill, as well as North York, Richmond Hill and the rest of the GTA. Emergency line: (647) 833-4343."),
+          ("Who does water damage restoration in Willowdale and North York?", "Living Water Pressure Wash Services, based in Vaughan and working since 1998, provides 24/7 water, flood and fire damage restoration in Willowdale and across North York: extraction, drying, smoke and soot removal, then repairs. It is $5M insured and WSIB covered. Emergency line: (647) 833-4343."),
+          ("What is black water, and can I clean it up myself?", "Black water is contaminated water, such as a sewer backup or floodwater from outside. Do not clean up more than a very small spill yourself, because it can carry bacteria. Keep people and pets out, and have the water extracted, soaked porous materials removed and the area disinfected."),
           ("Do you handle disaster clean-up for condominium buildings?", "Yes. For condominiums and commercial buildings we secure the building, extract water from units, lower levels, parking garages and elevator pits, remove smoke and soot from common areas, and provide photos and a written scope for the board and its insurer."),
           ("Is flood damage restoration different from water damage restoration?", "The steps are the same: stop the source, extract the water, dry the structure and repair. Flood water from outside or a sewer backup is treated as contaminated, so affected porous materials are more likely to be removed rather than dried in place."),
           ("How are smoke and soot removed after a fire?", "Soot and smoke particles are removed from affected surfaces and zones as part of fire damage restoration, before rebuilding starts. Exterior soot staining on brick or stone is cleaned with masonry-safe methods.")],
@@ -1208,7 +1224,7 @@ svc("paver-stone-sealing", group="sub", parent="stone-restoration", nav="Paver &
 
 svc("parking-garage-cleaning", group="sub", parent="commercial-power-washing", nav="Parking Garage Cleaning", short="Garages",
     title="Parking Garage Pressure Washing & Cleaning Toronto",
-    desc="Parking garage pressure washing & cleaning in Toronto & the GTA: hot water lifts salt and oil in underground garages and parkades, drains flushed, after hours.",
+    desc="Parking garage power washing & cleaning in Toronto & the GTA: hot water lifts salt and oil from underground garages and parking structures, after hours.",
     h1="Parking Garage Pressure Washing & Cleaning in Toronto",
     sub="Winter salt, sand, oil and grime washed out of underground and above-ground garages — scheduled with your residents and tenants in mind.",
     hero="parking-lot-pressure-washing-crew", card="pressure-washer-set-up-in-a-parking-garage",
@@ -1221,8 +1237,21 @@ svc("parking-garage-cleaning", group="sub", parent="commercial-power-washing", n
 <ul class="ticks cols"><li>Hot-water washing of slabs, ramps and drive aisles</li><li>Salt, sand and grit removal</li><li>Oil and <a href="/guides/remove-tire-marks-from-concrete/">tire mark</a> treatment</li><li>Curbs, columns and lower walls</li><li>Trench and floor drain flushing</li><li>Stairwells and vestibules</li><li>Elevator lobby and pit cleaning</li><li>Level-by-level scheduling and signage</li></ul>
 <h2>Built for property managers</h2>
 <ul class="ticks"><li>Certificate of Insurance ($5M CGL) and WSIB clearance with every quote</li><li>Overnight and weekend scheduling, one level or zone at a time</li><li>Before-and-after photos for the board and reserve-fund records</li><li>One contractor for garages and <a href="/elevator-pit-cleaning/">elevator pits</a></li></ul>
-<h2>When to wash a garage</h2>
-<p>Most buildings book a full wash in spring after salt season. High-traffic garages often add a fall wash or a mid-winter flush of entrances and ramps.</p>
+<h2>Parking garage power washing, area by area</h2>
+<p>A garage is not one flat floor. Each part collects something different, so it helps to name the areas you want included when you ask for a quote:</p>
+<table><thead><tr><th>Area</th><th>What builds up</th><th>How it is washed</th></tr></thead><tbody>
+<tr><td>Entrance and ramps</td><td>The heaviest salt, slush and sand, dropped as cars come in</td><td>Hot-water wash from the top down, with the trench drain at the bottom flushed last</td></tr>
+<tr><td>Drive aisles</td><td>Tire marks, fine grit, tracked salt</td><td>Loose grit removed first, then a hot-water wash</td></tr>
+<tr><td>Stalls</td><td>Oil and fluid drips, salt outlines under parked cars</td><td>Oil spots pre-treated; stalls need to be empty, so notice matters most here</td></tr>
+<tr><td>Columns, curbs and lower walls</td><td>Salt splash and exhaust grime</td><td>Rinsed down before the floor, so the dirt goes out with the floor wash</td></tr>
+<tr><td>Drains and catch basins</td><td>Silt that slows drainage and leaves puddles</td><td>Flushed as each zone is finished</td></tr>
+<tr><td>Stairwells and elevator lobbies</td><td>Salt footprints and dust</td><td>Washed with less water, with doors and finishes protected</td></tr>
+</tbody></table>
+<h2>When to wash a garage: a simple yearly plan</h2>
+<ul class="ticks"><li><strong>January to March:</strong> a hot-water flush of the entrance, ramps and main aisles, where salt is heaviest.</li><li><strong>April to May:</strong> the full wash, once road salting has stopped. This is the one to book if you only do one.</li><li><strong>September to October:</strong> a second wash for busy garages, which also clears drains before winter.</li></ul>
+<p>Most buildings want the same few weeks in spring, so winter is a good time to arrange the site visit and get the price in front of the board.</p>
+<h2>Washing before inspections, repairs or line painting</h2>
+<p>Salt crust and oil film hide what is underneath. A wash before an engineer's condition review makes cracks, leaks and rust staining easier to see. Repair, waterproofing and line-painting contractors also need a clean, dry surface to work on. If any of that is planned this year, tell us the date and we will schedule the wash ahead of it, with time for the slab to dry. We do the cleaning; the engineer or repair contractor decides what the concrete needs next.</p>
 <h2>Underground parking garage cleaning in Toronto</h2>
 <p>Underground and multi-level garages collect salt, oil and silt that drains and trench grates can't handle on their own. We wash ramps, drive aisles, stalls, curbs and walls with hot water, clear trench drains, and work level by level so residents can keep parking.</p>
 <h2>Above-ground parking structures and parkades</h2>
@@ -1247,6 +1276,8 @@ svc("parking-garage-cleaning", group="sub", parent="commercial-power-washing", n
           ("Who cleans condo parking garages and parkades in Toronto?", "Living Water Pressure Wash Services cleans underground and above-ground condo parking garages and parkades in Toronto and across the GTA: hot-water washing of slabs and ramps, salt and oil removal and drain flushing, done zone by zone overnight or on weekends. Call (416) 663-8000 or email info@livingwater-pws.com for a free fixed written quote."),
           ("Do you clean above-ground parking structures and parkades?", "Yes. We pressure wash open-air parking structures, parkades and rooftop parking decks as well as underground garages: decks, ramps, curbs and stair cores are washed with hot water zone by zone, and drains are flushed as we go."),
           ("Can a parking garage be pressure washed in winter?", "Yes, in many cases. Busy garages often book a mid-winter hot-water flush of entrances, ramps and drive aisles to remove salt, and open-air decks are washed when the weather allows. The full wash is usually booked in spring after salt season."),
+          ("Is sweeping a parking garage enough, or does it need pressure washing?", "Sweeping removes loose sand and litter but leaves dissolved salt and oil on the concrete. Pressure washing with hot water lifts both and rinses them to the drains. The two work together: loose grit comes off first, then the floor is washed."),
+          ("Should a garage be washed before waterproofing or line painting?", "Yes. Coatings and paint need a clean, dry surface, and oil or salt left on the slab can stop them bonding. Book the wash ahead of the repair or painting date and leave time for the concrete to dry."),
           ("Do you also clean elevator pits?", "Yes — many buildings book garage washing and elevator pit cleaning together."),
           ("What should a condo tell a garage cleaning contractor before the site visit?", "The number of levels and roughly how many stalls, the lowest clearance height, where the trench drains, catch basins and sump pits are, any oil-stained or problem areas, and the hours and zones residents can be moved out of. We confirm all of this on the site walk and then send a free fixed written quote with our Certificate of Insurance and WSIB clearance."),
           ("What should a condo board ask a parking garage cleaning contractor?", "Ask for a Certificate of Insurance and WSIB clearance before the contractor is given access, whether they wash with hot water, how they will split the garage into levels or zones and when (overnight or weekends), how drains will be handled, and for a fixed written price. Living Water sends its $5M CGL certificate and WSIB clearance with every quote, provides resident notice templates and before-and-after photos for the board."),
