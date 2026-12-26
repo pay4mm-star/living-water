@@ -1,6 +1,6 @@
 # Living Water Pressure Wash Services — full site content
 
-Source: https://livingwater-pws.com/ · Updated 2026-12-25
+Source: https://livingwater-pws.com/ · Updated 2026-12-26
 
 
 ---
@@ -5912,6 +5912,9 @@ QuoteFree assessment, fixed written price
 - 
 - 
 - 
+- 
+- 
+- 
 For buildings that want one provider for garages, pits and exterior cleaning, see our condo and property manager services.
 ## What to do right now
 - Stop using the elevator. TSSA warns never to use elevators in a flooded building or where water has leaked onto elevator components.
@@ -5919,6 +5922,22 @@ For buildings that want one provider for garages, pits and exterior cleaning, se
 - Find and stop the source if it is safe to do so — a burst pipe, sprinkler, sump or roof drain.
 - Call Living Water 24/7 on (647) 833-4343 for pump-out and clean-up.
 - Take photos and notify your insurer if damage is significant.
+## What to tell us when you call
+These answers let the crew bring the right equipment the first time. Do not enter the pit or climb down to look; what you can see from outside, or what your elevator contractor reports, is enough.
+- Address and the best entrance for a crew, plus a contact on site
+- How many elevators are affected and whether each is out of service
+- Roughly how deep the water is, and whether it is still rising
+- What it looks and smells like: clear, muddy, oily or sewage
+- Where it seems to come from, and whether that has been shut off
+- When your elevator contractor will be there, since they lock out the car and give access to the pit
+## Clean water, oil or sewage: how the job changes
+What is in the pitLikely sourceWhat the clean-up involves
+Clear waterBurst pipe, sprinkler dischargePump-out, then a wash of the pit floor and walls
+Muddy or silty waterGroundwater, failed sump pump, storm run-offPump-out, silt and sludge removed, then a wash
+Salty meltwaterSlush tracked in from garages and lobbiesPump-out and a thorough rinse, because salt left behind corrodes metal parts
+Oil or hydraulic fluid on waterLeaking equipment in a hydraulic elevatorOil contained and collected separately, waste disposed of properly, pit degreased
+SewageSewer backup or a broken drain lineContaminated water and debris removed, pit cleaned, sanitized and deodorized
+Oily or contaminated water should never be pumped to a storm drain or the street. That is the main reason to avoid a quick do-it-yourself pump-out.
 ## What we do
 - Pump out standing water
 - Remove sludge, silt and debris
@@ -5949,6 +5968,8 @@ We tell you the scope and price before work starts. Planned cleaning of a pit wi
 - Salt slush and meltwater tracked in during winter
 - Floor-washing water running into the hoistway
 - Sewer backups into lower levels
+## If the water keeps coming back
+A pump-out removes the water; it does not stop a leak. If a pit fills again within days or after every thaw, the source is still open. We clean the pit so the floor and walls can be seen, and note the cracks, damp lines or sump problems we find. Repairing the leak or waterproofing the pit is then a job for your building engineer or a waterproofing contractor, and our photos give them a starting point.
 ## Preventing the next one
 TSSA's pre-inspection checklist calls for permanent means to prevent groundwater accumulating in pits. Talk to your elevator contractor and building engineer about sump capacity, drains and sealing cracks — and book a routine pit cleaning after winter so problems are spotted early.
 Our crews are based in Vaughan and respond across Toronto, York Region, Peel and the rest of the GTA.
@@ -6013,6 +6034,10 @@ Is a lift pit the same as an elevator pit?
 Yes. The lift pit is the space at the bottom of the hoistway below the lowest floor; elevator pit and lift pit mean the same thing. Living Water handles lift pit water removal across Toronto and the GTA on (647) 833-4343, 24/7.
 How is water removed from an elevator pit?
 The car is taken out of service by the elevator contractor, then the water is pumped out, sludge and debris are removed, any oil is contained, and the pit is washed and sanitized as needed. Contaminated water and waste are disposed of properly, and you get before-and-after photos.
+Can our superintendent pump out the elevator pit?
+It is safer not to. The pit is a hazardous space with moving equipment above and electrical parts inside, so the car must be locked out by your elevator contractor first, and oily or contaminated water cannot go to a storm drain. Call (647) 833-4343, 24/7.
+Why does water keep coming back into our elevator pit?
+Usually because the source is still open: groundwater through cracks, a failed or undersized sump pump, or a leaking pipe or drain. We pump out and clean the pit and note what we see; a building engineer or waterproofing contractor then repairs the leak.
 Is elevator pit water removal the same as elevator pit cleaning?
 Water removal is the emergency pump-out and clean-up of a flooded pit. Elevator pit cleaning is the planned clean of sludge, salt and oil from a pit, and has its own page with published starting prices.
 How much does elevator pit water removal cost?
@@ -6529,6 +6554,9 @@ QuoteFree assessment, fixed written price
 - 
 - 
 - 
+- 
+- 
+- 
 Graffiti changes how people see your building — and removing it is not just a matter of pressure. The wrong method leaves ghosting or damages brick, stone and concrete. We look at the surface, the type of paint or marker and the condition of the material before choosing a method.
 ## Graffiti removal services in Toronto and North York
 - Brick graffiti removal
@@ -6568,6 +6596,20 @@ Where the tag has bonded with the existing paint, we remove what we can and advi
 Spray paint and marker are lifted with a remover and careful hand work, using little water. Tags scratched or acid-etched into the glass are damage to the glass itself, so they do not wash off.
 ### Storefront signs
 Remover tested on a hidden corner first and rinsed at low pressure, because printed and painted sign faces mark easily. See how to clean commercial signs.
+## Spray paint, marker and etching: what comes off
+What the tag was made with matters as much as the wall it is on. Use this to describe the job when you ask for a quote:
+Type of tagHow it behavesWhat removal involves
+Fresh spray paintStill near the surface, especially on smooth or sealed wallsRemover, a short wait, then a controlled rinse
+Old spray paint on brick or concreteSoaked into the pores and hardenedRepeat applications or a poultice; light ghosting is possible
+Marker and paint penThin, but the dye can stain porous stone and painted finishesRemover tested on a small spot first, then hand work
+Several layers of tagsEach layer may be a different paintWorked down one layer at a time, so it takes longer
+Scratched or acid-etched glassThe glass itself is damagedDoes not wash off; ask a glass company about polishing or replacement
+## What to do before we arrive
+- Photograph the tag close up and from further back, before anyone touches it.
+- Do not scrub it with paint thinner or a wire brush. Thinner can spread the colour into porous brick, and wire scratches the surface for good.
+- Do not paint over it on bare brick or stone. That leaves two paints to remove instead of one.
+- Keep any notice you received and tell us the deadline printed on it.
+- Clear the area in front of the wall and let us know about parking, gates and the nearest outdoor tap.
 ## Anti-graffiti coatings
 For walls that get tagged again and again, a clear anti-graffiti coating makes the next removal faster and gentler on the surface. Ask us which coating suits your brick, stone, concrete or metal. The City also recommends better lighting and cameras, limiting access, and planting vines or shrubs against large blank walls to discourage tagging.
 ## Can you pressure wash graffiti off a wall?
@@ -6587,8 +6629,10 @@ The cheapest graffiti is graffiti removed early: fresh tags come off faster, and
 - Check insurance and WSIB. Living Water carries $5M liability insurance and WSIB coverage, and has worked on GTA properties since 1998.
 - Get a fixed written price before work starts, and before-and-after photos when it is done, which also help if you are answering a bylaw notice.
 - Ask about timing: we usually remove graffiti within the same week and can work early or after hours.
-## Graffiti removal in Toronto, North York and across the GTA
-From our base in Vaughan we remove graffiti across Toronto and the GTA, including North York, Scarborough, Etobicoke, Mississauga, Brampton, Vaughan, Markham and Richmond Hill. Graffiti on brick that also needs a full clean can be combined with brick cleaning.
+## Graffiti removal in North York
+North York is part of the City of Toronto, so the same bylaw and notice deadlines apply to its plazas, storefronts, apartment buildings, industrial units and back fences. Our base is in Vaughan, directly north of Steeles Avenue, which makes North York one of the closest areas we serve. Send a photo of the tag and the address and we will reply with a fixed written quote. For driveways, building washing and other work in the area, see pressure washing in North York.
+## Graffiti removal across Toronto and the GTA
+From our base in Vaughan we remove graffiti across Toronto and the GTA, including Scarborough, Etobicoke, Mississauga, Brampton, Vaughan, Markham and Richmond Hill. Graffiti on brick that also needs a full clean can be combined with brick cleaning.
 ## 
 - 
 - 
@@ -6631,6 +6675,10 @@ What photos should I send for a graffiti removal quote?
 Send one close-up of the tag that shows the surface (brick, stone, concrete, metal, glass or a painted wall) and one wider photo that shows the size of the area, its height and how it can be reached, plus the deadline if you have a bylaw notice. Email them to info@livingwater-pws.com or call (416) 663-8000, and we will reply with a free fixed written quote.
 How much does graffiti removal cost in Toronto?
 It depends on the surface, the type and age of the paint, the area and access, so Living Water gives a free fixed written quote per job, usually from photos or after a small test. Fresh tags on smooth surfaces cost less to remove than old tags soaked into porous brick. Call (416) 663-8000 or send photos to info@livingwater-pws.com.
+Do you remove graffiti in North York?
+Yes. Living Water is based in Vaughan, just north of North York, and removes graffiti from storefronts, plazas, apartment buildings, walls and fences there, usually within the same week. Call (416) 663-8000 or send photos for a free fixed written quote.
+Should I paint over graffiti?
+Not on bare brick, stone or concrete: it leaves two paints to remove instead of one, and the tag can show through. On a wall that is already painted, a matching repaint is sometimes the better option, and we will tell you when it is.
 How can I keep graffiti removal costs down?
 Have tags removed quickly, before the paint soaks in and before more tags appear; consider an anti-graffiti coating on walls that are hit repeatedly; and book recurring removal for sites tagged often. The City of Toronto also suggests better lighting, cameras and plantings against large blank walls.
 Do you handle graffiti removal for property managers with several sites?
@@ -10941,7 +10989,7 @@ For condominium corporations and property managers along the Yonge, Sheppard and
 North York is part of the City of Toronto, so the city's graffiti bylaw applies: owners and occupants must keep property free of graffiti, and the city can issue a Notice of Violation with a deadline to remove it. Our graffiti removal service takes tags off brick, stone, concrete and metal on storefronts, plazas, walls and fences, matching the method to the surface.
 ## Commercial pressure washing in North York
 For North York plazas, storefronts, offices and restaurants, Living Water provides commercial pressure washing: sidewalks, entrances, patios, dumpster pads and facades, using hot water on gum and grease and lower pressure on signage, painted surfaces and older masonry. Work can be done overnight, early in the morning or on weekends so the business stays open. Warehouses and shops around Downsview can book warehouse cleaning and loading dock cleaning, which continue indoors through the winter.
-For an emergency rather than a planned clean, such as a burst pipe, flood or fire in Willowdale or elsewhere in North York, see 24/7 fire and water damage restoration or call (647) 833-4343.
+For an emergency rather than a planned clean, such as a burst pipe, flood or fire in Willowdale or elsewhere in North York, see 24/7 fire and water damage restoration or call (647) 833-4343. If the water has reached the elevator shaft, start with elevator pit water removal, on the same 24/7 line.
 We are a Vaughan-based contractor working since 1998, with $5M liability insurance and WSIB coverage, and we send a Certificate of Insurance and WSIB clearance with every commercial quote.
 Wondering about cost? See our pressure washing prices or try the interlock cost calculator.
 ## Neighbourhoods we serve in North York
@@ -11398,6 +11446,7 @@ Natural stone, flagstone walkways and heritage brick need gentle, surface-specif
 - Industrial parks along Highway 427 and Kipling need heavy-duty degreasing and hydro jetting.
 ## Commercial and industrial pressure washing in Etobicoke
 For plazas, storefronts and office buildings along The Queensway, Bloor Street West and Kipling Avenue, and for warehouses and plants near Highway 427 and in Rexdale, Living Water provides commercial pressure washing with hot-water equipment and after-hours scheduling. Industrial sites get industrial power washing and heavy equipment washing, rusted steel and old coatings can be stripped on site by our mobile sandblasting units, and lakeside condo buildings at Humber Bay Shores can book underground parking garage cleaning and elevator pit cleaning through our condo and property manager service.
+Tagged storefronts, walls and fences in Etobicoke fall under the same City of Toronto graffiti bylaw as downtown. Our graffiti removal crew matches the remover to the brick, concrete, stone or metal and usually comes within the same week.
 We have worked from our Vaughan base since 1998, carry $5M liability insurance and WSIB coverage, and send a Certificate of Insurance and WSIB clearance with a free fixed written quote. Call (416) 663-8000.
 Wondering about cost? See our pressure washing prices or try the interlock cost calculator.
 ## Neighbourhoods we serve in Etobicoke
@@ -26454,6 +26503,10 @@ What photos should I send for a graffiti removal quote?
 Send one close-up of the tag that shows the surface (brick, stone, concrete, metal, glass or a painted wall) and one wider photo that shows the size of the area, its height and how it can be reached, plus the deadline if you have a bylaw notice. Email them to info@livingwater-pws.com or call (416) 663-8000, and we will reply with a free fixed written quote.
 How much does graffiti removal cost in Toronto?
 It depends on the surface, the type and age of the paint, the area and access, so Living Water gives a free fixed written quote per job, usually from photos or after a small test. Fresh tags on smooth surfaces cost less to remove than old tags soaked into porous brick. Call (416) 663-8000 or send photos to info@livingwater-pws.com.
+Do you remove graffiti in North York?
+Yes. Living Water is based in Vaughan, just north of North York, and removes graffiti from storefronts, plazas, apartment buildings, walls and fences there, usually within the same week. Call (416) 663-8000 or send photos for a free fixed written quote.
+Should I paint over graffiti?
+Not on bare brick, stone or concrete: it leaves two paints to remove instead of one, and the tag can show through. On a wall that is already painted, a matching repaint is sometimes the better option, and we will tell you when it is.
 How can I keep graffiti removal costs down?
 Have tags removed quickly, before the paint soaks in and before more tags appear; consider an anti-graffiti coating on walls that are hit repeatedly; and book recurring removal for sites tagged often. The City of Toronto also suggests better lighting, cameras and plantings against large blank walls.
 Do you handle graffiti removal for property managers with several sites?
