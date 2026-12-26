@@ -2128,4 +2128,86 @@ dict(slug="remove-mortar-smears-from-brick",
             ("Who cleans fences in Toronto?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, cleans wood, vinyl and composite fences across Toronto and the GTA. It is $5M insured and WSIB covered. Call (416) 663-8000 or email info@livingwater-pws.com for a free fixed written quote."),
         ],
     ),
+    dict(
+        slug="lead-paint-on-old-brick",
+        title="Lead Paint on Old Brick: How to Test and Remove It Safely",
+        meta="Could the paint on your old brick contain lead? Which Toronto buildings are at risk, how to test, when to leave it alone and how it is removed without dust.",
+        hero="paint-stripping-on-a-painted-brick-house-1",
+        related=["paint-removal", "historical-remediation", "brick-cleaning-paint-removal"],
+        answer="If your building dates from before 1960, assume its old paint contains lead until a test says otherwise, and treat exterior paint from 1960 to 1990 with the same caution. Do not sand, scrape dry, burn or blast it. Have a paint chip analysed by a lab first; if lead is found, sound paint can sometimes stay in place, and failing paint is usually best removed with a chemical stripper that keeps the residue wet and contained.",
+        body="""
+<h2>Which buildings are likely to have lead paint?</h2>
+<p>Age is the best first clue. Health Canada's <a href="https://www.canada.ca/en/health-canada/services/home-safety/lead-based-paint.html" target="_blank" rel="noopener">lead-based paint page</a> gives these ranges for homes:</p>
+<table>
+<tr><th>When it was built</th><th>What to expect</th></tr>
+<tr><td>Before 1960</td><td>Lead paint is probable</td></tr>
+<tr><td>1960 to 1990</td><td>Lead is possible in exterior paint, and in smaller amounts inside</td></tr>
+<tr><td>After 1990</td><td>Consumer paint should not contain lead</td></tr>
+</table>
+<p>Much of older Toronto falls in the first group, including Victorian and Edwardian brick houses, main-street storefronts and early industrial buildings. Brick is a special case, because it was often painted several times over the decades. A wall that looks freshly painted can have much older layers underneath, so the age of the top coat tells you very little.</p>
+
+<h2>How to test paint on brick</h2>
+<ul class="ticks">
+<li><strong>Lab analysis:</strong> a paint chip is sent to a laboratory. The sample has to include every layer down to the brick, since the lead is often in the oldest one.</li>
+<li><strong>X-ray testing:</strong> a contractor with x-ray equipment can check painted surfaces on site, which helps when there are many areas to cover.</li>
+</ul>
+<p>Test more than one spot. The front wall, a rear addition and the window trim may have been painted at different times. Keep the results, because any contractor who works on that wall later will need them.</p>
+
+<h2>Does lead paint always have to come off?</h2>
+<p>No. Health Canada notes that leaving it alone can be the safer choice when the paint is not chipping and children cannot reach it. The picture changes when paint is flaking, when it is within a child's reach, or when work is planned that will disturb it.</p>
+<p>Painted brick has one more thing to consider. Paint can trap moisture in the wall, and trapped moisture makes paint peel, especially through freeze-thaw winters. If paint keeps failing on an old wall, painting over it again may not solve the problem for long. Our guide on <a href="/guides/remove-paint-from-brick/">removing paint from brick</a> looks at that decision in more detail.</p>
+
+<h2>What not to do</h2>
+<ul class="ticks">
+<li><strong>Do not sand or grind it.</strong> Power tools turn paint into fine dust that travels indoors on shoes and clothes.</li>
+<li><strong>Do not use a heat gun or torch.</strong> Heat can create toxic fumes.</li>
+<li><strong>Do not blast it in the open.</strong> Ontario's <a href="https://www.ontario.ca/document/lead-construction-projects/classification-work" target="_blank" rel="noopener">guideline for lead on construction projects</a> places abrasive blasting of lead coatings in its highest-risk class of work.</li>
+<li><strong>Do not pressure wash loose paint into the garden.</strong> Chips and rinse water end up in soil, on neighbouring property or in a drain.</li>
+<li><strong>Do not dry sweep the debris.</strong> Keep it damp and pick it up from sheeting.</li>
+</ul>
+
+<h2>How lead paint is removed from brick</h2>
+<p>The aim is to lift the paint without making dust and without harming the brick. Old brick is soft, so both goals point the same way: toward chemical stripping. In the Ontario guideline, removal with a chemical gel or paste and a cloth wrap is in the lowest-risk class, while scraping by hand sits higher.</p>
+<ol>
+<li><strong>Confirm the test results</strong> and which walls they apply to.</li>
+<li><strong>Do a test patch.</strong> Several strippers and dwell times may be tried to find one that lifts every layer.</li>
+<li><strong>Set up the area.</strong> Windows, doors and vents are sealed, the ground is covered, and people and pets are kept out.</li>
+<li><strong>Apply the stripper and cover it.</strong> It stays wet while it softens the paint.</li>
+<li><strong>Lift off the softened paint</strong> and collect it as sludge, not as dry flakes.</li>
+<li><strong>Clean the brick gently.</strong> Any rinse is low pressure, and the water is collected with the residue.</li>
+<li><strong>Clear the site.</strong> Residue and sheeting are sealed, labelled and disposed of under the local rules.</li>
+</ol>
+<p>Some shadow of colour may stay in porous brick. Chasing the last trace with more pressure does more harm than leaving it, a point we cover in <a href="/guides/is-sandblasting-safe-for-brick/">is sandblasting safe for brick</a>.</p>
+
+<h2>Precautions for people living or working there</h2>
+<ul class="ticks">
+<li>Keep children and pregnant women away from the work area until it has been cleaned.</li>
+<li>Close windows and cover air intakes on the side being worked on.</li>
+<li>Move garden furniture, toys and planters well clear.</li>
+<li>Tell neighbours when a wall is close to the property line.</li>
+<li>In a condo or commercial building, give tenants notice and agree which entrance stays open.</li>
+</ul>
+
+<h2>Timing the work in Toronto</h2>
+<p>Exterior stripping needs surfaces above freezing, since strippers slow down in the cold and rinse water can freeze in the brick. Late spring to early fall is the practical window. Winter is a good time for the parts that come first: testing, choosing the method and getting quotes. Interior brick can be stripped year-round with proper ventilation. If the building has heritage status, ask about approvals before any test patch, and see <a href="/guides/cleaning-heritage-brick-and-stone-toronto/">cleaning heritage brick and stone</a>.</p>
+
+<h2>Questions to ask a contractor</h2>
+<ul class="ticks">
+<li>Will you see the lead test results before pricing the job?</li>
+<li>Which removal method will you use, and will you show me a test patch?</li>
+<li>How will residue and rinse water be contained?</li>
+<li>Where will the waste go, and will I get a record of it?</li>
+<li>Can you send a Certificate of Insurance and WSIB clearance?</li>
+</ul>
+<p>Living Water removes paint from brick, stone and concrete, and lead paint removal on historic surfaces is part of our <a href="/historical-remediation/">heritage restoration</a> work. For other painted walls, start with our <a href="/paint-removal/">paint removal</a> page. Send photos, the approximate age of the building and any test results, and we will reply with the next step toward a free fixed written quote.</p>
+<p><em>This guide is general information, not health advice. For health concerns about lead, speak to your doctor or local public health unit.</em></p>
+""",
+        faqs=[
+            ("How do I know if the paint on my brick has lead in it?", "Go by age first: before 1960 it is probable, and from 1960 to 1990 it is possible on exteriors. Only a test confirms it. Have a chip that includes every layer analysed by a lab, or hire a contractor with x-ray testing equipment."),
+            ("Can you pressure wash lead paint off brick?", "Pressure washing is not a safe way to strip it. It spreads chips and contaminated water, and high pressure damages old brick. A chemical stripper with contained residue and a low-pressure rinse is the usual approach."),
+            ("Is it safe to paint over lead paint?", "Covering sound paint can be an option if it is not chipping and will not be disturbed. On brick that is already peeling, a new coat may fail as well, so find out why the paint is coming off first."),
+            ("Can I remove lead paint myself?", "Health Canada suggests considering an expert. If you do a small area yourself, it advises a brush-on chemical stripper paste, never sanding or heat, with goggles, gloves, a good mask and children kept away. A whole wall is a job for a contractor."),
+            ("Who removes lead paint from brick in Toronto?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, removes lead-based paint from historic brick and stone with containment and proper waste handling. It is $5M insured and WSIB covered. Call (416) 663-8000 or email info@livingwater-pws.com for a free fixed written quote."),
+        ],
+    ),
 ]
