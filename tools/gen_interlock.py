@@ -164,7 +164,7 @@ def calc_page():
 <h2>What is included in the price</h2>
 <ul class="ticks cols"><li>Hot-water rotary surface-cleaner wash — no stripes or paver damage</li><li>Removal of moss, algae, dirt and weeds from the surface and joints</li><li>Fresh polymeric sand in the joints, so pavers lock and weeds stay out</li><li>Protective sealer applied to clean, dry interlock</li><li>Our own equipment, water supply and clean-up</li><li>Free assessment and a fixed written quote</li><li>Certificate of insurance and WSIB clearance on request</li><li>Re-clean guarantee</li></ul>
 <h2>What can change the price</h2>
-<ul class="ticks"><li><strong>Surface condition.</strong> Heavy oil, rust or efflorescence needs extra treatment.</li><li><strong>Old or failing sealer.</strong> It has to be stripped before new sealer will bond.</li><li><strong>Access.</strong> Steep grades, no water access or long hose runs add time.</li><li><strong>Joint condition.</strong> Deep weed growth or badly settled pavers may need repair first.</li></ul>
+<ul class="ticks"><li><strong>Surface condition.</strong> Heavy oil, rust or efflorescence needs extra treatment.</li><li><strong>Old or failing sealer.</strong> It has to be stripped before new sealer will bond.</li><li><strong>Access.</strong> Steep grades, no water access or long hose runs add time.</li><li><strong>Joint condition.</strong> Deep weed growth takes longer to clear. Settled pavers need lifting and re-levelling first, which we can do and quote separately.</li></ul>
 <p>We always tell you about any of these <em>before</em> work starts — never on the invoice. Read more in our <a href="/guides/pressure-washing-cost-factors/">pressure washing cost factors guide</a>.</p>
 <h2>The wash, sand and seal process</h2>
 <p>We wash first because sealer over dirt traps it. After the interlock is clean and fully dry, polymeric sand is swept into the joints and activated, and the sealer goes on last. Rushing the order — or sealing damp pavers — is what causes white haze and peeling, so we schedule around the weather. See our full <a href="/guides/interlock-cleaning-and-resanding/">interlock cleaning and re-sanding guide</a>.</p>
@@ -221,7 +221,7 @@ def offer_page():
 <p>Need a number for your own property? Use the <a href="{CALC_URL}">interlock cleaning and resealing cost calculator</a> or the estimator on this page.</p>
 <h2>Who this price is for</h2>
 <ul class="ticks cols"><li>Interlock and concrete paver driveways</li><li>Front walkways and steps</li><li>Backyard patios and pool decks</li><li>Side paths and garden borders</li><li>Condo and townhouse driveways</li><li>Homes across Toronto and the GTA</li></ul>
-<p>Heavy efflorescence, old failing sealer that needs stripping and unusual access can change the price. We spot those at your free assessment and tell you before the work starts, so the written quote is the price you pay.</p>
+<p>Heavy efflorescence, old failing sealer that needs stripping, sunken pavers that need re-levelling and unusual access can change the price. We spot those at your free assessment and tell you before the work starts, so the written quote is the price you pay.</p>
 <h2>Before and after</h2>
 <div class="grid g3">{gal}</div>
 <div class="grid g2" style="margin-top:24px">{ba_fig}</div>

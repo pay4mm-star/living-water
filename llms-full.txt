@@ -117,7 +117,7 @@ Prices are before any extras that a specific surface may need (see below). For a
 - Surface condition. Heavy oil, rust or efflorescence needs extra treatment.
 - Old or failing sealer. It has to be stripped before new sealer will bond.
 - Access. Steep grades, no water access or long hose runs add time.
-- Joint condition. Deep weed growth or badly settled pavers may need repair first.
+- Joint condition. Deep weed growth takes longer to clear. Settled pavers need lifting and re-levelling first, which we can do and quote separately.
 We always tell you about any of these before work starts — never on the invoice. Read more in our pressure washing cost factors guide.
 ## The wash, sand and seal process
 We wash first because sealer over dirt traps it. After the interlock is clean and fully dry, polymeric sand is swept into the joints and activated, and the sealer goes on last. Rushing the order — or sealing damp pavers — is what causes white haze and peeling, so we schedule around the weather. See our full interlock cleaning and re-sanding guide.
@@ -370,7 +370,7 @@ Need a number for your own property? Use the interlock cleaning and resealing co
 - Side paths and garden borders
 - Condo and townhouse driveways
 - Homes across Toronto and the GTA
-Heavy efflorescence, old failing sealer that needs stripping and unusual access can change the price. We spot those at your free assessment and tell you before the work starts, so the written quote is the price you pay.
+Heavy efflorescence, old failing sealer that needs stripping, sunken pavers that need re-levelling and unusual access can change the price. We spot those at your free assessment and tell you before the work starts, so the written quote is the price you pay.
 ## Before and after
 Interlock steps and garden bedsClean interlock walkway with landscapingInterlock side path after washing
 BeforeAfter
@@ -7522,6 +7522,7 @@ QuoteFree assessment, fixed written price
 - 
 - 
 - 
+- 
 Driveways take the worst of Ontario weather: road salt and slush all winter, oil drips, tire marks, rust from furniture and planters, and moss and weeds wherever joint sand has washed out. A professional clean restores the colour and helps the surface last longer. For winter residue, see our guide on removing road salt stains from concrete and interlock.
 ## Interlock wash, sand & seal: $3.50 per sq ft
 One price for the hot-water wash, polymeric sand and protective sealer. Price your own driveway, walkway or patio in seconds.Open the cost calculator See what is included
@@ -7536,12 +7537,16 @@ One price for the hot-water wash, polymeric sand and protective sealer. Price yo
 - Optional sealing once fully dry
 - Removal of old, failing sealer
 - Efflorescence treatment on new pavers
+- Lifting and re-levelling sunken pavers
 ## Driveway pressure cleaning in Toronto
 Driveway pressure cleaning removes oil, tire marks, road salt, moss and weed growth from concrete, asphalt-edge and interlock driveways. We use hot water and a surface cleaner for an even finish without wand marks, treat oil spots first, and re-sand interlock joints afterwards where needed. Homeowners in Toronto, North York, Etobicoke and across the GTA book it in spring after salt season and again before winter; see how to remove road salt stains.
 ## Why a surface cleaner matters
 A bare pressure-washer wand leaves stripes and can erode the paver face. We use rotary surface cleaners with hot water, which clean evenly at a safe distance and lift oil far better than cold water.
 ## Re-sanding and sealing
 Cleaning flushes out old joint sand along with the dirt. Re-sanding with polymeric sand locks pavers in place and resists weeds and ants. Sealing is optional — it enriches colour and makes stains easier to clean — and is applied only to clean, dry pavers with no efflorescence.
+## Sunken interlock: lifting and re-levelling pavers
+Yes, we lift and re-level sunken interlock as well as clean it. Dips usually show up where a car's wheels sit, along the garage lip, beside downspouts and next to steps, because the base under the pavers has settled or washed out. Cleaning and sealing do not fix that: the low section has to be lifted, the base underneath corrected and the pavers set back level.
+Levelling comes first, then the wash, polymeric sand and optional sealing, so the joints are filled once and the whole surface finishes evenly. It is not part of the $3.50 per square foot wash, sand and seal price; we look at the low spots and include the work in your free fixed written quote. Photos with a straight board laid across the dip help us judge how far it has dropped.
 ## Best time to book
 Spring is the most popular time, right after salt season. Late summer and early fall are ideal for sealing because pavers dry quickly.
 ## Interlocking paver cleaning: what comes off
@@ -7598,6 +7603,8 @@ Who does driveway pressure cleaning in Toronto?
 Living Water Pressure Wash Services pressure cleans concrete, interlock and paver driveways across Toronto and the GTA with rotary surface cleaners and hot water, then re-sands and can seal the pavers. We have worked in the GTA since 1998, carry $5M liability insurance and WSIB coverage, and give a free fixed written quote.
 How often should a driveway be pressure washed?
 Most GTA driveways benefit from a clean once a year, ideally in spring after road salt season.
+Can you fix sunken or uneven interlock pavers?
+Yes. Living Water lifts sunken interlock, corrects the base underneath and sets the pavers back level, then washes, re-sands and can seal the area. Re-levelling is quoted separately from the $3.50 per square foot wash, sand and seal, in a free fixed written quote.
 Can oil stains be removed from interlock?
 Fresh and moderate oil stains usually come out with degreaser and hot water. Old, deep stains can lighten significantly but may not disappear completely on porous pavers.
 Will pressure washing damage my interlock?
@@ -8810,6 +8817,7 @@ Natural stone needs a different approach from concrete pavers. Limestone, flagst
 - Oil, food and leaf stains soak in quickly.
 - Joint sand keeps washing out, or weeds and moss grow between pavers (see interlock cleaning and re-sanding).
 - Old sealer is patchy, peeling or turning white and cloudy, and needs to be removed before re-sealing.
+Pavers that have sunk or rock underfoot should be lifted and re-levelled before sealing, because sealer does not fix an uneven surface. We can do both on the same project.
 ## Is sealing worth it?
 For driveways, pool decks and light-coloured stone, sealing makes cleaning easier and keeps colour richer. For some natural stone a breathable penetrating sealer is better than a film-forming one. We'll tell you honestly whether your surface benefits.
 ## When to seal interlock and stone
@@ -12187,7 +12195,7 @@ Concord and the Highway 400/407 corridor are home to manufacturing and distribut
 ## Interlock cleaning and sealing in Vaughan
 Living Water Pressure Wash Services cleans and seals interlock in Vaughan from its base at 130 Cook's Mill Cres, and has done so since 1998, with $5M liability insurance and WSIB coverage. Wide interlock driveways, walkways and pool decks are common in Woodbridge, Maple, Kleinburg and Thornhill, so these are jobs close to home: we deep clean with hot water, check for and treat efflorescence, re-sand the joints with polymeric sand, let the pavers dry, then apply a breathable sealer suited to the stone and the finish you want.
 Most Vaughan homeowners choose between a natural (matte) finish that looks like clean, unsealed stone and an enhanced wet-look finish that deepens colour; natural stone usually gets a breathable penetrating sealer. Sealer needs a clean, completely dry surface and suitable temperatures, so exterior sealing is done from spring through fall, while quotes are free all year.
-Interlock wash, sand and seal starts at $3.50 per square foot before HST, and you can estimate your area with the interlock cleaning and sealing cost calculator. See paver and stone sealing for how sealing works, or driveway and interlock cleaning if you only need a wash. Quotes are free and fixed in writing.
+Interlock wash, sand and seal starts at $3.50 per square foot before HST, and you can estimate your area with the interlock cleaning and sealing cost calculator. See paver and stone sealing for how sealing works, or driveway and interlock cleaning if you only need a wash. If part of the driveway has sunk, we also lift and re-level the pavers before they are cleaned and sealed. Quotes are free and fixed in writing.
 ## Heritage brick and stone in Kleinburg, Woodbridge, Maple and Thornhill
 Vaughan has four heritage conservation districts, and older brick and stone there needs gentler, test-first cleaning than modern masonry. See heritage masonry cleaning and historical restoration in Vaughan.
 Wondering about cost? See our pressure washing prices or try the interlock cost calculator.
@@ -12274,6 +12282,8 @@ When can interlock be sealed in Vaughan?
 From spring through fall. Sealer needs a clean, fully dried surface and suitable temperatures, so the pavers are washed, treated for efflorescence and re-sanded first, then sealed once dry. Living Water gives free fixed written quotes year-round: call (416) 663-8000.
 Do you remove oil stains, rust and weeds before sealing interlock in Vaughan?
 Yes. Oil and rust stains are pre-treated, weedy joints are flushed out and re-sanded with polymeric sand, and efflorescence is treated before any sealer goes on, because sealer applied over stains, salts or damp pavers traps them.
+Do you repair sunken interlock in Vaughan?
+Yes. We lift the sunken pavers, correct the base underneath and set them back level, then wash, re-sand and seal so the repaired area is finished with the rest of the driveway. Re-levelling is quoted separately from the $3.50 per square foot wash, sand and seal price, in a free fixed written quote.
 Can I book interlock sealing in Vaughan during the winter?
 Yes, you can get the quote now. Sealing itself is done from spring through fall on clean, dry pavers, but quotes are free and fixed in writing all year, so many Vaughan homeowners book their spring wash, sand and seal over the winter. Call (416) 663-8000.
 ## Is your property looking tired?
@@ -18923,7 +18933,7 @@ Short answer: Seal interlock or pavers only after they are fully cleaned, re-san
 - 
 - 
 ## Why seal interlock and pavers
-Sealing helps protect the surface and joint sand from oil, salt, stains and weathering, and makes regular cleaning easier. It does not fix settled or uneven stones.
+Sealing helps protect the surface and joint sand from oil, salt, stains and weathering, and makes regular cleaning easier. It does not fix settled or uneven stones, which should be lifted and re-levelled first.
 ## Choosing a finish
 FinishLookConsider
 Natural / matteLooks like clean, unsealed stoneSubtle protection
@@ -26849,6 +26859,8 @@ Who does driveway pressure cleaning in Toronto?
 Living Water Pressure Wash Services pressure cleans concrete, interlock and paver driveways across Toronto and the GTA with rotary surface cleaners and hot water, then re-sands and can seal the pavers. We have worked in the GTA since 1998, carry $5M liability insurance and WSIB coverage, and give a free fixed written quote.
 How often should a driveway be pressure washed?
 Most GTA driveways benefit from a clean once a year, ideally in spring after road salt season.
+Can you fix sunken or uneven interlock pavers?
+Yes. Living Water lifts sunken interlock, corrects the base underneath and sets the pavers back level, then washes, re-sands and can seal the area. Re-levelling is quoted separately from the $3.50 per square foot wash, sand and seal, in a free fixed written quote.
 Can oil stains be removed from interlock?
 Fresh and moderate oil stains usually come out with degreaser and hot water. Old, deep stains can lighten significantly but may not disappear completely on porous pavers.
 Will pressure washing damage my interlock?

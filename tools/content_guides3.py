@@ -121,7 +121,7 @@ GUIDES_3 = [
   answer="Seal interlock or pavers only after they are fully cleaned, re-sanded with polymeric sand and completely dry. A natural-look sealer protects with little change in appearance, while an enhanced or wet-look sealer deepens colour. Sealing helps resist stains, salt and weed growth, and needs reapplying every few years depending on sun, traffic and the product.",
   body="""
 <h2>Why seal interlock and pavers</h2>
-<p>Sealing helps protect the surface and joint sand from oil, salt, stains and weathering, and makes regular cleaning easier. It does not fix settled or uneven stones.</p>
+<p>Sealing helps protect the surface and joint sand from oil, salt, stains and weathering, and makes regular cleaning easier. It does not fix settled or uneven stones, which should be <a href="/driveway-interlock-cleaning/">lifted and re-levelled</a> first.</p>
 <h2>Choosing a finish</h2>
 <table class="price-table"><thead><tr><th scope="col">Finish</th><th scope="col">Look</th><th scope="col">Consider</th></tr></thead><tbody>
 <tr><td>Natural / matte</td><td>Looks like clean, unsealed stone</td><td>Subtle protection</td></tr>
