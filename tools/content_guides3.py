@@ -2210,4 +2210,85 @@ dict(slug="remove-mortar-smears-from-brick",
             ("Who removes lead paint from brick in Toronto?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, removes lead-based paint from historic brick and stone with containment and proper waste handling. It is $5M insured and WSIB covered. Call (416) 663-8000 or email info@livingwater-pws.com for a free fixed written quote."),
         ],
     ),
+    dict(
+        slug="fix-sunken-interlock-pavers",
+        title="How to Fix Sunken Interlock and Why Pavers Sink",
+        meta="Why interlock pavers sink in Toronto and the GTA, how to tell a small dip from a base problem, how re-levelling works, and what to do before you wash or seal.",
+        hero="interlock-walkway-and-steps-cleaned",
+        related=["driveway-interlock-cleaning", "paver-stone-sealing", "residential-power-washing"],
+        answer="Interlock sinks when the base under it settles, washes out or was not compacted well enough, and Ontario's freeze-thaw winters make weak spots show. The fix is to lift the pavers in the low area, correct and compact the base, set the same pavers back level and refill the joints. New sand, washing or sealer on top will not raise a dip, so level first and clean and seal afterwards.",
+        body="""
+<h2>Why interlock pavers sink</h2>
+<p>Pavers are only as flat as what lies under them. Beneath the stones is a thin bedding layer, and under that a thicker base of compacted crushed stone. When either one moves, the surface follows. The usual reasons are:</p>
+<ul class="ticks">
+<li><strong>Weak compaction.</strong> A base that was laid too thin or not packed down properly settles under the weight of cars.</li>
+<li><strong>Water washing out the base.</strong> A downspout, a leaking hose tap or poor grading carries fine material away.</li>
+<li><strong>Backfill beside the house.</strong> Soil put back around a foundation, garage or new steps keeps settling for years.</li>
+<li><strong>Utility trenches.</strong> A long, narrow dip often follows a line where the ground was once dug up.</li>
+<li><strong>Empty joints.</strong> Without sand the stones shift and rock, and water gets down to the base more easily.</li>
+<li><strong>Missing edges.</strong> If the edge restraint has failed, the outer rows spread and drop.</li>
+</ul>
+
+<h2>What winter has to do with it</h2>
+<p>Water in the ground expands as it freezes and can push pavers up. When it thaws, they come down again, not always to the same place. Toronto winters repeat this many times. Good drainage limits the movement, while a base that holds water makes it worse.</p>
+<p>This is also why you should not judge a driveway in January. A raised or uneven area may partly settle once the ground has thawed. Mark the spots, take photos, and look again in spring when the frost is out.</p>
+
+<h2>Read the pattern</h2>
+<table>
+<tr><th>Where it dips</th><th>What it often means</th></tr>
+<tr><td>Two tracks where the tires sit</td><td>Base too thin or loosely compacted for vehicle weight</td></tr>
+<tr><td>Along the garage lip or front steps</td><td>Backfill beside the foundation has settled</td></tr>
+<tr><td>Below a downspout</td><td>Water is washing out the base</td></tr>
+<tr><td>A long, narrow line</td><td>An old trench settling</td></tr>
+<tr><td>Outer rows leaning or spreading</td><td>Edge restraint has failed</td></tr>
+<tr><td>One or two rocking stones</td><td>Local loss of bedding or joint sand</td></tr>
+</table>
+<p>A hole that opens suddenly, or a dip that keeps growing after rain, needs attention right away. It can point to a drain or water line problem underground, which a plumber should check before the surface is repaired.</p>
+
+<h2>How to measure a dip</h2>
+<ol>
+<li>Sweep the area so sand and leaves are not hiding the low point.</li>
+<li>Lay a long, straight board across the dip so it rests on level pavers at both sides.</li>
+<li>Measure the gap under the board at its deepest point.</li>
+<li>Run a hose, or wait for rain, and see where water sits and for how long.</li>
+<li>Photograph the board in place. Repeat a few months later to see if the gap has changed.</li>
+</ol>
+<p>Lips between stones matter as much as depth. A raised edge on a walkway or near steps is a tripping hazard, and it catches snow shovels in winter.</p>
+
+<h2>How re-levelling is done</h2>
+<ol>
+<li><strong>Find the cause.</strong> If a downspout is feeding the dip, it has to be redirected or the pavers will sink again.</li>
+<li><strong>Lift the pavers.</strong> The low section is opened up, plus a margin around it, and the stones are kept in order so the pattern goes back the same way.</li>
+<li><strong>Correct the base.</strong> Loose or wet material comes out, crushed stone is added and compacted, and the bedding is made level again.</li>
+<li><strong>Re-lay the same pavers.</strong> They are set to match the surrounding height, with a slope that carries water away from the house.</li>
+<li><strong>Fill the joints.</strong> Polymeric sand locks the stones together once the surface is clean and dry.</li>
+</ol>
+<p>Reusing your own pavers has a real advantage: they have weathered at the same rate as the rest. New stones of the same model often look brighter for years. Any that are cracked can sometimes be swapped with one from a hidden corner.</p>
+
+<h2>What does not work</h2>
+<ul class="ticks">
+<li><strong>Pouring more sand on top.</strong> It fills the dip for a while, then washes away. The stones stay low.</li>
+<li><strong>Sealing over it.</strong> Sealer protects the surface. It does not lift or hold it, and puddles in the low spot can leave marks in the finish.</li>
+<li><strong>Packing extra sand under one stone.</strong> A thick patch of loose sand compresses, so the stone soon rocks or sinks again.</li>
+<li><strong>Pressure washing first and levelling later.</strong> Joints would have to be filled twice.</li>
+</ul>
+
+<h2>Re-level, clean, sand, seal: the right order</h2>
+<p>If your interlock is both uneven and dirty, plan it as one job. Levelling comes first, followed by washing, polymeric sand, drying time and then sealing if you want it. Our guides to <a href="/guides/interlock-cleaning-and-resanding/">cleaning and re-sanding interlock</a> and <a href="/guides/interlock-paver-sealing-guide/">sealing interlock and pavers</a> explain the later steps.</p>
+<p>In the GTA, the season for this runs from spring, once the ground has thawed and dried, through fall. Winter is still useful for photos, measurements and quotes.</p>
+
+<h2>Repair one area or redo the whole driveway?</h2>
+<p>Lifting a section makes sense when the dips are few, the pavers are sound and the rest of the surface is flat. Rebuilding is worth pricing when low spots appear all over, when many stones are cracked, or when water runs toward the house. In that case the whole base is the problem, and fixing one spot at a time only moves it along.</p>
+
+<h2>Getting a quote</h2>
+<p>Living Water lifts and re-levels sunken pavers as part of <a href="/driveway-interlock-cleaning/">driveway and interlock cleaning</a> in Vaughan, Toronto and across the GTA. It is priced separately from our <a href="/interlock-wash-sand-seal-3-50-per-sq-ft/">$3.50 per square foot wash, sand and seal</a>, because the cost depends on how large and deep the low areas are and what the base needs. Send a few photos with the board across the dip and you will get a free fixed written quote.</p>
+""",
+        faqs=[
+            ("Why is my interlock driveway sinking?", "The base under the pavers has settled or washed out. Common causes are poor compaction, water from a downspout, backfill settling beside the garage or steps, and an old utility trench. Freeze-thaw cycles make weak areas show sooner."),
+            ("Can sunken pavers be fixed without replacing them?", "Usually, yes. If the stones are sound, they are lifted, the base is corrected and compacted, and the same pavers are set back level. This also keeps the colour matched with the rest of the surface."),
+            ("Can I just add sand to level interlock?", "Not from the top. Sand spread over a dip washes away and does not raise the stones. The pavers have to come up so the base can be corrected."),
+            ("Can interlock be re-levelled in winter?", "It is best left until the ground has thawed and dried, because frozen or wet base material cannot be compacted properly. Use the winter to take photos and get quotes."),
+            ("Who re-levels sunken interlock in Toronto and Vaughan?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, lifts and re-levels sunken pavers, then can wash, re-sand and seal the area. It is $5M insured and WSIB covered. Call (416) 663-8000 or email info@livingwater-pws.com for a free fixed written quote."),
+        ],
+    ),
 ]

@@ -78,7 +78,7 @@ GUIDE_DATES = json.load(open(_GD_PATH)) if os.path.exists(_GD_PATH) else {}
 GUIDE_CATS = [("homeowners", "Homeowners"), ("condo-commercial", "Condo & Commercial"), ("masonry", "Masonry & Restoration"),
               ("industrial", "Industrial & Equipment"), ("methods", "Methods & Seasons"), ("costs", "Costs & Hiring")]
 GUIDE_CAT = {
-    "interlock-cleaning-and-resanding": "homeowners", "interlock-paver-sealing-guide": "homeowners", "roof-moss-removal-ontario": "homeowners",
+    "interlock-cleaning-and-resanding": "homeowners", "interlock-paver-sealing-guide": "homeowners", "fix-sunken-interlock-pavers": "homeowners", "roof-moss-removal-ontario": "homeowners",
     "pressure-washing-before-selling-your-home": "homeowners", "remove-oil-and-rust-stains-from-concrete": "homeowners", "remove-road-salt-stains-concrete-interlock": "homeowners", "remove-tire-marks-from-concrete": "homeowners", "hot-water-vs-cold-water-pressure-washing": "methods",
     "spring-pressure-washing-checklist-toronto": "homeowners", "pool-shell-sandblasting-and-prep": "homeowners",
     "condo-parking-garage-cleaning-guide": "condo-commercial", "elevator-pit-cleaning-guide": "condo-commercial",

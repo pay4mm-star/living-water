@@ -33,7 +33,7 @@
 },
 "/driveway-interlock-cleaning/": {
 "d": "2026-12-27",
-"h": "6a024f5c3737dce995dac9d7d4ac04543fc6a00e"
+"h": "b9f228843c5a9f7122e81feedcc100aaf858f20e"
 },
 "/efflorescence-removal/": {
 "d": "2026-12-24",
@@ -72,8 +72,8 @@
 "h": "b6c5586802411c63717c191968965b122b89f121"
 },
 "/guides/": {
-"d": "2026-12-26",
-"h": "651eb98148edf224f3af864cca732f4ce248c633"
+"d": "2026-12-27",
+"h": "4b06a018370e4cac6b358beca373a59cc76f5100"
 },
 "/guides/building-facade-cleaning-planning-guide/": {
 "d": "2026-12-18",
@@ -110,6 +110,10 @@
 "/guides/fire-smoke-damage-first-steps/": {
 "d": "2026-12-13",
 "h": "d0d8c5f5d5e54da57ca3cf8fdde7cb7e0e5e4f6e"
+},
+"/guides/fix-sunken-interlock-pavers/": {
+"d": "2026-12-27",
+"h": "58e7f3ef0db95f441497eb41590952705d23e709"
 },
 "/guides/graffiti-removal-guide/": {
 "d": "2026-12-13",
@@ -636,8 +640,8 @@
 "h": "e9bc64a4b61d72ad05c3e383e3d3f88631a6389d"
 },
 "/sitemap/": {
-"d": "2026-12-26",
-"h": "738dcb9adabfc2088bea89c818a63e9d7d6ca54e"
+"d": "2026-12-27",
+"h": "09fe80dabc15beb6ed9c92b2aae57eba3c53828a"
 },
 "/stone-restoration/": {
 "d": "2026-12-23",
