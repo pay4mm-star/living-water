@@ -1,6 +1,6 @@
 # Living Water Pressure Wash Services — full site content
 
-Source: https://livingwater-pws.com/ · Updated 2026-12-26
+Source: https://livingwater-pws.com/ · Updated 2026-12-27
 
 
 ---
@@ -4207,6 +4207,8 @@ QuoteFree assessment, fixed written price
 - 
 - 
 - 
+- 
+- 
 Brick collects years of dirt, staining, paint, efflorescence and other build-up. Removing it is not simply a matter of more pressure — the wrong method can scar brick faces, wash out mortar, etch glass and kill landscaping. Once that damage is done, there is no going back.
 That is why we assess the brick and the material to be removed before selecting a cleaning, chemical or blasting method — and always neutralise acid washes properly.
 ## Brick cleaning and brick wash services
@@ -4231,6 +4233,16 @@ Soot and smoke stainingChemical cleaner suited to soot, then rinseTested first, 
 Efflorescence (white salt bloom)Dry brushing, then a cleaner made for efflorescenceMoisture source checked first; see how to remove efflorescence
 Paint and old coatingsStrippers or gentle media blastingHandled as paint removal; see removing paint from brick
 Soft, old or heritage brickGentlest method that works, low pressure onlySee heritage restoration
+## House brick cleaning: check the wall before you wash it
+A brick house can look dirty and be perfectly sound, or look fine and be ready to shed its face. Walk around it before any water goes on, and mention these signs when you ask for a quote:
+- Flaking or crumbling brick faces (spalling): the brick has already been damaged by water and frost. Washing can take more of it off.
+- Soft, sandy or missing mortar: if you can scrape it out with a key, water can get behind the wall. Have a mason look at the joints before the wall is washed.
+- White salts that keep returning: water is moving through the wall. Find the source, such as a leaking gutter or a missing cap, or the stain comes back.
+- A shiny or water-beading surface: an old sealer may be on the brick, which changes which cleaners will work.
+- Green growth at the bottom of the wall: often splashback, soil piled too high or a downspout that needs moving.
+Sound brick with ordinary dirt is the simple case: a masonry-safe detergent, time to work, and a low-pressure rinse.
+## When to clean brick in Ontario
+Exterior brick is best washed from spring to fall, when nights stay above freezing. Brick is porous, so a wall that is soaked and then freezes can crack or flake, and cleaners work more slowly in the cold. Leave time for the wall to dry before the first hard frost. If the brick is going to be repointed, painted or sealed afterwards, book the cleaning first and let the wall dry fully. Interior brick, such as lobbies, stairwells and feature walls, can be cleaned in any season, which makes winter a good time for it.
 ## What we remove from brick
 - Dirt, soot and traffic grime on street-facing walls, chimneys and storefronts.
 - Paint and old coatings are handled by our paint removal service, which takes painted brick back to natural brick.
@@ -4326,6 +4338,10 @@ Do you clean interior brick?
 Yes — interior brick walls and fireplaces can be cleaned with low-moisture methods and full protection of the room.
 Can you pressure wash brick?
 Yes, but with control. High pressure can erode the brick face and blow out mortar, so we use the lowest pressure that works together with a masonry-safe cleaner, after a test patch.
+How do you clean the outside of a brick house?
+Check the brick and mortar for damage, test a small area, pre-wet the wall and protect windows and plants. Then apply a masonry-safe cleaner, let it work and rinse at low pressure. Mortar smears and mineral stains need a diluted, neutralised acid wash instead of a detergent.
+Can brick be cleaned in winter in Toronto?
+Interior brick, yes. Exterior brick is best left until nights stay above freezing, because water soaked into porous brick can freeze and flake the face. Winter is a good time to send photos and book a spring date.
 How much does brick cleaning cost in Toronto?
 It depends on the wall area, what is being removed, the brick's condition, height and access. We give a free fixed written quote after seeing photos or the site.
 Who does brick cleaning in Toronto?
@@ -8437,6 +8453,8 @@ QuoteFree assessment, fixed written price
 - 
 - 
 - 
+- 
+- 
 Sun and rain turn wood grey, shade grows mildew, and composite boards collect mould and pollen in their texture. Too much pressure gouges and furs wood, so decks and fences need a gentler approach than concrete.
 ## What we clean
 - Pressure-treated and cedar decks
@@ -8460,6 +8478,21 @@ Cleaning before staining is the most important step for a stain that soaks in ev
 - Slippery surfaces after rain
 - Old stain peeling or blotchy
 - You are planning to stain or seal this season
+## Common deck stains and what can be done about them
+Most of what makes a deck look tired comes off, but not all of it. This is what to expect from each kind of mark:
+What you seeLikely causeWhat to expect from cleaning
+Even grey or silver boardsSun breaking down the surface fibres of the woodLifts well with a wood-safe cleaner and a low-pressure rinse
+Green film or black spotsAlgae and mildew in shade, under planters and matsComes off, but returns if the spot stays damp and shaded
+Brown leaf or planter marksTannins from wet leaves and woodUsually lightens a lot; old marks can leave a faint shadow
+Black streaks around nails and screwsIron reacting with moisture in the wood, common on cedarNeeds a spot treatment for iron stains, not more pressure
+Grease near the barbecueOil soaked into the grain or board textureDegreased first; deep, old spots may stay slightly darker
+Peeling or patchy old stainA film-forming stain that has let go in placesLoose stain washes away; what still grips has to be stripped or sanded by whoever refinishes the deck
+## How to get your deck ready before we arrive
+- Look for soft, cracked or lifting boards and loose railings, and tell us about them. Repairs come before cleaning, because washing cannot fix rot.
+- Point out raised nails and screws so nobody trips on them and they can be set before staining.
+- Clear small items such as cushions, toys and barbecue tools. We move the patio furniture.
+- Let neighbours know if a shared fence is being washed on both sides.
+- Unlock the gate and check the outdoor tap is turned on, which matters for the first jobs of spring.
 ## When to clean a deck in Ontario
 Late spring through early fall, once the wood has dried out and nights stay above freezing, gives the best result and lets stain cure properly. If you plan to stain, book the cleaning first and allow the wood to dry fully. For help with what drives the price, see pressure washing prices in Toronto. Every job comes with a free written quote, $5M liability insurance and WSIB clearance.
 ## Deck pressure washing in Toronto, done gently
@@ -8522,6 +8555,10 @@ Do you also stain decks?
 No. We clean and prepare decks and fences so they are ready for you or your painter to stain or seal, and we tell you when the wood should be dry enough.
 Do you refinish decks after cleaning?
 We do the cleaning and preparation that refinishing starts with, not the staining or sealing itself. The deck is left clean and ready for you or your painter to refinish once the wood is dry.
+Can black stains around deck nails be removed?
+Often, yes. They are iron stains, caused by metal fasteners reacting with moisture in the wood, so they need a spot treatment made for iron rather than higher pressure. Very old marks may lighten instead of disappearing.
+Should I repair my deck before or after cleaning?
+Before. Replace soft or cracked boards and secure railings first, then clean the whole deck so new and old boards start from the same clean surface before staining. New pressure-treated boards may need time to dry before they take stain, so follow the stain manufacturer's instructions.
 How much does deck cleaning cost in Toronto?
 It depends on the deck size, the material, how heavy the mildew or greying is, and extras such as stairs, railings and fences. We price each job after seeing photos or the site and put it in a free fixed written quote; see our pressure washing prices page for how pricing works.
 Who does deck cleaning in Toronto?
@@ -12392,7 +12429,7 @@ Living Water offers gentle heritage-appropriate cleaning for older brick and sto
 - Office and tech campuses along Highway 7 and Woodbine need scheduled exterior and parking maintenance.
 ## Heritage brick cleaning in Unionville and Markham Village
 Older brick and stone on the main streets of Unionville and Markham Village is softer than modern masonry, so it needs heritage brick cleaning rather than high-pressure washing: low-pressure steam, poultices and tested cleaners, with a test patch on a hidden area first. Old paint is removed with tested strippers or low-pressure soda or micro blasting; see paint removal. Read cleaning heritage brick and stone for what to avoid.
-Newer homes in Cornell, Cathedraltown and Berczy Village are more likely to need efflorescence removal and interlock cleaning. Our Vaughan-based crew has worked across York Region since 1998, carries $5M liability insurance and WSIB coverage, and gives free fixed written quotes.
+Newer homes in Cornell, Cathedraltown and Berczy Village are more likely to need efflorescence removal, interlock cleaning, a general brick wash or deck and fence cleaning before staining season. Our Vaughan-based crew has worked across York Region since 1998, carries $5M liability insurance and WSIB coverage, and gives free fixed written quotes.
 Wondering about cost? See our pressure washing prices or try the interlock cost calculator.
 ## Neighbourhoods we serve in Markham
 - Unionville
@@ -12614,6 +12651,8 @@ Living Water cleans and seals stone, removes efflorescence and moss, and maintai
 ## Condo elevator pit and parking garage cleaning in Richmond Hill
 Condo towers and commercial buildings along Yonge Street, Highway 7 and the Langstaff area need the same below-grade maintenance as downtown buildings. Living Water's elevator pit cleaning removes water, sludge, oil and debris, degreases and sanitizes the pit, and is coordinated with your elevator company's technician, who locks out the car and grants access. Pricing is published: from $1,500 for a single pit (up to 4 inches of water), $2,500 for a double pit and $3,500 for a triple pit. Flooded pits are covered by elevator pit water removal.
 For underground garages, our parking garage cleaning uses hot water to lift winter salt, oil and grime from ramps, drive aisles and stalls, scheduled after hours to keep residents moving. Property managers can see how we work with boards and management companies on our condo and property manager page. Every job comes with $5M liability insurance, WSIB coverage and a free fixed written quote.
+## Brick, deck and patio cleaning for Richmond Hill homes
+Around the house, we wash brick with a test patch first (brick cleaning), clean wood and composite decks at low pressure so they are ready to stain (deck and fence cleaning), and look after stone patios and pool surrounds (stone restoration). Exterior work like this is best booked for spring through fall.
 Wondering about cost? See our pressure washing prices or try the interlock cost calculator.
 ## Neighbourhoods we serve in Richmond Hill
 - Oak Ridges
@@ -26549,6 +26588,10 @@ Do you clean interior brick?
 Yes — interior brick walls and fireplaces can be cleaned with low-moisture methods and full protection of the room.
 Can you pressure wash brick?
 Yes, but with control. High pressure can erode the brick face and blow out mortar, so we use the lowest pressure that works together with a masonry-safe cleaner, after a test patch.
+How do you clean the outside of a brick house?
+Check the brick and mortar for damage, test a small area, pre-wet the wall and protect windows and plants. Then apply a masonry-safe cleaner, let it work and rinse at low pressure. Mortar smears and mineral stains need a diluted, neutralised acid wash instead of a detergent.
+Can brick be cleaned in winter in Toronto?
+Interior brick, yes. Exterior brick is best left until nights stay above freezing, because water soaked into porous brick can freeze and flake the face. Winter is a good time to send photos and book a spring date.
 How much does brick cleaning cost in Toronto?
 It depends on the wall area, what is being removed, the brick's condition, height and access. We give a free fixed written quote after seeing photos or the site.
 Who does brick cleaning in Toronto?
@@ -26895,6 +26938,10 @@ Do you also stain decks?
 No. We clean and prepare decks and fences so they are ready for you or your painter to stain or seal, and we tell you when the wood should be dry enough.
 Do you refinish decks after cleaning?
 We do the cleaning and preparation that refinishing starts with, not the staining or sealing itself. The deck is left clean and ready for you or your painter to refinish once the wood is dry.
+Can black stains around deck nails be removed?
+Often, yes. They are iron stains, caused by metal fasteners reacting with moisture in the wood, so they need a spot treatment made for iron rather than higher pressure. Very old marks may lighten instead of disappearing.
+Should I repair my deck before or after cleaning?
+Before. Replace soft or cracked boards and secure railings first, then clean the whole deck so new and old boards start from the same clean surface before staining. New pressure-treated boards may need time to dry before they take stain, so follow the stain manufacturer's instructions.
 How much does deck cleaning cost in Toronto?
 It depends on the deck size, the material, how heavy the mildew or greying is, and extras such as stairs, railings and fences. We price each job after seeing photos or the site and put it in a free fixed written quote; see our pressure washing prices page for how pricing works.
 Who does deck cleaning in Toronto?
