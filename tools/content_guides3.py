@@ -2291,4 +2291,92 @@ dict(slug="remove-mortar-smears-from-brick",
             ("Who re-levels sunken interlock in Toronto and Vaughan?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, lifts and re-levels sunken pavers, then can wash, re-sand and seal the area. It is $5M insured and WSIB covered. Call (416) 663-8000 or email info@livingwater-pws.com for a free fixed written quote."),
         ],
     ),
+    dict(
+        slug="post-construction-exterior-cleaning-checklist",
+        title="Post-Construction Exterior Cleaning Checklist for Builders",
+        meta="A post-construction exterior cleaning checklist for GTA builders: what to wash before handover, in what order, around which trades, and how to plan for winter.",
+        hero="boom-lift-set-up-in-front-of-new-condo-townhomes-for-facade-washing",
+        related=["commercial-power-washing", "brick-cleaning-paint-removal", "elevator-pit-cleaning"],
+        answer="Plan the final exterior clean for after the masonry has cured and the dusty trades are finished, but before final landscaping, inspection and handover. Work from the top of the building down: facade first, then entrances, garage and paving. Test every masonry type before using a cleaner, agree where wash water will go, and take photos of each elevation when it is done.",
+        body="""
+<h2>What this checklist covers</h2>
+<p>By the end of a project the outside of the building carries months of work: mortar smears, cutting dust, rust marks, mud and tire tracks. Each comes off in a different way, and washing in the wrong order means paying twice. This checklist is for site supers, project managers and custom home builders planning that last exterior clean in the Toronto area.</p>
+<p>It covers pressure washing and masonry cleaning. Garbage removal, interior cleaning and window cleaning are separate scopes, so assign them separately.</p>
+
+<h2>When to book it</h2>
+<p>The clean fits a narrow gap near the end of the schedule. Check that these are done first:</p>
+<ul class="ticks">
+<li>Masonry is complete and the mortar has cured.</li>
+<li>Caulking and sealants have cured enough to be rinsed.</li>
+<li>Brick, stone and concrete cutting on site has stopped.</li>
+<li>Scaffolding and mast climbers are down, or are staying up for the cleaners by agreement.</li>
+<li>Temporary heat, tarps and hoarding no longer cover the walls.</li>
+</ul>
+<p>And these should come after it:</p>
+<ul class="ticks">
+<li>Finish grading, sod and planting.</li>
+<li>Sealing of pavers or masonry.</li>
+<li>Line painting in the parking lot or garage.</li>
+<li>Marketing photos, the inspection walk and handover.</li>
+</ul>
+
+<h2>The checklist, top to bottom</h2>
+<table>
+<tr><th>Area</th><th>What is usually on it</th><th>What to plan</th></tr>
+<tr><td>Brick, stone and precast walls</td><td>Mortar smears, cement haze, dust, white salts</td><td>Test patch on each material, pre-wet, suitable cleaner, controlled rinse</td></tr>
+<tr><td>Metal panels, doors and frames</td><td>Dust, splashes, adhesive from protective film</td><td>Low pressure and a cleaner suited to the finish</td></tr>
+<tr><td>Entrances, canopies and soffits</td><td>Dust, handprints, sealant marks</td><td>Clean after deliveries stop using that door</td></tr>
+<tr><td>Balconies, steps and copings</td><td>Grout haze, salts, footprints</td><td>Check that drains are open first</td></tr>
+<tr><td>Underground garage and ramp</td><td>Concrete dust, mud, oil from lifts and trucks</td><td>Sweep first, then wash level by level before line painting</td></tr>
+<tr><td>Elevator pit</td><td>Water, dust, debris</td><td>Book with the elevator contractor present</td></tr>
+<tr><td>Walkways, curbs and pavers</td><td>Mud, tire marks, cement stains</td><td>Leave until heavy traffic has stopped</td></tr>
+<tr><td>Loading area and garbage pad</td><td>Oil, mud, packaging debris</td><td>Last, once the bins are gone</td></tr>
+</table>
+
+<h2>Masonry needs the most care</h2>
+<p>New masonry is where the most expensive mistakes happen. A cleaner that works on red clay brick can stain a buff brick or etch limestone, and many new buildings combine all three on one wall. Ask your brick and stone suppliers for their cleaning instructions, then test each material in a spot nobody will notice and let it dry before judging.</p>
+<p>Two points often cause arguments at the end of a job:</p>
+<ul class="ticks">
+<li><strong>Haze or salts?</strong> Cement haze is residue that stays until it is cleaned off. Efflorescence is salt carried out by moisture, and it can return while the wall dries. Treating one as the other wastes time.</li>
+<li><strong>Who marked it?</strong> Photograph each elevation when the masons finish. It makes later splashes from other trades much easier to sort out.</li>
+</ul>
+<p>Our guide to <a href="/guides/remove-mortar-smears-from-brick/">removing mortar smears and haze</a> explains the method, and <a href="/guides/how-to-remove-efflorescence/">how to remove efflorescence</a> covers the white deposits.</p>
+
+<h2>Do not forget the elevator pit</h2>
+<p>Pits collect water, sawdust and offcuts all through construction, and nobody sees it until the elevator is being turned over. Tarion's construction performance guidelines for new condominiums say pits should be clear of standing water and cleaned of construction debris. Cleaning and photographing the pit before turnover gives you a record. If water returns within days of the cleaning, report it to the builder's waterproofing trade before handover, while the walls and sump are still easy to reach. See <a href="/elevator-pit-cleaning/">elevator pit cleaning</a>.</p>
+
+<h2>Site details to settle before the crew arrives</h2>
+<ol>
+<li><strong>Water and power.</strong> Confirm there is a working supply, or that the contractor should bring water.</li>
+<li><strong>Access.</strong> Check that the ground can carry a boom lift and that the lift can reach every elevation before landscaping goes in.</li>
+<li><strong>Wash water.</strong> Sediment and cleaner must stay out of storm drains. Agree on how water will be directed or collected, and keep catch basin protection in place.</li>
+<li><strong>Protection.</strong> List what must be covered: glass, metal, light fixtures, intercoms and finished paving.</li>
+<li><strong>Paperwork.</strong> Certificate of Insurance, WSIB clearance and any site orientation, before day one.</li>
+<li><strong>Phasing.</strong> For townhome blocks and condo phases, match the cleaning order to the closing dates.</li>
+</ol>
+
+<h2>Planning around an Ontario winter</h2>
+<p>Buildings finished between December and March are the hard ones. Water left in new masonry can freeze, and cleaners do not work properly on cold walls. The usual answer is to split the scope. Indoor areas such as the garage, stairwells and elevator pit can go ahead, entrances are cleaned in a mild spell, and the full facade wash is booked for spring. Put that in the handover documents so the owner or buyer knows it is planned and not forgotten.</p>
+
+<h2>Sign-off list</h2>
+<ul class="ticks">
+<li>Every elevation checked dry, in daylight, from the ground and from the entrance.</li>
+<li>No cleaner residue on glass, metal or paving.</li>
+<li>Drains, catch basins and the garage sump clear of sediment.</li>
+<li>Mortar joints and sealant checked, with any gaps reported to the right trade.</li>
+<li>Before-and-after photos filed by elevation.</li>
+<li>A note on any efflorescence that may return, and who to call.</li>
+</ul>
+
+<h2>Pricing and booking</h2>
+<p>Cost depends on the wall area and height, the materials, how much residue is on them, lift access and how the work is phased. Living Water provides <a href="/masonry-cleaning-for-home-builders/">masonry cleaning for home builders</a> and <a href="/commercial-power-washing/">commercial pressure washing</a> across the GTA. Send drawings or photos with your target date and you will get a free fixed written quote, per home, per block or per phase.</p>
+""",
+        faqs=[
+            ("What is post-construction exterior cleaning?", "It is the final wash of the outside of a new or renovated building. It removes mortar smears, cement haze, dust, rust marks, mud and tire marks from walls, entrances, garages and paving before inspection and handover."),
+            ("When should a new building be washed?", "After the masonry has cured and dusty work has stopped, but before final landscaping, sealing, line painting and handover. If the building is finished in winter, the facade is often left until spring."),
+            ("Can you pressure wash new brick?", "Only gently, and after the mortar has cured. High pressure can damage fresh joints and the brick face. New brick is normally pre-wetted, cleaned with a tested masonry cleaner and rinsed at controlled pressure."),
+            ("Who is responsible for cleaning the exterior after construction?", "It depends on the contract. The masonry trade may be responsible for its own smears, while the final wash is usually arranged by the builder or general contractor. Write it into the scope early to avoid disputes at the end."),
+            ("Who does post-construction exterior cleaning in the GTA?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, cleans new brick, stone, precast, garages and paving for builders. It is $5M insured and WSIB covered. Call (416) 663-8000 or email info@livingwater-pws.com for a free fixed written quote."),
+        ],
+    ),
 ]

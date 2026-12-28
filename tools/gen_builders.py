@@ -73,7 +73,7 @@ def builders_page():
 <ul class="ticks"><li>Which elevations are included, and up to what height</li><li>Which cleaner will be used on each material, and that a test area comes first</li><li>Who supplies the lift, the water and the protection for windows and landscaping</li><li>How acid cleaners are neutralised and rinsed, and where the rinse water goes</li><li>What happens if efflorescence comes back while the new masonry is still drying</li><li>Whether the price is fixed or an hourly estimate. Ours is fixed and in writing.</li></ul>
 <h2>What we remove from new masonry</h2>
 <ul class="ticks cols"><li>Mortar smears and splatter</li><li>Construction dust and dirt</li><li>White efflorescence on brick, stone and precast</li><li>Rust and metal run-off stains</li><li>Grout haze and cement residue</li><li>Efflorescence on pavers, steps and copings</li><li>Algae and organic growth on exposed walls</li><li>General soiling before final photos</li></ul>
-<p>Our guide on <a href="/guides/remove-mortar-smears-from-brick/">how to remove mortar smears and haze from new brick</a> explains why testing, pre-wetting and controlled rinsing matter on new masonry.</p>
+<p>Our guide on <a href="/guides/remove-mortar-smears-from-brick/">how to remove mortar smears and haze from new brick</a> explains why testing, pre-wetting and controlled rinsing matter on new masonry. To plan the whole final wash around your trades, use our <a href="/guides/post-construction-exterior-cleaning-checklist/">post-construction exterior cleaning checklist</a>.</p>
 <h2>Before and after on new builds</h2>
 <div class="grid g3">{figs}</div>
 <div class="grid g3" style="margin-top:24px">{ba_pair}</div>
