@@ -1,6 +1,6 @@
 # Living Water Pressure Wash Services — full site content
 
-Source: https://livingwater-pws.com/ · Updated 2026-12-27
+Source: https://livingwater-pws.com/ · Updated 2026-12-28
 
 
 ---
@@ -2876,6 +2876,9 @@ QuoteFree assessment, fixed written price
 - 
 - 
 - 
+- 
+- 
+- 
 Ontario weather is hard on a house. Road salt, spring pollen, summer algae and autumn leaves leave driveways stained, interlock green and brick dull. Residential power washing removes that build-up safely, restoring curb appeal and protecting the materials you paid for.
 High pressure is not always the answer. It can strip sand from interlock joints, etch soft stone, blow out mortar and force water behind siding. Our technicians choose between soft washing, hot-water pressure washing and gentle media cleaning for each surface — the judgement that comes from washing 7,500+ properties since 1998.
 ## What we clean at your home
@@ -2903,6 +2906,26 @@ Once interlock, natural stone or pool coping is clean and dry, sealing can help 
 - White salts on brick and stone — treated as efflorescence, not just washed, so it does not come straight back.
 ## When to pressure wash your house
 Spring is the busiest time, once winter road salt and grit can be cleared from driveways, walkways and steps — our spring pressure washing checklist covers what to clean first. Other good times are before listing a home (see pressure washing before selling your home), before sealing interlock or staining a deck, and whenever moss, algae or oil stains appear. For a rough schedule, read how often to pressure wash in Ontario.
+## What to wash in each season
+SeasonBest jobs for the houseWhy then
+Early springDriveway, garage apron, walkways and front stepsClears winter salt and grit once nights stay above freezing
+Late springSiding, brick and stucco, decks, patios, roof soft washPollen and new algae come off before patio season, and wood can dry for staining
+SummerInterlock washing, re-sanding and sealing, pool decksSand and sealer need dry surfaces and warm, dry days
+Early fallLeaf stains, shaded walkways, roof moss, guttersRemoves slippery growth before the ground freezes
+WinterPhotos, quotes and planningWash water freezes on walkways and in porous brick, so outdoor work waits for a thaw
+## Washing the whole house: the right order
+If several surfaces need cleaning, doing them on one visit saves setting up twice. The order matters, because dirty water runs downhill:
+- Roof and gutters first, so loosened moss lands on surfaces that have not been cleaned yet.
+- Walls, soffits and trim next, soft washed.
+- Decks, fences and patios after the walls above them are done.
+- Driveway and walkways last, which also clears everything that ran off the house.
+- Sanding, sealing or staining on a later day, once everything is fully dry.
+## How to get your home ready for power washing
+- Close and lock windows and doors, and tell us about any that leak.
+- Move cars off the driveway and away from the area being washed.
+- Turn on the outdoor tap and leave the gate unlocked.
+- Keep pets and children inside while the crew is working.
+- Point out problem spots such as loose siding, cracked mortar, peeling paint or outdoor outlets without covers.
 ## Power washing your house yourself vs hiring a pro
 A rented machine can clean a small patch of concrete, but most damage to homes comes from the wrong pressure on the wrong surface: water driven behind vinyl siding, sand blown out of interlock joints, mortar and soft stone etched, wood furred, and window seals forced. Second-storey walls also mean ladder work with a pressure wand. A professional crew brings hot-water equipment for oil and grime on concrete, low-pressure soft washing for siding, stucco and roofs, and liability insurance if anything goes wrong; Living Water carries $5M liability insurance and WSIB coverage. Before you try it yourself, read can pressure washing damage surfaces?, our step-by-step guide to cleaning vinyl siding, and power washing vs pressure washing.
 ## How a residential pressure washing visit works
@@ -2982,6 +3005,10 @@ Can I power wash my house myself?
 You can clean small areas of concrete with a rented machine, but siding, stucco, brick, wood and roofs are easy to damage with too much pressure, and upper walls need ladder work. Soft washing at low pressure with suitable cleaners is safer for most house surfaces, which is why many homeowners hire an insured contractor.
 What is the difference between power washing and pressure washing a house?
 Pressure washing uses high-pressure water, usually cold; power washing adds heated water, which cuts oil and grime on driveways and concrete better. House walls, siding and roofs are usually soft washed at low pressure instead of either.
+What order should I power wash my house in?
+Work from the top down: roof and gutters, then walls and trim, then decks and patios, then the driveway and walkways. Sealing or staining comes on a later day, after everything has dried.
+What is the best time of year to power wash a house in Toronto?
+Spring through early fall, when nights stay above freezing. Driveways and steps are best done in early spring to clear road salt, while siding, decks and sealing work suit late spring and summer. Winter is a good time to send photos and book ahead.
 Should I pressure wash my house before selling it?
 Often, yes. Clean driveways, walkways, steps and siding improve first impressions in listing photos and showings. Book the cleaning before listing photos are taken so surfaces are clean and dry.
 Is pressure washing safe for my lawn and plants?
@@ -8131,6 +8158,9 @@ QuoteFree assessment, fixed written price
 - 
 - 
 - 
+- 
+- 
+- 
 Roof moss removal, also called roof demossing, treats moss, algae and lichen at the root instead of scraping or blasting it off. Black streaks on shingles are algae; green cushions are moss. Both hold moisture against the roof, lift shingle edges and speed up wear — especially on north-facing and tree-shaded slopes common across the GTA. Through a Toronto winter, the water moss holds freezes and expands, so lifted shingle edges open further with every freeze-thaw cycle.
 ## Roofs we clean
 - Asphalt shingle roofs
@@ -8158,6 +8188,22 @@ Cedar shake and cedar shingle roofs hold moisture longer than asphalt, so moss a
 - Algae shows as black or dark streaks, usually on the shaded or north-facing slope. It is mostly cosmetic early on, but it spreads.
 - Moss forms thick green or brown cushions that hold water against the shingles and lift their edges. This is the one that does real damage.
 - Lichen is flat, crusty grey-green patches that grip the surface and are the hardest to remove.
+## Roof cleaning in Toronto by roof type
+The growth may be the same, but the roof under it is not. This is how roof cleaning changes with the material:
+RoofWhat usually grows or collectsWhat we take care with
+Asphalt shingleBlack algae streaks, moss along the edges and in the shadeKeeping the granules on and the shingle edges down, so low pressure only
+Cedar shakeMoss and lichen in the gaps between shakes, needles and leavesWood fibres that split and fur; debris is cleared so the wood can dry
+Ceramic and clay tileLichen and moss in the overlapsTiles crack under foot traffic, so walking on them is avoided
+MetalAlgae film, leaf stains, dirt below treesThe painted finish, plus a very slippery surface when wet
+Flat roofs and terracesSilt, leaves and moss around drains and edgesDrains kept open and the membrane protected from high pressure
+## What happens after a roof soft wash
+Roof cleaning does not always look finished the same day, and that is normal:
+- Algae streaks usually fade first, often as the treatment works.
+- Moss turns pale or brown as it dies, then dries out and lets go over the following weeks as wind and rain carry it off.
+- Lichen is the slowest. It can leave faint marks on the shingle where it was attached.
+- Gutters are worth a second look after the next few heavy rains, because loosened moss ends up there.
+## When a roof needs a roofer, not a cleaning
+Cleaning helps a sound roof last. It does not repair a worn one. Call a roofer first if you see bare patches where the granules are gone, cracked or missing shingles, soft or sagging areas, damaged flashing, or water stains on the ceiling below. If we see any of these when we look at the roof for a quote, we tell you before you spend money on cleaning.
 ## Signs your roof needs moss removal
 - Green, brown or black patches on shaded slopes
 - Shingle edges that look lifted or curled under moss
@@ -8188,7 +8234,7 @@ Our roof moss removal guide covers methods, prevention and what to avoid in more
 ## Choosing a roof moss removal company
 Ask any roof cleaning company how they remove moss. If the answer is a high-pressure wand on shingles, look elsewhere. Also ask for proof of liability insurance and WSIB coverage, since roof work happens at height, and for a written quote before work starts. Living Water uses low-pressure soft washing only, carries $5M liability insurance and WSIB, and has served GTA homeowners and property managers since 1998. Property managers can have several roofs, flat roofs or rooftop terraces on one site priced together in one fixed written quote. Our guide to hiring a pressure washing contractor lists more questions to ask.
 ## Roof cleaning near you in the GTA
-We remove roof moss across Toronto and the GTA, including North York, Etobicoke, Scarborough, Vaughan, Richmond Hill, Markham, Mississauga and Oakville. Many homeowners pair a roof soft wash with house washing and driveway cleaning in one visit.
+We remove roof moss across Toronto and the GTA, including North York, Etobicoke, Scarborough, Vaughan, Richmond Hill, Markham, Mississauga, Brampton and Oakville. Many homeowners pair a roof soft wash with house washing and driveway cleaning in one visit.
 ## 
 - 
 - 
@@ -8229,6 +8275,12 @@ Can roof moss be removed in winter?
 Roof soft washing is done in spring and fall, when moss is actively growing and temperatures are above freezing. Roofs are not cleaned in icy conditions for safety, so winter enquiries can still get a free written quote, with the work scheduled for suitable weather.
 Will roof cleaning harm my plants or garden?
 No. Landscaping around the house is pre-wet and protected before treatment, and the roof is rinsed at low pressure, so gardens and shrubs are not harmed.
+How long does it take for roof moss to come off after treatment?
+Usually weeks rather than hours. The moss turns pale or brown as it dies, then dries out and is carried off by wind and rain. Algae streaks tend to fade sooner, and lichen takes the longest.
+Can black streaks on shingles be cleaned?
+Yes. Black streaks are algae, not dirt or worn-out shingles, and a low-pressure soft wash treats them without stripping granules. If the dark areas are actually bare spots where granules are missing, that is wear, and a roofer should look at it.
+Will cleaning my roof affect the shingle warranty?
+It can if the wrong method is used, because high-pressure washing removes granules. Check your shingle manufacturer's cleaning instructions, and keep the written quote that shows a low-pressure soft wash was used.
 How much does roof moss removal cost in Toronto?
 Roofs are priced per job, not by the square foot, because size, pitch, height, roof material and how heavy the growth is all change the work. We look at the roof and give a free fixed written quote; call (416) 663-8000 or see our pressure washing prices page for how jobs are priced.
 Can I remove roof moss myself?
@@ -11973,6 +12025,8 @@ Builders finishing new homes and townhomes in Brampton can see masonry cleaning 
 ## Efflorescence removal and interlock cleaning in Brampton
 White, chalky deposits on the brick, precast steps or pavers of a newer Brampton home are usually efflorescence: salts carried to the surface by moisture as the masonry dries. New masonry often blooms for its first season or so. Living Water tests a masonry cleaner on each material, then pre-wets, cleans and rinses at controlled pressure; see efflorescence removal.
 For driveways, walkways and patios in Castlemore, Credit Valley and Mount Pleasant, we provide interlock and driveway cleaning with joint re-sanding, and paver sealing once the surface is clean, dry and free of efflorescence. Exterior work is booked for above-freezing weather, and quotes can be arranged from photos over the winter.
+## Roof, siding and driveway washing for Brampton homes
+In the older, tree-lined parts of Brampton, shade keeps north-facing roof slopes damp and moss follows. We treat it with a low-pressure soft wash, never a high-pressure wand: see roof cleaning and moss removal. Walls, decks, interlock and the driveway can be done on the same visit, working from the top down, as part of residential pressure washing. Exterior house washing is booked for spring through fall, and every job starts with a free fixed written quote.
 Wondering about cost? See our pressure washing prices or try the interlock cost calculator.
 ## Neighbourhoods we serve in Brampton
 - Downtown Brampton
@@ -26713,6 +26767,10 @@ Can I power wash my house myself?
 You can clean small areas of concrete with a rented machine, but siding, stucco, brick, wood and roofs are easy to damage with too much pressure, and upper walls need ladder work. Soft washing at low pressure with suitable cleaners is safer for most house surfaces, which is why many homeowners hire an insured contractor.
 What is the difference between power washing and pressure washing a house?
 Pressure washing uses high-pressure water, usually cold; power washing adds heated water, which cuts oil and grime on driveways and concrete better. House walls, siding and roofs are usually soft washed at low pressure instead of either.
+What order should I power wash my house in?
+Work from the top down: roof and gutters, then walls and trim, then decks and patios, then the driveway and walkways. Sealing or staining comes on a later day, after everything has dried.
+What is the best time of year to power wash a house in Toronto?
+Spring through early fall, when nights stay above freezing. Driveways and steps are best done in early spring to clear road salt, while siding, decks and sealing work suit late spring and summer. Winter is a good time to send photos and book ahead.
 Should I pressure wash my house before selling it?
 Often, yes. Clean driveways, walkways, steps and siding improve first impressions in listing photos and showings. Book the cleaning before listing photos are taken so surfaces are clean and dry.
 Is pressure washing safe for my lawn and plants?
@@ -27150,6 +27208,12 @@ Can roof moss be removed in winter?
 Roof soft washing is done in spring and fall, when moss is actively growing and temperatures are above freezing. Roofs are not cleaned in icy conditions for safety, so winter enquiries can still get a free written quote, with the work scheduled for suitable weather.
 Will roof cleaning harm my plants or garden?
 No. Landscaping around the house is pre-wet and protected before treatment, and the roof is rinsed at low pressure, so gardens and shrubs are not harmed.
+How long does it take for roof moss to come off after treatment?
+Usually weeks rather than hours. The moss turns pale or brown as it dies, then dries out and is carried off by wind and rain. Algae streaks tend to fade sooner, and lichen takes the longest.
+Can black streaks on shingles be cleaned?
+Yes. Black streaks are algae, not dirt or worn-out shingles, and a low-pressure soft wash treats them without stripping granules. If the dark areas are actually bare spots where granules are missing, that is wear, and a roofer should look at it.
+Will cleaning my roof affect the shingle warranty?
+It can if the wrong method is used, because high-pressure washing removes granules. Check your shingle manufacturer's cleaning instructions, and keep the written quote that shows a low-pressure soft wash was used.
 How much does roof moss removal cost in Toronto?
 Roofs are priced per job, not by the square foot, because size, pitch, height, roof material and how heavy the growth is all change the work. We look at the roof and give a free fixed written quote; call (416) 663-8000 or see our pressure washing prices page for how jobs are priced.
 Can I remove roof moss myself?
