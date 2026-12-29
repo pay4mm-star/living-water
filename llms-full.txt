@@ -5264,7 +5264,7 @@ Fire and water damage often arrive together: the water used to put out a fire so
 ## Disaster clean-up for condominiums and large commercial losses
 When a fire, flood or storm hits a condominium or commercial building, the damage rarely stays in one unit. Water travels down through floors to lower levels, underground parking and elevator pits, and smoke and soot spread through corridors and common areas. For condo boards, property managers and building owners we:
 - Secure and stabilize the building: boarding, tarping and water extraction start from the 24/7 line, including after hours.
-- Clean up common areas and lower levels: corridors, stairwells, underground parking garages and flooded elevator pits.
+- Clean up common areas and lower levels: corridors, stairwells, underground parking garages and flooded elevator pits. Our guide to flooded parking garage cleanup walks managers through the first day.
 - Coordinate with the building: work is scheduled with management, the elevator contractor and other trades to keep residents and tenants moving.
 - Document everything: photos and a written scope for the board, the building's insurer and unit owners' claims.
 ## Fire and flood restoration in Vaughan, North York and Richmond Hill
@@ -9203,7 +9203,7 @@ For a condo garage, ask every contractor for proof of liability insurance and WS
 ## Commercial parking garage cleaning
 Office towers, retail and mixed-use buildings get the same hot-water process as condo garages, planned around tenant hours: drive aisles, ramps, stalls, curbs, columns and stairwells are washed one zone at a time overnight or on weekends, and oil spots under stalls are pre-treated. Surface parking lots and plaza lots are covered by our commercial pressure washing service.
 ## Wash water and drains
-Municipal sewer bylaws restrict what can enter storm drains, so we plan how wash water will be directed or recovered during the site walk, based on the garage's drainage and the local rules, and confirm the approach with the property manager before work starts. Trench and floor drains are flushed as each zone is washed so silt and salt do not stay behind.
+Municipal sewer bylaws restrict what can enter storm drains, so we plan how wash water will be directed or recovered during the site walk, based on the garage's drainage and the local rules, and confirm the approach with the property manager before work starts. Trench and floor drains are flushed as each zone is washed so silt and salt do not stay behind. If the garage has taken on water, start with our flooded garage cleanup steps.
 ## What affects the price of parking garage pressure washing?
 Every garage is quoted after a site visit, with the figure in a fixed written quote. The main factors are the floor area and number of levels, how much salt, sand and oil has built up, the number and condition of drains, which extras are included (curbs, columns, lower walls, stairwells, elevator pits) and the hours the work has to fit into. See pressure washing prices in Toronto for how our pricing works.
 ## Parking garage cleaning across the GTA
@@ -15327,12 +15327,14 @@ URL: https://livingwater-pws.com/guides/
 - 
 Expert Guides
 # Pressure Washing & Restoration Guides
-Straight answers from a GTA contractor with 28 years of experience: methods, schedules, costs and what to ask before you hire. 57 guides, newest first.
-All guides 57Homeowners 15Condo & Commercial 13Masonry & Restoration 14Industrial & Equipment 6Methods & Seasons 6Costs & Hiring 3
+Straight answers from a GTA contractor with 28 years of experience: methods, schedules, costs and what to ask before you hire. 58 guides, newest first.
+All guides 58Homeowners 15Condo & Commercial 14Masonry & Restoration 14Industrial & Equipment 6Methods & Seasons 6Costs & Hiring 3
 Search guides
 Sort guidesNewest firstOldest firstA to Z
-Showing all 57 guides
-## All guidesCondo & CommercialDec 28, 2026 · 6 min read
+Showing all 58 guides
+## All guidesCondo & CommercialDec 29, 2026 · 8 min read
+### Flooded Condo Parking Garage Cleanup Steps for Managers
+What condo and property managers should do when the parking garage floods: safety, vehicles, pump-out, silt and salt clean-up, records and prevention.Read guide →Condo & CommercialDec 28, 2026 · 6 min read
 ### Post-Construction Exterior Cleaning Checklist for Builders
 A post-construction exterior cleaning checklist for GTA builders: what to wash before handover, in what order, around which trades, and how to plan for winter.Read guide →HomeownersDec 27, 2026 · 6 min read
 ### How to Fix Sunken Interlock and Why Pavers Sink
@@ -26794,6 +26796,234 @@ Request a quote onlineCall (416) 663-8000
 -
 
 ---
+URL: https://livingwater-pws.com/guides/flooded-parking-garage-cleanup/
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+Expert Guide
+# Flooded Condo Parking Garage Cleanup Steps for Managers
+By the Living Water team · 28 years cleaning and restoring GTA properties · Published Dec 29, 2026 · Updated December 2026 · 8 min read
+Short answer: When an underground parking garage floods, close it to people and cars, take the elevators that serve it out of service, and have power to the wet area made safe before anyone steps in the water. Then stop the source, find out what is in the water, pump it out to an approved place, and wash away the silt, salt and oil it leaves behind. Living Water's 24/7 line for flooded garages and elevator pits in Toronto and the GTA is (647) 833-4343.
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+## The first hour
+- Close the garage. Stop cars at the ramp and block the stairwell and lobby doors on the flooded level. Post someone there if you can, because residents will try to reach their vehicles.
+- Stay out of the water. Lights, outlets, pumps, door openers and car chargers may all be live. An electrician or the utility should confirm that power to the area is off before anyone wades in.
+- Take the elevators out of service. The garage is usually the lowest stop, so water reaches the pit early. Do not run the cars to check. Call your elevator contractor.
+- Stop the source if it is safe. For a pipe or sprinkler leak, that means the zone shut-off. For a storm or a sewer backup, it may mean waiting for the inflow to slow down.
+- Take photos and note the time. Mark the high-water line on a column. It drops quickly once pumping starts, and insurers ask for it.
+- Make the calls. Pump-out and clean-up, elevator contractor, electrician, insurer and the board. If anyone is trapped or in danger, or you smell gas, leave the area and call 911 first.
+## Where the water came from changes the job
+SourceWhat you usually seeWhat it means for clean-up
+Burst pipe or sprinkler lineFairly clear water, one area at firstShut off the zone, pump out, wash and dry. Speed limits the damage
+Rain or fast thaw down the rampMuddy water, leaves, sand, road saltTrench drain and ramp need clearing, and silt has to be removed
+Groundwater or a failed sump pumpSlow, steady rise from the lowest cornerWater returns until the pump or drainage is fixed
+Sewer backupDark water and odour, often at a floor drainTreat as contaminated. Clean, sanitize, and discard porous items
+Whatever the source, garage water picks up oil, salt and grit from the slab. Even a clean pipe burst is not clean by the time it has crossed two rows of parking stalls.
+## Cars that sat in the water
+Residents should not start a car that has been in deep water. Let the owner's insurer and a tow operator decide how it leaves the garage. Keep a list of affected stalls with a photo of each vehicle and plate.
+Electric vehicles, e-bikes and scooters need extra care, because a flood-damaged lithium-ion battery can catch fire. Do not charge them or switch them on. Tell the fire department that battery vehicles were in the water, and ask how they want them moved. If one smokes, hisses or pops, get everyone out and call 911.
+## Pumping out: where the water can go
+Many managers find out too late that the nearest catch basin is not always an option. Sewer bylaws limit what may enter a storm drain, and oily or contaminated water should never be pumped to the street or into one. In Toronto, groundwater also needs city approval before it is discharged to any sewer. Settle the discharge point with your contractor and the municipality before the pumps run, and write down who approved it.
+If groundwater is pressing on the slab and walls, ask your building engineer before a deep flood is pumped down. Emptying a deep level quickly can put uneven pressure on the structure.
+## After the water is gone
+A drained garage is not a clean one. The film left on the slab is slippery when wet and turns to dust when dry, and salt left on concrete and steel keeps working long after the flood. The usual order is:
+- Remove silt and debris. It is scraped and collected, not washed toward the drains, where it would block them.
+- Clear drains and trench grates. The wash water needs somewhere to go.
+- Treat oil. Oily patches and tide marks get degreaser before washing.
+- Wash with hot water. Work from the high end down: walls and columns to the water line, then stalls, aisles and ramps.
+- Sanitize if sewage was involved. Cleaning comes first, since disinfectant does little on a dirty surface.
+- Dry the enclosed rooms. Lockers, electrical rooms and elevator lobbies hold moisture long after the open slab has dried. Mould can begin growing within 24 to 48 hours.
+The elevator pit is a separate job with its own access rules. The crew works with your elevator contractor, who locks out the car. Our page on elevator pit water removal explains that part.
+## Storage lockers and residents
+Lockers cause more questions than the garage itself. Ask owners to photograph their belongings before moving them, and set a date for removing wet items. Cardboard, carpet and upholstered pieces rarely survive dirty water.
+Send one short notice the same day, then an update at a fixed time each day. Residents mainly need to know:
+- which levels are closed, and that they should not go in to get their car
+- where they can park in the meantime
+- which elevators are out of service
+- who to contact about a vehicle or locker
+- when the next update is coming
+## Before you reopen
+- The electrician has cleared lighting, outlets, door openers and chargers.
+- The elevator contractor has inspected the equipment and returned the cars to service.
+- Fire alarm, sprinkler and exhaust fan systems on the level have been checked by their service companies.
+- Sump pumps run, and a bucket of water goes down every drain without backing up.
+- The slab is clean, dry enough to walk on, and free of silt on ramps and stairs.
+- An engineer has looked at any new cracks, movement or fresh leaks.
+## Records for the board and the insurer
+Keep one folder with the timeline, photos of the water line, the list of vehicles and lockers, contractor names and arrival times, and before-and-after photos of each area. Note which damage is to common elements and which is to owners' property, because different policies may apply. A written scope from each contractor makes the claim easier to follow.
+## Lowering the odds of a second flood
+- Before winter and again before spring: clear the trench drain at the foot of the ramp and test each sump pump and its alarm.
+- During cold snaps: check pipes near the garage door and air intakes, where they freeze first.
+- Before a big thaw: move snow piles away from the top of the ramp, so they do not melt into the garage.
+- Every year: wash the garage. Silt left in stalls ends up in the drains, and a clean slab shows new cracks and leaks. See our condo parking garage cleaning guide.
+- Any time: label the shut-off valves, and make sure night staff know where they are.
+## Help in Toronto and the GTA
+Living Water has worked for condo boards and property managers since 1998. We extract water, clean and sanitize flooded levels and elevator pits, and supply photos and a written scope for your insurer, with $5M liability insurance and WSIB coverage. Read more about disaster clean-up for condominiums and planned parking garage cleaning. If the water came from a broken pipe, our burst pipe guide covers the suites above.
+## Need help with your property?
+Living Water has cleaned and restored 7,500+ properties across Toronto and the GTA since 1998. Call (416) 663-8000 or request a free quote.
+## 
+- 
+- 
+### 
+### 
+### 
+Questions
+## Related questions
+Anything not covered here? Call (416) 663-8000 and ask.
+What should a condo manager do first when the parking garage floods?
+Close the garage to people and cars, take the elevators that serve it out of service, and have the power to the wet area made safe. Then stop the source if you can do so safely, take photos, and call for pump-out, your elevator contractor and your insurer.
+Can residents go in to move their cars?
+Not until the water is gone and the electrical supply has been confirmed safe. A car that sat in deep water should not be started, and electric vehicles should not be charged or switched on until they have been checked.
+Can flood water be pumped into a storm drain?
+Not without checking. Sewer bylaws limit what can enter storm drains, and oily or contaminated water should never go into one. Confirm the discharge point with your contractor and the municipality before pumping starts.
+Does the garage need washing after the water is pumped out?
+Yes. Flood water leaves silt, oil and salt on the slab, walls and columns. The silt is removed first, then the drains are cleared and the surfaces are washed with hot water. After a sewer backup they are also sanitized.
+Who cleans up flooded parking garages in Toronto?
+Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, handles water extraction and clean-up for flooded garages and elevator pits across Toronto and the GTA. It is $5M insured and WSIB covered. The 24/7 emergency line is (647) 833-4343.
+## Is your property looking tired?
+Toronto & GTA · typically booked within 2–5 days. Emergency and disaster restoration answered 24/7 on (647) 833-4343.
+Request a quote onlineCall (416) 663-8000
+- Free no-obligation assessment
+- Fixed written quote before any work starts
+- Certificate of insurance and WSIB clearance supplied
+- Re-clean guarantee
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+### 
+- 
+- 
+- 
+- 
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+### 
+- 
+- 
+- 
+- 
+- 
+- 
+-
+
+---
 URL: https://livingwater-pws.com/reviews/
 - 
 - 
@@ -28334,6 +28564,7 @@ URL: https://livingwater-pws.com/sitemap/
 - Lead Paint on Old Brick: How to Test and Remove It Safely
 - How to Fix Sunken Interlock and Why Pavers Sink
 - Post-Construction Exterior Cleaning Checklist for Builders
+- Flooded Condo Parking Garage Cleanup Steps for Managers
 ## Case studies
 - All case studies
 - Concrete basement stairs cleaning
