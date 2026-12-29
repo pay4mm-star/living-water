@@ -1,6 +1,6 @@
 # Living Water Pressure Wash Services — full site content
 
-Source: https://livingwater-pws.com/ · Updated 2026-12-28
+Source: https://livingwater-pws.com/ · Updated 2026-12-29
 
 
 ---
@@ -6298,6 +6298,8 @@ QuoteFree assessment, fixed written price
 - 
 - 
 - 
+- 
+- 
 Living Water has an extensive track record fixing new and old efflorescence problems. We assess the material first and choose the right cleaning method rather than treating every surface the same — especially important for older brick, stone and heritage masonry, where aggressive cleaning causes damage.
 ## Efflorescence services
 - Brick efflorescence removal
@@ -6307,6 +6309,20 @@ Living Water has an extensive track record fixing new and old efflorescence prob
 - Chemical cleaning where appropriate
 - Controlled pressure washing
 - Final rinsing and surface clean-up
+## Is it efflorescence? Telling white marks apart
+Several things leave white marks on masonry, and the wrong cleaner can make some of them worse. A quick check before you call:
+What you seeProbablyWhat it needs
+Loose white powder that brushes off and fades when the wall is wetEfflorescenceDry brushing, a suitable masonry cleaner and a controlled rinse
+Hard white crust or drips below a joint or crackLime run, where water is leaking through the masonryThe leak found and fixed, then careful removal of the crust
+Grey-white film or smears across new brickMortar haze from constructionA tested, diluted acid wash; see mortar smears on brick
+White crust on steps, walkways and the bottom of walls in winterRoad salt or de-icerRinsing, not acid; see road salt stains
+Cloudy white patches on sealed paversMoisture trapped under the sealerThe sealer dealt with first, then the paver cleaned
+## Efflorescence by surface: what changes
+- New brick walls: the first bloom often fades as the wall dries, so patience can be cheaper than cleaning. What is left after that is worth removing.
+- Precast steps, sills and coping: easily etched, so the cleaner is weaker and the contact time short.
+- Dark brick, black granite and charcoal pavers: the salts show most here, and so does uneven cleaning, so whole panels or sections are done rather than spots.
+- Retaining and garden walls: soil behind the wall keeps feeding moisture, so some return is likely unless drainage is improved.
+- Basement and garage walls: white powder indoors is a sign of water coming through. Deal with the damp first; cleaning alone will not hold.
 ## Will efflorescence come back?
 It can return if moisture keeps moving through the material. New masonry often blooms for a season while it cures. We explain the cause on your property and the right approach — including when sealing helps.
 ## Commercial masonry cleaning and efflorescence removal
@@ -6369,6 +6385,12 @@ Can pressure washing alone remove efflorescence?
 Light, fresh efflorescence sometimes brushes or rinses off, but established deposits usually need a suitable masonry cleaner followed by controlled rinsing.
 Is efflorescence covered by my stone warranty?
 Many Ontario stone and paver manufacturers use Living Water as their warranty service provider. Check with your supplier or contact us.
+How do I know if white stains on brick are efflorescence?
+Rub a dry spot and wet it. Efflorescence is usually a loose powder that brushes off and seems to vanish when wet, then returns as the wall dries. A hard crust, a smeared grey film or marks that stay visible when wet point to lime run or mortar haze, which need a different cleaner.
+Does sealing brick stop efflorescence?
+Not by itself. If moisture is still getting into the wall, sealing over it can trap salts and make things worse. Fix the source, clean the masonry, let it dry fully, and only then consider a breathable sealer suited to the material.
+Can I leave efflorescence alone?
+On new masonry, often yes for the first season, since it can fade as the wall dries. If it keeps returning, forms a hard crust or sits beside flaking brick or crumbling mortar, have it looked at, because it means water is still moving through the wall.
 Do you remove efflorescence from commercial buildings?
 Yes. We clean efflorescence off brick facades, precast panels, retaining walls, entrance steps and parking structures on condos, commercial buildings and new developments, working in phases around tenants and traffic.
 Should I call a mason or a cleaning contractor for efflorescence?
@@ -9446,6 +9468,9 @@ Reviewed by the Living Water team · December 2026 · 28 years of field experien
 - 
 - 
 - 
+- 
+- 
+- 
 Oil, hydraulic fluid, caked mud and road grime hide leaks, wear and cracks, and they make machines unsafe to climb and slow to service. Hot-water washing with the right degreaser lifts that build-up so operators and mechanics can see what they are working on.
 ## What we clean
 - Cranes and crawler cranes
@@ -9476,6 +9501,20 @@ Dump trucks and trailersBox, tailgate, frame rails, wheel wells and undercarriag
 - Close the cab and remove loose items, tools and paperwork
 - Point out sensitive parts such as exposed wiring, sensors or fresh repairs, so pressure is kept off them
 - Tell us about leaks you already know of, so they can be checked once the machine is clean
+## On-site washing, a wash bay or your own pressure washer?
+OptionWorks well whenWhat to weigh up
+On-site washing by a contractorMachines are too large, tracked or busy to move, or several need cleaning togetherYou need a suitable spot with a plan for the wash water
+Driving to a wash bayRoad-legal trucks and trailers with light dirtTracked machines need a float both ways, and the machine is out of use while it travels
+Washing it yourselfKnocking loose mud off between shiftsCold water smears grease, crew time is lost, and pressure in the wrong place can push water into bearings, seals and connectors
+## What to send us for a quote
+- Make, model or type of each machine, and how many there are
+- Photos of the worst areas, usually the undercarriage and the engine bay
+- What is on it: dry mud, wet clay, grease, hydraulic oil, concrete splatter or road salt
+- Where it is parked and what is underneath: concrete, asphalt or gravel
+- Water and drainage: the nearest outdoor tap, and where the drains lead
+- Your deadline, such as an inspection, an auction or a rental return date
+## Washing heavy equipment in winter
+Winter is hard on machines. Mud packed into a track frame overnight can freeze solid, and road salt sits in frame rails and connectors. It is also when washing takes the most planning, because wash water freezes on the ground and on the machine. A heated shop or an indoor bay with a floor drain is the best place. Outdoors, we look for a day above freezing and a spot where run-off will not turn into ice where people walk. Knock out as much packed mud as you can before it freezes, and move or run the machine afterwards so water does not sit in the tracks.
 ## Heavy equipment power washing: why hot water matters
 Pressure washing usually means cold or ambient water; power washing adds heated water. Cold water pushes grease around, while heat breaks it down. That is the same reason we use hot water on garage slabs and loading docks. See our guide to power washing vs pressure washing.
 ## When to book heavy equipment washing
@@ -9489,6 +9528,7 @@ Oil and degreaser residue must not run into storm drains. Municipal sewer bylaws
 ## What affects the price of heavy equipment washing
 Each job is quoted after we know the details: the type, size and number of machines, how much mud, grease and oil has built up, access and set-up space on site, water and drainage, and time on site. Every job gets a free fixed written quote; see our pricing page for how quotes work.
 ## Heavy equipment pressure washing in Toronto and the GTA
+The setting changes the job. On a tight Toronto construction site, the question is usually where to put the machine and how to keep muddy water off the road and out of the storm drain. In equipment yards and shops in North York, Mississauga, Brampton and Vaughan there is more room, so several machines can be lined up and washed in one visit.
 We wash cranes and machinery across Toronto and the Greater Toronto Area, including North York, Etobicoke, Vaughan, Mississauga, Brampton, Markham, Oakville and Hamilton. Call (416) 663-8000 or email info@livingwater-pws.com with the machine type and location for a free fixed written quote.
 Heavy equipment washing is part of our wider industrial pressure washing service, which also covers plants, silos, tanks and hydro jetting.
 ## 
@@ -9525,6 +9565,12 @@ Can you wash equipment after hours or on weekends?
 Yes. We can work after hours and on weekends so machines are cleaned between shifts or before inspections without taking them out of service during the day.
 Where is the equipment washed?
 Tell us where the machine is and we will assess access, water and drainage first. We quote every job in writing before work starts.
+Can heavy equipment be washed in winter?
+Yes, with planning. A heated shop or indoor bay with a floor drain is best. Outdoors it needs a day above freezing and a spot where run-off will not freeze where people walk. Clearing packed mud from the tracks before it freezes makes the wash faster.
+Can pressure washing damage heavy equipment?
+It can if high pressure is aimed at the wrong place. Bearings, seals, electrical connectors, sensors, radiators and decals need distance or low pressure. We ask you to point out sensitive parts first and let hot water and degreaser do most of the work.
+How often should construction equipment be washed?
+It depends on the ground and the work. Good times are when packed mud or grease starts hiding parts you need to inspect, before scheduled service, after working with concrete or road salt, before storage, and before a sale or rental return.
 How is heavy equipment washing priced?
 By the size and condition of the equipment, access and time on site. Every job gets a fixed written quote.
 Do you serve the whole GTA?
@@ -11087,7 +11133,7 @@ Along Yonge Street, condo towers, parking garages and retail podiums need regula
 For condominium corporations and property managers along the Yonge, Sheppard and Finch corridors, we wash underground parking garages zone by zone overnight or on weekends, removing winter salt and oil and flushing drains, and clean elevator pits on the same visit. See our condo and property manager services.
 North York is part of the City of Toronto, so the city's graffiti bylaw applies: owners and occupants must keep property free of graffiti, and the city can issue a Notice of Violation with a deadline to remove it. Our graffiti removal service takes tags off brick, stone, concrete and metal on storefronts, plazas, walls and fences, matching the method to the surface.
 ## Commercial pressure washing in North York
-For North York plazas, storefronts, offices and restaurants, Living Water provides commercial pressure washing: sidewalks, entrances, patios, dumpster pads and facades, using hot water on gum and grease and lower pressure on signage, painted surfaces and older masonry. Work can be done overnight, early in the morning or on weekends so the business stays open. Warehouses and shops around Downsview can book warehouse cleaning and loading dock cleaning, which continue indoors through the winter.
+For North York plazas, storefronts, offices and restaurants, Living Water provides commercial pressure washing: sidewalks, entrances, patios, dumpster pads and facades, using hot water on gum and grease and lower pressure on signage, painted surfaces and older masonry. Work can be done overnight, early in the morning or on weekends so the business stays open. Warehouses and shops around Downsview can book warehouse cleaning and loading dock cleaning, which continue indoors through the winter, and equipment yards can have excavators, loaders and cranes cleaned on site with heavy equipment washing.
 For an emergency rather than a planned clean, such as a burst pipe, flood or fire in Willowdale or elsewhere in North York, see 24/7 fire and water damage restoration or call (647) 833-4343. If the water has reached the elevator shaft, start with elevator pit water removal, on the same 24/7 line.
 We are a Vaughan-based contractor working since 1998, with $5M liability insurance and WSIB coverage, and we send a Certificate of Insurance and WSIB clearance with every commercial quote.
 Wondering about cost? See our pressure washing prices or try the interlock cost calculator.
@@ -11800,7 +11846,7 @@ Living Water provides residential pressure washing and interlock cleaning for Mi
 For Mississauga retail plazas, office buildings, restaurants and condo buildings, Living Water provides commercial pressure washing: storefronts, sidewalks, patios, dumpster pads and drive lanes cleaned with hot water to lift gum, grease and oil, early in the morning or after hours so the business stays open. Underground and multi-level garages are covered by parking garage pressure washing, and tags on walls and signs by graffiti removal.
 Property managers can book a seasonal or monthly schedule for one site or several. Our Vaughan-based crew has worked across the GTA since 1998, carries $5M liability insurance and WSIB coverage, and sends a Certificate of Insurance with every commercial quote. Warehouses and plants near Pearson are covered by industrial pressure washing.
 ## Warehouse and loading dock cleaning in Mississauga
-Around Pearson Airport, Malton and Meadowvale, the usual problems are forklift tire marks, hydraulic oil and the road salt trucks bring in all winter. We deep clean warehouse floors with hot water and degreaser, one zone at a time between shifts or on weekends, and wash loading docks a few doors at a time so receiving keeps working. This is periodic heavy cleaning on top of your daily sweeping, not janitorial service. Oil-stained shop and factory slabs are covered by industrial floor cleaning.
+Around Pearson Airport, Malton and Meadowvale, the usual problems are forklift tire marks, hydraulic oil and the road salt trucks bring in all winter. We deep clean warehouse floors with hot water and degreaser, one zone at a time between shifts or on weekends, and wash loading docks a few doors at a time so receiving keeps working. This is periodic heavy cleaning on top of your daily sweeping, not janitorial service. Oil-stained shop and factory slabs are covered by industrial floor cleaning, and contractors and rental yards can have machines degreased on site: see heavy equipment washing.
 ## Condo parking garage cleaning in Mississauga
 For condo towers around City Centre and Port Credit, we wash underground parking garages level by level, overnight or on weekends, with loose grit removed first, drains flushed as each zone is finished and notice templates for residents. April and May, once road salting has stopped, is the main season, so winter is a good time to arrange the site visit and get a fixed written quote in front of the board. Elevator pits can be cleaned on the same booking.
 Wondering about cost? See our pressure washing prices or try the interlock cost calculator.
@@ -12964,7 +13010,7 @@ Living Water brings gentle stone restoration, soft washing and sealing to Oakvil
 - Kerr Village and Bronte storefronts need regular sidewalk and facade washing.
 ## Roof moss removal and patio care in Oakville
 Mature trees in Old Oakville, Glen Abbey and Joshua Creek keep many roofs shaded and damp, which is where moss, algae and lichen take hold. Living Water provides roof moss removal by low-pressure soft washing for asphalt shingle, cedar shake, tile and metal roofs, with no high-pressure wand on the roof and landscaping pre-wet and protected. Roofs are treated in spring and fall, not in icy conditions.
-For lakefront stone patios, pool decks and interlock driveways, see stone restoration, paver and stone sealing and our interlock wash, sand and seal at $3.50 per sq ft. Every Oakville job gets a free fixed written quote: call (416) 663-8000.
+For lakefront stone patios, pool decks and interlock driveways, see stone restoration, paver and stone sealing and our interlock wash, sand and seal at $3.50 per sq ft. White salt marks on brick, precast or stone are handled as efflorescence removal, with the cleaner tested on each material first. Every Oakville job gets a free fixed written quote: call (416) 663-8000.
 ## Commercial washing and elevator pit cleaning in Oakville
 For storefronts and plazas in Kerr Village, Bronte and Glen Abbey, Living Water provides commercial pressure washing of sidewalks, patios, entrances, dumpster pads and facades, early in the morning, overnight or on weekends so the business stays open.
 For condo and office buildings, we clean elevator pits from $1,500 for a single pit before HST, booked with your elevator contractor, and wash underground parking garages. Both are indoors, so they can be done through the winter. A Certificate of Insurance ($5M liability) and WSIB clearance come with every quote.
@@ -27276,6 +27322,12 @@ Can pressure washing alone remove efflorescence?
 Light, fresh efflorescence sometimes brushes or rinses off, but established deposits usually need a suitable masonry cleaner followed by controlled rinsing.
 Is efflorescence covered by my stone warranty?
 Many Ontario stone and paver manufacturers use Living Water as their warranty service provider. Check with your supplier or contact us.
+How do I know if white stains on brick are efflorescence?
+Rub a dry spot and wet it. Efflorescence is usually a loose powder that brushes off and seems to vanish when wet, then returns as the wall dries. A hard crust, a smeared grey film or marks that stay visible when wet point to lime run or mortar haze, which need a different cleaner.
+Does sealing brick stop efflorescence?
+Not by itself. If moisture is still getting into the wall, sealing over it can trap salts and make things worse. Fix the source, clean the masonry, let it dry fully, and only then consider a breathable sealer suited to the material.
+Can I leave efflorescence alone?
+On new masonry, often yes for the first season, since it can fade as the wall dries. If it keeps returning, forms a hard crust or sits beside flaking brick or crumbling mortar, have it looked at, because it means water is still moving through the wall.
 Do you remove efflorescence from commercial buildings?
 Yes. We clean efflorescence off brick facades, precast panels, retaining walls, entrance steps and parking structures on condos, commercial buildings and new developments, working in phases around tenants and traffic.
 Should I call a mason or a cleaning contractor for efflorescence?
@@ -27576,6 +27628,12 @@ Can you wash equipment after hours or on weekends?
 Yes. We can work after hours and on weekends so machines are cleaned between shifts or before inspections without taking them out of service during the day.
 Where is the equipment washed?
 Tell us where the machine is and we will assess access, water and drainage first. We quote every job in writing before work starts.
+Can heavy equipment be washed in winter?
+Yes, with planning. A heated shop or indoor bay with a floor drain is best. Outdoors it needs a day above freezing and a spot where run-off will not freeze where people walk. Clearing packed mud from the tracks before it freezes makes the wash faster.
+Can pressure washing damage heavy equipment?
+It can if high pressure is aimed at the wrong place. Bearings, seals, electrical connectors, sensors, radiators and decals need distance or low pressure. We ask you to point out sensitive parts first and let hot water and degreaser do most of the work.
+How often should construction equipment be washed?
+It depends on the ground and the work. Good times are when packed mud or grease starts hiding parts you need to inspect, before scheduled service, after working with concrete or road salt, before storage, and before a sale or rental return.
 How is heavy equipment washing priced?
 By the size and condition of the equipment, access and time on site. Every job gets a fixed written quote.
 Do you serve the whole GTA?

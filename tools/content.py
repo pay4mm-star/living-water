@@ -791,6 +791,17 @@ svc("efflorescence-removal",
 <ul class="ticks cols">
 <li>Brick efflorescence removal</li><li>Stone efflorescence removal</li><li>Concrete and interlock mineral deposit removal</li><li>Exterior wall and facade cleaning</li><li>Chemical cleaning where appropriate</li><li>Controlled pressure washing</li><li>Final rinsing and surface clean-up</li>
 </ul>
+<h2>Is it efflorescence? Telling white marks apart</h2>
+<p>Several things leave white marks on masonry, and the wrong cleaner can make some of them worse. A quick check before you call:</p>
+<table><thead><tr><th>What you see</th><th>Probably</th><th>What it needs</th></tr></thead><tbody>
+<tr><td>Loose white powder that brushes off and fades when the wall is wet</td><td>Efflorescence</td><td>Dry brushing, a suitable masonry cleaner and a controlled rinse</td></tr>
+<tr><td>Hard white crust or drips below a joint or crack</td><td>Lime run, where water is leaking through the masonry</td><td>The leak found and fixed, then careful removal of the crust</td></tr>
+<tr><td>Grey-white film or smears across new brick</td><td>Mortar haze from construction</td><td>A tested, diluted acid wash; see <a href="/guides/remove-mortar-smears-from-brick/">mortar smears on brick</a></td></tr>
+<tr><td>White crust on steps, walkways and the bottom of walls in winter</td><td>Road salt or de-icer</td><td>Rinsing, not acid; see <a href="/guides/remove-road-salt-stains-concrete-interlock/">road salt stains</a></td></tr>
+<tr><td>Cloudy white patches on sealed pavers</td><td>Moisture trapped under the sealer</td><td>The sealer dealt with first, then the paver cleaned</td></tr>
+</tbody></table>
+<h2>Efflorescence by surface: what changes</h2>
+<ul class="ticks"><li><strong>New brick walls:</strong> the first bloom often fades as the wall dries, so patience can be cheaper than cleaning. What is left after that is worth removing.</li><li><strong>Precast steps, sills and coping:</strong> easily etched, so the cleaner is weaker and the contact time short.</li><li><strong>Dark brick, black granite and charcoal pavers:</strong> the salts show most here, and so does uneven cleaning, so whole panels or sections are done rather than spots.</li><li><strong>Retaining and garden walls:</strong> soil behind the wall keeps feeding moisture, so some return is likely unless drainage is improved.</li><li><strong>Basement and garage walls:</strong> white powder indoors is a sign of water coming through. Deal with the damp first; cleaning alone will not hold.</li></ul>
 <h2>Will efflorescence come back?</h2>
 <p>It can return if moisture keeps moving through the material. New masonry often blooms for a season while it cures. We explain the cause on your property and the right approach — including when sealing helps.</p>
 <h2>Commercial masonry cleaning and efflorescence removal</h2>
@@ -812,6 +823,9 @@ svc("efflorescence-removal",
     faqs=[("What causes efflorescence?", "Water dissolves salts inside brick, mortar, concrete or stone, carries them to the surface and evaporates, leaving a white crystalline deposit."),
           ("Can pressure washing alone remove efflorescence?", "Light, fresh efflorescence sometimes brushes or rinses off, but established deposits usually need a suitable masonry cleaner followed by controlled rinsing."),
           ("Is efflorescence covered by my stone warranty?", "Many Ontario stone and paver manufacturers use Living Water as their warranty service provider. Check with your supplier or contact us."),
+          ("How do I know if white stains on brick are efflorescence?", "Rub a dry spot and wet it. Efflorescence is usually a loose powder that brushes off and seems to vanish when wet, then returns as the wall dries. A hard crust, a smeared grey film or marks that stay visible when wet point to lime run or mortar haze, which need a different cleaner."),
+          ("Does sealing brick stop efflorescence?", "Not by itself. If moisture is still getting into the wall, sealing over it can trap salts and make things worse. Fix the source, clean the masonry, let it dry fully, and only then consider a breathable sealer suited to the material."),
+          ("Can I leave efflorescence alone?", "On new masonry, often yes for the first season, since it can fade as the wall dries. If it keeps returning, forms a hard crust or sits beside flaking brick or crumbling mortar, have it looked at, because it means water is still moving through the wall."),
           ("Do you remove efflorescence from commercial buildings?", "Yes. We clean efflorescence off brick facades, precast panels, retaining walls, entrance steps and parking structures on condos, commercial buildings and new developments, working in phases around tenants and traffic."),
           ("Should I call a mason or a cleaning contractor for efflorescence?", "If the masonry is sound and only shows white surface deposits, a masonry cleaning contractor such as Living Water can remove them. If you also see crumbling mortar, spalling brick or a leak near a window, sill or roofline, that moisture problem needs repair by a mason or roofer, or the efflorescence will return after cleaning. We tell you what we see during the quote."),
           ("Can efflorescence be removed in winter?", "Exterior efflorescence cleaning uses water, so it is done in dry, above-freezing weather; water trapped in brick that then freezes can damage the face. Winter is a good time to have the walls assessed and get a free fixed written quote so the work is booked for the first suitable weather. Indoor masonry, such as lobbies and stairwells, can usually be scheduled year-round."),
@@ -1413,6 +1427,16 @@ svc("heavy-equipment-washing", group="sub", parent="industrial-power-washing", n
 <li><strong>Close the cab</strong> and remove loose items, tools and paperwork</li>
 <li><strong>Point out sensitive parts</strong> such as exposed wiring, sensors or fresh repairs, so pressure is kept off them</li>
 <li><strong>Tell us about leaks</strong> you already know of, so they can be checked once the machine is clean</li></ul>
+<h2>On-site washing, a wash bay or your own pressure washer?</h2>
+<table><thead><tr><th>Option</th><th>Works well when</th><th>What to weigh up</th></tr></thead><tbody>
+<tr><td>On-site washing by a contractor</td><td>Machines are too large, tracked or busy to move, or several need cleaning together</td><td>You need a suitable spot with a plan for the wash water</td></tr>
+<tr><td>Driving to a wash bay</td><td>Road-legal trucks and trailers with light dirt</td><td>Tracked machines need a float both ways, and the machine is out of use while it travels</td></tr>
+<tr><td>Washing it yourself</td><td>Knocking loose mud off between shifts</td><td>Cold water smears grease, crew time is lost, and pressure in the wrong place can push water into bearings, seals and connectors</td></tr>
+</tbody></table>
+<h2>What to send us for a quote</h2>
+<ul class="ticks"><li><strong>Make, model or type</strong> of each machine, and how many there are</li><li><strong>Photos of the worst areas</strong>, usually the undercarriage and the engine bay</li><li><strong>What is on it:</strong> dry mud, wet clay, grease, hydraulic oil, concrete splatter or road salt</li><li><strong>Where it is parked</strong> and what is underneath: concrete, asphalt or gravel</li><li><strong>Water and drainage:</strong> the nearest outdoor tap, and where the drains lead</li><li><strong>Your deadline</strong>, such as an inspection, an auction or a rental return date</li></ul>
+<h2>Washing heavy equipment in winter</h2>
+<p>Winter is hard on machines. Mud packed into a track frame overnight can freeze solid, and road salt sits in frame rails and connectors. It is also when washing takes the most planning, because wash water freezes on the ground and on the machine. A heated shop or an indoor bay with a floor drain is the best place. Outdoors, we look for a day above freezing and a spot where run-off will not turn into ice where people walk. Knock out as much packed mud as you can before it freezes, and move or run the machine afterwards so water does not sit in the tracks.</p>
 <h2>Heavy equipment power washing: why hot water matters</h2>
 <p>Pressure washing usually means cold or ambient water; power washing adds heated water. Cold water pushes grease around, while heat breaks it down. That is the same reason we use hot water on garage slabs and loading docks. See our guide to <a href="/guides/power-washing-vs-pressure-washing/">power washing vs pressure washing</a>.</p>
 <h2>When to book heavy equipment washing</h2>
@@ -1423,6 +1447,7 @@ svc("heavy-equipment-washing", group="sub", parent="industrial-power-washing", n
 <h2>What affects the price of heavy equipment washing</h2>
 <p>Each job is quoted after we know the details: the type, size and number of machines, how much mud, grease and oil has built up, access and set-up space on site, water and drainage, and time on site. Every job gets a free fixed written quote; see our <a href="/pressure-washing-prices-toronto/">pricing page</a> for how quotes work.</p>
 <h2>Heavy equipment pressure washing in Toronto and the GTA</h2>
+<p>The setting changes the job. On a tight Toronto construction site, the question is usually where to put the machine and how to keep muddy water off the road and out of the storm drain. In equipment yards and shops in North York, Mississauga, Brampton and Vaughan there is more room, so several machines can be lined up and washed in one visit.</p>
 <p>We wash cranes and machinery across Toronto and the Greater Toronto Area, including <a href="/pressure-washing-north-york/">North York</a>, <a href="/pressure-washing-etobicoke/">Etobicoke</a>, <a href="/pressure-washing-vaughan/">Vaughan</a>, <a href="/pressure-washing-mississauga/">Mississauga</a>, <a href="/pressure-washing-brampton/">Brampton</a>, <a href="/pressure-washing-markham/">Markham</a>, <a href="/pressure-washing-oakville/">Oakville</a> and <a href="/pressure-washing-hamilton/">Hamilton</a>. Call (416) 663-8000 or email info@livingwater-pws.com with the machine type and location for a free fixed written quote.</p>
 <p>Heavy equipment washing is part of our wider <a href="/industrial-power-washing/">industrial pressure washing</a> service, which also covers plants, silos, tanks and hydro jetting.</p>
 """,
@@ -1434,6 +1459,9 @@ svc("heavy-equipment-washing", group="sub", parent="industrial-power-washing", n
           ("Do you offer heavy equipment cleaning near me, at my yard or job site?", "Yes. We come to your yard, job site or shop anywhere in Toronto and the GTA, including Mississauga, Brampton, Vaughan and North York, with hot-water pressure washers and degreasers. Call (416) 663-8000 with the machine type and location."),
           ("Can you wash equipment after hours or on weekends?", "Yes. We can work after hours and on weekends so machines are cleaned between shifts or before inspections without taking them out of service during the day."),
           ("Where is the equipment washed?", "Tell us where the machine is and we will assess access, water and drainage first. We quote every job in writing before work starts."),
+          ("Can heavy equipment be washed in winter?", "Yes, with planning. A heated shop or indoor bay with a floor drain is best. Outdoors it needs a day above freezing and a spot where run-off will not freeze where people walk. Clearing packed mud from the tracks before it freezes makes the wash faster."),
+          ("Can pressure washing damage heavy equipment?", "It can if high pressure is aimed at the wrong place. Bearings, seals, electrical connectors, sensors, radiators and decals need distance or low pressure. We ask you to point out sensitive parts first and let hot water and degreaser do most of the work."),
+          ("How often should construction equipment be washed?", "It depends on the ground and the work. Good times are when packed mud or grease starts hiding parts you need to inspect, before scheduled service, after working with concrete or road salt, before storage, and before a sale or rental return."),
           ("How is heavy equipment washing priced?", "By the size and condition of the equipment, access and time on site. Every job gets a fixed written quote."),
           ("Do you serve the whole GTA?", "Yes. We work across Toronto and the Greater Toronto Area. Call (416) 663-8000 or request a free quote online.")],
     related=["industrial-power-washing", "commercial-power-washing"],
