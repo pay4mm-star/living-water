@@ -157,7 +157,25 @@ CITIES = [
          services=["residential-power-washing", "commercial-power-washing", "historical-remediation", "efflorescence-removal", "elevator-pit-cleaning", "graffiti-removal"],
          extra="""<h2>Heritage brick cleaning in Unionville and Markham Village</h2>
 <p>Older brick and stone on the main streets of Unionville and Markham Village is softer than modern masonry, so it needs <a href="/historical-remediation/">heritage brick cleaning</a> rather than high-pressure washing: low-pressure steam, poultices and tested cleaners, with a test patch on a hidden area first. Old paint is removed with tested strippers or low-pressure soda or micro blasting; see <a href="/paint-removal/">paint removal</a>. Read <a href="/guides/cleaning-heritage-brick-and-stone-toronto/">cleaning heritage brick and stone</a> for what to avoid.</p>
-<p>Newer homes in Cornell, Cathedraltown and Berczy Village are more likely to need <a href="/efflorescence-removal/">efflorescence removal</a>, <a href="/driveway-interlock-cleaning/">interlock cleaning</a>, a general <a href="/brick-cleaning-paint-removal/">brick wash</a> or <a href="/deck-fence-cleaning/">deck and fence cleaning</a> before staining season. Our Vaughan-based crew has worked across York Region since 1998, carries $5M liability insurance and WSIB coverage, and gives free fixed written quotes.</p>""",
+<p>Newer homes in Cornell, Cathedraltown and Berczy Village are more likely to need <a href="/efflorescence-removal/">efflorescence removal</a>, <a href="/driveway-interlock-cleaning/">interlock cleaning</a>, a general <a href="/brick-cleaning-paint-removal/">brick wash</a> or <a href="/deck-fence-cleaning/">deck and fence cleaning</a> before staining season. Our Vaughan-based crew has worked across York Region since 1998, carries $5M liability insurance and WSIB coverage, and gives free fixed written quotes.</p>
+<h2>Commercial pressure washing for Markham offices, plazas and condos</h2>
+<p>Office and technology campuses along Highway 7 and Woodbine Avenue, retail plazas and condo buildings all collect the same things: gum at the doors, grease around the bins, and winter salt and oil where people park. Living Water provides <a href="/commercial-power-washing/">commercial pressure washing</a> after hours or on weekends, so staff, tenants and customers are not walking around the work.</p>
+<ul class="ticks">
+<li><strong>Entrances and walkways:</strong> hot water lifts gum, grease and salt film from concrete and pavers.</li>
+<li><strong>Parking areas:</strong> outdoor lots washed with hot water, and <a href="/parking-garage-cleaning/">parking garage cleaning</a> one zone at a time below grade.</li>
+<li><strong>Loading and garbage areas:</strong> <a href="/loading-dock-cleaning/">loading docks</a> and dumpster pads, degreased and rinsed.</li>
+<li><strong>Tagged walls and signs:</strong> <a href="/graffiti-removal/">graffiti removal</a>, matched to the brick, concrete, glass or metal.</li>
+<li><strong>Elevator pits:</strong> <a href="/elevator-pit-cleaning/">elevator pit cleaning</a> from $1,500 for a single pit with up to 4 inches of water.</li>
+</ul>
+<p>Property managers can get a Certificate of Insurance and WSIB clearance with the quote. See our <a href="/condo-property-manager-pressure-washing-toronto/">condo and property manager services</a>.</p>
+<h2>Interlock driveways and patios in Markham</h2>
+<p>Interlock that has gone green, lost its joint sand or picked up tire marks can usually be brought back without replacing it. We wash it, refill the joints with polymeric sand and seal it for $3.50 per square foot plus HST. Pavers that have sunk can be lifted and re-levelled first, which is quoted separately. Compare the options on our <a href="/driveway-interlock-cleaning/">driveway and interlock cleaning</a> page, or estimate your own area with the <a href="/interlock-cleaning-sealing-cost-calculator/">interlock cost calculator</a>.</p>""",
+         faqs=[("Who does commercial pressure washing in Markham?",
+                "Living Water Pressure Wash Services, based in Vaughan, washes offices, plazas, condo buildings, parking garages and loading docks in Markham. Work can be booked after hours or on weekends. We have worked in the GTA since 1998, carry $5M liability insurance and WSIB coverage, and give free fixed written quotes."),
+               ("How much does interlock cleaning and sealing cost in Markham?",
+                "Washing, polymeric sanding and sealing costs $3.50 per square foot plus HST, so a 500 square foot driveway is $1,750 plus HST. Lifting and re-levelling sunken pavers is quoted separately."),
+               ("Can you clean old brick in Unionville without damaging it?",
+                "Yes. Soft older brick is cleaned with low-pressure steam, poultices or tested cleaners, never a high-pressure wand, and we try the method on a small hidden area before doing the wall.")],
          hero="custom-home-exterior-washing", nearby=["richmond-hill", "scarborough", "north-york", "pickering"]),
     dict(slug="richmond-hill", name="Richmond Hill", region="York Region",
          hoods=["Oak Ridges", "Bayview Hill", "Mill Pond", "Richmond Hill Village", "Jefferson", "Westbrook", "Elgin Mills", "Langstaff", "South Richvale"],
