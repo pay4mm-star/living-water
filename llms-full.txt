@@ -1,6 +1,6 @@
 # Living Water Pressure Wash Services — full site content
 
-Source: https://livingwater-pws.com/ · Updated 2026-12-29
+Source: https://livingwater-pws.com/ · Updated 2026-12-30
 
 
 ---
@@ -3576,6 +3576,9 @@ QuoteFree assessment, fixed written price
 - 
 - 
 - 
+- 
+- 
+- 
 Industrial cleaning demands more than horsepower. It needs a plan that protects your people, your equipment and your production schedule. The Living Water team has extensive experience with the unique requirements of industrial cleaning and remediation, and health and safety come first on every site.
 Keeping equipment and machinery clean keeps it running smoothly and extends its working life. We work with you to build a cleaning schedule that is safe for your business, your employees and your workplace.
 Mixed-use and commercial property portfolios, including condominium sites, are covered on our property manager page.
@@ -3604,6 +3607,27 @@ Machinery, cranes and crane tracksGrease and oilHot-water degreasing; see heavy 
 Steel with rust or failing coatingsRust, mill scale, old paintMedia blasting or metal restoration
 ## When to schedule industrial pressure washing
 Most sites book industrial cleaning around a planned shutdown, a slower season or an inspection or audit, so the work does not interrupt production. Build-up that affects safety (slippery floors and docks), equipment that is running hot or harder to inspect, and visible residue on tanks or food-contact areas are common reasons to schedule sooner. Exterior washing of tanks, silos and yards is weather dependent in an Ontario winter, while indoor floors, docks and equipment can be cleaned year-round; see pressure washing in an Ontario winter.
+## Silo and tank cleaning: outside, inside and what each needs
+JobCan the site keep running?What it depends on
+Exterior wash of silos, tanks and supportsUsually, with the area below fenced offLift access around the base, wind, above-freezing weather and where the wash water goes
+Interior cleaningNo, the vessel is emptied and isolated firstWhat was stored, lockout, and your site's confined space program, permits and air testing
+Containment pad and bund around the tankUsuallyDrain valves closed first, and residue checked before any water is released
+Wash before recoatingExterior, usuallyWhat the coating supplier asks for: a wash only, or blasting to bare steel
+Our silo and storage tank cleaning guide goes through the methods in more detail.
+## Facility and plant shutdown cleaning
+A shutdown is often the only time crews can reach machine bases, overhead steel, pits and the floor under production lines. The cleaning works best when it is fitted into the shutdown plan early:
+- Before: walk the site with us, mark what must stay dry and agree which trades need clean surfaces first.
+- Early in the shutdown: degrease the equipment that is due for inspection or repair, so mechanics are not working in grease.
+- In the middle: wash high surfaces, structural steel and walls, working from the top down.
+- At the end: wash floors, docks and drains last, once other trades have finished making dust.
+- Before restart: walk through together and leave time for floors and equipment to dry.
+## What to have ready for a site walk
+- A list of areas or equipment, with rough sizes or a floor plan
+- What the residue is, with safety data sheets if a product or chemical is involved
+- Water supply and drains: where they are, and which drains must be protected
+- What cannot get wet: electrical panels, controls, sensors, stored product
+- Site rules: orientation, protective equipment, permits and who signs off
+- The time window you can give us, including nights and weekends
 ## Certified for work at height
 Our technicians are certified boom and scissor lift operators, so tall tanks, silos and facades can be cleaned without scaffolding delays.
 ## High-pressure water jetting in Toronto and the GTA
@@ -3684,6 +3708,10 @@ Who does industrial pressure washing in the GTA?
 Living Water Pressure Wash Services, based in Vaughan and working since 1998, provides industrial pressure washing, hydro jetting and degreasing for plants, silos, tanks, warehouses and heavy equipment across Toronto and the GTA. It is $5M insured and WSIB covered, and quotes are free and fixed in writing: call (416) 663-8000.
 Do you use hot water pressure washers?
 Yes. Hot water is far more effective on oil, grease and food residue, so we use it on warehouse floors, loading docks, garages and equipment.
+Can a silo or tank be cleaned without shutting down the plant?
+The outside often can, with the area below fenced off and wash water controlled. The inside cannot: the vessel has to be emptied, isolated and locked out, and confined space rules apply. Many sites clean exteriors any time in mild weather and leave interiors for a planned shutdown.
+Is industrial power washing the same as industrial pressure washing?
+People use both names for the same service. Strictly, power washing uses heated water and pressure washing may be cold. On industrial sites we use hot water wherever oil, grease or food residue is involved, because it cuts through what cold water only moves around.
 What affects the price of industrial pressure washing?
 The area and surfaces, the type and depth of build-up (oil, grease, scale, sludge), access and work at height, hot water or hydro jetting, wash-water handling, and whether the work is after hours or during a shutdown. We give a free, fixed written quote after a site walk.
 Do you clean during plant shutdowns?
@@ -7264,6 +7292,8 @@ QuoteFree assessment, fixed written price
 - 
 - 
 - 
+- 
+- 
 Stainless steel, copper and aluminium are durable, but all need maintenance to keep looking new. Rust, oxidation, old paint and grime affect both appearance and condition.
 For some projects, blasting or another specialised method is better than standard pressure washing. With sandblasting and media blasting in-house, we select the approach based on the surface and the result you want.
 ## Metal restoration services
@@ -7281,6 +7311,19 @@ For some projects, blasting or another specialised method is better than standar
 - Gentler media and dry ice — for aluminium, copper and surfaces that must not be profiled or thinned. Our guide sandblasting vs soda vs dry ice blasting explains the difference.
 ## Metal we restore
 Steel and stainless steel, aluminium and copper — including tanks, machinery, structural steel and architectural metal, and heritage copper and aluminium elements on historic buildings (see heritage restoration). Rust stains that have run onto concrete, decks or pavers are cleaned too; see removing rust stains from concrete. For railings, steps and posts damaged by road salt, read how to remove rust from metal railings before painting.
+## Metal cleaning by type of metal
+Metal and problemUsual approachWhat to avoid
+Structural and painted steel: rust, scale, peeling paintWash first to see the damage, then blast where rust or paint is failingPainting over loose rust
+Stainless steel: grime, fingerprints, brown surface stainingSuitable cleaner and hot-water rinse, worked with the grainSteel wool and chlorine-based cleaners, which can start new rust spots
+Aluminium: chalky, dull oxidationMild cleaner or gentle media, tested firstStrong acids or alkalis, which can stain or etch it
+Copper and bronze details: dirt, uneven green or brown patinaGentle cleaning; decide first whether the patina should stayStripping a patina that protects the metal and suits the building
+Galvanized steel: white powder, dirt, rust where the zinc has worn offLow-impact cleaning that keeps the zinc onHeavy blasting, which removes the zinc layer
+## Timing the paint or coating after rust removal
+Bare steel does not stay clean for long. In damp air a freshly blasted surface can start to show light rust within hours, so primer should follow as soon as the coating maker allows. Before you book us, line up these points with your painter or coating contractor:
+- How clean the steel must be, and how rough. The coating's data sheet states both.
+- Who is priming, and when. Ideally they start as each section is finished.
+- Weather or indoor space. Rain, dew and cold steel all cause trouble for coatings.
+- Size of each section. Clean only as much as can be primed in the same window.
 ## When does metal need restoring?
 - Rust spots, scale or rust bleeding onto nearby surfaces
 - Peeling, flaking or failing paint and coatings
@@ -7350,6 +7393,10 @@ Is there an abrasive-free way to clean metal?
 Yes. Grime, grease and light oxidation can often be removed with hot-water washing and a suitable cleaner, and gentler media or dry ice can be used where abrasive blasting would mark or thin the metal. We test a small area first and recommend blasting only when rust or failing coatings need it.
 Can you clean stainless steel without scratching it?
 Yes. Stainless steel is usually cleaned rather than blasted: hot-water washing with a suitable cleaner removes grime, grease and surface staining, and we test a small area first so the finish is not marked. Blasting is kept for steel with heavy rust or failing coatings.
+How soon should metal be primed after rust removal?
+As soon as the coating manufacturer allows, often the same day. Bare steel can start to rust again within hours in damp air, so it helps to clean only as much as your painter can prime in the same window.
+Can metal be cleaned on site or does it have to go to a shop?
+Fixed items such as tanks, structural steel, railings and facade metal are cleaned where they stand, with nearby surfaces protected. We confirm access, water, dust control and drainage first, then give a free fixed written quote.
 Should rust be removed before painting metal?
 Yes. Paint applied over rust and loose coatings tends to fail early, so rust, scale and failing paint should be removed and the surface left clean and ready for primer and paint.
 How is rust removed from metal?
@@ -12320,6 +12367,8 @@ Most Vaughan homeowners choose between a natural (matte) finish that looks like 
 Interlock wash, sand and seal starts at $3.50 per square foot before HST, and you can estimate your area with the interlock cleaning and sealing cost calculator. See paver and stone sealing for how sealing works, or driveway and interlock cleaning if you only need a wash. If part of the driveway has sunk, we also lift and re-level the pavers before they are cleaned and sealed. Quotes are free and fixed in writing.
 ## Heritage brick and stone in Kleinburg, Woodbridge, Maple and Thornhill
 Vaughan has four heritage conservation districts, and older brick and stone there needs gentler, test-first cleaning than modern masonry. See heritage masonry cleaning and historical restoration in Vaughan.
+## Industrial pressure washing and metal cleaning in Concord and Vaughan
+Vaughan's plants, shops and warehouses in Concord and along the Highway 400 and 407 corridor are the closest industrial sites to our base. We provide industrial pressure washing for floors, docks, tanks and equipment, scheduled around shifts or a planned shutdown, and metal cleaning and rust removal for steel, stainless steel and aluminium that has to be cleaned or prepared for coating. Each job starts with a site walk and a free fixed written quote, with our $5M liability certificate and WSIB clearance.
 Wondering about cost? See our pressure washing prices or try the interlock cost calculator.
 ## Neighbourhoods we serve in Vaughan
 - Woodbridge
@@ -27361,6 +27410,10 @@ Who does industrial pressure washing in the GTA?
 Living Water Pressure Wash Services, based in Vaughan and working since 1998, provides industrial pressure washing, hydro jetting and degreasing for plants, silos, tanks, warehouses and heavy equipment across Toronto and the GTA. It is $5M insured and WSIB covered, and quotes are free and fixed in writing: call (416) 663-8000.
 Do you use hot water pressure washers?
 Yes. Hot water is far more effective on oil, grease and food residue, so we use it on warehouse floors, loading docks, garages and equipment.
+Can a silo or tank be cleaned without shutting down the plant?
+The outside often can, with the area below fenced off and wash water controlled. The inside cannot: the vessel has to be emptied, isolated and locked out, and confined space rules apply. Many sites clean exteriors any time in mild weather and leave interiors for a planned shutdown.
+Is industrial power washing the same as industrial pressure washing?
+People use both names for the same service. Strictly, power washing uses heated water and pressure washing may be cold. On industrial sites we use hot water wherever oil, grease or food residue is involved, because it cuts through what cold water only moves around.
 What affects the price of industrial pressure washing?
 The area and surfaces, the type and depth of build-up (oil, grease, scale, sludge), access and work at height, hot water or hydro jetting, wash-water handling, and whether the work is after hours or during a shutdown. We give a free, fixed written quote after a site walk.
 Do you clean during plant shutdowns?
@@ -27669,6 +27722,10 @@ Is there an abrasive-free way to clean metal?
 Yes. Grime, grease and light oxidation can often be removed with hot-water washing and a suitable cleaner, and gentler media or dry ice can be used where abrasive blasting would mark or thin the metal. We test a small area first and recommend blasting only when rust or failing coatings need it.
 Can you clean stainless steel without scratching it?
 Yes. Stainless steel is usually cleaned rather than blasted: hot-water washing with a suitable cleaner removes grime, grease and surface staining, and we test a small area first so the finish is not marked. Blasting is kept for steel with heavy rust or failing coatings.
+How soon should metal be primed after rust removal?
+As soon as the coating manufacturer allows, often the same day. Bare steel can start to rust again within hours in damp air, so it helps to clean only as much as your painter can prime in the same window.
+Can metal be cleaned on site or does it have to go to a shop?
+Fixed items such as tanks, structural steel, railings and facade metal are cleaned where they stand, with nearby surfaces protected. We confirm access, water, dust control and drainage first, then give a free fixed written quote.
 Should rust be removed before painting metal?
 Yes. Paint applied over rust and loose coatings tends to fail early, so rust, scale and failing paint should be removed and the surface left clean and ready for primer and paint.
 How is rust removed from metal?
