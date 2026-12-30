@@ -2471,4 +2471,79 @@ dict(slug="remove-mortar-smears-from-brick",
             ("Who cleans up flooded parking garages in Toronto?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, handles water extraction and clean-up for flooded garages and elevator pits across Toronto and the GTA. It is $5M insured and WSIB covered. The 24/7 emergency line is (647) 833-4343."),
         ],
     ),
+    dict(
+        slug="how-to-clean-interior-brick",
+        title="How to Clean Interior Brick Walls and Exposed Brick",
+        meta="How to clean interior brick walls, fireplaces and stairwells: dry methods first, what to use on soot, dust and white powder, and when to seal or call a pro.",
+        hero="interior-brick-paint-removal-after",
+        related=["brick-cleaning-paint-removal", "paint-removal", "efflorescence-removal"],
+        answer="Clean interior brick dry first: vacuum with a soft brush attachment, then wipe with a barely damp sponge and a mild, pH-neutral cleaner, working in small sections. Keep water to a minimum, because it soaks into the brick and can stain nearby drywall and floors. Test a hidden patch before using any cleaner, and leave soot, paint, mortar haze and crumbling brick to a masonry cleaner.",
+        body="""
+<h2>First, check what kind of wall you have</h2>
+<p>Interior brick in Toronto falls into two groups. Some of it was always meant to be seen, such as a fireplace or a lobby feature wall. The rest was hidden behind plaster for decades and exposed during a renovation, which is common in older houses, lofts and converted warehouses. That second kind was often laid with softer brick and rough joints, because nobody expected to look at it.</p>
+<p>Rub the wall with a dry hand and a piece of dark cloth before you clean anything:</p>
+<ul class="ticks">
+<li><strong>Clean hand, hard surface:</strong> the brick is sound and can take light cleaning.</li>
+<li><strong>Red or orange dust:</strong> the brick face is soft or worn. Vacuum only, and do not scrub.</li>
+<li><strong>Sand falling out of the joints:</strong> the mortar is failing. Repair comes before cleaning.</li>
+<li><strong>Shine, or water that beads:</strong> the wall has been sealed, so you are cleaning the coating and not the brick.</li>
+<li><strong>White powder:</strong> salts are coming out with moisture. Find the damp first.</li>
+</ul>
+
+<h2>How to clean interior brick step by step</h2>
+<ol>
+<li><strong>Protect the room.</strong> Move furniture back, cover the floor and tape plastic along baseboards, outlets and trim. Switch off power to outlets in the wall if you plan to use any water.</li>
+<li><strong>Vacuum from the top down.</strong> Use a soft brush attachment and go along the joints, where most dust sits. A vacuum with a HEPA filter keeps fine dust out of the air.</li>
+<li><strong>Test a hidden spot.</strong> Try your cleaner low down or behind furniture, and let it dry fully. Wet brick looks darker, so judge the result the next day.</li>
+<li><strong>Wash lightly.</strong> Mix a little pH-neutral cleaner in warm water. Wring the sponge until it no longer drips, dampen a small area, and loosen the dirt with a soft nylon brush.</li>
+<li><strong>Lift the dirty water straight away.</strong> Blot with a clean damp sponge, then a dry towel. Water left to dry on the wall leaves a grey film.</li>
+<li><strong>Let it dry.</strong> Open windows or run a fan, and give the wall a few days before you hang anything on it or consider a sealer.</li>
+</ol>
+
+<h2>What to use on common stains</h2>
+<table>
+<tr><th>What you see</th><th>Try first</th><th>When to stop</th></tr>
+<tr><td>Dust and cobwebs</td><td>Vacuum with a soft brush</td><td>If the brick sheds red dust</td></tr>
+<tr><td>Kitchen grease</td><td>pH-neutral cleaner, soft brush, repeat lightly</td><td>If the stain spreads or darkens</td></tr>
+<tr><td>Soot around a fireplace</td><td>Dry soot sponge, wiped in one direction</td><td>If it smears. Water can push soot into the pores</td></tr>
+<tr><td>White powder</td><td>Dry nylon brush, then vacuum</td><td>If it returns, because the wall is still damp</td></tr>
+<tr><td>Plaster, parging or mortar haze</td><td>Wooden or plastic scraper on loose bits</td><td>When only a thin film is left</td></tr>
+<tr><td>Paint</td><td>Do not scrape or sand it</td><td>Straight away on older paint, which may contain lead</td></tr>
+</table>
+
+<h2>What not to use indoors</h2>
+<ul class="ticks">
+<li><strong>A household pressure washer.</strong> The water has nowhere to go but the floor, the wall cavity and the room below.</li>
+<li><strong>Muriatic acid.</strong> The fumes are dangerous in a closed room and can corrode metal, and the acid can burn the mortar. Never mix any acid with bleach.</li>
+<li><strong>Wire brushes and power sanders.</strong> They scratch the fired face of the brick and raise silica dust, which is harmful to breathe.</li>
+<li><strong>Vinegar as a routine cleaner.</strong> It is still an acid. It can weaken old mortar and dull stone trim.</li>
+<li><strong>Oily soaps and polishes.</strong> They sink in, leave a patchy sheen and hold dust.</li>
+</ul>
+
+<h2>Brick fireplaces</h2>
+<p>Wait until the fireplace has been cold for at least a day, and take out the ash first. Use a dry soot sponge on the surround, turning to a clean face as it fills up. Only then try a slightly damp wash. Shiny black deposits inside the firebox or flue are creosote, which is a fire hazard and a job for a chimney professional, not a wall cleaner.</p>
+<p>If the soot came from an actual fire in the building, do not wipe it at all. Our guide on <a href="/guides/fire-smoke-damage-first-steps/">what to do after a fire</a> explains why it needs different handling.</p>
+
+<h2>White powder on basement or fireplace brick</h2>
+<p>The powder is efflorescence, salts left behind when moisture passes through the masonry and dries on the surface. In a basement the water usually comes from the soil side. On a chimney wall it often comes from a worn cap or flashing at the roof. Brush and vacuum it dry, then deal with the leak, since washing just dissolves the salts and sends them back in. Read more in our guide to <a href="/guides/how-to-remove-efflorescence/">removing efflorescence</a>.</p>
+
+<h2>Freshly exposed brick after a renovation</h2>
+<p>Once plaster comes off, the wall is usually covered in parging residue, old paint and construction dust. This is the hardest interior cleaning job, and timing decides how easy it is. The best point is after demolition and before new floors, cabinets and painted drywall go in. Old plaster and paint can contain asbestos or lead, so have suspect material tested before anyone disturbs it. Our guide to <a href="/guides/lead-paint-on-old-brick/">lead paint on old brick</a> covers the testing side.</p>
+<p>One recent example is an <a href="/projects/interior-brick-stairwell-wall-cleaning/">interior brick stairwell</a> that came to us coated in all three. It was cleaned back to its natural red face and left exposed.</p>
+
+<h2>Should you seal it?</h2>
+<p>A breathable, matte masonry sealer can help in a kitchen or a busy hallway, because it stops dusting and makes wiping easier. Leave the wall bare if it is damp, shows white powder, or belongs to an old solid-brick exterior wall that needs to dry toward the inside. Always seal last, on brick that is clean and fully dry, and try a small area first, since some products darken the colour for good.</p>
+
+<h2>When to bring in a professional</h2>
+<p>Call for help with a full wall of plaster residue or mortar haze, soot that smears, paint, a double-height wall, or a shop or lobby that has to reopen on a fixed date. A professional crew protects the room, tests a small patch, matches the cleaner to the brick, and collects the residue as it goes.</p>
+<p>Living Water has worked on brick across Toronto and the GTA since 1998. Interior walls can be cleaned in any season, so winter is a good time for them while exterior masonry waits for warmer weather. See <a href="/brick-cleaning-paint-removal/">brick cleaning</a>, or <a href="/paint-removal/">paint removal</a> if the wall is painted. Photos of the whole wall and one close-up are enough to start a free fixed written quote.</p>
+""",
+        faqs=[
+            ("What is the best cleaner for interior brick walls?", "Start with no cleaner at all: a vacuum with a soft brush removes most of the dirt. For what is left, use a mild, pH-neutral cleaner in warm water on a well-wrung sponge, and test a hidden spot first."),
+            ("How do you clean old exposed brick that is dusty or crumbling?", "Vacuum it gently and do not wash or scrub it. Red dust or loose sand means the brick or mortar is worn, so have the joints looked at before any wet cleaning. A breathable sealer may reduce dusting once the wall is sound and dry."),
+            ("Can you pressure wash brick inside a house?", "Not with a household pressure washer, because the water runs into floors and wall cavities. Professionals protect the room first and keep wet methods to a minimum, using masonry cleaners and careful rinsing where the space allows."),
+            ("How do you remove soot from a brick fireplace?", "Let the fireplace go cold, remove the ash, and wipe the brick with a dry soot sponge before using any water. If the soot smears or has soaked in, a masonry cleaner suited to the brick is needed."),
+            ("Who cleans interior brick walls in Toronto?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, cleans interior brick in homes, condos and commercial buildings across Toronto and the GTA. It is $5M insured and WSIB covered. Call (416) 663-8000 or email info@livingwater-pws.com for a free fixed written quote."),
+        ],
+    ),
 ]
