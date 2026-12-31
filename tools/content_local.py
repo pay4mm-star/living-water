@@ -242,7 +242,20 @@ CITIES = [
          extra="""<h2>Graffiti removal and efflorescence cleaning in Pickering and Ajax</h2>
 <p>Plazas and storefronts along Kingston Road and Bayly Street get tagged, and new brick and precast in Seaton, Duffin Heights and Northeast Ajax often shows white efflorescence in its first years. Living Water handles both. For <a href="/graffiti-removal/">graffiti removal</a> we match the remover to the surface (brick, concrete, stone, metal or glass), test a small area, then rinse with controlled pressure so the tag does not leave a ghost, and we can apply an anti-graffiti coating on walls that are hit again and again. Work can be done early in the morning or after hours so stores stay open.</p>
 <p>For <a href="/efflorescence-removal/">efflorescence removal</a> we test a masonry cleaner on each material, then pre-wet, clean and rinse at controlled pressure. Deposits that keep coming back after rain usually point to a moisture problem to fix first, such as gutters, downspouts or grading. Builders and site supers can see how we clean new homes on the <a href="/masonry-cleaning-for-home-builders/">masonry cleaning for home builders</a> page.</p>
-<p>We have worked since 1998, carry $5M liability insurance and WSIB coverage, and give every Pickering and Ajax job a free, fixed written quote, usually from photos. Call (416) 663-8000 or email info@livingwater-pws.com.</p>""",
+<p>We have worked since 1998, carry $5M liability insurance and WSIB coverage, and give every Pickering and Ajax job a free, fixed written quote, usually from photos. Call (416) 663-8000 or email info@livingwater-pws.com.</p>
+<h2>Driveway, siding and roof cleaning for Pickering and Ajax homes</h2>
+<p>Homes near the water in Bay Ridges and South Ajax, and shaded lots around Rouge Park, tend to grow green algae and moss on whatever stays damp. Most houses need more than one method, so we match each surface on the same visit.</p>
+<ul class="ticks">
+<li><strong>Interlock and driveways:</strong> hot-water <a href="/driveway-interlock-cleaning/">driveway and interlock cleaning</a>, with joints refilled and pavers sealed if you want them protected.</li>
+<li><strong>Siding, stucco and soffits:</strong> a low-pressure <a href="/house-washing/">house wash</a>, so water is not pushed behind the siding.</li>
+<li><strong>Roofs with moss or black streaks:</strong> soft-wash <a href="/roof-cleaning/">roof cleaning</a>, never a pressure washer on shingles.</li>
+</ul>
+<h2>Industrial and warehouse washing in Pickering and Ajax</h2>
+<p>For plants, warehouses and equipment yards near Highway 401 and Bayly Street, we degrease and wash <a href="/warehouse-cleaning/">warehouse floors</a>, <a href="/loading-dock-cleaning/">loading docks</a> and <a href="/heavy-equipment-washing/">heavy equipment</a> on site with hot water. Floors are done one zone at a time, after hours or on weekends if needed, so shipping can carry on. Indoor floors and enclosed docks can be washed all winter.</p>""",
+         faqs=[("Do you wash warehouses and loading docks in Pickering and Ajax?",
+                "Yes. We wash warehouse floors, loading docks and heavy equipment on site in Pickering and Ajax with hot water and degreaser. Work is done in zones, after hours or on weekends if needed, and indoor areas can be cleaned through the winter."),
+               ("Can you remove white stains from new brick in Seaton or Duffin Heights?",
+                "Yes. White deposits on new brick are usually efflorescence, which is salt carried out by moisture. We test a masonry cleaner on a small area, pre-wet the wall, clean it and rinse at controlled pressure. If the salts keep returning, the moisture source needs to be fixed first.")],
          hero="garden-stone-pathway-cleaned", nearby=["scarborough", "oshawa", "markham", "toronto"]),
     dict(slug="hamilton", name="Hamilton", region="Hamilton",
          hoods=["Downtown Hamilton", "Westdale", "Durand", "Kirkendall", "Dundas", "Ancaster", "Stoney Creek", "Waterdown", "Hamilton Mountain"],
