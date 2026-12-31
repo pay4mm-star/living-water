@@ -2546,4 +2546,86 @@ dict(slug="remove-mortar-smears-from-brick",
             ("Who cleans interior brick walls in Toronto?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, cleans interior brick in homes, condos and commercial buildings across Toronto and the GTA. It is $5M insured and WSIB covered. Call (416) 663-8000 or email info@livingwater-pws.com for a free fixed written quote."),
         ],
     ),
+    dict(
+        slug="parking-garage-stalactite-removal",
+        title="Parking Garage Stalactites and White Drips on Concrete",
+        meta="Why white stalactites form on parking garage ceilings, what the drips do to cars and concrete, how to remove them safely and why the leak must be fixed first.",
+        hero="pressure-washer-set-up-in-a-parking-garage",
+        related=["parking-garage-cleaning", "efflorescence-removal"],
+        answer="White stalactites on a parking garage ceiling are lime left behind by water leaking through the concrete above. They can be knocked off and the crust cleaned away, but they grow back until the leak is fixed. Keep cars out from under active drips, have an engineer or waterproofing contractor find where the water gets in, and schedule the cleaning around that repair.",
+        body="""
+<h2>What garage stalactites are</h2>
+<p>Water that seeps through a concrete slab dissolves some of the lime inside it. When the water reaches the underside and meets the air, it leaves that lime behind as a hard white mineral, calcium carbonate. Drip after drip builds a thin hollow straw, a flat crust along a crack, or a white patch on the floor below.</p>
+<p>They look like cave formations but grow much faster. The Royal Society of Chemistry's education magazine describes concrete stalactites growing about a centimetre a year, compared with about a centimetre in a thousand years in a cave. So a long straw has usually been dripping for years, and a new one means a leak you may not have known about.</p>
+<p>Brown or orange staining in the white is worth reporting quickly. It can come from rusting steel inside the slab.</p>
+
+<h2>Read the drip before you clean it</h2>
+<table>
+<tr><th>What you see</th><th>What it often means</th><th>First step</th></tr>
+<tr><td>Straws in a line along a crack</td><td>Water travelling through a crack in the slab</td><td>Photograph, measure, tell the engineer</td></tr>
+<tr><td>White crust along a straight joint</td><td>A worn expansion or construction joint</td><td>Have the joint seal checked</td></tr>
+<tr><td>Drips around a pipe or drain</td><td>A failed seal around the opening, or a leaking pipe</td><td>Call a plumber to rule out the pipe</td></tr>
+<tr><td>Drips only after rain or a thaw</td><td>Water from the podium, landscaping or ramp above</td><td>Note the weather each time</td></tr>
+<tr><td>Dripping in dry weather</td><td>A pipe, a planter's irrigation or groundwater</td><td>Check water use and shut-offs</td></tr>
+<tr><td>Rust colour, or concrete breaking away</td><td>Possible corrosion of the reinforcing steel</td><td>Close the stall and call an engineer</td></tr>
+</table>
+
+<h2>Why winter and spring make it worse</h2>
+<p>Garages in Toronto and the GTA carry an extra load from December to April. Snow comes in on cars, melts and sits on the upper decks with road salt in it. A thaw also soaks the soil and planters over the garage roof. Some of that water finds its way through cracks and joints, and it brings salt toward the steel in the slab. A stalactite is harmless on its own, but the wet crack behind it is not.</p>
+
+<h2>Cars parked under a drip</h2>
+<p>The drips are strongly alkaline, and as they dry on a car they leave a chalky white spot that ordinary washing often will not remove. Paint and glass can stay marked. If a resident reports it:</p>
+<ol>
+<li>Move the car, and block off the stall until the drip is dealt with.</li>
+<li>Tell the owner not to scrape or rub dry spots, which scratches the paint. An auto detailer is the right person to remove them.</li>
+<li>Photograph the car, the ceiling above it and the stall number.</li>
+<li>Log the date. Repeat complaints from one stall help locate the leak.</li>
+</ol>
+<p>A drip tray hung below the crack can protect a stall for a while. It is a stopgap, so give it a check date, because a full tray is worse than none.</p>
+
+<h2>How stalactites and lime crust are removed</h2>
+<ol>
+<li><strong>Clear and close the area.</strong> Cars out, stalls taped off, and lights, sprinkler heads, sensors and cable trays covered or avoided.</li>
+<li><strong>Look at the concrete first.</strong> If it sounds hollow, is cracked through or is shedding pieces, cleaning stops until an engineer has seen it.</li>
+<li><strong>Take off the straws by hand.</strong> They are brittle and come away with a scraper from a lift or platform. Crews wear eye protection and gloves, since the water inside can irritate skin and eyes.</li>
+<li><strong>Work the crust down.</strong> Thick deposits are scraped, then treated with a masonry cleaner that has been tested on a small patch. Strong acid is a poor choice under a slab, because it can attack the concrete and reach the steel.</li>
+<li><strong>Rinse and collect.</strong> Low-pressure rinsing removes what is left. The residue is picked up, not flushed, so it does not harden in the drains.</li>
+<li><strong>Wash the floor below.</strong> The white patches on the slab get the same treatment, followed by a hot-water wash of the stall.</li>
+</ol>
+<p>High pressure aimed straight at a crack is a mistake. It drives water into the opening and can loosen weak concrete.</p>
+
+<h2>Clean first or repair first?</h2>
+<p>It depends on what the next contractor needs. There are three sensible points to clean:</p>
+<ul class="ticks">
+<li><strong>Before an inspection.</strong> Removing the crust lets the engineer see the crack underneath. Take photos first, since the pattern of deposits shows where the water runs.</li>
+<li><strong>Before a repair.</strong> Crack injection, joint repairs and coatings need clean concrete.</li>
+<li><strong>After the repair.</strong> A clean ceiling is the easiest leak test there is. If it stays white-free through the next thaw, the repair is holding.</li>
+</ul>
+<p>Cleaning with no repair planned is only cosmetic. It protects cars for a time, and then the straws return.</p>
+
+<h2>Who does what</h2>
+<table>
+<tr><th>Job</th><th>Who handles it</th></tr>
+<tr><td>Finding the cause and judging the slab</td><td>Structural or building science engineer</td></tr>
+<tr><td>Crack injection, joints, membranes</td><td>Waterproofing or concrete repair contractor</td></tr>
+<tr><td>Leaking pipes and drains</td><td>Plumber</td></tr>
+<tr><td>Removing lime crust, salt and oil, washing the garage</td><td>Cleaning contractor</td></tr>
+<tr><td>Spots on a resident's car</td><td>Auto detailer, through the owner or their insurer</td></tr>
+</table>
+
+<h2>A simple log for condo managers</h2>
+<p>Walk each level twice a year, once in fall and once during the spring thaw. For every drip, record the level, the nearest column number, the length of the deposit, whether it is wet, and the weather that week. Mark it on a floor plan. After two or three rounds the plan shows which leaks are active and which dried up, and that makes repair quotes easier to compare.</p>
+<p>The spring walk pairs well with the yearly wash. Our <a href="/guides/condo-parking-garage-cleaning-guide/">condo parking garage cleaning guide</a> covers how to plan that around residents. If water is pouring rather than dripping, use the steps in our <a href="/guides/flooded-parking-garage-cleanup/">flooded garage guide</a> instead.</p>
+
+<h2>Getting the cleaning done</h2>
+<p>Living Water cleans <a href="/parking-garage-cleaning/">parking garages</a> and removes mineral deposits from concrete and masonry as part of our <a href="/efflorescence-removal/">efflorescence removal</a> work, across Toronto and the GTA. We do not repair slabs or waterproof them. We can work around your engineer's schedule and take photos of each area before and after. Send pictures of the ceiling, the ceiling height and the number of stalls affected, and we will come back with a free fixed written quote.</p>
+""",
+        faqs=[
+            ("What are the white stalactites in my parking garage?", "They are calcium carbonate. Water leaking through the slab dissolves lime from the concrete and leaves it behind when it drips into the air. They show that water is getting through a crack, joint or opening above."),
+            ("Are parking garage stalactites dangerous?", "The deposit itself is mostly a nuisance, though the drips can irritate skin and eyes and mark car paint. The leak matters more, because water and road salt can corrode the steel in the slab. Rust stains or loose concrete should be seen by an engineer promptly."),
+            ("Can you just break the stalactites off?", "They come off easily, but they return while the leak is active. Photograph them first, because their position helps find the crack, then plan the removal together with the repair."),
+            ("How do you get white garage drips off a car?", "Do not scrape or dry-rub them. Move the car away from the drip and have an auto detailer remove the spots, since a normal car wash often leaves them behind."),
+            ("Who removes stalactites and lime deposits in Toronto garages?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, cleans parking garages and removes mineral deposits from concrete across Toronto and the GTA. It is $5M insured and WSIB covered. Call (416) 663-8000 for a free fixed written quote."),
+        ],
+    ),
 ]
