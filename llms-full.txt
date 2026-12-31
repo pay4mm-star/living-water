@@ -1,6 +1,6 @@
 # Living Water Pressure Wash Services — full site content
 
-Source: https://livingwater-pws.com/ · Updated 2026-12-30
+Source: https://livingwater-pws.com/ · Updated 2026-12-31
 
 
 ---
@@ -3229,11 +3229,33 @@ QuoteFree assessment, fixed written price
 - 
 - 
 - 
+- 
+- 
+- 
 A clean property builds trust before a customer walks in. Living Water serves small businesses and large commercial organizations across Ontario, and many of our clients are property managers, condominium boards and facility managers who need dependable, insured contractors.
 We specialise in removing stains, gum, graffiti and hazardous grease build-up, and in restoring brick and concrete. For concerts, festivals and other outdoor events, see outdoor event and venue clean-up. Work can be scheduled overnight or on weekends to avoid disrupting tenants and customers.
 ## Commercial building pressure washing
 Commercial building washing covers the whole exterior people see: walls and facades, entrances and canopies, columns, soffits, signage, window frames and the walkways around the building. The method depends on the material. Brick, concrete and precast can take hot water at controlled pressure; painted surfaces, signage, EIFS and older or softer masonry get lower pressure or soft washing so the finish is not damaged. Upper storeys are reached from a boom lift where needed, with the area below coned off for pedestrians.
 Staining that washing alone will not shift is treated as its own step: efflorescence and salt on masonry, graffiti, and rust on railings and steel elements, which is handled by metal restoration. For a full facade project, our building facade cleaning planning guide explains methods by material, access and timing, and brick cleaning covers masonry in more depth.
+## Commercial building washing by exterior material
+Most commercial buildings mix several finishes, so one facade can need two or three settings. This is how we approach the common ones:
+ExteriorWhat builds upHow it is washed
+Brick and blockTraffic film, salt at grade, algae on shaded wallsControlled pressure after a test patch; lower on old or soft masonry
+Precast and poured concreteStreaks below sills and joints, oil and gum at the baseHot water, with stains treated first
+EIFS and stuccoAlgae, mildew and dirt runsSoft washed only; high pressure can gouge the finish or push water behind it
+Metal siding and panelsTraffic film, chalky residue, rust marks at fastenersMild cleaner and low pressure, rinsed away from seams and laps
+Painted walls, canopies and signsDust, bird droppings, exhaust filmLow pressure from a distance, because loose paint or lettering can lift
+More on the most delicate finish in the list: how to clean stucco and EIFS.
+## Parking lot pressure washing for plazas and offices
+A whole lot rarely needs the same treatment from edge to edge. The areas that usually matter are the stalls where cars drip oil, the curb line and walkway in front of the stores, cart and garbage areas, and the drive-through or drop-off lane. We can price those spots on their own or the full lot, work in sections so part of the parking stays open, and wash early morning or overnight. Loose sand and litter should be cleared first, so the wash lifts what is stuck to the surface instead of moving debris around. Our parking lot guide covers methods, and covered or underground levels are handled as parking garage cleaning.
+## What to send for a commercial quote
+- The address and what you want washed: walls, walkways, lot, garage or dumpster area
+- Photos of each side of the building and close-ups of the worst stains
+- Number of storeys and whether a lift can reach the walls from pavement
+- Outdoor water taps and drains, if you know where they are
+- Hours to work around: deliveries, tenants, school or store hours
+- Paperwork your company needs, such as the exact name for the Certificate of Insurance
+- One-time or repeat: tell us if you would like a schedule priced as well
 ## Warehouse and loading dock pressure washing
 Warehouses and distribution buildings collect tire marks, oil and grime on loading docks, truck courts and dock aprons, and dust and grease on interior floors and walls. We clean them with hot-water equipment, in zones or during off-shifts, so receiving and shipping keep moving. See loading dock cleaning and warehouse cleaning for the detail. Larger plants, tanks and process areas fall under industrial pressure washing.
 ## Why regular cleaning pays off
@@ -3361,6 +3383,10 @@ Do you pressure wash warehouses and loading docks?
 Yes. We clean loading docks, truck courts, dock aprons and warehouse floors and walls with hot-water equipment, working in zones or off-shift so shipping and receiving keep running. Call (416) 663-8000 for a free fixed written quote.
 Do you use hot water for commercial pressure washing?
 Yes. Hot-water equipment cuts grease, oil and gum that cold water only pushes around, so we use it on garages, dumpster pads, loading docks and sidewalks.
+Is commercial power washing the same as commercial pressure washing?
+In everyday use, yes. Power washing usually means heated water and pressure washing can be hot or cold. Living Water does both and picks by surface: hot water for grease, oil and gum on concrete, and lower pressure or soft washing for facades, EIFS, signs and painted surfaces.
+Does a building have to close while it is being pressure washed?
+Usually not. The work is done in sections, with the area being washed coned off and at least one entrance kept usable. Main doors, walkways and busy parking areas are left for early morning, overnight or weekend hours.
 How is commercial pressure washing priced?
 By the area, the surface, how dirty it is, access, and how often we visit. Recurring programs are priced lower per visit than one-off cleans. Every job is a fixed written quote after a free assessment, so you know the price before work starts.
 Can you remove gum, grease and stains from storefront sidewalks?
@@ -7619,6 +7645,8 @@ QuoteFree assessment, fixed written price
 - 
 - 
 - 
+- 
+- 
 Driveways take the worst of Ontario weather: road salt and slush all winter, oil drips, tire marks, rust from furniture and planters, and moss and weeds wherever joint sand has washed out. A professional clean restores the colour and helps the surface last longer. For winter residue, see our guide on removing road salt stains from concrete and interlock.
 ## Interlock wash, sand & seal: $3.50 per sq ft
 One price for the hot-water wash, polymeric sand and protective sealer. Price your own driveway, walkway or patio in seconds.Open the cost calculator See what is included
@@ -7636,6 +7664,22 @@ One price for the hot-water wash, polymeric sand and protective sealer. Price yo
 - Lifting and re-levelling sunken pavers
 ## Driveway pressure cleaning in Toronto
 Driveway pressure cleaning removes oil, tire marks, road salt, moss and weed growth from concrete, asphalt-edge and interlock driveways. We use hot water and a surface cleaner for an even finish without wand marks, treat oil spots first, and re-sand interlock joints afterwards where needed. Homeowners in Toronto, North York, Etobicoke and across the GTA book it in spring after salt season and again before winter; see how to remove road salt stains.
+## Interlock, concrete, asphalt or stone: how each driveway is cleaned
+The surface decides the pressure, the cleaner and what happens after the wash:
+DrivewayHow it is cleanedAfter the wash
+Interlock and concrete paversHot-water surface cleaner, joints flushed of weeds and old sandPolymeric sand once dry; sealing is optional
+Poured concreteHot-water surface cleaner, oil and tire marks treated firstNo sanding needed; ready to use once dry
+Exposed aggregateModerate pressure, so the small stones stay bondedChecked for loose stone and worn sealer
+Asphalt, or asphalt with an interlock edgeModerate pressure and no harsh solvents, which can soften asphaltInterlock edge re-sanded where needed
+Flagstone and natural stoneLower pressure and a cleaner that suits the stone; no acid on limestone or marbleJoints checked and refilled as the stone allows
+Stone paths and steps can need more care than a driveway; see stone cleaning and restoration.
+## Before and after your interlock cleaning
+A little preparation makes the day quicker, and the first day or two afterwards decide how well new joint sand sets.
+- Before: move cars, planters, mats and furniture off the area, close nearby windows, and make sure an outdoor tap is turned on.
+- Point out problems: loose or sunken pavers, lighting wires, sprinkler heads and any old sealer you know about.
+- Right after the wash: pavers can look lighter or uneven while they dry. That evens out as the moisture leaves.
+- After polymeric sand: keep sprinklers, hoses and cars off until it has set. The time depends on the product and the weather, so we schedule around rain and tell you when it is ready.
+- Through the year: sweep off leaves and soil before they feed new weeds, rinse oil drips early, and avoid metal-edged shovels on the pavers in winter.
 ## Why a surface cleaner matters
 A bare pressure-washer wand leaves stripes and can erode the paver face. We use rotary surface cleaners with hot water, which clean evenly at a safe distance and lift oil far better than cold water.
 ## Re-sanding and sealing
@@ -7697,6 +7741,12 @@ How much does interlock cleaning cost?
 Interlock wash, sand and seal starts at $3.50 per square foot before HST. Cleaning-only and other driveway work is priced on the area, surface, staining and access, with a free fixed written quote.
 Who does driveway pressure cleaning in Toronto?
 Living Water Pressure Wash Services pressure cleans concrete, interlock and paver driveways across Toronto and the GTA with rotary surface cleaners and hot water, then re-sands and can seal the pavers. We have worked in the GTA since 1998, carry $5M liability insurance and WSIB coverage, and give a free fixed written quote.
+Can interlock be cleaned in winter?
+Washing is possible on a mild day, but polymeric sand and sealer need dry pavers and above-freezing weather, so a full interlock clean is best left for spring through fall. Winter is a good time to send photos, get the fixed written quote and reserve a spring date.
+How soon can I park on the driveway after it is cleaned?
+On plain concrete, once the surface is dry. On interlock that has been re-sanded or sealed, wait until the polymeric sand or sealer has set, which depends on the product and the weather. We tell you the time for your driveway before we leave.
+Can you pressure wash an asphalt driveway?
+Yes, at moderate pressure with a surface cleaner. Too much pressure close up can loosen the stone in older asphalt, and strong solvents can soften it, so oil spots are treated with a suitable degreaser and may lighten rather than disappear.
 How often should a driveway be pressure washed?
 Most GTA driveways benefit from a clean once a year, ideally in spring after road salt season.
 Can you fix sunken or uneven interlock pavers?
@@ -12850,6 +12900,10 @@ Condo towers and commercial buildings along Yonge Street, Highway 7 and the Lang
 For underground garages, our parking garage cleaning uses hot water to lift winter salt, oil and grime from ramps, drive aisles and stalls, scheduled after hours to keep residents moving. Property managers can see how we work with boards and management companies on our condo and property manager page. Every job comes with $5M liability insurance, WSIB coverage and a free fixed written quote.
 ## Brick, deck and patio cleaning for Richmond Hill homes
 Around the house, we wash brick with a test patch first (brick cleaning), clean wood and composite decks at low pressure so they are ready to stain (deck and fence cleaning), and look after stone patios and pool surrounds (stone restoration). Exterior work like this is best booked for spring through fall.
+## Commercial pressure washing in Richmond Hill
+For plazas, offices and storefronts along Yonge Street and Highway 7, we provide commercial building and parking lot pressure washing: facades, entrances, sidewalks, gum and grease, dumpster pads and drive lanes. Work is done in sections, early in the morning, overnight or on weekends, so tenants and customers can still get in. A Certificate of Insurance and WSIB clearance come with the quote.
+## Interlock driveway cleaning in Richmond Hill
+The large interlock driveways in Bayview Hill, South Richvale and Oak Ridges collect moss, oil and road salt in the joints. Our interlock and driveway cleaning uses a hot-water surface cleaner, then fresh polymeric sand, with sealing if you want it. Wash, sand and seal starts at $3.50 per square foot before HST.
 Wondering about cost? See our pressure washing prices or try the interlock cost calculator.
 ## Neighbourhoods we serve in Richmond Hill
 - Oak Ridges
@@ -27613,6 +27667,10 @@ Do you pressure wash warehouses and loading docks?
 Yes. We clean loading docks, truck courts, dock aprons and warehouse floors and walls with hot-water equipment, working in zones or off-shift so shipping and receiving keep running. Call (416) 663-8000 for a free fixed written quote.
 Do you use hot water for commercial pressure washing?
 Yes. Hot-water equipment cuts grease, oil and gum that cold water only pushes around, so we use it on garages, dumpster pads, loading docks and sidewalks.
+Is commercial power washing the same as commercial pressure washing?
+In everyday use, yes. Power washing usually means heated water and pressure washing can be hot or cold. Living Water does both and picks by surface: hot water for grease, oil and gum on concrete, and lower pressure or soft washing for facades, EIFS, signs and painted surfaces.
+Does a building have to close while it is being pressure washed?
+Usually not. The work is done in sections, with the area being washed coned off and at least one entrance kept usable. Main doors, walkways and busy parking areas are left for early morning, overnight or weekend hours.
 How is commercial pressure washing priced?
 By the area, the surface, how dirty it is, access, and how often we visit. Recurring programs are priced lower per visit than one-off cleans. Every job is a fixed written quote after a free assessment, so you know the price before work starts.
 Can you remove gum, grease and stains from storefront sidewalks?
@@ -27967,6 +28025,12 @@ How much does interlock cleaning cost?
 Interlock wash, sand and seal starts at $3.50 per square foot before HST. Cleaning-only and other driveway work is priced on the area, surface, staining and access, with a free fixed written quote.
 Who does driveway pressure cleaning in Toronto?
 Living Water Pressure Wash Services pressure cleans concrete, interlock and paver driveways across Toronto and the GTA with rotary surface cleaners and hot water, then re-sands and can seal the pavers. We have worked in the GTA since 1998, carry $5M liability insurance and WSIB coverage, and give a free fixed written quote.
+Can interlock be cleaned in winter?
+Washing is possible on a mild day, but polymeric sand and sealer need dry pavers and above-freezing weather, so a full interlock clean is best left for spring through fall. Winter is a good time to send photos, get the fixed written quote and reserve a spring date.
+How soon can I park on the driveway after it is cleaned?
+On plain concrete, once the surface is dry. On interlock that has been re-sanded or sealed, wait until the polymeric sand or sealer has set, which depends on the product and the weather. We tell you the time for your driveway before we leave.
+Can you pressure wash an asphalt driveway?
+Yes, at moderate pressure with a surface cleaner. Too much pressure close up can loosen the stone in older asphalt, and strong solvents can soften it, so oil spots are treated with a suitable degreaser and may lighten rather than disappear.
 How often should a driveway be pressure washed?
 Most GTA driveways benefit from a clean once a year, ideally in spring after road salt season.
 Can you fix sunken or uneven interlock pavers?
