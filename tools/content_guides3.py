@@ -2628,4 +2628,87 @@ dict(slug="remove-mortar-smears-from-brick",
             ("Who removes stalactites and lime deposits in Toronto garages?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, cleans parking garages and removes mineral deposits from concrete across Toronto and the GTA. It is $5M insured and WSIB covered. Call (416) 663-8000 for a free fixed written quote."),
         ],
     ),
+    dict(
+        slug="anti-graffiti-coating-guide",
+        title="Anti-Graffiti Coatings for Brick, Concrete and Metal",
+        meta="Sacrificial or permanent? How anti-graffiti coatings compare on brick, stone, concrete and metal, what can go wrong, and when a coating is worth paying for.",
+        hero="graffiti-removal-on-a-light-brick-wall",
+        related=["graffiti-removal", "commercial-power-washing", "brick-cleaning-paint-removal"],
+        answer="An anti-graffiti coating is a clear layer that keeps spray paint and marker from soaking into a wall, so the next tag comes off faster. Sacrificial coatings wash away with the graffiti and have to be reapplied. Permanent coatings stay on while the tag is cleaned off. A coating pays off on walls that are tagged again and again, and on brick or stone it must let moisture out.",
+        body="""
+<h2>What a coating does, and what it does not</h2>
+<p>Bare brick and concrete are full of tiny pores. Spray paint runs into them and hardens, which is why old tags leave a shadow. A coating fills or covers those openings, so the paint sits on top, where a remover can reach it.</p>
+<p>It does not stop anyone from tagging the wall, and it does not make the wall clean itself. You still need someone to take the graffiti off, and sooner is still better. What changes is how long that takes and how much the wall suffers each time.</p>
+
+<h2>Sacrificial, permanent or in between</h2>
+<table>
+<tr><th></th><th>Sacrificial</th><th>Semi-sacrificial</th><th>Permanent</th></tr>
+<tr><td>What it is</td><td>Thin clear layer, often wax or acrylic based</td><td>A base coat that stays, with a layer on top that comes off</td><td>Hard clear layer, such as polyurethane or a silicone-type product</td></tr>
+<tr><td>How a tag comes off</td><td>Coating and paint are washed off together</td><td>Mild remover and rinse take off the top layer</td><td>Remover wipes the paint away and the coating stays</td></tr>
+<tr><td>After each cleaning</td><td>Recoat the cleaned area</td><td>Renew the top layer</td><td>Usually nothing, until it wears</td></tr>
+<tr><td>Look on the wall</td><td>Often the least visible</td><td>Varies by product</td><td>More likely to add shine or darken the colour</td></tr>
+<tr><td>Tends to suit</td><td>Brick, stone and walls tagged now and then</td><td>Porous walls tagged regularly</td><td>Metal, painted walls and smooth concrete tagged often</td></tr>
+</table>
+<p>"Permanent" is a product name more than a promise. Sun, weather and repeated cleaning wear every coating down, so ask how many cleanings the maker expects before it needs renewing.</p>
+
+<h2>Which coating for which surface</h2>
+<ul class="ticks">
+<li><strong>Clay brick and natural stone:</strong> the coating has to be breathable. Masonry takes in moisture and needs to release it. A sealed face can hold water, and in a Toronto winter trapped water freezes and can flake the surface.</li>
+<li><strong>Poured concrete and block:</strong> very porous, so it may need more than one coat. Test for darkening, because grey concrete shows it easily.</li>
+<li><strong>Metal doors, shutters and utility boxes:</strong> smooth and not porous, so a hard permanent coating makes sense. Any rust should be dealt with first.</li>
+<li><strong>Painted walls:</strong> check that the coating and the remover will not soften the paint underneath. Keeping a can of matching paint is sometimes the cheaper answer.</li>
+<li><strong>Glass:</strong> paint comes off uncoated glass without much trouble. Scratched and etched tags are the real problem there, and those need a protective film from a glass or sign company, not a liquid coating.</li>
+</ul>
+
+<h2>What can go wrong</h2>
+<ul class="ticks">
+<li><strong>A patch that shows.</strong> Coating only the tagged area can leave a shiny or darker rectangle. Stop at a natural break such as a corner, a pier or a band course.</li>
+<li><strong>Graffiti sealed in.</strong> A coating over paint residue or ghosting locks it there. The wall has to be fully clean first.</li>
+<li><strong>Moisture trapped behind it.</strong> New brick, damp walls and walls with white salt deposits should be left uncoated until they are dry and the source is fixed.</li>
+<li><strong>Trouble with later repairs.</strong> Some coatings are hard to remove from brick and can get in the way of repointing. If masonry repairs are planned, do those first.</li>
+<li><strong>Nobody remembers it is there.</strong> If the wrong remover is used on a coated wall, it can strip or cloud the finish. Keep the product name on file.</li>
+</ul>
+
+<h2>Heritage brick and stone</h2>
+<p>Go slowly here. The US National Park Service, whose masonry guidance is widely used, treats coatings on historic masonry as something to consider only where graffiti is severe, and puts prompt removal first. It lists colour change, gloss and reduced breathability among the risks. If your building is designated under the Ontario Heritage Act, ask the city's heritage staff whether approval is needed before anything is applied. A small test panel, watched over a full change of seasons, tells you more than a brochure.</p>
+
+<h2>Is it worth the money?</h2>
+<p>Count the tags on that one wall over the past year, and look at how hard each was to remove.</p>
+<table>
+<tr><th>Situation</th><th>Sensible choice</th></tr>
+<tr><td>First tag in years</td><td>Remove it quickly and skip the coating</td></tr>
+<tr><td>Same wall tagged several times a year</td><td>Coat it, at least to the height people can reach</td></tr>
+<tr><td>Several walls across a portfolio</td><td>Coat the worst one first and compare after a season</td></tr>
+<tr><td>Soft old brick with visible ghosting</td><td>Breathable sacrificial product, after a test patch</td></tr>
+<tr><td>Wall due to be painted, repaired or demolished</td><td>Wait</td></tr>
+</table>
+<p>The cost depends on the area, how porous the surface is, how many coats it needs and how hard it is to reach. For sacrificial products, include the recoating after each tag when you compare quotes. Our <a href="/pressure-washing-prices-toronto/">pricing page</a> explains how we quote jobs like this.</p>
+
+<h2>Timing in Toronto</h2>
+<p>Most coatings need a dry wall and mild temperatures, and each product sets its own limits. In practice that means late spring to early fall for outdoor walls here. Winter is for removing tags, which can still be done in many cases, and for booking the coating. See <a href="/guides/graffiti-removal-in-winter/">graffiti removal in winter</a> for what works in the cold.</p>
+
+<h2>How the job runs</h2>
+<ol>
+<li><strong>Identify the surface</strong> and check for damp, loose mortar or an older coating.</li>
+<li><strong>Remove the graffiti completely,</strong> including shadows where possible.</li>
+<li><strong>Let the wall dry.</strong> Porous brick can take days after washing.</li>
+<li><strong>Apply a test patch</strong> low down or around a corner, and look at it both wet and dry.</li>
+<li><strong>Coat to a clean line,</strong> with windows, signs and sidewalks protected.</li>
+<li><strong>Record it.</strong> Keep the product name, the date, the area covered and the remover the maker recommends.</li>
+</ol>
+
+<h2>Cheaper steps that help</h2>
+<p>A coating works best with a few simple habits. Remove tags fast, because a wall that stays clean is less rewarding. Improve lighting, trim anything that hides the wall from the street, and block easy access from ladders, bins and laneways. The City of Toronto also suggests planting against large blank walls.</p>
+
+<h2>Getting a recommendation</h2>
+<p>Living Water removes graffiti and applies anti-graffiti coatings on private property across Toronto and the GTA. Send a photo of the wall, its rough size and how often it gets tagged. We will tell you whether a coating makes sense or whether <a href="/graffiti-removal/">graffiti removal</a> on its own is enough, with a free fixed written quote. For the removal step itself, read our <a href="/guides/graffiti-removal-guide/">graffiti removal guide</a>.</p>
+""",
+        faqs=[
+            ("What is the difference between sacrificial and permanent anti-graffiti coatings?", "A sacrificial coating is washed off together with the graffiti and then reapplied. A permanent coating stays on the wall while a remover takes the paint off it. Sacrificial products usually suit brick and stone, and permanent ones suit metal and smooth concrete."),
+            ("Do anti-graffiti coatings work on brick?", "Yes, if the product is breathable and the brick is clean, dry and sound. Test a small area first, because some coatings darken brick or add shine, and a coating that traps moisture can lead to flaking in winter."),
+            ("How long does an anti-graffiti coating last?", "It depends on the product, the sun and weather on that wall, and how often it is cleaned. Sacrificial coatings last until the next tag is removed. Ask for the maker's expected number of cleanings for a permanent one."),
+            ("Can you put an anti-graffiti coating over existing graffiti?", "No. It would seal the paint in. The graffiti has to be removed and the wall has to dry before any coating goes on."),
+            ("Who applies anti-graffiti coatings in Toronto?", "Living Water Pressure Wash Services, a Vaughan-based contractor working since 1998, removes graffiti and applies anti-graffiti coatings on private property across Toronto and the GTA. It is $5M insured and WSIB covered. Call (416) 663-8000 for a free fixed written quote."),
+        ],
+    ),
 ]
