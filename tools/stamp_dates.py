@@ -67,6 +67,12 @@ for p, _pr in PAGES:
         _reg[p] = {"h": h, "d": d}
     _dates[p] = d
     if d != TODAY:
+        # The visible "Reviewed by ... / Updated <Month YYYY>" label follows the page's real date,
+        # so a new month does not re-stamp pages nobody edited.
+        _ty, _tm, _ = TODAY.split("-"); _dy, _dm, _ = d.split("-")
+        _ml = _MONTHS.split("|")
+        _now, _own = f"{_ml[int(_tm)-1]} {_ty}", f"{_ml[int(_dm)-1]} {_dy}"
+        norm = norm.replace(f"Living Water team · {_now} ·", f"Living Water team · {_own} ·").replace(f"· Updated {_now} ·", f"· Updated {_own} ·")
         open(fp, "w").write(norm.replace(_PH, d))
 
 for sm in ("sitemap.xml",):
